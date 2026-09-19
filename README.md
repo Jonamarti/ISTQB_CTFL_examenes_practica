@@ -1,6 +1,6 @@
 # Práctica CTFL v4.0
 
-Banco de exámenes de práctica para preparar la certificación **ISTQB Certified
+Hub de bancos de práctica de QA. El primer tema prepara la certificación **ISTQB Certified
 Tester Foundation Level (CTFL) v4.0**, con una **web interactiva** donde puedes
 responder, finalizar y revisar cada pregunta con la explicación de por qué cada
 opción es correcta o incorrecta.
@@ -20,13 +20,14 @@ opción es correcta o incorrecta.
   por qué cada incorrecta no lo es.
 - **Temporizador opcional** seleccionable (sin temporizador / 60 min / 75 min).
 - **Autoguardado** (localStorage): si cierras la pestaña, retomas donde estabas.
-- Pura **HTML+CSS+JS estático**: funciona sin servidor ni instalaciones.
+- Generador de exámenes a medida por capítulo y nivel K, historial y repaso de falladas.
+- **HTML+CSS+JS estático** generado con `quiz-engine`.
 
 ## Cómo usar
 
 ### Localmente
-Abre `web/index.html` en cualquier navegador (doble clic). Sin build, sin
-dependencias.
+Ejecuta `npm install && npm run build` y abre `web/index.html` en cualquier
+navegador. `web/` es salida generada y no se versiona.
 
 ### En línea (GitHub Pages)
 El repositorio incluye un workflow de GitHub Actions que publica la web
@@ -42,14 +43,12 @@ npm install
 npm test
 ```
 
-El test comprueba, por cada examen: 40 preguntas, pesos por capítulo esperados,
-una única opción correcta en preguntas de una opción y exactamente dos en las de
-"Seleccionar DOS", letras secuenciales, y textos y explicaciones no vacíos.
+El motor valida ids, opciones, explicaciones, facetas, presets y variantes. El
+script propio de blueprint comprueba los 40 ids y el peso por capítulo de cada examen.
 
 ### Regenerar los `.txt`
 
-Los `EXAMEN_PRACTICA_4.txt`, `_5.txt` y `_6.txt` se generan desde los datos de
-la web para evitar divergencias:
+Los diez `EXAMEN_PRACTICA_N.txt` se generan desde `tema/ctfl/` para evitar divergencias:
 
 ```bash
 node scripts/generar-txt.js
@@ -58,14 +57,15 @@ node scripts/generar-txt.js
 ## Estructura
 
 ```
-web/
-├─ index.html                → listado, pantalla de examen y resultados
-├─ css/estilos.css
-├─ js/app.js                 → lógica de la web
-└─ js/examenes/examen-N.js   → datos de cada examen (enunciados + explicaciones)
+tema/ctfl/
+├─ config.js                 → facetas, grupos y presets
+└─ banco/examen-NN.js        → datos de cada examen
+sitio/index.html             → índice fuente del hub
+web/                         → salida generada e ignorada
 scripts/
-├─ validar-examenes.js       → tests de integridad de los datos
-└─ generar-txt.js            → genera los .txt desde los datos
+├─ blueprint.js              → pesos por capítulo
+├─ copiar-indice.js          → añade el índice a la salida
+└─ generar-txt.js            → genera los .txt desde el banco
 EXAMEN_PRACTICA_N.txt        → exámenes en texto plano (mismos contenidos)
 SINTESIS_CTFL_v4.0.md        → resumen del temario usado para las explicaciones
 ```

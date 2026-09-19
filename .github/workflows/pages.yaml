@@ -21,18 +21,24 @@ jobs:
       - name: Checkout del repositorio
         uses: actions/checkout@v4
 
+      - name: Configurar Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Instalar dependencias
+        run: npm ci
+
       - name: Configurar Pages
         uses: actions/configure-pages@v5
 
-      - name: Preparar la raíz del sitio (contenido de web)
-        run: |
-          mkdir -p _site
-          cp -r web/. _site/
+      - name: Construir los temas y el índice
+        run: npm run construir
 
       - name: Subir artefacto (raíz del sitio)
         uses: actions/upload-pages-artifact@v3
         with:
-          path: _site
+          path: web
 
   deploy:
     needs: build

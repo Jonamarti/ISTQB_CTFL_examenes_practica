@@ -1,30 +1,35 @@
 'use strict';
 
 /**
- * Genera los EXÁMENES .txt a partir de los datos de la web (web/js/examenes/*.js)
+ * Genera los EXÁMENES .txt a partir de los presets y el banco de tema/ctfl.
  * para evitar divergencias entre la web y los textos planos.
  *
- * Por defecto regenera solo los exámenes 4, 5 y 6 (los 1-3 se mantienen como
- * fuente original). Usa '--todos' para regenerarlos todos.
- *
- * Uso:
- *   node scripts/generar-txt.js
- *   node scripts/generar-txt.js --todos
+ * Las letras son las del orden declarado; la web baraja las opciones.
  */
 
 const fs = require('fs');
 const path = require('path');
 
 const ANCHO = 100;
-const SOLO_EXAMENES = process.argv.includes('--todos') ? null : new Set(['examen-4', 'examen-5', 'examen-6']);
-
 function loadExamenes() {
-  const dir = path.join(__dirname, '..', 'web', 'js', 'examenes');
-  const archivos = fs.readdirSync(dir).filter((f) => /^examen-\d+\.js$/.test(f)).sort();
+  const raiz = path.join(__dirname, '..');
+  require(path.join(raiz, 'tema', 'ctfl', 'config.js'));
+  const dir = path.join(raiz, 'tema', 'ctfl', 'banco');
+  const archivos = fs.readdirSync(dir).filter((f) => f.endsWith('.js')).sort();
   for (const archivo of archivos) {
     require(path.join(dir, archivo));
   }
-  return globalThis.EXAMENES;
+  const porId = new Map(globalThis.PREGUNTAS.map((p) => [p.id, p]));
+  return globalThis.TEMA.presets.map((preset) => ({
+    id: preset.id,
+    titulo: preset.titulo,
+    duracionRecomendada: 60,
+    preguntas: preset.ids.map((id, i) => {
+      const p = porId.get(id);
+      return { ...p, numero: i + 1, capitulo: Number(p.facetas.capitulo.slice(3)), nivel: p.facetas.nivel,
+        opciones: p.opciones.map((op, j) => ({ ...op, letra: String.fromCharCode(97 + j) })) };
+    })
+  }));
 }
 
 function envolver(texto, ancho, sangria) {
@@ -64,6 +69,7 @@ function generar(examen) {
   out += 'Instrucciones: 40 preguntas, 1 punto cada una.\n';
   out += 'Duración recomendada: ' + (examen.duracionRecomendada || 60) + ' minutos.\n';
   out += 'Seleccione UNA opción salvo que se indique "Seleccionar DOS opciones".\n';
+  out += 'Nota: la web baraja las opciones; las letras de este documento corresponden al orden impreso.\n';
   out += '\n';
   out += separador + '\n';
   out += 'PREGUNTAS\n';
@@ -94,7 +100,7 @@ function generar(examen) {
 }
 
 function main() {
-  const examenes = loadExamenes().filter((e) => !SOLO_EXAMENES || SOLO_EXAMENES.has(e.id));
+  const examenes = loadExamenes();
   if (examenes.length === 0) {
     console.error('No hay exámenes que generar.');
     process.exit(1);

@@ -19,7 +19,13 @@ jobs:
           node-version: '20'
 
       - name: Instalar dependencias
-        run: npm install
+        run: npm ci
 
-      - name: Ejecutar tests de integridad
-        run: npm test
+      - name: Comprobar textos generados
+        run: npm run generar-txt && git diff --exit-code -- 'EXAMEN_PRACTICA_*.txt'
+
+      - name: Validar blueprint y contrato del motor
+        run: npm run blueprint && npm run validar
+
+      - name: Construir y probar el tema
+        run: npm run construir && npm run humo

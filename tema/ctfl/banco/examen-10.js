@@ -1,0 +1,1306 @@
+/* Banco migrado del examen de práctica 10. */
+(function (g) {
+  'use strict';
+  g.PREGUNTAS = g.PREGUNTAS || [];
+  g.PREGUNTAS.push(...[
+  {
+    "id": "ctfl-e10-q01",
+    "enunciado": "¿Cuál de los siguientes es un objetivo de la prueba de software?",
+    "facetas": {
+      "capitulo": "cap1",
+      "nivel": "K1"
+    },
+    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "origen": "autorada",
+    "varianteDe": "cual-de-los-siguientes-es-un-objetivo-de-la-prueba-de-softwa",
+    "opciones": [
+      {
+        "texto": "Prevenir defectos mediante actividades de prueba tempranas",
+        "correcta": true,
+        "explicacion": "Correcto. Prevenir defectos, mediante reviews de especificación, análisis y actividades tempranas, es uno de los objetivos de la prueba."
+      },
+      {
+        "texto": "Garantizar la ausencia total de defectos en el software",
+        "correcta": false,
+        "explicacion": "No. La prueba muestra la presencia, no la ausencia de defectos; es imposible demostrar ausencia total."
+      },
+      {
+        "texto": "Reemplazar al equipo de desarrollo",
+        "correcta": false,
+        "explicacion": "No. La prueba complementa al desarrollo, no lo sustituye."
+      },
+      {
+        "texto": "Probar todas las combinaciones posibles de entradas",
+        "correcta": false,
+        "explicacion": "No. Las pruebas exhaustivas son imposibles; se prioriza por riesgo."
+      }
+    ]
+  },
+  {
+    "id": "ctfl-e10-q02",
+    "enunciado": "Un tester ejecuta un caso de prueba y el sistema entrega un resultado distinto al parámetro esperado. Según ISTQB, ¿qué representa ese resultado distinto?",
+    "facetas": {
+      "capitulo": "cap1",
+      "nivel": "K2"
+    },
+    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "origen": "autorada",
+    "opciones": [
+      {
+        "texto": "Un defecto",
+        "correcta": false,
+        "explicacion": "No. El resultado distinto es la manifestación observable (fallo); el defecto está en el código."
+      },
+      {
+        "texto": "Un fallo",
+        "correcta": true,
+        "explicacion": "Correcto. El fallo es el comportamiento erróneo observable del sistema durante la ejecución; el defecto es la causa en el código."
+      },
+      {
+        "texto": "Un error",
+        "correcta": false,
+        "explicacion": "No. El error es la acción humana; el resultado incorrecto es el fallo."
+      },
+      {
+        "texto": "Una causa raíz",
+        "correcta": false,
+        "explicacion": "No. La causa raíz es el origen último del defecto, no la manifestación observable."
+      }
+    ]
+  },
+  {
+    "id": "ctfl-e10-q03",
+    "enunciado": "¿Qué principio de prueba establece que la estrategia de prueba debe adaptarse al tipo de sistema y al contexto?",
+    "facetas": {
+      "capitulo": "cap1",
+      "nivel": "K2"
+    },
+    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "origen": "autorada",
+    "opciones": [
+      {
+        "texto": "La prueba depende del contexto",
+        "correcta": true,
+        "explicacion": "Correcto. Este principio indica que la estrategia y técnicas de prueba se adaptan al contexto: no se prueba igual una app web crítica que un sistema bancario o un juego."
+      },
+      {
+        "texto": "Agrupación de defectos",
+        "correcta": false,
+        "explicacion": "No. La agrupación describe la concentración de defectos en pocas áreas."
+      },
+      {
+        "texto": "Paradoja del pesticida",
+        "correcta": false,
+        "explicacion": "No. La paradoja del pesticida habla de pruebas repetidas que pierden eficacia."
+      },
+      {
+        "texto": "Pruebas tempranas",
+        "correcta": false,
+        "explicacion": "No. Las pruebas tempranas recomiendan probar pronto para abaratar correcciones."
+      }
+    ]
+  },
+  {
+    "id": "ctfl-e10-q04",
+    "enunciado": "El proceso de prueba según ISTQB incluye, entre otras, la actividad de:",
+    "facetas": {
+      "capitulo": "cap1",
+      "nivel": "K1"
+    },
+    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "origen": "autorada",
+    "opciones": [
+      {
+        "texto": "Compleción de la prueba",
+        "correcta": true,
+        "explicacion": "Correcto. La compleción es una de las actividades del proceso: cierre y reporte, garantizando que todo quedó documentado."
+      },
+      {
+        "texto": "Definición de la arquitectura del software",
+        "correcta": false,
+        "explicacion": "No. La arquitectura es del desarrollo, no del proceso de prueba."
+      },
+      {
+        "texto": "Codificación del módulo",
+        "correcta": false,
+        "explicacion": "No. Codificar es del desarrollo."
+      },
+      {
+        "texto": "Diseño de la interfaz de usuario",
+        "correcta": false,
+        "explicacion": "No. El diseño de UI es del desarrollo."
+      }
+    ]
+  },
+  {
+    "id": "ctfl-e10-q05",
+    "enunciado": "Una organización con un equipo de prueba independiente muy separado del desarrollo observa que los defectos se comunican tarde y los tiempos de entrega aumentan. ¿Qué desventaja de la independencia está manifestándose?",
+    "facetas": {
+      "capitulo": "cap1",
+      "nivel": "K2"
+    },
+    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "origen": "autorada",
+    "opciones": [
+      {
+        "texto": "Menor objetividad",
+        "correcta": false,
+        "explicacion": "No. La mayor independencia aporta objetividad, no la reduce."
+      },
+      {
+        "texto": "Reducción del sesgo",
+        "correcta": false,
+        "explicacion": "No. Eso es una ventaja, no una desventaja."
+      },
+      {
+        "texto": "Menor colaboración y comunicación con el desarrollo",
+        "correcta": true,
+        "explicacion": "Correcto. Aumentar la independencia puede reducir la colaboración, comunicación y la cercanía con el equipo de desarrollo, ralentizando la resolución de defectos."
+      },
+      {
+        "texto": "Eliminación de pruebas manuales",
+        "correcta": false,
+        "explicacion": "No. La independencia no elimina las pruebas manuales."
+      }
+    ]
+  },
+  {
+    "id": "ctfl-e10-q06",
+    "enunciado": "¿Qué proporciona la trazabilidad entre los productos de prueba y la base de prueba?",
+    "facetas": {
+      "capitulo": "cap1",
+      "nivel": "K2"
+    },
+    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "origen": "autorada",
+    "opciones": [
+      {
+        "texto": "La garantía de que no existen defectos",
+        "correcta": false,
+        "explicacion": "No. La trazabilidad no garantiza ausencia de defectos."
+      },
+      {
+        "texto": "La capacidad de evaluar el impacto de los cambios y la cobertura alcanzada",
+        "correcta": true,
+        "explicacion": "Correcto. La trazabilidad conecta base de prueba, condiciones, casos y resultados, permitiendo evaluar el impacto de cambios y medir la cobertura."
+      },
+      {
+        "texto": "El control del presupuesto del proyecto",
+        "correcta": false,
+        "explicacion": "No. El presupuesto se controla en la gestión de proyecto."
+      },
+      {
+        "texto": "La automatización automática de las pruebas",
+        "correcta": false,
+        "explicacion": "No. La trazabilidad es un vínculo entre artefactos, no automatiza pruebas."
+      }
+    ]
+  },
+  {
+    "id": "ctfl-e10-q07",
+    "enunciado": "En un análisis de código se encuentra que una variable se usa sin haber sido inicializada. Este hallazgo se detectó mediante:",
+    "facetas": {
+      "capitulo": "cap1",
+      "nivel": "K2"
+    },
+    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "origen": "autorada",
+    "opciones": [
+      {
+        "texto": "Prueba de carga",
+        "correcta": false,
+        "explicacion": "No. La carga es una prueba dinámica no funcional."
+      },
+      {
+        "texto": "Análisis estático",
+        "correcta": true,
+        "explicacion": "Correcto. El uso de una variable sin inicializar se detecta mediante análisis estático (sin ejecutar el código)."
+      },
+      {
+        "texto": "Prueba de aceptación",
+        "correcta": false,
+        "explicacion": "No. La aceptación es una prueba dinámica del usuario."
+      },
+      {
+        "texto": "Prueba de usabilidad",
+        "correcta": false,
+        "explicacion": "No. La usabilidad es una prueba no funcional dinámica."
+      }
+    ]
+  },
+  {
+    "id": "ctfl-e10-q08",
+    "enunciado": "¿Qué nivel de prueba se centra en verificar componentes individuales de forma aislada?",
+    "facetas": {
+      "capitulo": "cap2",
+      "nivel": "K2"
+    },
+    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "origen": "autorada",
+    "opciones": [
+      {
+        "texto": "Prueba de componente",
+        "correcta": true,
+        "explicacion": "Correcto. La prueba de componente (unitaria) verifica componentes o módulos individuales de forma aislada, usando stubs y drivers si es necesario."
+      },
+      {
+        "texto": "Prueba de integración de componentes",
+        "correcta": false,
+        "explicacion": "No. La integración de componentes prueba las interfaces entre componentes ya integrados."
+      },
+      {
+        "texto": "Prueba de sistema",
+        "correcta": false,
+        "explicacion": "No. La de sistema prueba el sistema completo."
+      },
+      {
+        "texto": "Prueba de aceptación",
+        "correcta": false,
+        "explicacion": "No. La aceptación valida las necesidades del usuario."
+      }
+    ]
+  },
+  {
+    "id": "ctfl-e10-q09",
+    "enunciado": "En el modelo V de desarrollo, ¿qué prueba se planifica en paralelo con la definición de requisitos del usuario?",
+    "facetas": {
+      "capitulo": "cap2",
+      "nivel": "K1"
+    },
+    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "origen": "autorada",
+    "opciones": [
+      {
+        "texto": "Prueba de componente",
+        "correcta": false,
+        "explicacion": "No. La prueba de componente se planifica con el diseño detallado."
+      },
+      {
+        "texto": "Prueba de integración de componentes",
+        "correcta": false,
+        "explicacion": "No. Se planifica con el diseño del componente."
+      },
+      {
+        "texto": "Prueba de aceptación",
+        "correcta": true,
+        "explicacion": "Correcto. La prueba de aceptación se planifica con los requisitos del usuario, verificando que el sistema satisface esas necesidades."
+      },
+      {
+        "texto": "Prueba de integración de sistemas",
+        "correcta": false,
+        "explicacion": "No. Se planifica con el diseño del sistema."
+      }
+    ]
+  },
+  {
+    "id": "ctfl-e10-q10",
+    "enunciado": "¿Cuál de las siguientes es una desventaja o riesgo de DevOps?",
+    "facetas": {
+      "capitulo": "cap2",
+      "nivel": "K2"
+    },
+    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "origen": "autorada",
+    "varianteDe": "cual-de-las-siguientes-es-una-desventaja-o-riesgo-de-devops",
+    "opciones": [
+      {
+        "texto": "Retroalimentación rápida de calidad",
+        "correcta": false,
+        "explicacion": "No es un riesgo, es una ventaja de DevOps."
+      },
+      {
+        "texto": "Las tuberías CI/CD y la automatización requieren mantenimiento constante",
+        "correcta": true,
+        "explicacion": "Correcto. Mantener las herramientas, los scripts y las tuberías de CI/CD exige esfuerzo y conocimientos; es un riesgo real de DevOps."
+      },
+      {
+        "texto": "Mayor visibilidad de características no funcionales",
+        "correcta": false,
+        "explicacion": "No es un riesgo, es una ventaja."
+      },
+      {
+        "texto": "Automatización de pruebas repetitivas",
+        "correcta": false,
+        "explicacion": "No es un riesgo, es una ventaja."
+      }
+    ]
+  },
+  {
+    "id": "ctfl-e10-q11",
+    "enunciado": "¿Qué es la prueba de humo (smoke test)?",
+    "facetas": {
+      "capitulo": "cap2",
+      "nivel": "K2"
+    },
+    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "origen": "autorada",
+    "opciones": [
+      {
+        "texto": "Una prueba exhaustiva de todas las funciones",
+        "correcta": false,
+        "explicacion": "No. La prueba de humo es limitada y rápida, no exhaustiva."
+      },
+      {
+        "texto": "Un conjunto limitado de pruebas de las funciones principales para decidir si continuar probando",
+        "correcta": true,
+        "explicacion": "Correcto. La prueba de humo verifica rápidamente las funciones clave para determinar si el build es estable y merece continuar con pruebas más detalladas."
+      },
+      {
+        "texto": "Una prueba de rendimiento bajo carga",
+        "correcta": false,
+        "explicacion": "No. La carga es una prueba no funcional de rendimiento."
+      },
+      {
+        "texto": "Una prueba de seguridad del sistema",
+        "correcta": false,
+        "explicacion": "No. La seguridad es una prueba no funcional específica."
+      }
+    ]
+  },
+  {
+    "id": "ctfl-e10-q12",
+    "enunciado": "¿Qué nivel de prueba verifica el comportamiento del sistema completo, incluyendo la colaboración con sistemas externos?",
+    "facetas": {
+      "capitulo": "cap2",
+      "nivel": "K2"
+    },
+    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "origen": "autorada",
+    "opciones": [
+      {
+        "texto": "Prueba de componente",
+        "correcta": false,
+        "explicacion": "No. La de componente prueba módulos aislados."
+      },
+      {
+        "texto": "Prueba de integración de sistemas",
+        "correcta": false,
+        "explicacion": "No. La integración de sistemas se centra en las interfaces con sistemas externos, no en el comportamiento global."
+      },
+      {
+        "texto": "Prueba de sistema",
+        "correcta": true,
+        "explicacion": "Correcto. La prueba de sistema verifica el comportamiento funcional y no funcional del sistema completo como un todo integrado."
+      },
+      {
+        "texto": "Prueba de aceptación alfa",
+        "correcta": false,
+        "explicacion": "No. La aceptación valida la preparación para el despliegue, no el comportamiento del sistema completo."
+      }
+    ]
+  },
+  {
+    "id": "ctfl-e10-q13",
+    "enunciado": "¿Cuál de los siguientes es un ejemplo de prueba no funcional?",
+    "facetas": {
+      "capitulo": "cap2",
+      "nivel": "K2"
+    },
+    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "origen": "autorada",
+    "opciones": [
+      {
+        "texto": "Verificar que al hacer clic en \"Guardar\" se guarda el registro",
+        "correcta": false,
+        "explicacion": "No. Esa es una prueba funcional."
+      },
+      {
+        "texto": "Medir el tiempo de respuesta del sistema con 10.000 usuarios concurrentes",
+        "correcta": true,
+        "explicacion": "Correcto. Medir el rendimiento bajo carga es una prueba no funcional."
+      },
+      {
+        "texto": "Comprobar que la lógica de descuentos funciona correctamente",
+        "correcta": false,
+        "explicacion": "No. Es una prueba funcional de reglas de negocio."
+      },
+      {
+        "texto": "Validar que una historia de usuario cumple los criterios de aceptación",
+        "correcta": false,
+        "explicacion": "No. Esa es una prueba de aceptación de comportamiento funcional."
+      }
+    ]
+  },
+  {
+    "id": "ctfl-e10-q14",
+    "enunciado": "¿Cuál es un beneficio de la prueba estática sobre la dinámica?",
+    "facetas": {
+      "capitulo": "cap3",
+      "nivel": "K2"
+    },
+    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "origen": "autorada",
+    "opciones": [
+      {
+        "texto": "Puede detectar defectos en los requisitos antes de que se codifiquen",
+        "correcta": true,
+        "explicacion": "Correcto. La prueba estática (revisiones, análisis) examina requisitos y diseño antes de la codificación, evitando defectos tempranos y caros."
+      },
+      {
+        "texto": "Ejecuta el sistema y mide su rendimiento",
+        "correcta": false,
+        "explicacion": "No. La estática no ejecuta; el rendimiento es dinámico."
+      },
+      {
+        "texto": "Sustituye por completo a la prueba dinámica",
+        "correcta": false,
+        "explicacion": "No. Son complementarias; cada una encuentra defectos que la otra no."
+      },
+      {
+        "texto": "Solo puede aplicarse al código compilado",
+        "correcta": false,
+        "explicacion": "No. Se aplica a cualquier producto de trabajo."
+      }
+    ]
+  },
+  {
+    "id": "ctfl-e10-q15",
+    "enunciado": "¿Cuál de las siguientes actividades pertenece al proceso de revisión según ISO/IEC 20246?",
+    "facetas": {
+      "capitulo": "cap3",
+      "nivel": "K2"
+    },
+    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "origen": "autorada",
+    "opciones": [
+      {
+        "texto": "Planificación",
+        "correcta": true,
+        "explicacion": "Correcto. Las actividades son: planificación, inicio, revisión individual, comunicación y análisis, y corrección y cierre."
+      },
+      {
+        "texto": "Codificación",
+        "correcta": false,
+        "explicacion": "No. Codificar es desarrollo."
+      },
+      {
+        "texto": "Ejecución de pruebas",
+        "correcta": false,
+        "explicacion": "No. La ejecución es dinámica, no parte de la revisión estática."
+      },
+      {
+        "texto": "Despliegue en producción",
+        "correcta": false,
+        "explicacion": "No. El despliegue es de liberación."
+      }
+    ]
+  },
+  {
+    "id": "ctfl-e10-q16",
+    "enunciado": "¿Cuál de los siguientes es un tipo de revisión formado por varios tipos y que se caracteriza por su formalidad?",
+    "facetas": {
+      "capitulo": "cap3",
+      "nivel": "K2"
+    },
+    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "origen": "autorada",
+    "opciones": [
+      {
+        "texto": "Revisión informal",
+        "correcta": false,
+        "explicacion": "No. La informal es la de menor formalidad."
+      },
+      {
+        "texto": "Revisión guiada (walkthrough)",
+        "correcta": false,
+        "explicacion": "No. El walkthrough es de formalidad media."
+      },
+      {
+        "texto": "Inspección",
+        "correcta": true,
+        "explicacion": "Correcto. La inspección es el tipo de revisión más formal según ISO/IEC 20246, con roles, métricas y reunión de decisión."
+      },
+      {
+        "texto": "Revisión de código por pares",
+        "correcta": false,
+        "explicacion": "No. La revisión por pares es un caso de revisión informal o ligera."
+      }
+    ]
+  },
+  {
+    "id": "ctfl-e10-q17",
+    "enunciado": "En una revisión, ¿qué rol decide sobre la ejecución de la revisión y asigna los recursos?",
+    "facetas": {
+      "capitulo": "cap3",
+      "nivel": "K2"
+    },
+    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "origen": "autorada",
+    "opciones": [
+      {
+        "texto": "El gestor",
+        "correcta": true,
+        "explicacion": "Correcto. El gestor decide qué se revisa, aporta los recursos, define quién participa y decide si se aplican las acciones correctoras."
+      },
+      {
+        "texto": "El moderador",
+        "correcta": false,
+        "explicacion": "No. El moderador dirige la reunión, no asigna recursos."
+      },
+      {
+        "texto": "El autor",
+        "correcta": false,
+        "explicacion": "No. El autor corrige defectos y aclara dudas."
+      },
+      {
+        "texto": "El escribano",
+        "correcta": false,
+        "explicacion": "No. El escribano registra hallazgos, no asigna recursos."
+      }
+    ]
+  },
+  {
+    "id": "ctfl-e10-q18",
+    "enunciado": "¿Cuál es el propósito del análisis estático en el contexto de la prueba?",
+    "facetas": {
+      "capitulo": "cap3",
+      "nivel": "K2"
+    },
+    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "origen": "autorada",
+    "opciones": [
+      {
+        "texto": "Ejecutar el código para medir su cobertura",
+        "correcta": false,
+        "explicacion": "No. La cobertura se mide con herramientas de ejecución dinámica."
+      },
+      {
+        "texto": "Examinar el código y otros artefactos sin ejecutarlos para detectar defectos",
+        "correcta": true,
+        "explicacion": "Correcto. El análisis estático examina el código y otros productos sin ejecutarlos, detectando defectos de mantenibilidad, estándares y lógica."
+      },
+      {
+        "texto": "Simular usuarios concurrentes",
+        "correcta": false,
+        "explicacion": "No. Eso es prueba de carga dinámica."
+      },
+      {
+        "texto": "Probar la interfaz de usuario",
+        "correcta": false,
+        "explicacion": "No. La UI requiere interacción dinámica."
+      }
+    ]
+  },
+  {
+    "id": "ctfl-e10-q19",
+    "enunciado": "¿A qué categoría de técnicas pertenece la cobertura de rama?",
+    "facetas": {
+      "capitulo": "cap4",
+      "nivel": "K2"
+    },
+    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "origen": "autorada",
+    "opciones": [
+      {
+        "texto": "Caja negra",
+        "correcta": false,
+        "explicacion": "No. La caja negra se basa en la especificación."
+      },
+      {
+        "texto": "Basada en la experiencia",
+        "correcta": false,
+        "explicacion": "No. Se apoya en la estructura interna del código."
+      },
+      {
+        "texto": "Caja blanca",
+        "correcta": true,
+        "explicacion": "Correcto. La cobertura de rama es una técnica de caja blanca que se basa en la estructura interna del código (los resultados de las decisiones)."
+      },
+      {
+        "texto": "Colaborativa",
+        "correcta": false,
+        "explicacion": "No. Las colaborativas (ATDD) acuerdan comportamiento, no miden estructura."
+      }
+    ]
+  },
+  {
+    "id": "ctfl-e10-q20",
+    "enunciado": "Un sistema de sensores acepta lecturas de -50 a 50 inclusive. Aplicando partición de equivalencia, ¿cuál es el conjunto MÍNIMO de valores de prueba?",
+    "facetas": {
+      "capitulo": "cap4",
+      "nivel": "K3"
+    },
+    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "origen": "autorada",
+    "nota": "Particiones: <-50→-51, -50 a 50→-50 y 50, >50→51",
+    "opciones": [
+      {
+        "texto": "-50, 0, 50",
+        "correcta": false,
+        "explicacion": "No. El 0 es redundante si la partición válida se representa con sus límites."
+      },
+      {
+        "texto": "-51, -50, 0, 50, 51",
+        "correcta": false,
+        "explicacion": "No. El 0 es de más en el conjunto mínimo."
+      },
+      {
+        "texto": "-50, 50",
+        "correcta": false,
+        "explicacion": "No. Cubre la válida pero omite las inválidas."
+      },
+      {
+        "texto": "-51, -50, 50, 51",
+        "correcta": true,
+        "explicacion": "Correcto. Partición de equivalencia: inválida inferior (-51), válida con sus límites (-50 y 50) e inválida superior (51)."
+      }
+    ]
+  },
+  {
+    "id": "ctfl-e10-q21",
+    "enunciado": "Para el rango de sensores (-50 a 50), aplicando AVF de 2 valores, ¿cuáles son los valores a probar?",
+    "facetas": {
+      "capitulo": "cap4",
+      "nivel": "K3"
+    },
+    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "origen": "autorada",
+    "nota": "AVF 2 valores: -51,-50 y 50,51",
+    "opciones": [
+      {
+        "texto": "-51, -50, 50, 51",
+        "correcta": true,
+        "explicacion": "Correcto. AVF de 2 valores: justo fuera y límite de cada frontera: (-51,-50) y (50,51)."
+      },
+      {
+        "texto": "-50, -49, 49, 50",
+        "correcta": false,
+        "explicacion": "No. Son valores interiores; faltan los exteriores (-51 y 51)."
+      },
+      {
+        "texto": "-51, -50, -49, 49, 50, 51",
+        "correcta": false,
+        "explicacion": "No. Ese es el AVF de 3 valores."
+      },
+      {
+        "texto": "-50, 50, 51",
+        "correcta": false,
+        "explicacion": "No. Falta el -51, el vecino exterior de la frontera inferior."
+      }
+    ]
+  },
+  {
+    "id": "ctfl-e10-q22",
+    "enunciado": "Para el rango -50 a 50, aplicando AVF de 3 valores, ¿cuál es el conjunto MÍNIMO?",
+    "facetas": {
+      "capitulo": "cap4",
+      "nivel": "K3"
+    },
+    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "origen": "autorada",
+    "nota": "AVF 3 valores: -51,-50,-49 y 49,50,51",
+    "opciones": [
+      {
+        "texto": "-51, -50, 50, 51",
+        "correcta": false,
+        "explicacion": "No. Ese es el AVF de 2 valores; le faltan -49 y 49."
+      },
+      {
+        "texto": "-50, -49, 49, 50",
+        "correcta": false,
+        "explicacion": "No. Le faltan los exteriores (-51 y 51)."
+      },
+      {
+        "texto": "-52, -51, -50, 50, 51, 52",
+        "correcta": false,
+        "explicacion": "No. Los extremos -52 y 52 están fuera del rango inmediato de las fronteras."
+      },
+      {
+        "texto": "-51, -50, -49, 49, 50, 51",
+        "correcta": true,
+        "explicacion": "Correcto. AVF de 3 valores: límite-1, límite y límite+1 por frontera: (-51,-50,-49) y (49,50,51)."
+      }
+    ]
+  },
+  {
+    "id": "ctfl-e10-q23",
+    "enunciado": "Un sistema de suscripciones tiene 3 condiciones: \"Tiene tarjeta\" (sí/no), \"Cobertura premium\" (sí/no) y \"Región soportada\" (sí/no). ¿Cuántas reglas produce la tabla de decisión 100% cubierta?",
+    "facetas": {
+      "capitulo": "cap4",
+      "nivel": "K3"
+    },
+    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "origen": "autorada",
+    "nota": "3 condiciones × 2 = 8 reglas",
+    "opciones": [
+      {
+        "texto": "6",
+        "correcta": false,
+        "explicacion": "No. El número de reglas es el producto de los valores (2^3 = 8)."
+      },
+      {
+        "texto": "8",
+        "correcta": true,
+        "explicacion": "Correcto. Reglas = 2 × 2 × 2 = 8 combinaciones únicas de las tres condiciones."
+      },
+      {
+        "texto": "12",
+        "correcta": false,
+        "explicacion": "No. 12 no resulta de combinar tres condiciones booleanas."
+      },
+      {
+        "texto": "3",
+        "correcta": false,
+        "explicacion": "No. 3 es el número de condiciones, no de reglas."
+      }
+    ]
+  },
+  {
+    "id": "ctfl-e10-q24",
+    "enunciado": "Un sistema de incidencias tiene estados [Abierto], [EnProceso], [Resuelto] y [Cerrado]. Un ticket se abre, se asigna a un técnico y se resuelve. El técnico puede reabrir si el problema persiste. ¿Cuántas transiciones válidas básicas existen como mínimo?",
+    "facetas": {
+      "capitulo": "cap4",
+      "nivel": "K3"
+    },
+    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "origen": "autorada",
+    "nota": "Abierto→EnProceso, EnProceso→Resuelto, EnProceso→Abierto, Resuelto→Cerrado = 4",
+    "opciones": [
+      {
+        "texto": "5",
+        "correcta": false,
+        "explicacion": "No. Según el flujo descrito, hay 4 transiciones: no hay reapertura desde Cerrado."
+      },
+      {
+        "texto": "4",
+        "correcta": true,
+        "explicacion": "Correcto. Transiciones: Abierto→EnProceso, EnProceso→Resuelto, EnProceso→Abierto (reabrir si persiste) y Resuelto→Cerrado: 4."
+      },
+      {
+        "texto": "3",
+        "correcta": false,
+        "explicacion": "No. Con 3 transiciones faltaría la de reapertura o alguna otra."
+      },
+      {
+        "texto": "6",
+        "correcta": false,
+        "explicacion": "No. Un ticket cerrado no se reabre (según el enunciado), por lo que no hay sexta transición."
+      }
+    ]
+  },
+  {
+    "id": "ctfl-e10-q25",
+    "enunciado": "¿Qué cobertura es MÁS fuerte (subsume a la otra)?",
+    "facetas": {
+      "capitulo": "cap4",
+      "nivel": "K2"
+    },
+    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "origen": "autorada",
+    "varianteDe": "que-cobertura-es-mas-fuerte-subsume-a-la-otra",
+    "opciones": [
+      {
+        "texto": "Cobertura de rama",
+        "correcta": true,
+        "explicacion": "Correcto. La cobertura de rama exige probar ambos resultados de cada decisión y, al hacerlo, ejecuta todas las sentencias: subsume a la cobertura de sentencia."
+      },
+      {
+        "texto": "Cobertura de sentencia",
+        "correcta": false,
+        "explicacion": "No. La de sentencia es la más débil: no garantiza probar ambas ramas de cada decisión."
+      },
+      {
+        "texto": "Ambas son equivalentes",
+        "correcta": false,
+        "explicacion": "No. La de rama impone más condiciones."
+      },
+      {
+        "texto": "Depende del tamaño del programa",
+        "correcta": false,
+        "explicacion": "No. La relación de subsumption es un concepto técnico independiente del tamaño."
+      }
+    ]
+  },
+  {
+    "id": "ctfl-e10-q26",
+    "enunciado": "¿Qué técnica de prueba basada en la experiencia se caracteriza por usar un \"charter\" que define la misión y el límite de tiempo de una sesión?",
+    "facetas": {
+      "capitulo": "cap4",
+      "nivel": "K2"
+    },
+    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "origen": "autorada",
+    "opciones": [
+      {
+        "texto": "Prueba exploratoria",
+        "correcta": true,
+        "explicacion": "Correcto. La prueba exploratoria organiza sesiones con un charter que define la misión, el área y el tiempo; el tester decide cómo explorar dentro de esa guía."
+      },
+      {
+        "texto": "Tabla de decisión",
+        "correcta": false,
+        "explicacion": "No. La tabla de decisión es una técnica de caja negra."
+      },
+      {
+        "texto": "Predicción de errores",
+        "correcta": false,
+        "explicacion": "No. La predicción de errores no usa charters."
+      },
+      {
+        "texto": "Cobertura de rama",
+        "correcta": false,
+        "explicacion": "No. Es una técnica de caja blanca."
+      }
+    ]
+  },
+  {
+    "id": "ctfl-e10-q27",
+    "enunciado": "En ATDD, ¿qué relación existe entre los criterios de aceptación y los casos de prueba?",
+    "facetas": {
+      "capitulo": "cap4",
+      "nivel": "K2"
+    },
+    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "origen": "autorada",
+    "opciones": [
+      {
+        "texto": "Los casos de prueba se derivan de los criterios de aceptación",
+        "correcta": true,
+        "explicacion": "Correcto. En ATDD los casos de prueba de aceptación se derivan directamente de los criterios de aceptación de la historia de usuario, antes de implementar."
+      },
+      {
+        "texto": "Los criterios de aceptación se derivan de los casos de prueba",
+        "correcta": false,
+        "explicacion": "No. Es al revés: los casos de prueba provienen de los criterios."
+      },
+      {
+        "texto": "No hay relación entre ambos",
+        "correcta": false,
+        "explicacion": "No. Los casos de prueba son la materialización verificable de los criterios."
+      },
+      {
+        "texto": "Solo los desarrolladores crean los criterios",
+        "correcta": false,
+        "explicacion": "No. En ATDD los criterios se acuerdan colaborativamente entre negocio, desarrollo y prueba."
+      }
+    ]
+  },
+  {
+    "id": "ctfl-e10-q28",
+    "enunciado": "¿Qué evalúa la cobertura de sentencia en un conjunto de pruebas?",
+    "facetas": {
+      "capitulo": "cap4",
+      "nivel": "K2"
+    },
+    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "origen": "autorada",
+    "opciones": [
+      {
+        "texto": "El porcentaje de sentencias ejecutables del código que se ejecutaron al menos una vez",
+        "correcta": true,
+        "explicacion": "Correcto. La cobertura de sentencia mide cuántas sentencias ejecutables se recorrieron al menos una vez durante las pruebas."
+      },
+      {
+        "texto": "El porcentaje de ramas de decisión probadas",
+        "correcta": false,
+        "explicacion": "No. Eso es la cobertura de rama."
+      },
+      {
+        "texto": "El número total de defectos encontrados",
+        "correcta": false,
+        "explicacion": "No. La cobertura no mide defectos; mide ejecución de código."
+      },
+      {
+        "texto": "El porcentaje de requisitos cumplidos",
+        "correcta": false,
+        "explicacion": "No. Eso es cobertura de requisitos, no de sentencia."
+      }
+    ]
+  },
+  {
+    "id": "ctfl-e10-q29",
+    "enunciado": "¿Cuál de los siguientes es un riesgo de proyecto?",
+    "facetas": {
+      "capitulo": "cap5",
+      "nivel": "K2"
+    },
+    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "origen": "autorada",
+    "varianteDe": "cual-de-los-siguientes-es-un-riesgo-de-proyecto",
+    "opciones": [
+      {
+        "texto": "La aplicación no es lo bastante fiable",
+        "correcta": false,
+        "explicacion": "No. Es un riesgo de producto (fiabilidad)."
+      },
+      {
+        "texto": "El cronograma del proyecto se retrasa por falta de recursos",
+        "correcta": true,
+        "explicacion": "Correcto. Los retrasos y la falta de recursos son riesgos de proyecto: afectan a la planificación y ejecución."
+      },
+      {
+        "texto": "El sistema no cumple los requisitos de rendimiento",
+        "correcta": false,
+        "explicacion": "No. Es un riesgo de producto."
+      },
+      {
+        "texto": "Los usuarios tienen problemas de accesibilidad",
+        "correcta": false,
+        "explicacion": "No. Es un riesgo de producto."
+      }
+    ]
+  },
+  {
+    "id": "ctfl-e10-q30",
+    "enunciado": "¿Cuál de las siguientes es una métrica de avance de la prueba?",
+    "facetas": {
+      "capitulo": "cap5",
+      "nivel": "K2"
+    },
+    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "origen": "autorada",
+    "varianteDe": "cual-de-las-siguientes-es-una-metrica-de-avance-de-la-prueba",
+    "opciones": [
+      {
+        "texto": "Número de defectos pendientes",
+        "correcta": false,
+        "explicacion": "No. Es una métrica de defectos."
+      },
+      {
+        "texto": "Cobertura de rama alcanzada",
+        "correcta": true,
+        "explicacion": "Correcto. La cobertura alcanzada y el porcentaje de casos ejecutados son métricas de avance de las actividades de prueba."
+      },
+      {
+        "texto": "Disponibilidad del sistema",
+        "correcta": false,
+        "explicacion": "No. Es una métrica de calidad de producto."
+      },
+      {
+        "texto": "Tiempo medio de resolución de defectos",
+        "correcta": false,
+        "explicacion": "No. Es una métrica de eficiencia de la gestión de defectos, no de avance de la prueba."
+      }
+    ]
+  },
+  {
+    "id": "ctfl-e10-q31",
+    "enunciado": "Se estima una tarea con O=2, M=7 y P=12. ¿Cuál es la estimación por el método de tres puntos?",
+    "facetas": {
+      "capitulo": "cap5",
+      "nivel": "K3"
+    },
+    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "origen": "autorada",
+    "nota": "E = (2 + 4×7 + 12)/6 = (2+28+12)/6 = 42/6 = 7",
+    "opciones": [
+      {
+        "texto": "6",
+        "correcta": false,
+        "explicacion": "No. 6 no resulta de dividir 42 entre 6."
+      },
+      {
+        "texto": "7",
+        "correcta": true,
+        "explicacion": "Correcto. E = (O + 4M + P)/6 = (2 + 28 + 12)/6 = 42/6 = 7."
+      },
+      {
+        "texto": "8",
+        "correcta": false,
+        "explicacion": "No. 8 no es el resultado de la fórmula."
+      },
+      {
+        "texto": "9",
+        "correcta": false,
+        "explicacion": "No. 9 no surge de la fórmula de tres puntos."
+      }
+    ]
+  },
+  {
+    "id": "ctfl-e10-q32",
+    "enunciado": "Con los mismos datos (O=2, M=7, P=12), ¿cuál es la desviación estándar?",
+    "facetas": {
+      "capitulo": "cap5",
+      "nivel": "K3"
+    },
+    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "origen": "autorada",
+    "nota": "SD = (12-2)/6 = 10/6 = 1,67",
+    "opciones": [
+      {
+        "texto": "1",
+        "correcta": false,
+        "explicacion": "No. 1 no resulta de dividir 10 entre 6."
+      },
+      {
+        "texto": "2",
+        "correcta": false,
+        "explicacion": "No. 2 no resulta de dividir 10 entre 6."
+      },
+      {
+        "texto": "1,67",
+        "correcta": true,
+        "explicacion": "Correcto. Desviación estándar = (P - O)/6 = (12 - 2)/6 = 10/6 = 1,67."
+      },
+      {
+        "texto": "3,33",
+        "correcta": false,
+        "explicacion": "No. 3,33 surgiría de dividir P entre 3, no es la fórmula correcta."
+      }
+    ]
+  },
+  {
+    "id": "ctfl-e10-q33",
+    "enunciado": "Según la pirámide de prueba, ¿qué tipo de pruebas se ubican en la cúspide y en MENOR cantidad?",
+    "facetas": {
+      "capitulo": "cap5",
+      "nivel": "K2"
+    },
+    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "origen": "autorada",
+    "opciones": [
+      {
+        "texto": "Pruebas E2E",
+        "correcta": true,
+        "explicacion": "Correcto. En la cúspide de la pirámide están las pruebas de extremo a extremo (E2E), en menor cantidad por ser lentas y costosas."
+      },
+      {
+        "texto": "Pruebas unitarias",
+        "correcta": false,
+        "explicacion": "No. Las unitarias están en la base, en mayor cantidad."
+      },
+      {
+        "texto": "Pruebas estáticas",
+        "correcta": false,
+        "explicacion": "No. La pirámide describe niveles de prueba dinámica, no estática."
+      },
+      {
+        "texto": "Pruebas de API",
+        "correcta": false,
+        "explicacion": "No. Las de API están en una capa intermedia, no en la cúspide."
+      }
+    ]
+  },
+  {
+    "id": "ctfl-e10-q34",
+    "enunciado": "¿Qué documento detalla los pasos, datos y resultados esperados para probar una condición específica?",
+    "facetas": {
+      "capitulo": "cap5",
+      "nivel": "K2"
+    },
+    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "origen": "autorada",
+    "opciones": [
+      {
+        "texto": "Plan de prueba",
+        "correcta": false,
+        "explicacion": "No. El plan es el documento de planificación global."
+      },
+      {
+        "texto": "Caso de prueba",
+        "correcta": true,
+        "explicacion": "Correcto. Un caso de prueba especifica los pasos, los datos de entrada, las condiciones y los resultados esperados para verificar una condición concreta."
+      },
+      {
+        "texto": "Informe de compleción",
+        "correcta": false,
+        "explicacion": "No. Ese informe resume el cierre de las pruebas."
+      },
+      {
+        "texto": "Informe de defecto",
+        "correcta": false,
+        "explicacion": "No. El informe de defecto describe un fallo, no los pasos de prueba."
+      }
+    ]
+  },
+  {
+    "id": "ctfl-e10-q35",
+    "enunciado": "¿Qué significa \"mitigar\" un riesgo de prueba?",
+    "facetas": {
+      "capitulo": "cap5",
+      "nivel": "K2"
+    },
+    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "origen": "autorada",
+    "opciones": [
+      {
+        "texto": "Ignorarlo hasta que ocurra",
+        "correcta": false,
+        "explicacion": "No. Ignorar un riesgo no es una respuesta válida."
+      },
+      {
+        "texto": "Implementar acciones que reduzcan la probabilidad o el impacto del riesgo",
+        "correcta": true,
+        "explicacion": "Correcto. Mitigar implica tomar medidas (pruebas adicionales, más personal, mejor entorno) para reducir la probabilidad o el impacto del riesgo."
+      },
+      {
+        "texto": "Transferirlo a un tercero",
+        "correcta": false,
+        "explicacion": "No. Transferir es otra respuesta al riesgo, distinta de mitigar."
+      },
+      {
+        "texto": "Eliminar todas las consecuencias del riesgo",
+        "correcta": false,
+        "explicacion": "No. Mitigar no elimina por completo; reduce la probabilidad o el impacto."
+      }
+    ]
+  },
+  {
+    "id": "ctfl-e10-q36",
+    "enunciado": "¿Cuál de los siguientes es un ejemplo de criterio de SALIDA de una prueba?",
+    "facetas": {
+      "capitulo": "cap5",
+      "nivel": "K2"
+    },
+    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "origen": "autorada",
+    "opciones": [
+      {
+        "texto": "Que la base de prueba esté disponible",
+        "correcta": false,
+        "explicacion": "No. Eso es un criterio de entrada."
+      },
+      {
+        "texto": "Que se alcance el nivel de cobertura definido",
+        "correcta": true,
+        "explicacion": "Correcto. Alcanzar el nivel de cobertura, ejecutar los casos planificados y que los defectos críticos estén resueltos son criterios de salida."
+      },
+      {
+        "texto": "Que haya un entorno de prueba disponible",
+        "correcta": false,
+        "explicacion": "No. Eso es un criterio de entrada."
+      },
+      {
+        "texto": "Que se disponga de los datos de prueba",
+        "correcta": false,
+        "explicacion": "No. Es un criterio de entrada."
+      }
+    ]
+  },
+  {
+    "id": "ctfl-e10-q37",
+    "enunciado": "¿Qué técnica de estimación de tres puntos se usa para estimar el esfuerzo de una tarea de prueba?",
+    "facetas": {
+      "capitulo": "cap5",
+      "nivel": "K1"
+    },
+    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "origen": "autorada",
+    "opciones": [
+      {
+        "texto": "Calcular E = (O + 4M + P) / 6",
+        "correcta": true,
+        "explicacion": "Correcto. El método de tres puntos calcula E = (Optimista + 4×Más probable + Pesimista) / 6, dando una estimación ponderada."
+      },
+      {
+        "texto": "Calcular E = (O + M + P) / 3",
+        "correcta": false,
+        "explicacion": "No. Eso es la media simple; el método de tres puntos pondera el valor más probable con factor 4."
+      },
+      {
+        "texto": "Usar solo el valor más probable",
+        "correcta": false,
+        "explicacion": "No. El método pondera los tres valores, no solo el más probable."
+      },
+      {
+        "texto": "Usar solo el valor optimista",
+        "correcta": false,
+        "explicacion": "No. Ignorar lo pesimista y lo más probable da una estimación irreal."
+      }
+    ]
+  },
+  {
+    "id": "ctfl-e10-q38",
+    "enunciado": "¿Qué tipo de herramienta es Selenium?",
+    "facetas": {
+      "capitulo": "cap6",
+      "nivel": "K2"
+    },
+    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "origen": "autorada",
+    "varianteDe": "que-tipo-de-herramienta-es-selenium",
+    "opciones": [
+      {
+        "texto": "Herramienta de gestión de pruebas",
+        "correcta": false,
+        "explicacion": "No. Selenium no gestiona casos ni defectos."
+      },
+      {
+        "texto": "Herramienta de automatización de pruebas de interfaz web",
+        "correcta": true,
+        "explicacion": "Correcto. Selenium es un framework ampliamente usado para automatizar pruebas sobre la interfaz web (UI)."
+      },
+      {
+        "texto": "Herramienta de análisis estático",
+        "correcta": false,
+        "explicacion": "No. Selenium ejecuta pruebas, no analiza código estáticamente."
+      },
+      {
+        "texto": "Herramienta de pruebas de rendimiento",
+        "correcta": false,
+        "explicacion": "No. El rendimiento se mide con herramientas como JMeter o Gatling."
+      }
+    ]
+  },
+  {
+    "id": "ctfl-e10-q39",
+    "enunciado": "¿Cuál de los siguientes es un beneficio de usar herramientas de gestión de pruebas?",
+    "facetas": {
+      "capitulo": "cap6",
+      "nivel": "K2"
+    },
+    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "origen": "autorada",
+    "opciones": [
+      {
+        "texto": "Automatizan automáticamente la ejecución de todas las pruebas",
+        "correcta": false,
+        "explicacion": "No. La gestión de pruebas administra casos y resultados, no ejecuta pruebas automáticamente."
+      },
+      {
+        "texto": "Facilitan la trazabilidad y el seguimiento de casos, ejecuciones y defectos",
+        "correcta": true,
+        "explicacion": "Correcto. Las herramientas de gestión centralizan planes, casos, ejecuciones y defectos, facilitando trazabilidad, informes y colaboración."
+      },
+      {
+        "texto": "Eliminan la necesidad de probadores",
+        "correcta": false,
+        "explicacion": "No. Son herramientas de apoyo; los probadores siguen siendo necesarios."
+      },
+      {
+        "texto": "Garantizan que no hay defectos",
+        "correcta": false,
+        "explicacion": "No. Ninguna herramienta garantiza ausencia de defectos."
+      }
+    ]
+  },
+  {
+    "id": "ctfl-e10-q40",
+    "enunciado": "Seleccionar DOS opciones. ¿Cuáles de las siguientes son herramientas de gestión de pruebas?",
+    "facetas": {
+      "capitulo": "cap6",
+      "nivel": "K2"
+    },
+    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "origen": "autorada",
+    "seleccionar": 2,
+    "opciones": [
+      {
+        "texto": "TestRail",
+        "correcta": true,
+        "explicacion": "Correcto. TestRail es una herramienta especializada en la gestión de casos de prueba, planes y ejecuciones."
+      },
+      {
+        "texto": "SonarQube",
+        "correcta": false,
+        "explicacion": "No. SonarQube es una herramienta de análisis estático de código."
+      },
+      {
+        "texto": "GitLab CI",
+        "correcta": false,
+        "explicacion": "No. GitLab CI es una plataforma de CI/CD, no de gestión de pruebas."
+      },
+      {
+        "texto": "Zephyr",
+        "correcta": true,
+        "explicacion": "Correcto. Zephyr es un complemento de gestión de pruebas integrado con Jira, para planificar y rastrear pruebas."
+      },
+      {
+        "texto": "JMeter",
+        "correcta": false,
+        "explicacion": "No. JMeter es una herramienta de pruebas de rendimiento."
+      }
+    ]
+  }
+]);
+})(typeof window !== 'undefined' ? window : globalThis);
