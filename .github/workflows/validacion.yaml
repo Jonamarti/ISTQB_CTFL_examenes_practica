@@ -21,6 +21,9 @@ jobs:
       - name: Instalar dependencias
         run: npm ci
 
+      - name: Instalar navegador Playwright (Chromium)
+        run: npx playwright install chromium        
+
       - name: Comprobar textos generados
         run: npm run generar-txt && git diff --exit-code -- 'EXAMEN_PRACTICA_*.txt'
 
