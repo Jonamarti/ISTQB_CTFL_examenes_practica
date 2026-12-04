@@ -614,100 +614,100 @@
   },
   {
     "id": "ctfl-e03-q20",
-    "enunciado": "Un campo de temperatura acepta valores de -10°C a 40°C inclusive. Aplicando partición de equivalencia, ¿cuál es el conjunto MÍNIMO de valores?",
+    "enunciado": "Un sensor que valida temperaturas recibe cualquier número entero como entrada, sin límites adicionales. El sistema distingue tres resultados: menor que -10, válido de -10 a 40 inclusive y mayor que 40. ¿Cuál es el conjunto mínimo que consigue el 100 % de cobertura con particiones de equivalencia?",
     "facetas": {
       "capitulo": "cap4",
       "nivel": "K3"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §4.2.1, p. 47; FL-4.2.1 (K3).",
     "origen": "autorada",
-    "nota": "Particiones: <-10→-11, -10 a 40→-10 y 40, >40→41",
+    "nota": "PE: -11, 15, 41; un representante por cada una de las tres particiones.",
     "opciones": [
-      {
-        "texto": "-11, -10, 0, 40, 41",
-        "correcta": false,
-        "explicacion": "No. Incluye el 0 de más: la partición válida se representa con sus límites (-10 y 40)."
-      },
       {
         "texto": "-10, 40",
         "correcta": false,
-        "explicacion": "No. Cubre la partición válida pero omite las particiones inválidas (menor de -10 y mayor de 40)."
+        "explicacion": "Incorrecto. Ambos valores pertenecen a la partición válida; faltan las dos particiones inválidas."
       },
       {
         "texto": "-11, -10, 40, 41",
-        "correcta": true,
-        "explicacion": "Correcto. Partición de equivalencia: inválida inferior (-11), válida representada por sus límites (-10 y 40) e inválida superior (41)."
+        "correcta": false,
+        "explicacion": "Incorrecto. Cubre las tres particiones, pero usa 4 valores; no es mínimo. Este conjunto corresponde al AVF-2 para el dominio indicado."
       },
       {
-        "texto": "-20, 0, 50",
+        "texto": "-11, 15, 41",
+        "correcta": true,
+        "explicacion": "Correcto. Las tres particiones están representadas por -11, 15 y 41, respectivamente. Basta un representante por partición; tres valores son necesarios y suficientes."
+      },
+      {
+        "texto": "-11, 15",
         "correcta": false,
-        "explicacion": "No. No respeta los límites de la partición válida ni sus adyacentes inmediatos."
+        "explicacion": "Incorrecto. Cubre la partición inferior y la válida, pero no la partición superior."
       }
     ]
   },
   {
     "id": "ctfl-e03-q21",
-    "enunciado": "Para el rango -10 a 40, aplicando AVF de 2 valores, ¿cuál es el conjunto MÍNIMO?",
+    "enunciado": "Un sensor que valida temperaturas recibe cualquier número entero como entrada, sin límites adicionales. El sistema distingue tres resultados: menor que -10, válido de -10 a 40 inclusive y mayor que 40. ¿Cuál es el conjunto mínimo que consigue el 100 % de cobertura con análisis del valor frontera de 2 valores (AVF-2)?",
     "facetas": {
       "capitulo": "cap4",
       "nivel": "K3"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §4.2.2, p. 48; FL-4.2.2 (K3). Contraste: modelo B, Answers v1.6, pregunta 21, p. 25.",
     "origen": "autorada",
-    "nota": "AVF 2 valores: -11,-10 y 40,41",
+    "nota": "AVF-2: -11, -10, 40, 41; todos los valores frontera.",
     "opciones": [
       {
-        "texto": "-10, 40",
+        "texto": "-11, 15, 41",
         "correcta": false,
-        "explicacion": "No. Son los límites válidos, pero con AVF de 2 valores se incluye también el valor inmediatamente exterior de cada frontera."
+        "explicacion": "Incorrecto. Un representante por partición basta para PE, pero no cubre los valores frontera -10, 40."
       },
       {
-        "texto": "-11, -10, 40, 41",
-        "correcta": true,
-        "explicacion": "Correcto. AVF de 2 valores: justo fuera y límite de cada frontera: -11,-10 (inferior) y 40,41 (superior)."
-      },
-      {
-        "texto": "-11, -10, -9, 39, 40, 41",
+        "texto": "-11, -10, 15, 40, 41",
         "correcta": false,
-        "explicacion": "No. Ese es el AVF de 3 valores (límite-1, límite, límite+1)."
+        "explicacion": "Incorrecto. Cubre todas las fronteras, pero 15 es un valor interior innecesario; no es un conjunto mínimo."
       },
       {
         "texto": "-10, -9, 39, 40",
         "correcta": false,
-        "explicacion": "No. Son valores interiores mixtos; le faltan los exteriores (-11 y 41) y le sobran internos."
+        "explicacion": "Incorrecto. Faltan valores frontera del dominio: -11, 41."
+      },
+      {
+        "texto": "-11, -10, 40, 41",
+        "correcta": true,
+        "explicacion": "Correcto. Los valores frontera de las tres particiones son -11, -10, 40, 41. El AVF-2 cubre todos esos elementos sin repetirlos."
       }
     ]
   },
   {
     "id": "ctfl-e03-q22",
-    "enunciado": "Para el rango -10 a 40, aplicando AVF de 3 valores, ¿cuál es el conjunto MÍNIMO?",
+    "enunciado": "Un sensor que valida temperaturas recibe cualquier número entero como entrada, sin límites adicionales. El sistema distingue tres resultados: menor que -10, válido de -10 a 40 inclusive y mayor que 40. ¿Cuál es el conjunto mínimo que consigue el 100 % de cobertura con análisis del valor frontera de 3 valores (AVF-3)?",
     "facetas": {
       "capitulo": "cap4",
       "nivel": "K3"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §4.2.2, p. 48; FL-4.2.2 (K3). Contraste: modelo B, Answers v1.6, pregunta 21, p. 25.",
     "origen": "autorada",
-    "nota": "AVF 3 valores: -11,-10,-9 y 39,40,41",
+    "nota": "AVF-3: -12, -11, -10, -9, 39, 40, 41, 42; valores frontera y sus vecinos dentro del dominio.",
     "opciones": [
       {
-        "texto": "-11, -10, -9, 39, 40, 41",
+        "texto": "-12, -11, -10, -9, 39, 40, 41, 42",
         "correcta": true,
-        "explicacion": "Correcto. AVF de 3 valores: -11,-10,-9 (frontera inferior) y 39,40,41 (frontera superior)."
+        "explicacion": "Correcto. Los valores frontera son -11, -10, 40, 41. Para cada uno se incluyen también sus vecinos inmediatos que pertenezcan al dominio; la unión sin duplicados es -12, -11, -10, -9, 39, 40, 41, 42."
       },
       {
-        "texto": "-10, -9, 39, 40",
+        "texto": "-11, -10, -9, 39, 40, 41",
         "correcta": false,
-        "explicacion": "No. Le faltan los valores exteriores a los límites (-11 y 41)."
+        "explicacion": "Incorrecto. Se han tomado vecinos de los dos límites válidos, pero faltan estos elementos de cobertura: -12, 42."
       },
       {
         "texto": "-11, -10, 40, 41",
         "correcta": false,
-        "explicacion": "No. Ese es el AVF de 2 valores."
+        "explicacion": "Incorrecto. Sólo cubre el AVF-2; faltan los vecinos -12, -9, 39, 42."
       },
       {
-        "texto": "-10, 0, 40",
+        "texto": "-10, -9, 39, 40",
         "correcta": false,
-        "explicacion": "No. Mezcla partición de equivalencia con un valor intermedio; no cubre las fronteras con sus adyacentes."
+        "explicacion": "Incorrecto. Sólo usa valores de la partición válida; faltan -12, -11, 41, 42."
       }
     ]
   },

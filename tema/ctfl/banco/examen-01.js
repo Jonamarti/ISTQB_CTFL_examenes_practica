@@ -615,100 +615,100 @@
   },
   {
     "id": "ctfl-e01-q20",
-    "enunciado": "Un campo de entrada acepta valores del 1 al 100 inclusive. Aplicando partición de equivalencia, ¿cuál es el conjunto MÍNIMO de valores que debe probar?",
+    "enunciado": "Un campo numérico recibe cualquier número entero como entrada, sin límites adicionales. El sistema distingue tres resultados: menor que 1, válido de 1 a 100 inclusive y mayor que 100. ¿Cuál es el conjunto mínimo que consigue el 100 % de cobertura con particiones de equivalencia?",
     "facetas": {
       "capitulo": "cap4",
       "nivel": "K3"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §4.2.1, p. 47; FL-4.2.1 (K3).",
     "origen": "autorada",
-    "nota": "Particiones: inválida <1 → 0, válida → 1 y 100, inválida >100 → 101",
+    "nota": "PE: 0, 50, 101; un representante por cada una de las tres particiones.",
     "opciones": [
       {
         "texto": "0, 50, 101",
-        "correcta": false,
-        "explicacion": "No. Faltan representantes de los límites de la partición válida (1 y 100) y, tal y como se valora aquí, los límites deben quedar cubiertos al elegir representantes de la partición válida."
+        "correcta": true,
+        "explicacion": "Correcto. Las tres particiones están representadas por 0, 50 y 101, respectivamente. Basta un representante por partición; tres valores son necesarios y suficientes."
       },
       {
         "texto": "1, 100",
         "correcta": false,
-        "explicacion": "No. Cubre la partición válida pero omite las particiones inválidas (menor que 1, mayor que 100), que también deben probarse."
-      },
-      {
-        "texto": "0, 1, 50, 100, 101",
-        "correcta": false,
-        "explicacion": "No. Incluye de más: la partición válida basta con representarla (por ejemplo con 1 y 100); el 50 es redundante para el conjunto mínimo según el criterio seguido en este examen."
+        "explicacion": "Incorrecto. Ambos valores pertenecen a la partición válida; faltan las dos particiones inválidas."
       },
       {
         "texto": "0, 1, 100, 101",
-        "correcta": true,
-        "explicacion": "Correcto. Partición de equivalencia: una inválida por debajo (<1 → 0), la válida representada por sus límites (1 y 100) y una inválida por encima (>100 → 101). Con un valor por partición es suficiente."
+        "correcta": false,
+        "explicacion": "Incorrecto. Cubre las tres particiones, pero usa 4 valores; no es mínimo. Este conjunto corresponde al AVF-2 para el dominio indicado."
+      },
+      {
+        "texto": "0, 50",
+        "correcta": false,
+        "explicacion": "Incorrecto. Cubre la partición inferior y la válida, pero no la partición superior."
       }
     ]
   },
   {
     "id": "ctfl-e01-q21",
-    "enunciado": "Para el mismo campo del 1 al 100, aplicando análisis del valor frontera de 2 valores, ¿cuáles son los valores a probar?",
+    "enunciado": "Un campo numérico recibe cualquier número entero como entrada, sin límites adicionales. El sistema distingue tres resultados: menor que 1, válido de 1 a 100 inclusive y mayor que 100. ¿Cuál es el conjunto mínimo que consigue el 100 % de cobertura con análisis del valor frontera de 2 valores (AVF-2)?",
     "facetas": {
       "capitulo": "cap4",
       "nivel": "K3"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §4.2.2, p. 48; FL-4.2.2 (K3). Contraste: modelo B, Answers v1.6, pregunta 21, p. 25.",
     "origen": "autorada",
-    "nota": "AVF 2 valores: justo debajo y el límite: 0,1 y 100,101",
+    "nota": "AVF-2: 0, 1, 100, 101; todos los valores frontera.",
     "opciones": [
+      {
+        "texto": "0, 50, 101",
+        "correcta": false,
+        "explicacion": "Incorrecto. Un representante por partición basta para PE, pero no cubre los valores frontera 1, 100."
+      },
       {
         "texto": "0, 1, 100, 101",
         "correcta": true,
-        "explicacion": "Correcto. AVF de 2 valores: para cada frontera se prueba el valor justo fuera (0 y 101) y el límite de la partición válida (1 y 100). Resultado: 0,1,100,101."
-      },
-      {
-        "texto": "1, 2, 99, 100",
-        "correcta": false,
-        "explicacion": "No. Son valores internos a las particiones, pero con AVF de 2 valores no se incluyen los justamente fuera de los límites (0 y 101)."
+        "explicacion": "Correcto. Los valores frontera de las tres particiones son 0, 1, 100, 101. El AVF-2 cubre todos esos elementos sin repetirlos."
       },
       {
         "texto": "0, 1, 50, 100, 101",
         "correcta": false,
-        "explicacion": "No. Incluye el 50 de más; el AVF no necesita representantes intermedios."
+        "explicacion": "Incorrecto. Cubre todas las fronteras, pero 50 es un valor interior innecesario; no es un conjunto mínimo."
       },
       {
-        "texto": "0, 1, 2, 99, 100, 101",
+        "texto": "1, 2, 99, 100",
         "correcta": false,
-        "explicacion": "No. Ese conjunto corresponde al AVF de 3 valores (límite-1, límite, límite+1); para 2 valores basta con el justo fuera y el límite."
+        "explicacion": "Incorrecto. Faltan valores frontera del dominio: 0, 101."
       }
     ]
   },
   {
     "id": "ctfl-e01-q22",
-    "enunciado": "Aplicando análisis del valor frontera de 3 valores para el rango 1-100, ¿cuál es el conjunto MÍNIMO?",
+    "enunciado": "Un campo numérico recibe cualquier número entero como entrada, sin límites adicionales. El sistema distingue tres resultados: menor que 1, válido de 1 a 100 inclusive y mayor que 100. ¿Cuál es el conjunto mínimo que consigue el 100 % de cobertura con análisis del valor frontera de 3 valores (AVF-3)?",
     "facetas": {
       "capitulo": "cap4",
       "nivel": "K3"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §4.2.2, p. 48; FL-4.2.2 (K3). Contraste: modelo B, Answers v1.6, pregunta 21, p. 25.",
     "origen": "autorada",
-    "nota": "AVF 3 valores: límite-1, límite, límite+1 → 0,1,2 y 99,100,101",
+    "nota": "AVF-3: -1, 0, 1, 2, 99, 100, 101, 102; valores frontera y sus vecinos dentro del dominio.",
     "opciones": [
       {
         "texto": "0, 1, 2, 99, 100, 101",
-        "correcta": true,
-        "explicacion": "Correcto. AVF de 3 valores usa para cada frontera límite-1, límite y límite+1. Frontera inferior: 0,1,2. Frontera superior: 99,100,101."
-      },
-      {
-        "texto": "1, 2, 99, 100",
         "correcta": false,
-        "explicacion": "No. Con 3 valores faltan los adyacentes exteriores (0 y 101)."
-      },
-      {
-        "texto": "0, 50, 100",
-        "correcta": false,
-        "explicacion": "No. Mezcla partición de equivalencia con valores sueltos; le faltan los valores frontera +1 de ambas fronteras."
+        "explicacion": "Incorrecto. Se han tomado vecinos de los dos límites válidos, pero faltan estos elementos de cobertura: -1, 102."
       },
       {
         "texto": "0, 1, 100, 101",
         "correcta": false,
-        "explicacion": "No. Ese es el conjunto de AVF de 2 valores; el de 3 valores añade 2 y 99."
+        "explicacion": "Incorrecto. Sólo cubre el AVF-2; faltan los vecinos -1, 2, 99, 102."
+      },
+      {
+        "texto": "-1, 0, 1, 2, 99, 100, 101, 102",
+        "correcta": true,
+        "explicacion": "Correcto. Los valores frontera son 0, 1, 100, 101. Para cada uno se incluyen también sus vecinos inmediatos que pertenezcan al dominio; la unión sin duplicados es -1, 0, 1, 2, 99, 100, 101, 102."
+      },
+      {
+        "texto": "1, 2, 99, 100",
+        "correcta": false,
+        "explicacion": "Incorrecto. Sólo usa valores de la partición válida; faltan -1, 0, 101, 102."
       }
     ]
   },
