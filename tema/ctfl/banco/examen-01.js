@@ -915,7 +915,7 @@
       "capitulo": "cap5",
       "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §5.2.2, pp. 65–66; FL-5.2.2 (K2).",
     "origen": "autorada",
     "varianteDe": "cual-de-los-siguientes-es-un-riesgo-de-producto",
     "opciones": [
@@ -943,143 +943,145 @@
   },
   {
     "id": "ctfl-e01-q30",
-    "enunciado": "¿Cuál de los siguientes es un riesgo de proyecto?",
+    "enunciado": "Se estima que un riesgo de producto tiene una probabilidad del 25 % y un impacto económico de 8000 euros si se materializa. En un análisis cuantitativo, ¿cuál es su nivel de riesgo, expresado en euros?",
     "facetas": {
       "capitulo": "cap5",
-      "nivel": "K2"
+      "nivel": "K1"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §5.2.1, pp. 65–66; FL-5.2.1 (K1).",
     "origen": "autorada",
     "varianteDe": "cual-de-los-siguientes-es-un-riesgo-de-proyecto",
     "opciones": [
       {
-        "texto": "El sistema incumple las normas de seguridad exigidas",
+        "texto": "200",
         "correcta": false,
-        "explicacion": "No. Incumplir estándares de seguridad es un riesgo de producto: afecta a la calidad y aceptación del sistema."
+        "explicacion": "Incorrecto. El resultado 200 no corresponde al procedimiento indicado. Nivel = probabilidad × impacto = 0,25 × 8000 = 2000 euros."
       },
       {
-        "texto": "Las personas discapacitadas tienen problemas al usar el sistema",
+        "texto": "32000",
         "correcta": false,
-        "explicacion": "No. Es un riesgo de producto (deficiencia de usabilidad/accesibilidad del propio sistema)."
+        "explicacion": "Incorrecto. El resultado 32000 no corresponde al procedimiento indicado. Nivel = probabilidad × impacto = 0,25 × 8000 = 2000 euros."
       },
       {
-        "texto": "El tiempo de respuesta supera los requisitos",
+        "texto": "8000",
         "correcta": false,
-        "explicacion": "No. El rendimiento insuficiente es un riesgo de producto, no de proyecto."
+        "explicacion": "Incorrecto. El resultado 8000 no corresponde al procedimiento indicado. Nivel = probabilidad × impacto = 0,25 × 8000 = 2000 euros."
       },
       {
-        "texto": "Los implicados tienen expectativas imprecisas",
+        "texto": "2000",
         "correcta": true,
-        "explicacion": "Correcto. Es un riesgo de proyecto: afecta a la planificación, el alcance y las posibilidades de entregar a tiempo; no es una amenaza directa a la calidad del producto."
+        "explicacion": "Correcto. Nivel = probabilidad × impacto = 0,25 × 8000 = 2000 euros."
       }
-    ]
+    ],
+    "nota": "Nivel = probabilidad × impacto = 0,25 × 8000 = 2000 euros."
   },
   {
     "id": "ctfl-e01-q31",
-    "enunciado": "Se estima una tarea con: optimista = 2 h, más probable = 11 h, pesimista = 14 h. ¿Cuál es la estimación según el método de tres puntos?",
+    "enunciado": "Para una tarea de prueba, las estimaciones optimista (a), más probable (m) y pesimista (b) son 2, 11 y 14 horas-persona, respectivamente. Con la versión ponderada de la estimación de tres puntos del syllabus, ¿cuál es la desviación estándar en horas-persona? Redondea a dos decimales si es necesario.",
     "facetas": {
       "capitulo": "cap5",
       "nivel": "K3"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §5.1.4, pp. 61–62; FL-5.1.4 (K3).",
     "origen": "autorada",
-    "nota": "E = (2 + 4×11 + 14) / 6 = (2+44+14)/6 = 60/6 = 10",
+    "nota": "SD = (b − a)/6 = (14 − 2)/6 = 2 horas-persona. La estimación ponderada E es 10, no SD.",
     "opciones": [
       {
-        "texto": "9 horas",
-        "correcta": false,
-        "explicacion": "No. 9 no es el resultado de la fórmula: (2 + 4·11 + 14)/6 = 60/6 = 10."
-      },
-      {
-        "texto": "10 horas",
+        "texto": "2",
         "correcta": true,
-        "explicacion": "Correcto. Estimación de tres puntos: E = (O + 4M + P)/6 = (2 + 4×11 + 14)/6 = 60/6 = 10."
+        "explicacion": "Correcto. SD = (b − a)/6 = (14 − 2)/6 = 2 horas-persona. La estimación ponderada E es 10, no SD."
       },
       {
-        "texto": "11 horas",
+        "texto": "1",
         "correcta": false,
-        "explicacion": "No. 11 es el valor \"más probable\" directamente, pero el método de tres puntos pondera con los valores optimista y pesimista."
+        "explicacion": "Incorrecto. El resultado 1 no corresponde al procedimiento indicado. SD = (b − a)/6 = (14 − 2)/6 = 2 horas-persona. La estimación ponderada E es 10, no SD."
       },
       {
-        "texto": "14 horas",
+        "texto": "3",
         "correcta": false,
-        "explicacion": "No. 14 es el pesimista; la fórmula pondera y combina los tres valores."
+        "explicacion": "Incorrecto. El resultado 3 no corresponde al procedimiento indicado. SD = (b − a)/6 = (14 − 2)/6 = 2 horas-persona. La estimación ponderada E es 10, no SD."
+      },
+      {
+        "texto": "4",
+        "correcta": false,
+        "explicacion": "Incorrecto. El resultado 4 no corresponde al procedimiento indicado. SD = (b − a)/6 = (14 − 2)/6 = 2 horas-persona. La estimación ponderada E es 10, no SD."
       }
     ]
   },
   {
     "id": "ctfl-e01-q32",
-    "enunciado": "Usando los mismos datos (O=2, M=11, P=14), ¿cuál es la desviación estándar?",
+    "enunciado": "Se aplica priorización basada en riesgo (mayor nivel de riesgo primero). Casos: A: riesgo 9, sin dependencias; B: riesgo 6, sin dependencias; C: riesgo 3, sin dependencias; D: riesgo 1, sin dependencias. Casos ya ejecutados: ninguno. Todos los recursos están disponibles; sólo pueden ejecutarse casos pendientes cuyas dependencias ya se hayan ejecutado. ¿Qué caso debe ejecutarse a continuación?",
     "facetas": {
       "capitulo": "cap5",
       "nivel": "K3"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §5.1.5, pp. 62–63; FL-5.1.5 (K3).",
     "origen": "autorada",
-    "nota": "SD = (14-2)/6 = 12/6 = 2",
+    "nota": "A tiene 9 puntos de riesgo; el máximo entre los casos disponibles es 9 (A).",
     "opciones": [
       {
-        "texto": "1",
-        "correcta": false,
-        "explicacion": "No. SD = (P - O)/6 = (14 - 2)/6 = 2, no 1."
-      },
-      {
-        "texto": "2",
+        "texto": "A",
         "correcta": true,
-        "explicacion": "Correcto. Desviación estándar = (P - O)/6 = (14 - 2)/6 = 12/6 = 2."
+        "explicacion": "Correcto. A tiene 9 puntos de riesgo; el máximo entre los casos disponibles es 9 (A)."
       },
       {
-        "texto": "3",
+        "texto": "B",
         "correcta": false,
-        "explicacion": "No. 3 no resulta de (14-2)/6."
+        "explicacion": "Incorrecto. B tiene 6 puntos de riesgo; el máximo entre los casos disponibles es 9 (A)."
       },
       {
-        "texto": "4",
+        "texto": "C",
         "correcta": false,
-        "explicacion": "No. 4 sería la semidiferencia (P-O)/3; la fórmula correcta divide entre 6."
+        "explicacion": "Incorrecto. C tiene 3 puntos de riesgo; el máximo entre los casos disponibles es 9 (A)."
+      },
+      {
+        "texto": "D",
+        "correcta": false,
+        "explicacion": "Incorrecto. D tiene 1 puntos de riesgo; el máximo entre los casos disponibles es 9 (A)."
       }
     ]
   },
   {
     "id": "ctfl-e01-q33",
-    "enunciado": "Según la pirámide de prueba, ¿qué tipo de pruebas debería haber en MAYOR cantidad?",
+    "enunciado": "En el modelo de pirámide de prueba con capas de componente, integración y E2E, ¿qué pruebas suelen ser más numerosas?",
     "facetas": {
       "capitulo": "cap5",
-      "nivel": "K2"
+      "nivel": "K1"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §5.1.6, p. 63; FL-5.1.6 (K1).",
     "origen": "autorada",
     "opciones": [
       {
         "texto": "Pruebas de sistema",
         "correcta": false,
-        "explicacion": "No. La cúspide de la pirámide (menos cantidad) corresponde a las pruebas de sistema/E2E."
+        "explicacion": "Incorrecto. Las pruebas de nivel superior suelen abarcar más funcionalidad y necesitarse en menor número que las de componente."
       },
       {
         "texto": "Pruebas de aceptación",
         "correcta": false,
-        "explicacion": "No. Las pruebas de aceptación están arriba en la pirámide: pocas y lentas."
+        "explicacion": "Incorrecto. Las pruebas de nivel superior suelen abarcar más funcionalidad y necesitarse en menor número que las de componente."
       },
       {
         "texto": "Pruebas de componente (unitarias)",
         "correcta": true,
-        "explicacion": "Correcto. La base de la pirámide son las pruebas de componente/unitarias: muchas, rápidas y baratas; hacia arriba van decreciendo hasta las pocas E2E."
+        "explicacion": "Correcto. Las pruebas de componente son pequeñas, aisladas y rápidas; suelen necesitarse muchas. La nomenclatura y el número de capas pueden variar entre modelos."
       },
       {
         "texto": "Pruebas de integración de sistemas",
         "correcta": false,
-        "explicacion": "No. Están en un nivel intermedio de la pirámide, en menor cantidad que las unitarias."
+        "explicacion": "Incorrecto. Las pruebas de nivel superior suelen abarcar más funcionalidad y necesitarse en menor número que las de componente."
       }
-    ]
+    ],
+    "nota": "La pirámide es un modelo orientativo; no prescribe un número fijo de capas."
   },
   {
     "id": "ctfl-e01-q34",
     "enunciado": "¿Cuál de las siguientes es una métrica de calidad de producto?",
     "facetas": {
       "capitulo": "cap5",
-      "nivel": "K2"
+      "nivel": "K1"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §5.3.1, p. 68; FL-5.3.1 (K1).",
     "origen": "autorada",
     "varianteDe": "cual-de-las-siguientes-es-una-metrica-de-calidad-de-producto",
     "opciones": [
@@ -1091,7 +1093,7 @@
       {
         "texto": "Número de defectos encontrados",
         "correcta": false,
-        "explicacion": "No. Contar defectos es una métrica de defectos/proceso; dice poco de la calidad del producto por sí sola."
+        "explicacion": "No. En el catálogo de §5.3.1 se clasifica como métrica de defectos, aunque aporta información sobre la calidad."
       },
       {
         "texto": "Tiempo medio entre fallos (MTBF)",
@@ -1110,9 +1112,9 @@
     "enunciado": "¿Qué documento se produce al finalizar las actividades de prueba de un proyecto?",
     "facetas": {
       "capitulo": "cap5",
-      "nivel": "K1"
+      "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §5.3.2, p. 69; FL-5.3.2 (K2).",
     "origen": "autorada",
     "opciones": [
       {
@@ -1128,7 +1130,7 @@
       {
         "texto": "Plan de prueba",
         "correcta": false,
-        "explicacion": "No. El plan de prueba se elabora al INICIO, antes de ejecutar las pruebas."
+        "explicacion": "No. El plan documenta objetivos, recursos y enfoque, y puede actualizarse durante el proyecto; no es el informe de cierre."
       },
       {
         "texto": "Informe de defectos",
@@ -1144,7 +1146,7 @@
       "capitulo": "cap5",
       "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §5.4.1, p. 71; FL-5.4.1 (K2).",
     "origen": "autorada",
     "opciones": [
       {
@@ -1171,35 +1173,36 @@
   },
   {
     "id": "ctfl-e01-q37",
-    "enunciado": "¿Qué información NO debería faltar en un informe de defecto?",
+    "enunciado": "Al probar el registro en la versión 2.4 con Chrome, al enviar un correo válido aparece un error 500, cuando debería crearse la cuenta. El informe ya tiene autor, fecha y estado inicial. ¿Qué descripción adicional permite reproducir y entender mejor la anomalía?",
     "facetas": {
       "capitulo": "cap5",
-      "nivel": "K2"
+      "nivel": "K3"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §5.5.1, p. 72; FL-5.5.1 (K3).",
     "origen": "autorada",
     "opciones": [
       {
-        "texto": "El nombre del desarrollador que debe corregirlo",
+        "texto": "La aplicación está mal",
         "correcta": false,
-        "explicacion": "No es lo esencial. El desarrollador se asigna posteriormente en el triaje; lo imprescindible es el contenido que permite reproducir y entender el defecto."
+        "explicacion": "Incorrecto. Faltan contexto, pasos y resultados."
       },
       {
-        "texto": "Pasos para reproducir el defecto y resultado esperado vs real",
+        "texto": "Versión 2.4, Chrome; introducir correo válido y pulsar Registrar; esperado: cuenta creada; real: error 500; adjuntar registro de red",
         "correcta": true,
-        "explicacion": "Correcto. Un informe de defecto debe incluir, como mínimo, pasos para reproducir, resultado esperado vs real, entorno, título y evidencias; la asignación del desarrollador se decide después."
+        "explicacion": "Correcto. Incluye identificación del entorno, pasos, resultados esperado/real y evidencia pertinente."
       },
       {
-        "texto": "El salario del tester que lo reporta",
+        "texto": "Asignar la incidencia al desarrollador principal sin indicar pasos",
         "correcta": false,
-        "explicacion": "No. Es un dato sin relación con el defecto y de carácter personal; no forma parte del informe."
+        "explicacion": "Incorrecto. Asignar un responsable no describe la anomalía."
       },
       {
-        "texto": "El nombre del proyecto completo",
+        "texto": "Registrar únicamente la severidad como alta",
         "correcta": false,
-        "explicacion": "No es lo esencial. Puede aparecer como contexto, pero no es la información crítica para reproducir el defecto."
+        "explicacion": "Incorrecto. La severidad no sustituye la descripción reproducible."
       }
-    ]
+    ],
+    "nota": "Incluye identificación del entorno, pasos, resultados esperado/real y evidencia pertinente."
   },
   {
     "id": "ctfl-e01-q38",

@@ -881,7 +881,7 @@
       "capitulo": "cap5",
       "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §5.2.2, pp. 65–66; FL-5.2.2 (K2).",
     "origen": "autorada",
     "varianteDe": "cual-de-los-siguientes-es-un-riesgo-de-producto",
     "opciones": [
@@ -909,142 +909,144 @@
   },
   {
     "id": "ctfl-e03-q29",
-    "enunciado": "¿Qué significa \"riesgo residual\"?",
+    "enunciado": "Se estima que un riesgo de producto tiene una probabilidad del 40 % y un impacto económico de 2500 euros si se materializa. En un análisis cuantitativo, ¿cuál es su nivel de riesgo, expresado en euros?",
     "facetas": {
       "capitulo": "cap5",
-      "nivel": "K2"
+      "nivel": "K1"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §5.2.1, pp. 65–66; FL-5.2.1 (K1).",
     "origen": "autorada",
     "opciones": [
       {
-        "texto": "El riesgo identificado al inicio del proyecto",
-        "correcta": false,
-        "explicacion": "No. El riesgo inicial es simplemente el riesgo identificado; el residual es el que queda tras mitigar."
-      },
-      {
-        "texto": "El riesgo que queda después de aplicar las medidas de mitigación",
+        "texto": "1000",
         "correcta": true,
-        "explicacion": "Correcto. El riesgo residual es el nivel de riesgo que permanece después de implementar las acciones de mitigación (por ejemplo, tras las pruebas previstas)."
+        "explicacion": "Correcto. Nivel = probabilidad × impacto = 0,4 × 2500 = 1000 euros."
       },
       {
-        "texto": "El riesgo transferido a un tercero",
+        "texto": "100",
         "correcta": false,
-        "explicacion": "No. Transferir es una forma de responder al riesgo, distinta del concepto de riesgo residual."
+        "explicacion": "Incorrecto. El resultado 100 no corresponde al procedimiento indicado. Nivel = probabilidad × impacto = 0,4 × 2500 = 1000 euros."
       },
       {
-        "texto": "El riesgo aceptado sin acción",
+        "texto": "6250",
         "correcta": false,
-        "explicacion": "No. Eso es \"aceptar\" el riesgo como respuesta; el residual puede existir incluso habiendo mitigado."
+        "explicacion": "Incorrecto. El resultado 6250 no corresponde al procedimiento indicado. Nivel = probabilidad × impacto = 0,4 × 2500 = 1000 euros."
+      },
+      {
+        "texto": "2500",
+        "correcta": false,
+        "explicacion": "Incorrecto. El resultado 2500 no corresponde al procedimiento indicado. Nivel = probabilidad × impacto = 0,4 × 2500 = 1000 euros."
       }
-    ]
+    ],
+    "nota": "Nivel = probabilidad × impacto = 0,4 × 2500 = 1000 euros."
   },
   {
     "id": "ctfl-e03-q30",
-    "enunciado": "En el póker de planificación, tras dos rondas no se alcanza consenso. En la tercera ronda los votos son: 8, 8, 13, 8, 5. La variación es pequeña. Según la regla \"aceptar el número con más votos\", ¿cuál es la estimación final?",
+    "enunciado": "El equipo ha registrado 9, 15, 12 horas-persona de prueba en las últimas 3 iteraciones, de alcance comparable. Usa extrapolación mediante la media aritmética. ¿Cuál es la estimación en horas-persona para la siguiente iteración?",
     "facetas": {
       "capitulo": "cap5",
       "nivel": "K3"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §5.1.4, pp. 61–62; FL-5.1.4 (K3).",
     "origen": "autorada",
-    "nota": "8 aparece 3 veces, los demás tienen menos votos",
+    "nota": "Media = (9 + 15 + 12)/3 = 12 horas-persona.",
     "opciones": [
       {
-        "texto": "5",
+        "texto": "9",
         "correcta": false,
-        "explicacion": "No. El 5 solo tiene un voto; no es el valor más votado."
+        "explicacion": "Incorrecto. El resultado 9 no corresponde al procedimiento indicado. Media = (9 + 15 + 12)/3 = 12 horas-persona."
       },
       {
-        "texto": "8",
+        "texto": "12",
         "correcta": true,
-        "explicacion": "Correcto. Con variación pequeña y sin consenso unánime, la regla acepta el valor con más votos: 8 (tres votos frente a uno de 13 y uno de 5)."
+        "explicacion": "Correcto. Media = (9 + 15 + 12)/3 = 12 horas-persona."
       },
       {
-        "texto": "13",
+        "texto": "15",
         "correcta": false,
-        "explicacion": "No. El 13 solo tiene un voto."
+        "explicacion": "Incorrecto. El resultado 15 no corresponde al procedimiento indicado. Media = (9 + 15 + 12)/3 = 12 horas-persona."
       },
       {
-        "texto": "No hay consenso, se necesita otra ronda",
+        "texto": "36",
         "correcta": false,
-        "explicacion": "No. La regla descrita (variación pequeña) permite cerrar con el valor más votado sin necesidad de otra ronda."
+        "explicacion": "Incorrecto. El resultado 36 no corresponde al procedimiento indicado. Media = (9 + 15 + 12)/3 = 12 horas-persona."
       }
     ]
   },
   {
     "id": "ctfl-e03-q31",
-    "enunciado": "Estime con el método de tres puntos: O=3, M=7, P=17.",
+    "enunciado": "Se aplica priorización basada en requisitos (mayor prioridad numérica primero). Casos: A: prioridad 4, sin dependencias; B: prioridad 10, depende de D; C: prioridad 7, sin dependencias; D: prioridad 8, sin dependencias. Casos ya ejecutados: ninguno. Todos los recursos están disponibles; sólo pueden ejecutarse casos pendientes cuyas dependencias ya se hayan ejecutado. ¿Qué caso debe ejecutarse a continuación?",
     "facetas": {
       "capitulo": "cap5",
       "nivel": "K3"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §5.1.5, pp. 62–63; FL-5.1.5 (K3).",
     "origen": "autorada",
-    "nota": "E = (3 + 4×7 + 17)/6 = (3+28+17)/6 = 48/6 = 8",
+    "nota": "D tiene 8 puntos de prioridad; el máximo entre los casos disponibles es 8 (D).",
     "opciones": [
       {
-        "texto": "7",
+        "texto": "A",
         "correcta": false,
-        "explicacion": "No. El 7 es el valor \"más probable\"; la fórmula pondera O y P también."
+        "explicacion": "Incorrecto. A tiene 4 puntos de prioridad; el máximo entre los casos disponibles es 8 (D)."
       },
       {
-        "texto": "8",
+        "texto": "B",
+        "correcta": false,
+        "explicacion": "Incorrecto. B todavía depende de D."
+      },
+      {
+        "texto": "C",
+        "correcta": false,
+        "explicacion": "Incorrecto. C tiene 7 puntos de prioridad; el máximo entre los casos disponibles es 8 (D)."
+      },
+      {
+        "texto": "D",
         "correcta": true,
-        "explicacion": "Correcto. E = (O + 4M + P)/6 = (3 + 4×7 + 17)/6 = 48/6 = 8."
-      },
-      {
-        "texto": "9",
-        "correcta": false,
-        "explicacion": "No. 9 no es el resultado de la fórmula."
-      },
-      {
-        "texto": "10",
-        "correcta": false,
-        "explicacion": "No. 10 no surge de (3 + 28 + 17)/6 = 8."
+        "explicacion": "Correcto. D tiene 8 puntos de prioridad; el máximo entre los casos disponibles es 8 (D)."
       }
     ]
   },
   {
     "id": "ctfl-e03-q32",
-    "enunciado": "Según la pirámide de prueba, las pruebas automatizadas en los niveles superiores (cúspide) suelen crearse usando:",
+    "enunciado": "Un equipo ágil quiere incorporar pruebas de usabilidad y exploratorias para evaluar el producto desde la perspectiva del usuario. ¿En qué cuadrante del modelo del syllabus encajan principalmente?",
     "facetas": {
       "capitulo": "cap5",
       "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §5.1.7, pp. 63–64; FL-5.1.7 (K2).",
     "origen": "autorada",
     "opciones": [
       {
-        "texto": "Herramientas basadas en API",
+        "texto": "Q1: tecnología, apoya al equipo",
         "correcta": false,
-        "explicacion": "No. Las herramientas de API se asocian típicamente a la capa de integración/servicios, intermedia en la pirámide."
+        "explicacion": "Incorrecto. Q1 comprende pruebas de componente e integración de componente."
       },
       {
-        "texto": "Herramientas basadas en GUI (Interfaz Gráfica de Usuario)",
+        "texto": "Q2: negocio, apoya al equipo",
+        "correcta": false,
+        "explicacion": "Incorrecto. Q2 incluye ejemplos, pruebas funcionales y criterios de aceptación que guían al equipo."
+      },
+      {
+        "texto": "Q3: negocio, critica al producto",
         "correcta": true,
-        "explicacion": "Correcto. En la cúspide de la pirámide están las pruebas E2E, que suelen automatizarse desde la interfaz gráfica (GUI), realizando el recorrido completo del usuario."
+        "explicacion": "Correcto. Q3 contiene pruebas exploratorias, de usabilidad y de aceptación de usuario."
       },
       {
-        "texto": "Pruebas unitarias",
+        "texto": "Q4: tecnología, critica al producto",
         "correcta": false,
-        "explicacion": "No. Las unitarias forman la base de la pirámide, no la cúspide."
-      },
-      {
-        "texto": "Análisis estático",
-        "correcta": false,
-        "explicacion": "No. El análisis estático es una actividad de calidad de código, no una prueba de la cúspide."
+        "explicacion": "Incorrecto. Q4 incluye humo y pruebas no funcionales salvo usabilidad."
       }
-    ]
+    ],
+    "nota": "Q3 contiene pruebas exploratorias, de usabilidad y de aceptación de usuario."
   },
   {
     "id": "ctfl-e03-q33",
     "enunciado": "¿Cuál de las siguientes es una métrica de defectos?",
     "facetas": {
       "capitulo": "cap5",
-      "nivel": "K2"
+      "nivel": "K1"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §5.3.1, p. 68; FL-5.3.1 (K1).",
     "origen": "autorada",
     "varianteDe": "cual-de-las-siguientes-es-una-metrica-de-defectos",
     "opciones": [
@@ -1077,7 +1079,7 @@
       "capitulo": "cap5",
       "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §5.3.2, p. 69; FL-5.3.2 (K2).",
     "origen": "autorada",
     "opciones": [
       {
@@ -1098,7 +1100,7 @@
       {
         "texto": "El equipo de marketing",
         "correcta": false,
-        "explicacion": "No. Marketing no es la audiencia de un informe técnico de avance de pruebas."
+        "explicacion": "No. El informe se adapta a los implicados y no se restringe a un departamento; un área de negocio puede ser destinataria si es relevante."
       }
     ]
   },
@@ -1107,9 +1109,9 @@
     "enunciado": "¿Qué documento describe el alcance, el enfoque, los recursos y el cronograma de las actividades de prueba?",
     "facetas": {
       "capitulo": "cap5",
-      "nivel": "K1"
+      "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §5.1.1, p. 60; FL-5.1.1 (K2).",
     "origen": "autorada",
     "opciones": [
       {
@@ -1141,7 +1143,7 @@
       "capitulo": "cap5",
       "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §5.4.1, p. 71; FL-5.4.1 (K2).",
     "origen": "autorada",
     "opciones": [
       {
@@ -1168,35 +1170,36 @@
   },
   {
     "id": "ctfl-e03-q37",
-    "enunciado": "¿Cuál de los siguientes NO es un campo típico de un informe de defecto?",
+    "enunciado": "Un informe de defecto de una prueba dinámica contiene identificador, título, autor y rol, fecha, entorno, pasos y resultado real. La especificación dice que un pedido válido debe confirmarse; en la prueba queda pendiente. ¿Qué información faltante permite comparar la anomalía con lo exigido?",
     "facetas": {
       "capitulo": "cap5",
-      "nivel": "K2"
+      "nivel": "K3"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §5.5.1, p. 72; FL-5.5.1 (K3).",
     "origen": "autorada",
     "opciones": [
       {
-        "texto": "Identificador del defecto",
-        "correcta": false,
-        "explicacion": "Correcta, pero no es la respuesta: el identificador es un campo típico del informe de defecto."
-      },
-      {
-        "texto": "Pasos para reproducir",
-        "correcta": false,
-        "explicacion": "Correcta, pero no es la respuesta: los pasos de reproducción son imprescindibles en el informe de defecto."
-      },
-      {
-        "texto": "Nombre del usuario que reportó",
+        "texto": "Resultado esperado: el pedido válido debe confirmarse",
         "correcta": true,
-        "explicacion": "Correcto. Lo importante en un informe de defecto es el contenido técnico (título, entorno, pasos, resultado esperado vs real, evidencia, prioridad y severidad); el nombre de quien reportó se puede registrar en la herramienta pero no es el campo técnico clave (de hecho la respuesta esperada es este)."
+        "explicacion": "Correcto. El resultado esperado junto al real permite identificar la desviación."
       },
       {
-        "texto": "Línea de código exacta donde está el defecto (opcional, no siempre obligatorio)",
+        "texto": "Eliminar el nombre del autor",
         "correcta": false,
-        "explicacion": "Correcta, pero no es la respuesta: es creíble considerar que la línea de código es opcional; en este examen se considera que no es un campo obligatorio, por lo que no es la respuesta buscada."
+        "explicacion": "Incorrecto. El autor y su rol son campos típicos del informe según §5.5."
+      },
+      {
+        "texto": "La línea de código exacta que causa el problema, aunque aún no se conozca",
+        "correcta": false,
+        "explicacion": "Incorrecto. La causa exacta puede investigarse posteriormente; no es necesaria para describir la anomalía."
+      },
+      {
+        "texto": "El salario del probador",
+        "correcta": false,
+        "explicacion": "Incorrecto. No es información pertinente al informe."
       }
-    ]
+    ],
+    "nota": "El resultado esperado junto al real permite identificar la desviación."
   },
   {
     "id": "ctfl-e03-q38",

@@ -881,7 +881,7 @@
       "capitulo": "cap5",
       "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §5.2.4, pp. 66–67; FL-5.2.4 (K2).",
     "origen": "autorada",
     "opciones": [
       {
@@ -908,111 +908,112 @@
   },
   {
     "id": "ctfl-e02-q29",
-    "enunciado": "¿Cuál de los siguientes es un ejemplo de riesgo de proyecto?",
+    "enunciado": "En un análisis cuantitativo, el nivel de un riesgo de producto es de 600 euros y su probabilidad es del 20 %. ¿Cuál es el impacto económico estimado si se materializa, en euros?",
     "facetas": {
       "capitulo": "cap5",
-      "nivel": "K2"
+      "nivel": "K1"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §5.2.1, pp. 65–66; FL-5.2.1 (K1).",
     "origen": "autorada",
     "varianteDe": "cual-de-los-siguientes-es-un-ejemplo-de-riesgo-de-proyecto",
     "opciones": [
       {
-        "texto": "El sistema es inseguro",
+        "texto": "120",
         "correcta": false,
-        "explicacion": "No. Es un riesgo de producto: amenaza directa a la calidad del sistema."
+        "explicacion": "Incorrecto. El resultado 120 no corresponde al procedimiento indicado. Impacto = nivel/probabilidad = 600/0,2 = 3000 euros."
       },
       {
-        "texto": "El rendimiento es insuficiente",
+        "texto": "600",
         "correcta": false,
-        "explicacion": "No. Es un riesgo de producto (el sistema no cumple un requisito no funcional)."
+        "explicacion": "Incorrecto. El resultado 600 no corresponde al procedimiento indicado. Impacto = nivel/probabilidad = 600/0,2 = 3000 euros."
       },
       {
-        "texto": "El presupuesto de prueba es insuficiente",
+        "texto": "12000",
+        "correcta": false,
+        "explicacion": "Incorrecto. El resultado 12000 no corresponde al procedimiento indicado. Impacto = nivel/probabilidad = 600/0,2 = 3000 euros."
+      },
+      {
+        "texto": "3000",
         "correcta": true,
-        "explicacion": "Correcto. Es un riesgo de proyecto: la falta de recursos y presupuesto amenaza la ejecución y planificación del trabajo de prueba."
-      },
-      {
-        "texto": "La usabilidad es deficiente",
-        "correcta": false,
-        "explicacion": "No. La usabilidad deficiente es un riesgo de producto."
+        "explicacion": "Correcto. Impacto = nivel/probabilidad = 600/0,2 = 3000 euros."
       }
-    ]
+    ],
+    "nota": "Impacto = nivel/probabilidad = 600/0,2 = 3000 euros."
   },
   {
     "id": "ctfl-e02-q30",
-    "enunciado": "Se estima una tarea con O=5, M=10, P=21. ¿Cuál es la estimación de tres puntos?",
+    "enunciado": "Los datos de proyectos comparables indican una proporción de esfuerzo de desarrollo a prueba de 5:2. En el nuevo proyecto se estiman 150 horas-persona de desarrollo. Aplicando la estimación basada en proporciones, ¿cuántas horas-persona de prueba se estiman?",
     "facetas": {
       "capitulo": "cap5",
       "nivel": "K3"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §5.1.4, pp. 61–62; FL-5.1.4 (K3).",
     "origen": "autorada",
-    "nota": "E = (5 + 4×10 + 21)/6 = (5+40+21)/6 = 66/6 = 11",
+    "nota": "Esfuerzo de prueba = 150 × 2/5 = 60 horas-persona.",
     "opciones": [
       {
-        "texto": "10",
-        "correcta": false,
-        "explicacion": "No. 10 es el valor \"más probable\"; la fórmula pondera también O y P."
-      },
-      {
-        "texto": "11",
+        "texto": "60",
         "correcta": true,
-        "explicacion": "Correcto. E = (O + 4M + P)/6 = (5 + 4×10 + 21)/6 = 66/6 = 11."
+        "explicacion": "Correcto. Esfuerzo de prueba = 150 × 2/5 = 60 horas-persona."
       },
       {
-        "texto": "12",
+        "texto": "30",
         "correcta": false,
-        "explicacion": "No. 12 no es el resultado de la fórmula."
+        "explicacion": "Incorrecto. El resultado 30 no corresponde al procedimiento indicado. Esfuerzo de prueba = 150 × 2/5 = 60 horas-persona."
       },
       {
-        "texto": "15",
+        "texto": "75",
         "correcta": false,
-        "explicacion": "No. 15 sería la media simple (5+10+21)/3 ≈ 12, ni siquiera eso; la fórmula de tres puntos da 11."
+        "explicacion": "Incorrecto. El resultado 75 no corresponde al procedimiento indicado. Esfuerzo de prueba = 150 × 2/5 = 60 horas-persona."
+      },
+      {
+        "texto": "375",
+        "correcta": false,
+        "explicacion": "Incorrecto. El resultado 375 no corresponde al procedimiento indicado. Esfuerzo de prueba = 150 × 2/5 = 60 horas-persona."
       }
     ]
   },
   {
     "id": "ctfl-e02-q31",
-    "enunciado": "Con los datos O=5, M=10, P=21, ¿cuál es la desviación estándar?",
+    "enunciado": "Se aplica priorización basada en cobertura adicional (mayor número de requisitos aún no cubiertos primero). Casos: A: cubre {1, 2, 3, 4}, sin dependencias; B: cubre {1, 2, 3, 5}, sin dependencias; C: cubre {5, 6, 7}, sin dependencias; D: cubre {7}, sin dependencias. Casos ya ejecutados: A. Todos los recursos están disponibles; sólo pueden ejecutarse casos pendientes cuyas dependencias ya se hayan ejecutado. ¿Qué caso debe ejecutarse a continuación?",
     "facetas": {
       "capitulo": "cap5",
       "nivel": "K3"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §5.1.5, pp. 62–63; FL-5.1.5 (K3).",
     "origen": "autorada",
-    "nota": "SD = (21-5)/6 = 16/6 = 2,67",
+    "nota": "C tiene 3 requisitos adicionales; el máximo entre los casos disponibles es 3 (C).",
     "opciones": [
       {
-        "texto": "2,0",
+        "texto": "A",
         "correcta": false,
-        "explicacion": "No. 2,0 surgiría con P-O = 12; aquí P-O = 16."
+        "explicacion": "Incorrecto. A ya se ejecutó y no está pendiente."
       },
       {
-        "texto": "2,67",
+        "texto": "B",
+        "correcta": false,
+        "explicacion": "Incorrecto. B tiene 1 requisitos adicionales; el máximo entre los casos disponibles es 3 (C)."
+      },
+      {
+        "texto": "C",
         "correcta": true,
-        "explicacion": "Correcto. Desviación estándar = (P - O)/6 = (21 - 5)/6 = 16/6 = 2,67."
+        "explicacion": "Correcto. C tiene 3 requisitos adicionales; el máximo entre los casos disponibles es 3 (C)."
       },
       {
-        "texto": "3,0",
+        "texto": "D",
         "correcta": false,
-        "explicacion": "No. La mitad de 16 es 8 y /3 daría 5,33; en ningún caso 3,0."
-      },
-      {
-        "texto": "4,0",
-        "correcta": false,
-        "explicacion": "No. 4,0 correspondería a (P-O)=24; aquí es 16/6 = 2,67."
+        "explicacion": "Incorrecto. D tiene 1 requisitos adicionales; el máximo entre los casos disponibles es 3 (C)."
       }
     ]
   },
   {
     "id": "ctfl-e02-q32",
-    "enunciado": "¿Qué mide la pirámide de prueba en términos de cantidad de pruebas?",
+    "enunciado": "En el modelo de pirámide con capas de componente, integración de componentes y E2E, ¿qué distribución suele representarse?",
     "facetas": {
       "capitulo": "cap5",
-      "nivel": "K2"
+      "nivel": "K1"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §5.1.6, p. 63; FL-5.1.6 (K1).",
     "origen": "autorada",
     "opciones": [
       {
@@ -1023,7 +1024,7 @@
       {
         "texto": "Muchas pruebas unitarias, algunas de integración, pocas E2E",
         "correcta": true,
-        "explicacion": "Correcto. La pirámide de prueba: base con muchas pruebas de componente/unitarias, luego integración y, en la cúspide, pocas pruebas E2E."
+        "explicacion": "Correcto. El modelo representa muchas pruebas pequeñas de componente, menos de integración y pocas E2E; otros modelos pueden usar nombres o capas diferentes."
       },
       {
         "texto": "Igual número de cada tipo",
@@ -1035,16 +1036,17 @@
         "correcta": false,
         "explicacion": "No. La pirámide contempla varios niveles, no solo sistema."
       }
-    ]
+    ],
+    "nota": "Modelo ilustrativo de tres capas, no una proporción obligatoria."
   },
   {
     "id": "ctfl-e02-q33",
     "enunciado": "¿Cuál de las siguientes es una métrica de avance de la prueba?",
     "facetas": {
       "capitulo": "cap5",
-      "nivel": "K2"
+      "nivel": "K1"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §5.3.1, p. 68; FL-5.3.1 (K1).",
     "origen": "autorada",
     "varianteDe": "cual-de-las-siguientes-es-una-metrica-de-avance-de-la-prueba",
     "opciones": [
@@ -1061,7 +1063,7 @@
       {
         "texto": "Porcentaje de casos de prueba ejecutados",
         "correcta": true,
-        "explicacion": "Correcto. El porcentaje de casos ejecutados y de cobertura alcanzada son métricas de avance de las actividades de prueba."
+        "explicacion": "Correcto. El número o porcentaje de casos de prueba ejecutados pertenece a las métricas de avance de la prueba; la cobertura se recoge en una categoría distinta."
       },
       {
         "texto": "Coste total del proyecto",
@@ -1077,7 +1079,7 @@
       "capitulo": "cap5",
       "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §5.3.2, p. 69; FL-5.3.2 (K2).",
     "origen": "autorada",
     "opciones": [
       {
@@ -1098,7 +1100,7 @@
       {
         "texto": "El presupuesto del proyecto",
         "correcta": false,
-        "explicacion": "No. El presupuesto no es contenido propio del informe de compleción de pruebas."
+        "explicacion": "No. El presupuesto por sí solo no resume la compleción; sí pueden incluirse desviaciones de esfuerzo y otras métricas pertinentes."
       }
     ]
   },
@@ -1109,13 +1111,13 @@
       "capitulo": "cap5",
       "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §5.1.3, p. 61; FL-5.1.3 (K2).",
     "origen": "autorada",
     "opciones": [
       {
         "texto": "Todos los defectos han sido corregidos",
         "correcta": false,
-        "explicacion": "No. Que no queden defectos es un criterio de SALIDA metáfora de fin, no de entrada."
+        "explicacion": "No. No es un criterio de entrada típico universal; los criterios concretos se definen para el nivel y pueden referirse a calidad inicial."
       },
       {
         "texto": "El entorno de prueba está listo y disponible",
@@ -1125,7 +1127,7 @@
       {
         "texto": "El 100% de las pruebas han pasado",
         "correcta": false,
-        "explicacion": "No. Eso es un criterio de salida (no se entra a un nivel porque ya hayan pasado todas las pruebas)."
+        "explicacion": "No. El resultado de todas las pruebas del propio nivel es normalmente una condición de salida, no de comienzo."
       },
       {
         "texto": "El informe de compleción ha sido entregado",
@@ -1141,7 +1143,7 @@
       "capitulo": "cap5",
       "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §5.4.1, p. 71; FL-5.4.1 (K2).",
     "origen": "autorada",
     "opciones": [
       {
@@ -1168,35 +1170,36 @@
   },
   {
     "id": "ctfl-e02-q37",
-    "enunciado": "¿Qué diferencia hay entre prioridad y severidad de un defecto?",
+    "enunciado": "Un defecto impide leer el logotipo en una pantalla secundaria, sin afectar a las tareas del usuario. La dirección solicita corregirlo antes de una demostración pública mañana. ¿Qué valoración del informe es coherente con estos hechos?",
     "facetas": {
       "capitulo": "cap5",
-      "nivel": "K2"
+      "nivel": "K3"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §5.5.1, p. 72; FL-5.5.1 (K3).",
     "origen": "autorada",
     "opciones": [
       {
-        "texto": "Son sinónimos",
+        "texto": "Severidad alta necesariamente porque urge",
         "correcta": false,
-        "explicacion": "No. Son dos atributos distintos del defecto."
+        "explicacion": "Incorrecto. La urgencia no determina automáticamente la severidad."
       },
       {
-        "texto": "Prioridad es urgencia de corrección; severidad es impacto en el sistema",
+        "texto": "Prioridad baja necesariamente porque el impacto funcional es pequeño",
+        "correcta": false,
+        "explicacion": "Incorrecto. Un impacto pequeño no impide prioridad alta."
+      },
+      {
+        "texto": "Severidad baja por su impacto funcional y prioridad alta por la urgencia de la demostración",
         "correcta": true,
-        "explicacion": "Correcto. La prioridad indica con qué urgencia debe corregirse; la severidad mide el impacto (gravedad) del defecto en el sistema. Un defecto puede ser muy severo y de baja prioridad, o al revés."
+        "explicacion": "Correcto. La severidad refleja el impacto sobre los requisitos e implicados; la prioridad refleja la urgencia de corrección. Se ha indicado impacto funcional pequeño y urgencia alta."
       },
       {
-        "texto": "Prioridad es impacto; severidad es urgencia",
+        "texto": "Severidad y prioridad son siempre iguales",
         "correcta": false,
-        "explicacion": "No. Está invertido: la severidad es impacto y la prioridad es urgencia."
-      },
-      {
-        "texto": "Prioridad la asigna el tester; severidad el desarrollador",
-        "correcta": false,
-        "explicacion": "No. Ambos atributos pueden asignarse de forma colaborativa; no hay una regla estricta por rol."
+        "explicacion": "Incorrecto. Son atributos distintos."
       }
-    ]
+    ],
+    "nota": "La severidad refleja el impacto sobre los requisitos e implicados; la prioridad refleja la urgencia de corrección. Se ha indicado impacto funcional pequeño y urgencia alta."
   },
   {
     "id": "ctfl-e02-q38",

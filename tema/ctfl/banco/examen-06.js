@@ -1105,7 +1105,7 @@
       "capitulo": "cap5",
       "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §5.2.2, pp. 65–66; FL-5.2.2 (K2).",
     "origen": "autorada",
     "varianteDe": "cual-de-las-siguientes-es-una-amenaza-al-producto-riesgo-de-",
     "opciones": [
@@ -1133,101 +1133,102 @@
   },
   {
     "id": "ctfl-e06-q36",
-    "enunciado": "Se estima una tarea con O=2, M=5 y P=14. ¿Cuál es la estimación por el método de tres puntos?",
+    "enunciado": "Los datos de proyectos comparables indican una proporción de esfuerzo de desarrollo a prueba de 4:3. En el nuevo proyecto se estiman 240 horas-persona de desarrollo. Aplicando la estimación basada en proporciones, ¿cuántas horas-persona de prueba se estiman?",
     "facetas": {
       "capitulo": "cap5",
       "nivel": "K3"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §5.1.4, pp. 61–62; FL-5.1.4 (K3).",
     "origen": "autorada",
-    "nota": "E = (2 + 4×5 + 14)/6 = (2+20+14)/6 = 36/6 = 6",
+    "nota": "Esfuerzo de prueba = 240 × 3/4 = 180 horas-persona.",
     "opciones": [
       {
-        "texto": "5",
+        "texto": "60",
         "correcta": false,
-        "explicacion": "No. El 5 es el valor \"más probable\"; la fórmula pondera también lo optimista y lo pesimista."
+        "explicacion": "Incorrecto. El resultado 60 no corresponde al procedimiento indicado. Esfuerzo de prueba = 240 × 3/4 = 180 horas-persona."
       },
       {
-        "texto": "6",
+        "texto": "80",
+        "correcta": false,
+        "explicacion": "Incorrecto. El resultado 80 no corresponde al procedimiento indicado. Esfuerzo de prueba = 240 × 3/4 = 180 horas-persona."
+      },
+      {
+        "texto": "180",
         "correcta": true,
-        "explicacion": "Correcto. E = (O + 4M + P)/6 = (2 + 20 + 14)/6 = 36/6 = 6."
+        "explicacion": "Correcto. Esfuerzo de prueba = 240 × 3/4 = 180 horas-persona."
       },
       {
-        "texto": "7",
+        "texto": "320",
         "correcta": false,
-        "explicacion": "No. 7 no resulta de dividir 36 entre 6."
-      },
-      {
-        "texto": "8",
-        "correcta": false,
-        "explicacion": "No. Eso correspondería a otra combinación de pesos."
+        "explicacion": "Incorrecto. El resultado 320 no corresponde al procedimiento indicado. Esfuerzo de prueba = 240 × 3/4 = 180 horas-persona."
       }
     ]
   },
   {
     "id": "ctfl-e06-q37",
-    "enunciado": "Con los mismos datos (O=2, M=5, P=14), ¿cuál es la desviación estándar?",
+    "enunciado": "Se aplica priorización basada en cobertura adicional (mayor número de requisitos aún no cubiertos primero). Casos: A: cubre {1, 2, 3, 4}, sin dependencias; B: cubre {2, 3, 4, 5}, sin dependencias; C: cubre {5, 6}, sin dependencias; D: cubre {1, 7}, sin dependencias. Casos ya ejecutados: A. Todos los recursos están disponibles; sólo pueden ejecutarse casos pendientes cuyas dependencias ya se hayan ejecutado. ¿Qué caso debe ejecutarse a continuación?",
     "facetas": {
       "capitulo": "cap5",
       "nivel": "K3"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §5.1.5, pp. 62–63; FL-5.1.5 (K3).",
     "origen": "autorada",
-    "nota": "SD = (14-2)/6 = 12/6 = 2",
+    "nota": "C tiene 2 requisitos adicionales; el máximo entre los casos disponibles es 2 (C).",
     "opciones": [
       {
-        "texto": "4",
+        "texto": "A",
         "correcta": false,
-        "explicacion": "No. 4 no resulta de 12/6."
+        "explicacion": "Incorrecto. A ya se ejecutó y no está pendiente."
       },
       {
-        "texto": "6",
+        "texto": "B",
         "correcta": false,
-        "explicacion": "No. 6 es la estimación esperada E, no la desviación."
+        "explicacion": "Incorrecto. B tiene 1 requisitos adicionales; el máximo entre los casos disponibles es 2 (C)."
       },
       {
-        "texto": "2",
+        "texto": "C",
         "correcta": true,
-        "explicacion": "Correcto. Desviación estándar = (P - O)/6 = (14 - 2)/6 = 12/6 = 2."
+        "explicacion": "Correcto. C tiene 2 requisitos adicionales; el máximo entre los casos disponibles es 2 (C)."
       },
       {
-        "texto": "3",
+        "texto": "D",
         "correcta": false,
-        "explicacion": "No. Equivale a dividir 18 entre 6; la fórmula usa (P - O)."
+        "explicacion": "Incorrecto. D tiene 1 requisitos adicionales; el máximo entre los casos disponibles es 2 (C)."
       }
     ]
   },
   {
     "id": "ctfl-e06-q38",
-    "enunciado": "Según la pirámide de pruebas, ¿qué relación de cantidad y velocidad guardan las pruebas unitarias respecto a las pruebas E2E?",
+    "enunciado": "Un equipo automatiza pruebas de rendimiento para medir el producto frente a objetivos técnicos de respuesta. ¿Qué cuadrante del modelo del syllabus describe mejor estas pruebas?",
     "facetas": {
       "capitulo": "cap5",
       "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §5.1.7, pp. 63–64; FL-5.1.7 (K2).",
     "origen": "autorada",
     "opciones": [
       {
-        "texto": "Las E2E son más numerosas",
+        "texto": "Q2: negocio, apoya al equipo",
         "correcta": false,
-        "explicacion": "No. Es al contrario: las E2E son las menos numerosas."
+        "explicacion": "Incorrecto. Q2 guía el desarrollo con criterios y ejemplos de negocio."
       },
       {
-        "texto": "Hay la misma cantidad",
+        "texto": "Q1: tecnología, apoya al equipo",
         "correcta": false,
-        "explicacion": "No. La pirámide indica proporciones muy distintas."
+        "explicacion": "Incorrecto. Q1 se centra en componentes e integración de componentes."
       },
       {
-        "texto": "Las unitarias son más lentas",
-        "correcta": false,
-        "explicacion": "No. Las unitarias son las más rápidas de la base."
-      },
-      {
-        "texto": "Son mucho más numerosas y rápidas de ejecutar",
+        "texto": "Q4: tecnología, critica al producto",
         "correcta": true,
-        "explicacion": "Correcto. En la base de la pirámide hay muchas pruebas unitarias, baratas y rápidas; en la cúspide, pocas E2E lentas."
+        "explicacion": "Correcto. Q4 incluye pruebas no funcionales excepto usabilidad, orientadas a tecnología y evaluación del producto."
+      },
+      {
+        "texto": "Q3: negocio, critica al producto",
+        "correcta": false,
+        "explicacion": "Incorrecto. Q3 incluye usabilidad, exploración y aceptación de usuario."
       }
-    ]
+    ],
+    "nota": "Q4 incluye pruebas no funcionales excepto usabilidad, orientadas a tecnología y evaluación del producto."
   },
   {
     "id": "ctfl-e06-q39",
@@ -1236,7 +1237,7 @@
       "capitulo": "cap5",
       "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §5.3.2, p. 69; FL-5.3.2 (K2).",
     "origen": "autorada",
     "opciones": [
       {

@@ -913,7 +913,7 @@
       "capitulo": "cap5",
       "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §5.2.2, pp. 65–66; FL-5.2.2 (K2).",
     "origen": "autorada",
     "opciones": [
       {
@@ -943,9 +943,9 @@
     "enunciado": "¿Cuál de las siguientes es una métrica de defectos?",
     "facetas": {
       "capitulo": "cap5",
-      "nivel": "K2"
+      "nivel": "K1"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §5.3.1, p. 68; FL-5.3.1 (K1).",
     "origen": "autorada",
     "varianteDe": "cual-de-las-siguientes-es-una-metrica-de-defectos",
     "opciones": [
@@ -973,67 +973,67 @@
   },
   {
     "id": "ctfl-e09-q31",
-    "enunciado": "Se estima una tarea con O=2, M=10 y P=24. ¿Cuál es la estimación por el método de tres puntos?",
+    "enunciado": "Para una tarea de prueba, las estimaciones optimista (a), más probable (m) y pesimista (b) son 2, 10 y 24 horas-persona, respectivamente. Con la versión ponderada de la estimación de tres puntos del syllabus, ¿cuál es la desviación estándar en horas-persona? Redondea a dos decimales si es necesario.",
     "facetas": {
       "capitulo": "cap5",
       "nivel": "K3"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §5.1.4, pp. 61–62; FL-5.1.4 (K3).",
     "origen": "autorada",
-    "nota": "E = (2 + 4×10 + 24)/6 = (2+40+24)/6 = 66/6 = 11",
+    "nota": "SD = (b − a)/6 = (24 − 2)/6 = 3,67 horas-persona. La estimación ponderada E es 11, no SD.",
     "opciones": [
       {
-        "texto": "10",
-        "correcta": false,
-        "explicacion": "No. 10 es el valor \"más probable\"; la fórmula pondera también O y P."
-      },
-      {
-        "texto": "11",
+        "texto": "3,67",
         "correcta": true,
-        "explicacion": "Correcto. E = (O + 4M + P)/6 = (2 + 40 + 24)/6 = 66/6 = 11."
+        "explicacion": "Correcto. SD = (b − a)/6 = (24 − 2)/6 = 3,67 horas-persona. La estimación ponderada E es 11, no SD."
       },
       {
-        "texto": "12",
+        "texto": "2,67",
         "correcta": false,
-        "explicacion": "No. 12 no resulta de dividir 66 entre 6."
+        "explicacion": "Incorrecto. El resultado 2,67 no corresponde al procedimiento indicado. SD = (b − a)/6 = (24 − 2)/6 = 3,67 horas-persona. La estimación ponderada E es 11, no SD."
       },
       {
-        "texto": "13",
+        "texto": "3",
         "correcta": false,
-        "explicacion": "No. 13 no es el resultado de la fórmula."
+        "explicacion": "Incorrecto. El resultado 3 no corresponde al procedimiento indicado. SD = (b − a)/6 = (24 − 2)/6 = 3,67 horas-persona. La estimación ponderada E es 11, no SD."
+      },
+      {
+        "texto": "4",
+        "correcta": false,
+        "explicacion": "Incorrecto. El resultado 4 no corresponde al procedimiento indicado. SD = (b − a)/6 = (24 − 2)/6 = 3,67 horas-persona. La estimación ponderada E es 11, no SD."
       }
     ]
   },
   {
     "id": "ctfl-e09-q32",
-    "enunciado": "Con los mismos datos (O=2, M=10, P=24), ¿cuál es la desviación estándar?",
+    "enunciado": "Se aplica priorización basada en requisitos (mayor prioridad numérica primero). Casos: A: prioridad 6, sin dependencias; B: prioridad 9, depende de D; C: prioridad 4, sin dependencias; D: prioridad 8, sin dependencias. Casos ya ejecutados: D. Todos los recursos están disponibles; sólo pueden ejecutarse casos pendientes cuyas dependencias ya se hayan ejecutado. ¿Qué caso debe ejecutarse a continuación?",
     "facetas": {
       "capitulo": "cap5",
       "nivel": "K3"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §5.1.5, pp. 62–63; FL-5.1.5 (K3).",
     "origen": "autorada",
-    "nota": "SD = (24-2)/6 = 22/6 = 3,67",
+    "nota": "B tiene 9 puntos de prioridad; el máximo entre los casos disponibles es 9 (B).",
     "opciones": [
       {
-        "texto": "3,67",
+        "texto": "A",
+        "correcta": false,
+        "explicacion": "Incorrecto. A tiene 6 puntos de prioridad; el máximo entre los casos disponibles es 9 (B)."
+      },
+      {
+        "texto": "B",
         "correcta": true,
-        "explicacion": "Correcto. Desviación estándar = (P - O)/6 = (24 - 2)/6 = 22/6 = 3,67."
+        "explicacion": "Correcto. B tiene 9 puntos de prioridad; el máximo entre los casos disponibles es 9 (B)."
       },
       {
-        "texto": "4",
+        "texto": "C",
         "correcta": false,
-        "explicacion": "No. 4 no resulta de dividir 22 entre 6."
+        "explicacion": "Incorrecto. C tiene 4 puntos de prioridad; el máximo entre los casos disponibles es 9 (B)."
       },
       {
-        "texto": "3",
+        "texto": "D",
         "correcta": false,
-        "explicacion": "No. 3 no resulta de dividir 22 entre 6."
-      },
-      {
-        "texto": "2,67",
-        "correcta": false,
-        "explicacion": "No. 2,67 resultaría de (P-O)=16; aquí es 22/6 = 3,67."
+        "explicacion": "Incorrecto. D ya se ejecutó y no está pendiente."
       }
     ]
   },
@@ -1042,9 +1042,9 @@
     "enunciado": "Según la pirámide de prueba, ¿qué características tienen las pruebas de la base?",
     "facetas": {
       "capitulo": "cap5",
-      "nivel": "K2"
+      "nivel": "K1"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §5.1.6, p. 63; FL-5.1.6 (K1).",
     "origen": "autorada",
     "opciones": [
       {
@@ -1076,13 +1076,13 @@
       "capitulo": "cap5",
       "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §5.1.3, p. 61; FL-5.1.3 (K2).",
     "origen": "autorada",
     "opciones": [
       {
         "texto": "Que todos los defectos estén corregidos",
         "correcta": false,
-        "explicacion": "No. Eso es un criterio de salida, no de entrada."
+        "explicacion": "No. No es un criterio de entrada típico universal. Los criterios concretos se definen para cada nivel de prueba."
       },
       {
         "texto": "Que la base de prueba esté disponible y el entorno esté listo",
@@ -1103,99 +1103,102 @@
   },
   {
     "id": "ctfl-e09-q35",
-    "enunciado": "¿Qué diferencia hay entre la prioridad y la severidad de un defecto?",
+    "enunciado": "Un informe registra que los usuarios no pueden iniciar sesión con ninguna cuenta válida en la versión candidata. La entrega está bloqueada hasta resolverlo y se requiere corrección inmediata. ¿Qué combinación de campos es coherente?",
     "facetas": {
       "capitulo": "cap5",
-      "nivel": "K2"
+      "nivel": "K3"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §5.5.1, p. 72; FL-5.5.1 (K3).",
     "origen": "autorada",
     "opciones": [
       {
-        "texto": "Son sinónimos",
+        "texto": "Severidad baja y prioridad baja",
         "correcta": false,
-        "explicacion": "No. Son atributos distintos del defecto."
+        "explicacion": "Incorrecto. El impacto y la urgencia indicados son altos."
       },
       {
-        "texto": "La severidad mide el impacto; la prioridad mide la urgencia de corrección",
+        "texto": "Severidad baja y prioridad alta necesariamente",
+        "correcta": false,
+        "explicacion": "Incorrecto. La imposibilidad de iniciar sesión afecta a la funcionalidad principal."
+      },
+      {
+        "texto": "Severidad alta y prioridad baja",
+        "correcta": false,
+        "explicacion": "Incorrecto. Se ha indicado urgencia inmediata."
+      },
+      {
+        "texto": "Severidad alta por impacto y prioridad alta por bloqueo de la entrega",
         "correcta": true,
-        "explicacion": "Correcto. La severidad indica cuán grave es el defecto (impacto); la prioridad señala con qué urgencia debe corregirse, y pueden no coincidir."
-      },
-      {
-        "texto": "La prioridad mide el impacto; la severidad mide la urgencia",
-        "correcta": false,
-        "explicacion": "No. Está invertido: severidad = impacto, prioridad = urgencia."
-      },
-      {
-        "texto": "La severidad siempre es mayor que la prioridad",
-        "correcta": false,
-        "explicacion": "No. No hay una relación fija; pueden ser independientes."
+        "explicacion": "Correcto. El impacto sobre el requisito es alto y la corrección es urgente para la entrega."
       }
-    ]
+    ],
+    "nota": "El impacto sobre el requisito es alto y la corrección es urgente para la entrega."
   },
   {
     "id": "ctfl-e09-q36",
-    "enunciado": "¿Cuál de las siguientes es una respuesta al riesgo?",
+    "enunciado": "Se estima que un riesgo de producto tiene una probabilidad del 60 % y un impacto económico de 500 euros si se materializa. En un análisis cuantitativo, ¿cuál es su nivel de riesgo, expresado en euros?",
     "facetas": {
       "capitulo": "cap5",
-      "nivel": "K2"
+      "nivel": "K1"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §5.2.1, pp. 65–66; FL-5.2.1 (K1).",
     "origen": "autorada",
     "opciones": [
       {
-        "texto": "Mitigar",
+        "texto": "50",
+        "correcta": false,
+        "explicacion": "Incorrecto. El resultado 50 no corresponde al procedimiento indicado. Nivel = probabilidad × impacto = 0,6 × 500 = 300 euros."
+      },
+      {
+        "texto": "300",
         "correcta": true,
-        "explicacion": "Correcto. Las respuestas al riesgo incluyen: mitigar (reducir), transferir, aceptar y evitar."
+        "explicacion": "Correcto. Nivel = probabilidad × impacto = 0,6 × 500 = 300 euros."
       },
       {
-        "texto": "Diagnosticar",
+        "texto": "500",
         "correcta": false,
-        "explicacion": "No. Diagnosticar es del proceso de depuración, no una respuesta al riesgo."
+        "explicacion": "Incorrecto. El resultado 500 no corresponde al procedimiento indicado. Nivel = probabilidad × impacto = 0,6 × 500 = 300 euros."
       },
       {
-        "texto": "Versionar",
+        "texto": "800",
         "correcta": false,
-        "explicacion": "No. Versionar es de gestión de la configuración."
-      },
-      {
-        "texto": "Documentar",
-        "correcta": false,
-        "explicacion": "No. Documentar es una actividad general, no una respuesta específica al riesgo."
+        "explicacion": "Incorrecto. El resultado 800 no corresponde al procedimiento indicado. Nivel = probabilidad × impacto = 0,6 × 500 = 300 euros."
       }
-    ]
+    ],
+    "nota": "Nivel = probabilidad × impacto = 0,6 × 500 = 300 euros."
   },
   {
     "id": "ctfl-e09-q37",
-    "enunciado": "¿Qué documenta un informe de avance de la prueba?",
+    "enunciado": "Un equipo distribuido en diferentes husos horarios necesita que los implicados consulten el avance actualizado sin coincidir en una reunión. ¿Qué forma de comunicar el estado resulta apropiada?",
     "facetas": {
       "capitulo": "cap5",
       "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §5.3.3, p. 70; FL-5.3.3 (K2).",
     "origen": "autorada",
     "opciones": [
       {
-        "texto": "El resultado de todas las pruebas al final del proyecto",
-        "correcta": false,
-        "explicacion": "No. Eso lo cubre el informe de compleción al finalizar."
-      },
-      {
-        "texto": "El progreso real versus el plan, con métricas e impedimentos",
+        "texto": "Un cuadro de mando en línea con métricas y contexto, complementado con informes según las necesidades de los implicados",
         "correcta": true,
-        "explicacion": "Correcto. El informe de avance se genera periódicamente durante la prueba, comparando el progreso real con el plan e indicando métricas, riesgos e impedimentos."
+        "explicacion": "Correcto. El syllabus contempla cuadros de mando y documentación en línea; la comunicación se adapta a la audiencia."
       },
       {
-        "texto": "Solo los defectos críticos encontrados",
+        "texto": "Únicamente una explicación verbal presencial al final del proyecto",
         "correcta": false,
-        "explicacion": "No. El informe de avance cubre el progreso general, no solo defectos críticos."
+        "explicacion": "Incorrecto. La reunión presencial no satisface la disponibilidad asíncrona descrita."
       },
       {
-        "texto": "El presupuesto del proyecto",
+        "texto": "No comunicar el estado hasta que todas las pruebas terminen",
         "correcta": false,
-        "explicacion": "No. El presupuesto general no es el foco del informe de avance de la prueba."
+        "explicacion": "Incorrecto. La comunicación durante la prueba apoya el control."
+      },
+      {
+        "texto": "Entregar exclusivamente el código fuente sin información de prueba",
+        "correcta": false,
+        "explicacion": "Incorrecto. El código no comunica por sí solo el estado de prueba."
       }
-    ]
+    ],
+    "nota": "El syllabus contempla cuadros de mando y documentación en línea; la comunicación se adapta a la audiencia."
   },
   {
     "id": "ctfl-e09-q38",

@@ -917,7 +917,7 @@
       "capitulo": "cap5",
       "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §5.2.2, pp. 65–66; FL-5.2.2 (K2).",
     "origen": "autorada",
     "varianteDe": "cual-de-los-siguientes-es-un-riesgo-de-proyecto",
     "opciones": [
@@ -945,117 +945,118 @@
   },
   {
     "id": "ctfl-e10-q30",
-    "enunciado": "¿Cuál de las siguientes es una métrica de avance de la prueba?",
+    "enunciado": "Según las categorías de métricas del apartado 5.3.1 del syllabus, ¿cuál es una métrica de cobertura?",
     "facetas": {
       "capitulo": "cap5",
-      "nivel": "K2"
+      "nivel": "K1"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §5.3.1, p. 68; FL-5.3.1 (K1).",
     "origen": "autorada",
     "varianteDe": "cual-de-las-siguientes-es-una-metrica-de-avance-de-la-prueba",
     "opciones": [
       {
-        "texto": "Número de defectos pendientes",
+        "texto": "Número de defectos abiertos",
         "correcta": false,
-        "explicacion": "No. Es una métrica de defectos."
-      },
-      {
-        "texto": "Cobertura de rama alcanzada",
-        "correcta": true,
-        "explicacion": "Correcto. La cobertura alcanzada y el porcentaje de casos ejecutados son métricas de avance de las actividades de prueba."
+        "explicacion": "Incorrecto. Es una métrica de defectos."
       },
       {
         "texto": "Disponibilidad del sistema",
         "correcta": false,
-        "explicacion": "No. Es una métrica de calidad de producto."
+        "explicacion": "Incorrecto. Es una métrica de calidad de producto."
       },
       {
-        "texto": "Tiempo medio de resolución de defectos",
+        "texto": "Cobertura de rama alcanzada",
+        "correcta": true,
+        "explicacion": "Correcto. Es una medida de cobertura de código."
+      },
+      {
+        "texto": "Horas-persona de prueba",
         "correcta": false,
-        "explicacion": "No. Es una métrica de eficiencia de la gestión de defectos, no de avance de la prueba."
+        "explicacion": "Incorrecto. Es una medida de esfuerzo de prueba."
       }
-    ]
+    ],
+    "nota": "Es una medida de cobertura de código."
   },
   {
     "id": "ctfl-e10-q31",
-    "enunciado": "Se estima una tarea con O=2, M=7 y P=12. ¿Cuál es la estimación por el método de tres puntos?",
+    "enunciado": "Para una tarea de prueba, las estimaciones optimista (a), más probable (m) y pesimista (b) son 2, 7 y 12 horas-persona, respectivamente. Hay 6 tareas independientes, cada una con esas mismas estimaciones, que se ejecutarán íntegramente. ¿Cuál es el esfuerzo total estimado en horas-persona con la versión ponderada de tres puntos?",
     "facetas": {
       "capitulo": "cap5",
       "nivel": "K3"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §5.1.4, pp. 61–62; FL-5.1.4 (K3).",
     "origen": "autorada",
-    "nota": "E = (2 + 4×7 + 12)/6 = (2+28+12)/6 = 42/6 = 7",
+    "nota": "E por tarea = (2 + 4 × 7 + 12)/6 = 7; esfuerzo total = 7 × 6 = 42 horas-persona.",
     "opciones": [
       {
-        "texto": "6",
-        "correcta": false,
-        "explicacion": "No. 6 no resulta de dividir 42 entre 6."
-      },
-      {
         "texto": "7",
+        "correcta": false,
+        "explicacion": "Incorrecto. El resultado 7 no corresponde al procedimiento indicado. E por tarea = (2 + 4 × 7 + 12)/6 = 7; esfuerzo total = 7 × 6 = 42 horas-persona."
+      },
+      {
+        "texto": "42",
         "correcta": true,
-        "explicacion": "Correcto. E = (O + 4M + P)/6 = (2 + 28 + 12)/6 = 42/6 = 7."
+        "explicacion": "Correcto. E por tarea = (2 + 4 × 7 + 12)/6 = 7; esfuerzo total = 7 × 6 = 42 horas-persona."
       },
       {
-        "texto": "8",
+        "texto": "36",
         "correcta": false,
-        "explicacion": "No. 8 no es el resultado de la fórmula."
+        "explicacion": "Incorrecto. El resultado 36 no corresponde al procedimiento indicado. E por tarea = (2 + 4 × 7 + 12)/6 = 7; esfuerzo total = 7 × 6 = 42 horas-persona."
       },
       {
-        "texto": "9",
+        "texto": "48",
         "correcta": false,
-        "explicacion": "No. 9 no surge de la fórmula de tres puntos."
+        "explicacion": "Incorrecto. El resultado 48 no corresponde al procedimiento indicado. E por tarea = (2 + 4 × 7 + 12)/6 = 7; esfuerzo total = 7 × 6 = 42 horas-persona."
       }
     ]
   },
   {
     "id": "ctfl-e10-q32",
-    "enunciado": "Con los mismos datos (O=2, M=7, P=12), ¿cuál es la desviación estándar?",
+    "enunciado": "Se aplica priorización basada en cobertura total (mayor número de requisitos cubiertos primero). Casos: A: cubre {1, 2, 3, 4, 5}, depende de B; B: cubre {2}, sin dependencias; C: cubre {1, 3, 6, 7}, sin dependencias; D: cubre {4, 5, 6}, sin dependencias. Casos ya ejecutados: B. Todos los recursos están disponibles; sólo pueden ejecutarse casos pendientes cuyas dependencias ya se hayan ejecutado. ¿Qué caso debe ejecutarse a continuación?",
     "facetas": {
       "capitulo": "cap5",
       "nivel": "K3"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §5.1.5, pp. 62–63; FL-5.1.5 (K3).",
     "origen": "autorada",
-    "nota": "SD = (12-2)/6 = 10/6 = 1,67",
+    "nota": "A tiene 5 requisitos cubiertos; el máximo entre los casos disponibles es 5 (A).",
     "opciones": [
       {
-        "texto": "1",
-        "correcta": false,
-        "explicacion": "No. 1 no resulta de dividir 10 entre 6."
-      },
-      {
-        "texto": "2",
-        "correcta": false,
-        "explicacion": "No. 2 no resulta de dividir 10 entre 6."
-      },
-      {
-        "texto": "1,67",
+        "texto": "A",
         "correcta": true,
-        "explicacion": "Correcto. Desviación estándar = (P - O)/6 = (12 - 2)/6 = 10/6 = 1,67."
+        "explicacion": "Correcto. A tiene 5 requisitos cubiertos; el máximo entre los casos disponibles es 5 (A)."
       },
       {
-        "texto": "3,33",
+        "texto": "B",
         "correcta": false,
-        "explicacion": "No. 3,33 surgiría de dividir P entre 3, no es la fórmula correcta."
+        "explicacion": "Incorrecto. B ya se ejecutó y no está pendiente."
+      },
+      {
+        "texto": "C",
+        "correcta": false,
+        "explicacion": "Incorrecto. C tiene 4 requisitos cubiertos; el máximo entre los casos disponibles es 5 (A)."
+      },
+      {
+        "texto": "D",
+        "correcta": false,
+        "explicacion": "Incorrecto. D tiene 3 requisitos cubiertos; el máximo entre los casos disponibles es 5 (A)."
       }
     ]
   },
   {
     "id": "ctfl-e10-q33",
-    "enunciado": "Según la pirámide de prueba, ¿qué tipo de pruebas se ubican en la cúspide y en MENOR cantidad?",
+    "enunciado": "En el modelo de pirámide con componente, integración y E2E, ¿qué pruebas suelen situarse en la capa superior y en menor cantidad?",
     "facetas": {
       "capitulo": "cap5",
-      "nivel": "K2"
+      "nivel": "K1"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §5.1.6, p. 63; FL-5.1.6 (K1).",
     "origen": "autorada",
     "opciones": [
       {
         "texto": "Pruebas E2E",
         "correcta": true,
-        "explicacion": "Correcto. En la cúspide de la pirámide están las pruebas de extremo a extremo (E2E), en menor cantidad por ser lentas y costosas."
+        "explicacion": "Correcto. Las pruebas E2E suelen ser complejas y más lentas, pero abarcan gran parte de la funcionalidad; suelen necesitarse menos."
       },
       {
         "texto": "Pruebas unitarias",
@@ -1070,73 +1071,75 @@
       {
         "texto": "Pruebas de API",
         "correcta": false,
-        "explicacion": "No. Las de API están en una capa intermedia, no en la cúspide."
+        "explicacion": "No. En esta variante se pregunta por pruebas E2E, que pueden utilizar interfaces diferentes, incluida una API; API no identifica por sí sola el nivel."
       }
     ]
   },
   {
     "id": "ctfl-e10-q34",
-    "enunciado": "¿Qué documento detalla los pasos, datos y resultados esperados para probar una condición específica?",
+    "enunciado": "Un responsable quiere documentar alcance, restricciones, riesgos, recursos, enfoque y calendario de las pruebas, así como comunicarlo a los implicados. ¿Qué producto de trabajo responde mejor a este objetivo?",
     "facetas": {
       "capitulo": "cap5",
       "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §5.1.1, p. 60; FL-5.1.1 (K2).",
     "origen": "autorada",
     "opciones": [
-      {
-        "texto": "Plan de prueba",
-        "correcta": false,
-        "explicacion": "No. El plan es el documento de planificación global."
-      },
-      {
-        "texto": "Caso de prueba",
-        "correcta": true,
-        "explicacion": "Correcto. Un caso de prueba especifica los pasos, los datos de entrada, las condiciones y los resultados esperados para verificar una condición concreta."
-      },
-      {
-        "texto": "Informe de compleción",
-        "correcta": false,
-        "explicacion": "No. Ese informe resume el cierre de las pruebas."
-      },
       {
         "texto": "Informe de defecto",
         "correcta": false,
-        "explicacion": "No. El informe de defecto describe un fallo, no los pasos de prueba."
+        "explicacion": "Incorrecto. Describe una anomalía individual."
+      },
+      {
+        "texto": "Plan de prueba",
+        "correcta": true,
+        "explicacion": "Correcto. El plan de prueba documenta objetivos, medios, enfoque y calendario y facilita la comunicación."
+      },
+      {
+        "texto": "Un caso de prueba",
+        "correcta": false,
+        "explicacion": "Incorrecto. Describe una prueba específica, no la planificación global."
+      },
+      {
+        "texto": "Informe de compleción de la prueba",
+        "correcta": false,
+        "explicacion": "Incorrecto. Resume una etapa finalizada."
       }
-    ]
+    ],
+    "nota": "El plan de prueba documenta objetivos, medios, enfoque y calendario y facilita la comunicación."
   },
   {
     "id": "ctfl-e10-q35",
-    "enunciado": "¿Qué significa \"mitigar\" un riesgo de prueba?",
+    "enunciado": "En un análisis cuantitativo, el nivel de un riesgo de producto es de 450 euros y su probabilidad es del 10 %. ¿Cuál es el impacto económico estimado si se materializa, en euros?",
     "facetas": {
       "capitulo": "cap5",
-      "nivel": "K2"
+      "nivel": "K1"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §5.2.1, pp. 65–66; FL-5.2.1 (K1).",
     "origen": "autorada",
     "opciones": [
       {
-        "texto": "Ignorarlo hasta que ocurra",
+        "texto": "45",
         "correcta": false,
-        "explicacion": "No. Ignorar un riesgo no es una respuesta válida."
+        "explicacion": "Incorrecto. El resultado 45 no corresponde al procedimiento indicado. Impacto = nivel/probabilidad = 450/0,1 = 4500 euros."
       },
       {
-        "texto": "Implementar acciones que reduzcan la probabilidad o el impacto del riesgo",
+        "texto": "4500",
         "correcta": true,
-        "explicacion": "Correcto. Mitigar implica tomar medidas (pruebas adicionales, más personal, mejor entorno) para reducir la probabilidad o el impacto del riesgo."
+        "explicacion": "Correcto. Impacto = nivel/probabilidad = 450/0,1 = 4500 euros."
       },
       {
-        "texto": "Transferirlo a un tercero",
+        "texto": "450",
         "correcta": false,
-        "explicacion": "No. Transferir es otra respuesta al riesgo, distinta de mitigar."
+        "explicacion": "Incorrecto. El resultado 450 no corresponde al procedimiento indicado. Impacto = nivel/probabilidad = 450/0,1 = 4500 euros."
       },
       {
-        "texto": "Eliminar todas las consecuencias del riesgo",
+        "texto": "45000",
         "correcta": false,
-        "explicacion": "No. Mitigar no elimina por completo; reduce la probabilidad o el impacto."
+        "explicacion": "Incorrecto. El resultado 45000 no corresponde al procedimiento indicado. Impacto = nivel/probabilidad = 450/0,1 = 4500 euros."
       }
-    ]
+    ],
+    "nota": "Impacto = nivel/probabilidad = 450/0,1 = 4500 euros."
   },
   {
     "id": "ctfl-e10-q36",
@@ -1145,7 +1148,7 @@
       "capitulo": "cap5",
       "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §5.1.3, p. 61; FL-5.1.3 (K2).",
     "origen": "autorada",
     "opciones": [
       {
@@ -1172,35 +1175,36 @@
   },
   {
     "id": "ctfl-e10-q37",
-    "enunciado": "¿Qué técnica de estimación de tres puntos se usa para estimar el esfuerzo de una tarea de prueba?",
+    "enunciado": "¿Qué aportación del probador corresponde a la planificación de la entrega en un ciclo iterativo?",
     "facetas": {
       "capitulo": "cap5",
       "nivel": "K1"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §5.1.2, pp. 60–61; FL-5.1.2 (K1).",
     "origen": "autorada",
     "opciones": [
       {
-        "texto": "Calcular E = (O + 4M + P) / 6",
+        "texto": "Cerrar automáticamente todas las incidencias",
+        "correcta": false,
+        "explicacion": "Incorrecto. No es la contribución descrita para esta actividad."
+      },
+      {
+        "texto": "Eliminar los criterios de aceptación",
+        "correcta": false,
+        "explicacion": "Incorrecto. Se colabora para que los criterios sean comprobables."
+      },
+      {
+        "texto": "Ejecutar exclusivamente pruebas unitarias",
+        "correcta": false,
+        "explicacion": "Incorrecto. El alcance de planificación no se limita a ese nivel."
+      },
+      {
+        "texto": "Participar en riesgos, estimación de esfuerzo de las historias y definición del enfoque de prueba de la entrega",
         "correcta": true,
-        "explicacion": "Correcto. El método de tres puntos calcula E = (Optimista + 4×Más probable + Pesimista) / 6, dando una estimación ponderada."
-      },
-      {
-        "texto": "Calcular E = (O + M + P) / 3",
-        "correcta": false,
-        "explicacion": "No. Eso es la media simple; el método de tres puntos pondera el valor más probable con factor 4."
-      },
-      {
-        "texto": "Usar solo el valor más probable",
-        "correcta": false,
-        "explicacion": "No. El método pondera los tres valores, no solo el más probable."
-      },
-      {
-        "texto": "Usar solo el valor optimista",
-        "correcta": false,
-        "explicacion": "No. Ignorar lo pesimista y lo más probable da una estimación irreal."
+        "explicacion": "Correcto. La planificación de entrega anticipa el lanzamiento y establece la base del enfoque de prueba."
       }
-    ]
+    ],
+    "nota": "La planificación de entrega anticipa el lanzamiento y establece la base del enfoque de prueba."
   },
   {
     "id": "ctfl-e10-q38",

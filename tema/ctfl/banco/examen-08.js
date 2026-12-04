@@ -913,7 +913,7 @@
       "capitulo": "cap5",
       "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §5.2.4, pp. 66–67; FL-5.2.4 (K2).",
     "origen": "autorada",
     "opciones": [
       {
@@ -924,7 +924,7 @@
       {
         "texto": "Transferir el riesgo",
         "correcta": false,
-        "explicacion": "No. Transferir implica pasar la responsabilidad a un tercero (p. ej., un seguro)."
+        "explicacion": "No. Transferir el riesgo a un tercero es otra respuesta; no equivale a mitigar su nivel mediante acciones de reducción."
       },
       {
         "texto": "Mitigar el riesgo",
@@ -943,9 +943,9 @@
     "enunciado": "¿Cuál de las siguientes es una métrica de calidad de producto?",
     "facetas": {
       "capitulo": "cap5",
-      "nivel": "K2"
+      "nivel": "K1"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §5.3.1, p. 68; FL-5.3.1 (K1).",
     "origen": "autorada",
     "varianteDe": "cual-de-las-siguientes-es-una-metrica-de-calidad-de-producto",
     "opciones": [
@@ -973,67 +973,67 @@
   },
   {
     "id": "ctfl-e08-q31",
-    "enunciado": "Se estima una tarea con O=6, M=12 y P=18. ¿Cuál es la estimación por el método de tres puntos?",
+    "enunciado": "Para una tarea de prueba, las estimaciones optimista (a), más probable (m) y pesimista (b) son 6, 12 y 18 horas-persona, respectivamente. ¿Cuál es la estimación ponderada de tres puntos en horas-persona?",
     "facetas": {
       "capitulo": "cap5",
       "nivel": "K3"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §5.1.4, pp. 61–62; FL-5.1.4 (K3).",
     "origen": "autorada",
-    "nota": "E = (6 + 4×12 + 18)/6 = (6+48+18)/6 = 72/6 = 12",
+    "nota": "E = (a + 4m + b)/6 = (6 + 4 × 12 + 18)/6 = 12 horas-persona.",
     "opciones": [
       {
-        "texto": "11",
+        "texto": "10",
         "correcta": false,
-        "explicacion": "No. 11 no resulta de dividir 72 entre 6."
+        "explicacion": "Incorrecto. El resultado 10 no corresponde al procedimiento indicado. E = (a + 4m + b)/6 = (6 + 4 × 12 + 18)/6 = 12 horas-persona."
       },
       {
-        "texto": "12",
-        "correcta": true,
-        "explicacion": "Correcto. E = (O + 4M + P)/6 = (6 + 48 + 18)/6 = 72/6 = 12."
-      },
-      {
-        "texto": "13",
+        "texto": "14",
         "correcta": false,
-        "explicacion": "No. 13 no es el resultado de la fórmula."
+        "explicacion": "Incorrecto. El resultado 14 no corresponde al procedimiento indicado. E = (a + 4m + b)/6 = (6 + 4 × 12 + 18)/6 = 12 horas-persona."
       },
       {
         "texto": "18",
         "correcta": false,
-        "explicacion": "No. 18 es el valor pesimista; la fórmula pondera los tres valores."
+        "explicacion": "Incorrecto. El resultado 18 no corresponde al procedimiento indicado. E = (a + 4m + b)/6 = (6 + 4 × 12 + 18)/6 = 12 horas-persona."
+      },
+      {
+        "texto": "12",
+        "correcta": true,
+        "explicacion": "Correcto. E = (a + 4m + b)/6 = (6 + 4 × 12 + 18)/6 = 12 horas-persona."
       }
     ]
   },
   {
     "id": "ctfl-e08-q32",
-    "enunciado": "Con los mismos datos (O=6, M=12, P=18), ¿cuál es la desviación estándar?",
+    "enunciado": "Se aplica priorización basada en cobertura adicional (mayor número de requisitos aún no cubiertos primero). Casos: A: cubre {1, 2, 3}, sin dependencias; B: cubre {1, 4, 5, 6}, sin dependencias; C: cubre {2, 3, 4}, sin dependencias; D: cubre {5, 7}, sin dependencias. Casos ya ejecutados: A. Todos los recursos están disponibles; sólo pueden ejecutarse casos pendientes cuyas dependencias ya se hayan ejecutado. ¿Qué caso debe ejecutarse a continuación?",
     "facetas": {
       "capitulo": "cap5",
       "nivel": "K3"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §5.1.5, pp. 62–63; FL-5.1.5 (K3).",
     "origen": "autorada",
-    "nota": "SD = (18-6)/6 = 12/6 = 2",
+    "nota": "B tiene 3 requisitos adicionales; el máximo entre los casos disponibles es 3 (B).",
     "opciones": [
       {
-        "texto": "1",
+        "texto": "A",
         "correcta": false,
-        "explicacion": "No. 1 no resulta de dividir 12 entre 6."
+        "explicacion": "Incorrecto. A ya se ejecutó y no está pendiente."
       },
       {
-        "texto": "2",
+        "texto": "B",
         "correcta": true,
-        "explicacion": "Correcto. Desviación estándar = (P - O)/6 = (18 - 6)/6 = 12/6 = 2."
+        "explicacion": "Correcto. B tiene 3 requisitos adicionales; el máximo entre los casos disponibles es 3 (B)."
       },
       {
-        "texto": "3",
+        "texto": "C",
         "correcta": false,
-        "explicacion": "No. 3 no resulta de dividir 12 entre 6."
+        "explicacion": "Incorrecto. C tiene 1 requisitos adicionales; el máximo entre los casos disponibles es 3 (B)."
       },
       {
-        "texto": "4",
+        "texto": "D",
         "correcta": false,
-        "explicacion": "No. 4 correspondería a (P-O) = 24."
+        "explicacion": "Incorrecto. D tiene 2 requisitos adicionales; el máximo entre los casos disponibles es 3 (B)."
       }
     ]
   },
@@ -1044,7 +1044,7 @@
       "capitulo": "cap5",
       "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §5.3.2, p. 69; FL-5.3.2 (K2).",
     "origen": "autorada",
     "opciones": [
       {
@@ -1071,77 +1071,79 @@
   },
   {
     "id": "ctfl-e08-q34",
-    "enunciado": "¿Qué información NO es esencial en un informe de defecto?",
+    "enunciado": "En la versión 1.8 de un producto, una prueba de pago con tarjeta de prueba debería mostrar confirmación pero muestra «operación fallida». El informe ya tiene identificador, autor, fecha, entorno, pasos y resultado esperado. ¿Qué debe registrarse para completar la comparación del fallo?",
     "facetas": {
       "capitulo": "cap5",
-      "nivel": "K2"
+      "nivel": "K3"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §5.5.1, p. 72; FL-5.5.1 (K3).",
     "origen": "autorada",
     "opciones": [
       {
-        "texto": "Pasos para reproducir el defecto",
+        "texto": "El esquema completo de todas las bases de datos",
         "correcta": false,
-        "explicacion": "Correcta, pero no es la respuesta: los pasos de reproducción son esenciales."
+        "explicacion": "Incorrecto. No se necesita el esquema completo para la comparación descrita."
       },
       {
-        "texto": "Resultado esperado vs resultado actual",
-        "correcta": false,
-        "explicacion": "Correcta, pero no es la respuesta: esta comparación es esencial."
-      },
-      {
-        "texto": "El esquema de la base de datos del sistema",
+        "texto": "El resultado real observado («operación fallida») y la evidencia pertinente",
         "correcta": true,
-        "explicacion": "Correcto. El esquema de la BD no es información esencial para describir y reproducir un defecto; lo importante son los pasos, los resultados y el entorno."
+        "explicacion": "Correcto. El resultado real y la evidencia permiten contrastar lo observado con lo esperado."
       },
       {
-        "texto": "Evidencias (capturas, logs)",
+        "texto": "Eliminar los pasos para no repetir información",
         "correcta": false,
-        "explicacion": "Correcta, pero no es la respuesta: las evidencias son muy útiles en un informe de defecto."
+        "explicacion": "Incorrecto. Los pasos permiten reproducir el fallo."
+      },
+      {
+        "texto": "Afirmar que todos los pagos del sistema fallan, sin haberlo comprobado",
+        "correcta": false,
+        "explicacion": "Incorrecto. No se debe generalizar más allá de lo observado."
       }
-    ]
+    ],
+    "nota": "El resultado real y la evidencia permiten contrastar lo observado con lo esperado."
   },
   {
     "id": "ctfl-e08-q35",
-    "enunciado": "¿Cuál de los siguientes es un ejemplo de riesgo de proyecto?",
+    "enunciado": "En un análisis cuantitativo, el nivel de un riesgo de producto es de 900 euros y su probabilidad es del 30 %. ¿Cuál es el impacto económico estimado si se materializa, en euros?",
     "facetas": {
       "capitulo": "cap5",
-      "nivel": "K2"
+      "nivel": "K1"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §5.2.1, pp. 65–66; FL-5.2.1 (K1).",
     "origen": "autorada",
     "varianteDe": "cual-de-los-siguientes-es-un-ejemplo-de-riesgo-de-proyecto",
     "opciones": [
       {
-        "texto": "El sistema no cumple los requisitos de seguridad",
+        "texto": "270",
         "correcta": false,
-        "explicacion": "No. Es un riesgo de producto (amenaza a la calidad del sistema)."
+        "explicacion": "Incorrecto. El resultado 270 no corresponde al procedimiento indicado. Impacto = nivel/probabilidad = 900/0,3 = 3000 euros."
       },
       {
-        "texto": "El tiempo de respuesta supera los requisitos",
+        "texto": "900",
         "correcta": false,
-        "explicacion": "No. Es un riesgo de producto (rendimiento insuficiente)."
+        "explicacion": "Incorrecto. El resultado 900 no corresponde al procedimiento indicado. Impacto = nivel/probabilidad = 900/0,3 = 3000 euros."
       },
       {
-        "texto": "Falta de presupuesto para las herramientas de prueba",
+        "texto": "30000",
+        "correcta": false,
+        "explicacion": "Incorrecto. El resultado 30000 no corresponde al procedimiento indicado. Impacto = nivel/probabilidad = 900/0,3 = 3000 euros."
+      },
+      {
+        "texto": "3000",
         "correcta": true,
-        "explicacion": "Correcto. La falta de recursos y presupuesto es un riesgo de proyecto que amenaza la ejecución y planificación del trabajo."
-      },
-      {
-        "texto": "La usabilidad del sistema es deficiente",
-        "correcta": false,
-        "explicacion": "No. Es un riesgo de producto (calidad no funcional)."
+        "explicacion": "Correcto. Impacto = nivel/probabilidad = 900/0,3 = 3000 euros."
       }
-    ]
+    ],
+    "nota": "Impacto = nivel/probabilidad = 900/0,3 = 3000 euros."
   },
   {
     "id": "ctfl-e08-q36",
     "enunciado": "¿Cuál de las siguientes es una métrica de defectos?",
     "facetas": {
       "capitulo": "cap5",
-      "nivel": "K2"
+      "nivel": "K1"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §5.3.1, p. 68; FL-5.3.1 (K1).",
     "origen": "autorada",
     "varianteDe": "cual-de-las-siguientes-es-una-metrica-de-defectos",
     "opciones": [
@@ -1169,35 +1171,36 @@
   },
   {
     "id": "ctfl-e08-q37",
-    "enunciado": "¿Qué documento de cierre se produce al finalizar las actividades de prueba?",
+    "enunciado": "¿En qué actividad de planificación se desglosan las historias seleccionadas para una única iteración en tareas de prueba y se estima el esfuerzo de esas tareas?",
     "facetas": {
       "capitulo": "cap5",
       "nivel": "K1"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §5.1.2, pp. 60–61; FL-5.1.2 (K1).",
     "origen": "autorada",
     "opciones": [
       {
-        "texto": "Plan de prueba",
+        "texto": "Planificación de la entrega exclusivamente",
         "correcta": false,
-        "explicacion": "No. El plan se elabora al inicio, no al finalizar."
+        "explicacion": "Incorrecto. La entrega mira hacia el lanzamiento y la lista de trabajo del producto."
       },
       {
-        "texto": "Informe de compleción de la prueba",
+        "texto": "Compleción de la prueba",
+        "correcta": false,
+        "explicacion": "Incorrecto. La compleción consolida información al finalizar una actividad."
+      },
+      {
+        "texto": "Planificación de la iteración",
         "correcta": true,
-        "explicacion": "Correcto. El informe de compleción resume las pruebas realizadas, métricas, defectos no resueltos, riesgos no mitigados y lecciones aprendidas."
+        "explicacion": "Correcto. El syllabus atribuye el desglose de historias en tareas y estimación detallada a la planificación de la iteración."
       },
       {
-        "texto": "Informe de avance de la prueba",
+        "texto": "Gestión de la configuración",
         "correcta": false,
-        "explicacion": "No. El informe de avance se produce durante la ejecución, no al finalizar."
-      },
-      {
-        "texto": "Caso de prueba",
-        "correcta": false,
-        "explicacion": "No. Un caso de prueba es un conjunto de pasos, no un documento de cierre."
+        "explicacion": "Incorrecto. La gestión de configuración controla elementos y versiones."
       }
-    ]
+    ],
+    "nota": "El syllabus atribuye el desglose de historias en tareas y estimación detallada a la planificación de la iteración."
   },
   {
     "id": "ctfl-e08-q38",

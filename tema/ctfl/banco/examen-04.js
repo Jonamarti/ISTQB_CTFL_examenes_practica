@@ -1109,7 +1109,7 @@
       "capitulo": "cap5",
       "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §5.2.2, pp. 65–66; FL-5.2.2 (K2).",
     "origen": "autorada",
     "varianteDe": "cual-de-los-siguientes-es-un-riesgo-de-producto",
     "opciones": [
@@ -1137,101 +1137,102 @@
   },
   {
     "id": "ctfl-e04-q36",
-    "enunciado": "Se estima una tarea con O=4, M=9, P=20. ¿Cuál es la estimación por el método de tres puntos?",
+    "enunciado": "Para una tarea de prueba, las estimaciones optimista (a), más probable (m) y pesimista (b) son 4, 9 y 20 horas-persona, respectivamente. ¿Cuál es la estimación ponderada de tres puntos en horas-persona?",
     "facetas": {
       "capitulo": "cap5",
       "nivel": "K3"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §5.1.4, pp. 61–62; FL-5.1.4 (K3).",
     "origen": "autorada",
-    "nota": "E = (4 + 4×9 + 20)/6 = (4+36+20)/6 = 60/6 = 10",
+    "nota": "E = (a + 4m + b)/6 = (4 + 4 × 9 + 20)/6 = 10 horas-persona.",
     "opciones": [
       {
         "texto": "10",
         "correcta": true,
-        "explicacion": "Correcto. E = (O + 4M + P)/6 = (4 + 36 + 20)/6 = 60/6 = 10."
-      },
-      {
-        "texto": "11",
-        "correcta": false,
-        "explicacion": "No. 11 no surge de dividir 60 entre 6."
-      },
-      {
-        "texto": "8",
-        "correcta": false,
-        "explicacion": "No. E = (4 + 4×9 + 20)/6 = 60/6 = 10, no 8."
+        "explicacion": "Correcto. E = (a + 4m + b)/6 = (4 + 4 × 9 + 20)/6 = 10 horas-persona."
       },
       {
         "texto": "9",
         "correcta": false,
-        "explicacion": "No. El 9 es simplemente el valor \"más probable\"; la fórmula pondera O y P."
+        "explicacion": "Incorrecto. El resultado 9 no corresponde al procedimiento indicado. E = (a + 4m + b)/6 = (4 + 4 × 9 + 20)/6 = 10 horas-persona."
+      },
+      {
+        "texto": "11",
+        "correcta": false,
+        "explicacion": "Incorrecto. El resultado 11 no corresponde al procedimiento indicado. E = (a + 4m + b)/6 = (4 + 4 × 9 + 20)/6 = 10 horas-persona."
+      },
+      {
+        "texto": "12",
+        "correcta": false,
+        "explicacion": "Incorrecto. El resultado 12 no corresponde al procedimiento indicado. E = (a + 4m + b)/6 = (4 + 4 × 9 + 20)/6 = 10 horas-persona."
       }
     ]
   },
   {
     "id": "ctfl-e04-q37",
-    "enunciado": "Con los mismos datos (O=4, M=9, P=20), ¿cuál es la desviación estándar?",
+    "enunciado": "Se aplica priorización basada en riesgo (mayor nivel de riesgo primero). Casos: A: riesgo 10, depende de C; B: riesgo 4, sin dependencias; C: riesgo 7, sin dependencias; D: riesgo 2, sin dependencias. Casos ya ejecutados: ninguno. Todos los recursos están disponibles; sólo pueden ejecutarse casos pendientes cuyas dependencias ya se hayan ejecutado. ¿Qué caso debe ejecutarse a continuación?",
     "facetas": {
       "capitulo": "cap5",
       "nivel": "K3"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §5.1.5, pp. 62–63; FL-5.1.5 (K3).",
     "origen": "autorada",
-    "nota": "SD = (20-4)/6 = 16/6 = 2,67",
+    "nota": "C tiene 7 puntos de riesgo; el máximo entre los casos disponibles es 7 (C).",
     "opciones": [
       {
-        "texto": "2,00",
+        "texto": "A",
         "correcta": false,
-        "explicacion": "No. SD = (P - O)/6 = 16/6 = 2,67."
+        "explicacion": "Incorrecto. A todavía depende de C."
       },
       {
-        "texto": "2,67",
+        "texto": "B",
+        "correcta": false,
+        "explicacion": "Incorrecto. B tiene 4 puntos de riesgo; el máximo entre los casos disponibles es 7 (C)."
+      },
+      {
+        "texto": "C",
         "correcta": true,
-        "explicacion": "Correcto. Desviación estándar = (P - O)/6 = (20 - 4)/6 = 16/6 = 2,67."
+        "explicacion": "Correcto. C tiene 7 puntos de riesgo; el máximo entre los casos disponibles es 7 (C)."
       },
       {
-        "texto": "3,33",
+        "texto": "D",
         "correcta": false,
-        "explicacion": "No. 3,33 surgiría de dividir 20 entre 6; la fórmula usa (P - O)."
-      },
-      {
-        "texto": "4,00",
-        "correcta": false,
-        "explicacion": "No. 4,00 no resulta de 16/6."
+        "explicacion": "Incorrecto. D tiene 2 puntos de riesgo; el máximo entre los casos disponibles es 7 (C)."
       }
     ]
   },
   {
     "id": "ctfl-e04-q38",
-    "enunciado": "Según la pirámide de prueba, ¿en qué cantidad deberían estar las pruebas de extremo a extremo (E2E)?",
+    "enunciado": "Un equipo ejecuta pruebas automatizadas de componentes e integración de componentes en cada integración continua para guiar el desarrollo. ¿A qué cuadrante corresponden según el modelo del syllabus?",
     "facetas": {
       "capitulo": "cap5",
       "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §5.1.7, pp. 63–64; FL-5.1.7 (K2).",
     "origen": "autorada",
     "opciones": [
       {
-        "texto": "En la misma cantidad que las unitarias",
-        "correcta": false,
-        "explicacion": "No. La pirámide indica muchas unitarias y pocas E2E."
-      },
-      {
-        "texto": "Solo como pruebas de aceptación manuales",
-        "correcta": false,
-        "explicacion": "No. Las E2E pueden automatizarse; no se limitan a la aceptación manual."
-      },
-      {
-        "texto": "En cantidad mínima, en la cúspide",
+        "texto": "Q1",
         "correcta": true,
-        "explicacion": "Correcto. En la pirámide, la cúspide tiene pocas pruebas E2E (lentas y costosas); la base la forman muchas pruebas unitarias."
+        "explicacion": "Correcto. Q1 está orientado a tecnología y apoya al equipo."
       },
       {
-        "texto": "En la base, en gran cantidad",
+        "texto": "Q2",
         "correcta": false,
-        "explicacion": "No. La base son las pruebas de componente/unitarias."
+        "explicacion": "Incorrecto. Q2 está orientado a negocio y apoya al equipo."
+      },
+      {
+        "texto": "Q3",
+        "correcta": false,
+        "explicacion": "Incorrecto. Q3 está orientado a negocio y critica el producto."
+      },
+      {
+        "texto": "Q4",
+        "correcta": false,
+        "explicacion": "Incorrecto. Q4 está orientado a tecnología y critica el producto."
       }
-    ]
+    ],
+    "nota": "Q1 está orientado a tecnología y apoya al equipo."
   },
   {
     "id": "ctfl-e04-q39",
@@ -1240,7 +1241,7 @@
       "capitulo": "cap5",
       "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §5.3.2, p. 69; FL-5.3.2 (K2).",
     "origen": "autorada",
     "opciones": [
       {

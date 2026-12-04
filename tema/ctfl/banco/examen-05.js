@@ -1107,7 +1107,7 @@
       "capitulo": "cap5",
       "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §5.2.2, pp. 65–66; FL-5.2.2 (K2).",
     "origen": "autorada",
     "opciones": [
       {
@@ -1134,67 +1134,67 @@
   },
   {
     "id": "ctfl-e05-q36",
-    "enunciado": "Se estima una tarea con O=3, M=6 y P=15. ¿Cuál es la estimación por el método de tres puntos?",
+    "enunciado": "Para una tarea de prueba, las estimaciones optimista (a), más probable (m) y pesimista (b) son 3, 6 y 15 horas-persona, respectivamente. Hay 4 tareas independientes, cada una con esas mismas estimaciones, que se ejecutarán íntegramente. ¿Cuál es el esfuerzo total estimado en horas-persona con la versión ponderada de tres puntos?",
     "facetas": {
       "capitulo": "cap5",
       "nivel": "K3"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §5.1.4, pp. 61–62; FL-5.1.4 (K3).",
     "origen": "autorada",
-    "nota": "E = (3 + 4×6 + 15)/6 = (3+24+15)/6 = 42/6 = 7",
+    "nota": "E por tarea = (3 + 4 × 6 + 15)/6 = 7; esfuerzo total = 7 × 4 = 28 horas-persona.",
     "opciones": [
       {
-        "texto": "9",
+        "texto": "24",
         "correcta": false,
-        "explicacion": "No. Eso daría de sumar O+M+P y dividir entre 4, fórmula distinta."
+        "explicacion": "Incorrecto. El resultado 24 no corresponde al procedimiento indicado. E por tarea = (3 + 4 × 6 + 15)/6 = 7; esfuerzo total = 7 × 4 = 28 horas-persona."
       },
       {
-        "texto": "6",
-        "correcta": false,
-        "explicacion": "No. El 6 es la estimación \"más probable\"; la fórmula pondera también lo optimista y lo pesimista."
-      },
-      {
-        "texto": "7",
+        "texto": "28",
         "correcta": true,
-        "explicacion": "Correcto. E = (O + 4M + P)/6 = (3 + 24 + 15)/6 = 42/6 = 7."
+        "explicacion": "Correcto. E por tarea = (3 + 4 × 6 + 15)/6 = 7; esfuerzo total = 7 × 4 = 28 horas-persona."
       },
       {
-        "texto": "8",
+        "texto": "32",
         "correcta": false,
-        "explicacion": "No. 8 no resulta de dividir 42 entre 6."
+        "explicacion": "Incorrecto. El resultado 32 no corresponde al procedimiento indicado. E por tarea = (3 + 4 × 6 + 15)/6 = 7; esfuerzo total = 7 × 4 = 28 horas-persona."
+      },
+      {
+        "texto": "36",
+        "correcta": false,
+        "explicacion": "Incorrecto. El resultado 36 no corresponde al procedimiento indicado. E por tarea = (3 + 4 × 6 + 15)/6 = 7; esfuerzo total = 7 × 4 = 28 horas-persona."
       }
     ]
   },
   {
     "id": "ctfl-e05-q37",
-    "enunciado": "Con los mismos datos (O=3, M=6, P=15), ¿cuál es la desviación estándar?",
+    "enunciado": "Se aplica priorización basada en cobertura total (mayor número de requisitos cubiertos primero). Casos: A: cubre {1, 2}, sin dependencias; B: cubre {1, 2, 3, 4}, sin dependencias; C: cubre {3, 5, 6}, sin dependencias; D: cubre {7}, sin dependencias. Casos ya ejecutados: ninguno. Todos los recursos están disponibles; sólo pueden ejecutarse casos pendientes cuyas dependencias ya se hayan ejecutado. ¿Qué caso debe ejecutarse a continuación?",
     "facetas": {
       "capitulo": "cap5",
       "nivel": "K3"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §5.1.5, pp. 62–63; FL-5.1.5 (K3).",
     "origen": "autorada",
-    "nota": "SD = (15-3)/6 = 12/6 = 2",
+    "nota": "B tiene 4 requisitos cubiertos; el máximo entre los casos disponibles es 4 (B).",
     "opciones": [
       {
-        "texto": "2,5",
+        "texto": "A",
         "correcta": false,
-        "explicacion": "No. 2,5 no resulta de dividir 12 entre 6."
+        "explicacion": "Incorrecto. A tiene 2 requisitos cubiertos; el máximo entre los casos disponibles es 4 (B)."
       },
       {
-        "texto": "3",
-        "correcta": false,
-        "explicacion": "No. Equivale a dividir 18 entre 6, que no corresponde a (P - O)."
-      },
-      {
-        "texto": "1,5",
-        "correcta": false,
-        "explicacion": "No. SD = (P - O)/6 = 12/6 = 2."
-      },
-      {
-        "texto": "2",
+        "texto": "B",
         "correcta": true,
-        "explicacion": "Correcto. Desviación estándar = (P - O)/6 = (15 - 3)/6 = 12/6 = 2."
+        "explicacion": "Correcto. B tiene 4 requisitos cubiertos; el máximo entre los casos disponibles es 4 (B)."
+      },
+      {
+        "texto": "C",
+        "correcta": false,
+        "explicacion": "Incorrecto. C tiene 3 requisitos cubiertos; el máximo entre los casos disponibles es 4 (B)."
+      },
+      {
+        "texto": "D",
+        "correcta": false,
+        "explicacion": "Incorrecto. D tiene 1 requisitos cubiertos; el máximo entre los casos disponibles es 4 (B)."
       }
     ]
   },
@@ -1203,9 +1203,9 @@
     "enunciado": "Según la pirámide de pruebas, ¿qué niveles de prueba dominan la base?",
     "facetas": {
       "capitulo": "cap5",
-      "nivel": "K2"
+      "nivel": "K1"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §5.1.6, p. 63; FL-5.1.6 (K1).",
     "origen": "autorada",
     "opciones": [
       {
@@ -1232,35 +1232,36 @@
   },
   {
     "id": "ctfl-e05-q39",
-    "enunciado": "Un panel de control muestra el porcentaje de casos ejecutados, los defectos abiertos y el progreso frente al plan. ¿Qué actividad del proceso de prueba soporta esta información?",
+    "enunciado": "Durante una iteración, el entorno de prueba se entrega tarde y el avance se desvía del plan. ¿Qué información debería comunicar el informe de avance para apoyar el control de prueba?",
     "facetas": {
       "capitulo": "cap5",
       "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §5.3.2, p. 69; FL-5.3.2 (K2).",
     "origen": "autorada",
     "opciones": [
       {
-        "texto": "Compleción de la prueba",
+        "texto": "Sólo el número de casos aprobados",
         "correcta": false,
-        "explicacion": "No. La compleción se realiza al terminar y resume el cierre, no el progreso en curso."
+        "explicacion": "Incorrecto. No describe la desviación ni los obstáculos."
       },
       {
-        "texto": "Monitorización de la prueba",
+        "texto": "Desviación, obstáculos, métricas, riesgos nuevos y pruebas previstas para el siguiente periodo",
         "correcta": true,
-        "explicacion": "Correcto. La monitorización compara el progreso real con el plan mediante métricas e indicadores que alimentan el informe de progreso."
+        "explicacion": "Correcto. El informe de avance proporciona información para decidir ajustes de calendario, recursos o plan."
       },
       {
-        "texto": "Análisis de la prueba",
+        "texto": "Sólo el informe de compleción final",
         "correcta": false,
-        "explicacion": "No. El análisis evalúa la base de prueba para definir condiciones, no produce paneles de progreso."
+        "explicacion": "Incorrecto. El informe de compleción resume una etapa finalizada."
       },
       {
-        "texto": "Diseño de la prueba",
+        "texto": "El código fuente de todo el producto",
         "correcta": false,
-        "explicacion": "No. El diseño construye casos y procedimientos de prueba."
+        "explicacion": "Incorrecto. No es el propósito de un informe de avance."
       }
-    ]
+    ],
+    "nota": "El informe de avance proporciona información para decidir ajustes de calendario, recursos o plan."
   },
   {
     "id": "ctfl-e05-q40",

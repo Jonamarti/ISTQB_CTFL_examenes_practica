@@ -913,7 +913,7 @@
       "capitulo": "cap5",
       "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §5.2.2, pp. 65–66; FL-5.2.2 (K2).",
     "origen": "autorada",
     "varianteDe": "cual-de-las-siguientes-es-una-amenaza-al-producto-riesgo-de-",
     "opciones": [
@@ -944,9 +944,9 @@
     "enunciado": "¿Cuál de las siguientes es una métrica de avance de la prueba?",
     "facetas": {
       "capitulo": "cap5",
-      "nivel": "K2"
+      "nivel": "K1"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §5.3.1, p. 68; FL-5.3.1 (K1).",
     "origen": "autorada",
     "varianteDe": "cual-de-las-siguientes-es-una-metrica-de-avance-de-la-prueba",
     "opciones": [
@@ -958,7 +958,7 @@
       {
         "texto": "Porcentaje de casos de prueba ejecutados respecto al total planificado",
         "correcta": true,
-        "explicacion": "Correcto. El porcentaje de casos ejecutados, cobertura de requisitos y defectos abiertos son métricas de avance de las actividades de prueba."
+        "explicacion": "Correcto. El porcentaje de casos ejecutados es una métrica de avance de la prueba. Cobertura y defectos tienen categorías propias en §5.3.1."
       },
       {
         "texto": "Número total de requisitos del sistema",
@@ -974,67 +974,67 @@
   },
   {
     "id": "ctfl-e07-q31",
-    "enunciado": "Se estima una tarea con O=1, M=8 y P=17. ¿Cuál es la estimación por el método de tres puntos?",
+    "enunciado": "El equipo ha registrado 6, 9, 15, 10 horas-persona de prueba en las últimas 4 iteraciones, de alcance comparable. Usa extrapolación mediante la media aritmética. ¿Cuál es la estimación en horas-persona para la siguiente iteración?",
     "facetas": {
       "capitulo": "cap5",
       "nivel": "K3"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §5.1.4, pp. 61–62; FL-5.1.4 (K3).",
     "origen": "autorada",
-    "nota": "E = (1 + 4×8 + 17)/6 = (1+32+17)/6 = 50/6 = 8,33",
+    "nota": "Media = (6 + 9 + 15 + 10)/4 = 10 horas-persona.",
     "opciones": [
-      {
-        "texto": "8",
-        "correcta": false,
-        "explicacion": "No. 8 es el valor \"más probable\"; la fórmula pondera también lo optimista y lo pesimista."
-      },
-      {
-        "texto": "8,33",
-        "correcta": true,
-        "explicacion": "Correcto. E = (O + 4M + P)/6 = (1 + 32 + 17)/6 = 50/6 = 8,33."
-      },
       {
         "texto": "9",
         "correcta": false,
-        "explicacion": "No. 9 no resulta de dividir 50 entre 6."
+        "explicacion": "Incorrecto. El resultado 9 no corresponde al procedimiento indicado. Media = (6 + 9 + 15 + 10)/4 = 10 horas-persona."
+      },
+      {
+        "texto": "11",
+        "correcta": false,
+        "explicacion": "Incorrecto. El resultado 11 no corresponde al procedimiento indicado. Media = (6 + 9 + 15 + 10)/4 = 10 horas-persona."
       },
       {
         "texto": "10",
+        "correcta": true,
+        "explicacion": "Correcto. Media = (6 + 9 + 15 + 10)/4 = 10 horas-persona."
+      },
+      {
+        "texto": "40",
         "correcta": false,
-        "explicacion": "No. 10 no corresponde al resultado de la fórmula de tres puntos."
+        "explicacion": "Incorrecto. El resultado 40 no corresponde al procedimiento indicado. Media = (6 + 9 + 15 + 10)/4 = 10 horas-persona."
       }
     ]
   },
   {
     "id": "ctfl-e07-q32",
-    "enunciado": "Con los mismos datos (O=1, M=8, P=17), ¿cuál es la desviación estándar?",
+    "enunciado": "Se aplica priorización basada en riesgo (mayor nivel de riesgo primero). Casos: A: riesgo 10, depende de B; B: riesgo 2, sin dependencias; C: riesgo 5, sin dependencias; D: riesgo 7, sin dependencias. Casos ya ejecutados: B. Todos los recursos están disponibles; sólo pueden ejecutarse casos pendientes cuyas dependencias ya se hayan ejecutado. ¿Qué caso debe ejecutarse a continuación?",
     "facetas": {
       "capitulo": "cap5",
       "nivel": "K3"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §5.1.5, pp. 62–63; FL-5.1.5 (K3).",
     "origen": "autorada",
-    "nota": "SD = (17-1)/6 = 16/6 = 2,67",
+    "nota": "A tiene 10 puntos de riesgo; el máximo entre los casos disponibles es 10 (A).",
     "opciones": [
       {
-        "texto": "2",
-        "correcta": false,
-        "explicacion": "No. 2 surgiría con P-O = 12; aquí P-O = 16."
-      },
-      {
-        "texto": "2,67",
+        "texto": "A",
         "correcta": true,
-        "explicacion": "Correcto. Desviación estándar = (P - O)/6 = (17 - 1)/6 = 16/6 = 2,67."
+        "explicacion": "Correcto. A tiene 10 puntos de riesgo; el máximo entre los casos disponibles es 10 (A)."
       },
       {
-        "texto": "3",
+        "texto": "B",
         "correcta": false,
-        "explicacion": "No. 3 no resulta de dividir 16 entre 6."
+        "explicacion": "Incorrecto. B ya se ejecutó y no está pendiente."
       },
       {
-        "texto": "4",
+        "texto": "C",
         "correcta": false,
-        "explicacion": "No. 4 correspondería a (P-O) = 24."
+        "explicacion": "Incorrecto. C tiene 5 puntos de riesgo; el máximo entre los casos disponibles es 10 (A)."
+      },
+      {
+        "texto": "D",
+        "correcta": false,
+        "explicacion": "Incorrecto. D tiene 7 puntos de riesgo; el máximo entre los casos disponibles es 10 (A)."
       }
     ]
   },
@@ -1045,7 +1045,7 @@
       "capitulo": "cap5",
       "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §5.1.1, p. 60; FL-5.1.1 (K2).",
     "origen": "autorada",
     "opciones": [
       {
@@ -1072,99 +1072,102 @@
   },
   {
     "id": "ctfl-e07-q34",
-    "enunciado": "¿Qué información debería incluir un informe de defecto bien documentado?",
+    "enunciado": "Una prueba de exportación en la versión 3.1 falla sólo con archivos de más de 200 filas. El informe contiene autor, fecha, título y entorno, pero dice únicamente «exportación rota». ¿Qué añadido es más útil para resolverla?",
     "facetas": {
       "capitulo": "cap5",
-      "nivel": "K2"
+      "nivel": "K3"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §5.5.1, p. 72; FL-5.5.1 (K3).",
     "origen": "autorada",
     "opciones": [
       {
-        "texto": "Solo el nombre del tester que lo encontró",
+        "texto": "Indicar únicamente prioridad urgente",
         "correcta": false,
-        "explicacion": "No. Lo fundamental es la información técnica que permite reproducir y entender el defecto."
+        "explicacion": "Incorrecto. La prioridad no permite reproducir el fallo."
       },
       {
-        "texto": "Pasos para reproducir, resultado esperado vs real, evidencias y severidad",
+        "texto": "Eliminar el contexto porque hay un título",
+        "correcta": false,
+        "explicacion": "Incorrecto. El contexto es importante para reproducirlo."
+      },
+      {
+        "texto": "Registrar la versión siguiente aunque no se haya probado",
+        "correcta": false,
+        "explicacion": "Incorrecto. Debe registrarse la versión realmente probada."
+      },
+      {
+        "texto": "Datos de 201 filas, pasos de exportación, resultado esperado (archivo generado), resultado real (error) y log",
         "correcta": true,
-        "explicacion": "Correcto. Un buen informe incluye: título, pasos de reproducción, resultado esperado y actual, evidencias, severidad, prioridad y trazabilidad."
-      },
-      {
-        "texto": "El código fuente corregido",
-        "correcta": false,
-        "explicacion": "No. El informe describe el defecto; la corrección es responsabilidad del desarrollador."
-      },
-      {
-        "texto": "La fecha del informe sin más detalles",
-        "correcta": false,
-        "explicacion": "No. La fecha sola no permite reproducir ni diagnosticar el defecto."
+        "explicacion": "Correcto. Los datos, pasos, resultados y evidencia permiten reproducir y diagnosticar la anomalía."
       }
-    ]
+    ],
+    "nota": "Los datos, pasos, resultados y evidencia permiten reproducir y diagnosticar la anomalía."
   },
   {
     "id": "ctfl-e07-q35",
-    "enunciado": "¿Cuál de las siguientes describe la gestión de riesgos en el contexto de la prueba?",
+    "enunciado": "El análisis identifica un riesgo de producto alto en el cálculo de comisiones de una aplicación. ¿Cómo puede influir ese análisis en el enfoque de prueba?",
     "facetas": {
       "capitulo": "cap5",
       "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §5.2.3, p. 66; FL-5.2.3 (K2).",
     "origen": "autorada",
     "opciones": [
       {
-        "texto": "Identificar, analizar, priorizar y gestionar los riesgos del producto y del proyecto",
+        "texto": "Dedicar mayor esfuerzo y cobertura a los cálculos, y priorizar los casos que ejercitan ese riesgo",
         "correcta": true,
-        "explicacion": "Correcto. La gestión de riesgos en prueba implica identificar riesgos de producto y proyecto, analizar su probabilidad e impacto, priorizarlos y definir respuestas (mitigar, transferir, aceptar, evitar)."
+        "explicacion": "Correcto. El análisis permite determinar alcance, técnicas, cobertura, esfuerzo y prioridades."
       },
       {
-        "texto": "Ejecutar todas las pruebas posibles para eliminar el riesgo",
+        "texto": "Omitir las pruebas de la zona de mayor riesgo",
         "correcta": false,
-        "explicacion": "No. Las pruebas exhaustivas son imposibles; la gestión de riesgos prioriza, no elimina todo el riesgo."
+        "explicacion": "Incorrecto. Se busca detectar pronto los defectos críticos."
       },
       {
-        "texto": "Ignorar los riesgos hasta que se materialicen",
+        "texto": "Asignar exactamente la misma cobertura a todas las funciones sin considerar el riesgo",
         "correcta": false,
-        "explicacion": "No. Ignorar los riesgos es una mala práctica de gestión."
+        "explicacion": "Incorrecto. El análisis ayuda a diferenciar la minuciosidad según el riesgo."
       },
       {
-        "texto": "Asignar todos los riesgos a un solo responsable",
+        "texto": "Garantizar que no quedará riesgo residual tras una prueba",
         "correcta": false,
-        "explicacion": "No. Los riesgos se distribuyen entre los implicados según su naturaleza y capacidad de mitigación."
+        "explicacion": "Incorrecto. La prueba ayuda a reducir el riesgo, no garantiza eliminarlo."
       }
-    ]
+    ],
+    "nota": "El análisis permite determinar alcance, técnicas, cobertura, esfuerzo y prioridades."
   },
   {
     "id": "ctfl-e07-q36",
-    "enunciado": "¿Qué es el \"riesgo residual\" en la gestión de riesgos de prueba?",
+    "enunciado": "Se estima que un riesgo de producto tiene una probabilidad del 15 % y un impacto económico de 12000 euros si se materializa. En un análisis cuantitativo, ¿cuál es su nivel de riesgo, expresado en euros?",
     "facetas": {
       "capitulo": "cap5",
-      "nivel": "K2"
+      "nivel": "K1"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §5.2.1, pp. 65–66; FL-5.2.1 (K1).",
     "origen": "autorada",
     "opciones": [
       {
-        "texto": "El riesgo que queda después de aplicar todas las acciones de mitigación previstas",
+        "texto": "180",
+        "correcta": false,
+        "explicacion": "Incorrecto. El resultado 180 no corresponde al procedimiento indicado. Nivel = probabilidad × impacto = 0,15 × 12000 = 1800 euros."
+      },
+      {
+        "texto": "12000",
+        "correcta": false,
+        "explicacion": "Incorrecto. El resultado 12000 no corresponde al procedimiento indicado. Nivel = probabilidad × impacto = 0,15 × 12000 = 1800 euros."
+      },
+      {
+        "texto": "80000",
+        "correcta": false,
+        "explicacion": "Incorrecto. El resultado 80000 no corresponde al procedimiento indicado. Nivel = probabilidad × impacto = 0,15 × 12000 = 1800 euros."
+      },
+      {
+        "texto": "1800",
         "correcta": true,
-        "explicacion": "Correcto. El riesgo residual es el nivel de riesgo que permanece después de implementar las acciones de mitigación (por ejemplo, tras ejecutar las pruebas planificadas)."
-      },
-      {
-        "texto": "El riesgo identificado al inicio del proyecto antes de cualquier acción",
-        "correcta": false,
-        "explicacion": "No. Eso es el riesgo inherente o inicial, no el residual."
-      },
-      {
-        "texto": "El riesgo transferido a un proveedor externo",
-        "correcta": false,
-        "explicacion": "No. Transferir es una forma de responder al riesgo, distinta del concepto de residual."
-      },
-      {
-        "texto": "El riesgo que solo afecta al equipo de desarrollo",
-        "correcta": false,
-        "explicacion": "No. El riesgo residual puede afectar a cualquier área del producto o proyecto."
+        "explicacion": "Correcto. Nivel = probabilidad × impacto = 0,15 × 12000 = 1800 euros."
       }
-    ]
+    ],
+    "nota": "Nivel = probabilidad × impacto = 0,15 × 12000 = 1800 euros."
   },
   {
     "id": "ctfl-e07-q37",
@@ -1173,7 +1176,7 @@
       "capitulo": "cap5",
       "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §5.4.1, p. 71; FL-5.4.1 (K2).",
     "origen": "autorada",
     "opciones": [
       {
