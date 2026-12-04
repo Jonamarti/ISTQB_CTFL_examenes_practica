@@ -1224,106 +1224,108 @@
   },
   {
     "id": "ctfl-e10-q38",
-    "enunciado": "¿Qué tipo de herramienta es Selenium?",
+    "enunciado": "Durante revisiones distribuidas se necesita facilitar intercambio de información entre los implicados. ¿Qué categoría cubre específicamente esa función?",
     "facetas": {
       "capitulo": "cap6",
       "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §6.1.1, p. 74; FL-6.1.1 (K2).",
     "origen": "autorada",
-    "varianteDe": "que-tipo-de-herramienta-es-selenium",
     "opciones": [
       {
-        "texto": "Herramienta de gestión de pruebas",
-        "correcta": false,
-        "explicacion": "No. Selenium no gestiona casos ni defectos."
-      },
-      {
-        "texto": "Herramienta de automatización de pruebas de interfaz web",
+        "texto": "Herramientas de colaboración.",
         "correcta": true,
-        "explicacion": "Correcto. Selenium es un framework ampliamente usado para automatizar pruebas sobre la interfaz web (UI)."
+        "explicacion": "Correcto. Facilitan comunicación."
       },
       {
-        "texto": "Herramienta de análisis estático",
+        "texto": "Herramientas de ejecución y cobertura.",
         "correcta": false,
-        "explicacion": "No. Selenium ejecuta pruebas, no analiza código estáticamente."
+        "explicacion": "Incorrecto. Facilitan ejecutar pruebas y medir cobertura."
       },
       {
-        "texto": "Herramienta de pruebas de rendimiento",
+        "texto": "Herramientas de pruebas no funcionales de carga.",
         "correcta": false,
-        "explicacion": "No. El rendimiento se mide con herramientas como JMeter o Gatling."
+        "explicacion": "Incorrecto. Apoyan pruebas de carga."
+      },
+      {
+        "texto": "Herramientas de diseño e implementación.",
+        "correcta": false,
+        "explicacion": "Incorrecto. Facilitan generación de casos y datos."
       }
-    ]
+    ],
+    "nota": "Facilitan comunicación."
   },
   {
     "id": "ctfl-e10-q39",
-    "enunciado": "¿Cuál de los siguientes es un beneficio de usar herramientas de gestión de pruebas?",
+    "enunciado": "¿Cuál es un riesgo potencial de depender de una herramienta comercial de automatización?",
     "facetas": {
       "capitulo": "cap6",
-      "nivel": "K2"
+      "nivel": "K1"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §6.2.1, p. 75; FL-6.2.1 (K1).",
     "origen": "autorada",
     "opciones": [
       {
-        "texto": "Automatizan automáticamente la ejecución de todas las pruebas",
+        "texto": "Reducir trabajo repetitivo.",
         "correcta": false,
-        "explicacion": "No. La gestión de pruebas administra casos y resultados, no ejecuta pruebas automáticamente."
+        "explicacion": "Incorrecto. Es beneficio potencial."
       },
       {
-        "texto": "Facilitan la trazabilidad y el seguimiento de casos, ejecuciones y defectos",
+        "texto": "Acceder con facilidad a datos agregados.",
+        "correcta": false,
+        "explicacion": "Incorrecto. Es beneficio potencial."
+      },
+      {
+        "texto": "Aumentar repetibilidad.",
+        "correcta": false,
+        "explicacion": "Incorrecto. Es beneficio potencial."
+      },
+      {
+        "texto": "Que el proveedor retire el producto o deje de proporcionar soporte adecuado.",
         "correcta": true,
-        "explicacion": "Correcto. Las herramientas de gestión centralizan planes, casos, ejecuciones y defectos, facilitando trazabilidad, informes y colaboración."
-      },
-      {
-        "texto": "Eliminan la necesidad de probadores",
-        "correcta": false,
-        "explicacion": "No. Son herramientas de apoyo; los probadores siguen siendo necesarios."
-      },
-      {
-        "texto": "Garantizan que no hay defectos",
-        "correcta": false,
-        "explicacion": "No. Ninguna herramienta garantiza ausencia de defectos."
+        "explicacion": "Correcto. El syllabus señala la dependencia del proveedor y su continuidad."
       }
-    ]
+    ],
+    "nota": "El syllabus señala la dependencia del proveedor y su continuidad."
   },
   {
     "id": "ctfl-e10-q40",
-    "enunciado": "Seleccionar DOS opciones. ¿Cuáles de las siguientes son herramientas de gestión de pruebas?",
+    "enunciado": "Seleccionar DOS opciones. ¿Qué dos ejemplos describe expresamente el syllabus como herramientas de apoyo a la prueba, dependiendo de su uso?",
     "facetas": {
       "capitulo": "cap6",
       "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §6.1.1, p. 74; FL-6.1.1 (K2).",
     "origen": "autorada",
     "seleccionar": 2,
     "opciones": [
       {
-        "texto": "TestRail",
+        "texto": "Hoja de cálculo utilizada para apoyar actividades de prueba.",
         "correcta": true,
-        "explicacion": "Correcto. TestRail es una herramienta especializada en la gestión de casos de prueba, planes y ejecuciones."
+        "explicacion": "Correcto. El catálogo la menciona expresamente en contexto."
       },
       {
-        "texto": "SonarQube",
-        "correcta": false,
-        "explicacion": "No. SonarQube es una herramienta de análisis estático de código."
-      },
-      {
-        "texto": "GitLab CI",
-        "correcta": false,
-        "explicacion": "No. GitLab CI es una plataforma de CI/CD, no de gestión de pruebas."
-      },
-      {
-        "texto": "Zephyr",
+        "texto": "Herramienta de contenerización para normalizar despliegues de entornos de prueba.",
         "correcta": true,
-        "explicacion": "Correcto. Zephyr es un complemento de gestión de pruebas integrado con Jira, para planificar y rastrear pruebas."
+        "explicacion": "Correcto. Apoya escalabilidad y normalización."
       },
       {
-        "texto": "JMeter",
+        "texto": "Sistema de nómina usado exclusivamente para pagar salarios sin relación con las pruebas.",
         "correcta": false,
-        "explicacion": "No. JMeter es una herramienta de pruebas de rendimiento."
+        "explicacion": "Incorrecto. En ese supuesto no apoya la prueba."
+      },
+      {
+        "texto": "Editor de imágenes usado únicamente en una campaña publicitaria ajena al producto probado.",
+        "correcta": false,
+        "explicacion": "Incorrecto. En ese uso no apoya prueba."
+      },
+      {
+        "texto": "Correo usado exclusivamente en una actividad ajena al proyecto y a sus pruebas.",
+        "correcta": false,
+        "explicacion": "Incorrecto. La función descrita no apoya prueba."
       }
-    ]
+    ],
+    "nota": "El catálogo la menciona expresamente en contexto. Apoya escalabilidad y normalización."
   }
 ]);
 })(typeof window !== 'undefined' ? window : globalThis);

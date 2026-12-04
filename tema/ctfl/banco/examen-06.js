@@ -1284,40 +1284,40 @@
   },
   {
     "id": "ctfl-e06-q40",
-    "enunciado": "Seleccionar DOS opciones. ¿Cuáles de las siguientes son herramientas de AUTOMATIZACIÓN de pruebas de interfaz de usuario (UI)?",
+    "enunciado": "Seleccionar DOS opciones. ¿Cuáles son dos beneficios potenciales de automatizar la prueba?",
     "facetas": {
       "capitulo": "cap6",
-      "nivel": "K2"
+      "nivel": "K1"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §6.2.1, p. 75; FL-6.2.1 (K1).",
     "origen": "autorada",
     "seleccionar": 2,
-    "nota": "d y e (Selenium y Cypress automatizan UI; Jenkins, TestRail y GitLab CI no)",
+    "nota": "Es un beneficio explícito. Es otro beneficio explícito.",
     "opciones": [
       {
-        "texto": "Jenkins",
-        "correcta": false,
-        "explicacion": "No. Jenkins es un servidor de integración continua; orquesta la ejecución pero no automatiza la UI."
-      },
-      {
-        "texto": "TestRail",
-        "correcta": false,
-        "explicacion": "No. TestRail es una herramienta de gestión de casos y resultados, no de automatización de UI."
-      },
-      {
-        "texto": "GitLab CI",
-        "correcta": false,
-        "explicacion": "No. GitLab CI es una plataforma de integración continua/entrega; no automatiza la interfaz de usuario."
-      },
-      {
-        "texto": "Selenium",
+        "texto": "Liberar tiempo para diseñar pruebas nuevas y profundas.",
         "correcta": true,
-        "explicacion": "Correcto. Selenium es un framework ampliamente usado para automatizar las pruebas de interfaz web."
+        "explicacion": "Correcto. Es otro beneficio explícito."
       },
       {
-        "texto": "Cypress",
+        "texto": "Garantizar que no habrá defectos.",
+        "correcta": false,
+        "explicacion": "Incorrecto. No es garantía de la prueba."
+      },
+      {
+        "texto": "Eliminar mantenimiento de guiones.",
+        "correcta": false,
+        "explicacion": "Incorrecto. El mantenimiento requiere esfuerzo."
+      },
+      {
+        "texto": "Depender de un proveedor que retire su herramienta.",
+        "correcta": false,
+        "explicacion": "Incorrecto. Es riesgo potencial."
+      },
+      {
+        "texto": "Prevenir errores humanos simples mediante consistencia y repetibilidad.",
         "correcta": true,
-        "explicacion": "Correcto. Cypress es una herramienta moderna de automatización de pruebas de interfaz (UI) web."
+        "explicacion": "Correcto. Es un beneficio explícito."
       }
     ]
   }

@@ -1218,104 +1218,106 @@
   },
   {
     "id": "ctfl-e02-q38",
-    "enunciado": "¿Qué tipo de herramienta es JMeter?",
+    "enunciado": "Se necesita simular cientos de usuarios simultáneos para una prueba difícil de realizar manualmente. ¿Qué grupo presta apoyo específico?",
     "facetas": {
       "capitulo": "cap6",
       "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §6.1.1, p. 74; FL-6.1.1 (K2).",
     "origen": "autorada",
     "opciones": [
       {
-        "texto": "Herramienta de gestión de pruebas",
-        "correcta": false,
-        "explicacion": "No. JMeter no administra casos de prueba ni defectos."
-      },
-      {
-        "texto": "Herramienta de prueba estática",
-        "correcta": false,
-        "explicacion": "No. JMeter ejecuta pruebas con carga real; no analiza código estáticamente."
-      },
-      {
-        "texto": "Herramienta de pruebas no funcionales (rendimiento)",
+        "texto": "Herramientas de pruebas no funcionales.",
         "correcta": true,
-        "explicacion": "Correcto. JMeter es una herramienta de pruebas de rendimiento/carga: genera peticiones masivas y mide tiempos de respuesta, entre otras métricas no funcionales."
+        "explicacion": "Correcto. Permiten realizar pruebas no funcionales difíciles o imposibles manualmente."
       },
       {
-        "texto": "Herramienta de colaboración",
+        "texto": "Herramientas de gestión.",
         "correcta": false,
-        "explicacion": "No. JMeter no es una herramienta de colaboración (Slack, Teams, etc.)."
+        "explicacion": "Incorrecto. Facilitan gestión de requisitos, pruebas, defectos y configuración."
+      },
+      {
+        "texto": "Herramientas de prueba estática.",
+        "correcta": false,
+        "explicacion": "Incorrecto. Apoyan revisiones y análisis."
+      },
+      {
+        "texto": "Herramientas de colaboración.",
+        "correcta": false,
+        "explicacion": "Incorrecto. Facilitan comunicación."
       }
-    ]
+    ],
+    "nota": "Permiten realizar pruebas no funcionales difíciles o imposibles manualmente."
   },
   {
     "id": "ctfl-e02-q39",
-    "enunciado": "¿Cuál de los siguientes es un riesgo de la automatización de pruebas?",
+    "enunciado": "¿Cuál de estas expectativas sobre automatización constituye un riesgo?",
     "facetas": {
       "capitulo": "cap6",
       "nivel": "K1"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §6.2.1, p. 75; FL-6.2.1 (K1).",
     "origen": "autorada",
     "opciones": [
       {
-        "texto": "Reduce el tiempo de ejecución",
+        "texto": "Reducir reintroducción manual de datos.",
         "correcta": false,
-        "explicacion": "No es un riesgo, es una ventaja de la automatización."
+        "explicacion": "Incorrecto. Es beneficio potencial."
       },
       {
-        "texto": "Expectativas poco realistas sobre lo que la automatización puede lograr",
+        "texto": "Obtener retroalimentación más rápida.",
+        "correcta": false,
+        "explicacion": "Incorrecto. Es beneficio potencial."
+      },
+      {
+        "texto": "Obtener datos agregados para informes.",
+        "correcta": false,
+        "explicacion": "Incorrecto. Es beneficio potencial."
+      },
+      {
+        "texto": "Suponer que comprar una herramienta sustituirá pensamiento crítico humano.",
         "correcta": true,
-        "explicacion": "Correcto. Un riesgo típico es esperar que la automatización encuentre muchos defectos nuevos o que sustituya todo el esfuerzo; esas expectativas poco realistas generan frustración."
-      },
-      {
-        "texto": "Aumenta la cobertura de pruebas",
-        "correcta": false,
-        "explicacion": "No es un riesgo, es una ventaja potencial."
-      },
-      {
-        "texto": "Mejora la consistencia de las pruebas",
-        "correcta": false,
-        "explicacion": "No es un riesgo, es una ventaja: las pruebas automatizadas se ejecutan siempre de la misma manera."
+        "explicacion": "Correcto. La confianza excesiva y expectativas irreales son riesgos."
       }
-    ]
+    ],
+    "nota": "La confianza excesiva y expectativas irreales son riesgos."
   },
   {
     "id": "ctfl-e02-q40",
-    "enunciado": "Seleccionar DOS opciones. ¿Cuáles de los siguientes son tipos de herramientas de apoyo a la prueba?",
+    "enunciado": "Seleccionar DOS opciones. ¿Qué dos funciones corresponden a herramientas de diseño de pruebas e implementación?",
     "facetas": {
       "capitulo": "cap6",
       "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §6.1.1, p. 74; FL-6.1.1 (K2).",
     "origen": "autorada",
     "seleccionar": 2,
-    "nota": "a y c (diseño/implementación y gestión); las demás no son tipos de herramientas de prueba",
+    "nota": "Es una función explícita de esta categoría. También es una función explícita.",
     "opciones": [
       {
-        "texto": "Herramientas de diseño e implementación de pruebas",
+        "texto": "Decidir la aceptación del producto por los implicados.",
+        "correcta": false,
+        "explicacion": "Incorrecto. La herramienta no sustituye decisiones de aceptación."
+      },
+      {
+        "texto": "Gestionar exclusivamente incidencias y versiones.",
+        "correcta": false,
+        "explicacion": "Incorrecto. Es función de gestión."
+      },
+      {
+        "texto": "Facilitar únicamente mensajes entre participantes.",
+        "correcta": false,
+        "explicacion": "Incorrecto. Es función de colaboración."
+      },
+      {
+        "texto": "Generar datos de prueba.",
         "correcta": true,
-        "explicacion": "Correcto. Diseño e implementación es uno de los grupos de herramientas de apoyo a la prueba (generadores de casos y datos de prueba)."
+        "explicacion": "Correcto. Es una función explícita de esta categoría."
       },
       {
-        "texto": "Herramientas de nómina",
-        "correcta": false,
-        "explicacion": "No. Las de nómina son herramientas de negocio factual, no de soporte a la prueba."
-      },
-      {
-        "texto": "Herramientas de gestión de pruebas",
+        "texto": "Generar procedimientos de prueba.",
         "correcta": true,
-        "explicacion": "Correcto. La gestión de pruebas (p. ej., Jira, TestRail) es un tipo de herramienta de apoyo a la prueba."
-      },
-      {
-        "texto": "Herramientas de edición de video",
-        "correcta": false,
-        "explicacion": "No. Edición de video no es un tipo de herramienta de apoyo a la prueba."
-      },
-      {
-        "texto": "Herramientas de retoque fotográfico",
-        "correcta": false,
-        "explicacion": "No. Las de retoque fotográfico no pertenecen a los grupos de herramientas de apoyo a la prueba."
+        "explicacion": "Correcto. También es una función explícita."
       }
     ]
   }

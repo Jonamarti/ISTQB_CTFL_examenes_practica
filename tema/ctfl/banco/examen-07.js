@@ -1217,106 +1217,108 @@
   },
   {
     "id": "ctfl-e07-q38",
-    "enunciado": "¿Qué tipo de herramienta es Jira en el contexto de las pruebas de software?",
+    "enunciado": "Un equipo necesita mantener relaciones entre requisitos, casos de prueba, defectos y versiones. ¿Qué grupo presta apoyo específico?",
     "facetas": {
       "capitulo": "cap6",
       "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §6.1.1, p. 74; FL-6.1.1 (K2).",
     "origen": "autorada",
     "opciones": [
       {
-        "texto": "Herramienta de ejecución de pruebas",
+        "texto": "Herramientas de pruebas no funcionales de rendimiento.",
         "correcta": false,
-        "explicacion": "No. Jira no ejecuta pruebas; gestiona tareas, proyectos y defectos."
+        "explicacion": "Incorrecto. Apoyan mediciones de rendimiento."
       },
       {
-        "texto": "Herramienta de gestión de pruebas y defectos",
+        "texto": "Herramientas de prueba estática.",
+        "correcta": false,
+        "explicacion": "Incorrecto. Apoyan revisión y análisis."
+      },
+      {
+        "texto": "Herramientas de ejecución.",
+        "correcta": false,
+        "explicacion": "Incorrecto. Facilitan ejecución y cobertura."
+      },
+      {
+        "texto": "Herramientas de gestión.",
         "correcta": true,
-        "explicacion": "Correcto. Jira (especialmente con complementos como Xray o Zephyr) se usa para gestionar planes de prueba, casos de prueba, ejecuciones y defectos."
-      },
-      {
-        "texto": "Herramienta de análisis estático",
-        "correcta": false,
-        "explicacion": "No. Jira no analiza código estáticamente."
-      },
-      {
-        "texto": "Herramienta de pruebas de rendimiento",
-        "correcta": false,
-        "explicacion": "No. Las pruebas de rendimiento corresponden a herramientas como JMeter o Gatling."
+        "explicacion": "Correcto. Facilitan gestión del ciclo de vida, requisitos, pruebas, defectos y configuración."
       }
-    ]
+    ],
+    "nota": "Facilitan gestión del ciclo de vida, requisitos, pruebas, defectos y configuración."
   },
   {
     "id": "ctfl-e07-q39",
-    "enunciado": "¿Cuál de los siguientes es un beneficio de la automatización de pruebas?",
+    "enunciado": "¿Qué beneficio potencial se relaciona con ejecutar pruebas automáticamente en el mismo orden y frecuencia?",
     "facetas": {
       "capitulo": "cap6",
       "nivel": "K1"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §6.2.1, p. 75; FL-6.2.1 (K1).",
     "origen": "autorada",
-    "varianteDe": "cual-de-los-siguientes-es-un-beneficio-de-la-automatizacion-",
     "opciones": [
       {
-        "texto": "Elimina la necesidad de escritura de código",
+        "texto": "Garantizar que los guiones no cambian.",
         "correcta": false,
-        "explicacion": "No. La automatización requiere escribir y mantener scripts de prueba."
+        "explicacion": "Incorrecto. Mantenerlos requiere esfuerzo."
       },
       {
-        "texto": "Proporciona retroalimentación más rápida y ejecuta pruebas repetitivas de forma consistente",
+        "texto": "Garantizar detección de todos los fallos.",
+        "correcta": false,
+        "explicacion": "Incorrecto. No se garantiza exhaustividad."
+      },
+      {
+        "texto": "Mayor consistencia y repetibilidad, con prevención de errores humanos simples.",
         "correcta": true,
-        "explicacion": "Correcto. Entre los beneficios: retroalimentación rápida, consistencia, ejecución de pruebas repetitivas sin fatiga y posibilidad de ejecutar pruebas difíciles manualmente."
+        "explicacion": "Correcto. La consistencia ayuda a evitar errores manuales simples."
       },
       {
-        "texto": "Garantiza la ausencia total de defectos",
+        "texto": "Eliminar necesidad de revisar resultados.",
         "correcta": false,
-        "explicacion": "No. Ninguna técnica (automática o manual) puede garantizar ausencia de defectos."
-      },
-      {
-        "texto": "Es siempre más barata que las pruebas manuales",
-        "correcta": false,
-        "explicacion": "No. La automatización tiene un coste inicial alto; su rentabilidad se obtiene a medio/largo plazo."
+        "explicacion": "Incorrecto. Sigue siendo necesario pensamiento crítico."
       }
-    ]
+    ],
+    "nota": "La consistencia ayuda a evitar errores manuales simples."
   },
   {
     "id": "ctfl-e07-q40",
-    "enunciado": "Seleccionar DOS opciones. ¿Cuáles de las siguientes son herramientas de análisis estático de código?",
+    "enunciado": "Seleccionar DOS opciones. ¿Qué dos actividades se facilitan mediante herramientas de prueba estática?",
     "facetas": {
       "capitulo": "cap6",
       "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §6.1.1, p. 74; FL-6.1.1 (K2).",
     "origen": "autorada",
     "seleccionar": 2,
     "opciones": [
       {
-        "texto": "SonarQube",
+        "texto": "Simular usuarios y medir tiempo real de respuesta.",
+        "correcta": false,
+        "explicacion": "Incorrecto. Es apoyo a prueba no funcional dinámica."
+      },
+      {
+        "texto": "Ejecutar automáticamente casos funcionales.",
+        "correcta": false,
+        "explicacion": "Incorrecto. Es apoyo a ejecución de prueba."
+      },
+      {
+        "texto": "Normalizar despliegue mediante contenedores.",
+        "correcta": false,
+        "explicacion": "Incorrecto. Es apoyo a escalabilidad y despliegue."
+      },
+      {
+        "texto": "Apoyar revisiones de productos de trabajo.",
         "correcta": true,
-        "explicacion": "Correcto. SonarQube analiza el código estáticamente: detecta code smells, bugs, vulnerabilidades y deuda técnica."
+        "explicacion": "Correcto. El catálogo incluye apoyo a revisiones."
       },
       {
-        "texto": "Selenium",
-        "correcta": false,
-        "explicacion": "No. Selenium automatiza pruebas de interfaz web; no analiza código estáticamente."
-      },
-      {
-        "texto": "ESLint",
+        "texto": "Realizar análisis estático de código.",
         "correcta": true,
-        "explicacion": "Correcto. ESLint es un analizador estático de código JavaScript que detecta patrones problemáticos y violaciones de estándares."
-      },
-      {
-        "texto": "JMeter",
-        "correcta": false,
-        "explicacion": "No. JMeter genera carga para pruebas de rendimiento, no analiza código estáticamente."
-      },
-      {
-        "texto": "TestRail",
-        "correcta": false,
-        "explicacion": "No. TestRail es una herramienta de gestión de pruebas, no de análisis estático."
+        "explicacion": "Correcto. Incluye análisis estático."
       }
-    ]
+    ],
+    "nota": "El catálogo incluye apoyo a revisiones. Incluye análisis estático."
   }
 ]);
 })(typeof window !== 'undefined' ? window : globalThis);

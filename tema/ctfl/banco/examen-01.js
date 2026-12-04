@@ -1220,99 +1220,102 @@
   },
   {
     "id": "ctfl-e01-q38",
-    "enunciado": "¿Qué tipo de herramienta es SonarQube?",
+    "enunciado": "Se necesita encontrar código inalcanzable y desviaciones de estándares sin ejecutar el objeto. ¿Qué grupo de herramientas apoya esa actividad?",
     "facetas": {
       "capitulo": "cap6",
       "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §6.1.1, p. 74; FL-6.1.1 (K2).",
     "origen": "autorada",
     "opciones": [
       {
-        "texto": "Herramienta de ejecución de pruebas",
+        "texto": "Herramientas de pruebas no funcionales de carga.",
         "correcta": false,
-        "explicacion": "No. Las herramientas de ejecución ejecutan casos de prueba (Selenium, JUnit, pytest); SonarQube no ejecuta pruebas."
+        "explicacion": "Incorrecto. Apoyan pruebas difíciles de realizar manualmente bajo carga."
       },
       {
-        "texto": "Herramienta de prueba estática (análisis estático de código)",
+        "texto": "Herramientas de prueba estática.",
         "correcta": true,
-        "explicacion": "Correcto. SonarQube analiza el código fuente sin ejecutarlo (análisis estático): detecta violaciones de estándares, código duplicado, malos olores y problemas de mantenibilidad."
+        "explicacion": "Correcto. Apoyan revisiones y análisis estáticos."
       },
       {
-        "texto": "Herramienta de gestión de pruebas",
+        "texto": "Herramientas de ejecución y cobertura.",
         "correcta": false,
-        "explicacion": "No. Las herramientas de gestión (Jira, TestRail) administran casos, ejecuciones y defectos; no analizan código."
+        "explicacion": "Incorrecto. Facilitan ejecución y medición de cobertura."
       },
       {
-        "texto": "Herramienta de pruebas de rendimiento",
+        "texto": "Herramientas de colaboración.",
         "correcta": false,
-        "explicacion": "No. Las herramientas de rendimiento (como JMeter) inducen carga y miden tiempos; SonarQube no hace eso."
+        "explicacion": "Incorrecto. Facilitan comunicación."
       }
-    ]
+    ],
+    "nota": "Apoyan revisiones y análisis estáticos."
   },
   {
     "id": "ctfl-e01-q39",
-    "enunciado": "¿Cuál de los siguientes es un riesgo potencial de la automatización de pruebas?",
+    "enunciado": "¿Cuál es un riesgo potencial de la automatización?",
     "facetas": {
       "capitulo": "cap6",
       "nivel": "K1"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §6.2.1, p. 75; FL-6.2.1 (K1).",
     "origen": "autorada",
     "opciones": [
       {
-        "texto": "Reduce el tiempo de ejecución de las pruebas",
-        "correcta": false,
-        "explicacion": "No es un riesgo, es una ventaja: la automatización reduce el tiempo de ejecución de pruebas repetitivas."
-      },
-      {
-        "texto": "Puede no dedicarse suficiente esfuerzo al mantenimiento de las pruebas automatizadas",
+        "texto": "Subestimar esfuerzo de introducción de herramienta y mantenimiento de guiones.",
         "correcta": true,
-        "explicacion": "Correcto. Un riesgo real de la automatización es descuidar el mantenimiento de los scripts (que exigen actualizaciones constantes), lo que erosiona su valor."
+        "explicacion": "Correcto. La introducción, formación y cambio de proceso requieren recursos."
       },
       {
-        "texto": "Aumenta la cobertura de pruebas",
+        "texto": "Reducir trabajo manual repetitivo.",
         "correcta": false,
-        "explicacion": "No es un riesgo, es una ventaja: la automatización puede aumentar la cobertura al ejecutar más pruebas en menos tiempo."
+        "explicacion": "Incorrecto. Es un beneficio potencial."
       },
       {
-        "texto": "Proporciona retroalimentación más rápida",
+        "texto": "Obtener medidas complejas de cobertura.",
         "correcta": false,
-        "explicacion": "No es un riesgo, es una ventaja: la automatización da retroalimentación más rápida y consistente."
+        "explicacion": "Incorrecto. Es un beneficio potencial."
+      },
+      {
+        "texto": "Facilitar acceso a estadísticas.",
+        "correcta": false,
+        "explicacion": "Incorrecto. Es un beneficio potencial."
       }
-    ]
+    ],
+    "nota": "La introducción, formación y cambio de proceso requieren recursos."
   },
   {
     "id": "ctfl-e01-q40",
-    "enunciado": "¿Cuál de las siguientes herramientas se asocia con DevOps y CI/CD?",
+    "enunciado": "Se necesita orquestar compilaciones automáticas, integración y entrega continuas. ¿Qué grupo presta apoyo específico?",
     "facetas": {
       "capitulo": "cap6",
       "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §6.1.1, p. 74; FL-6.1.1 (K2).",
     "origen": "autorada",
     "opciones": [
       {
-        "texto": "Selenium",
+        "texto": "Herramientas de prueba estática.",
         "correcta": false,
-        "explicacion": "No. Selenium es una herramienta de ejecución/automatización de pruebas web, no una herramienta de CD/CI en sí."
+        "explicacion": "Incorrecto. Apoyan revisiones y análisis."
       },
       {
-        "texto": "Jenkins",
+        "texto": "Herramientas de diseño e implementación.",
+        "correcta": false,
+        "explicacion": "Incorrecto. Generan casos, datos y procedimientos."
+      },
+      {
+        "texto": "Herramientas de colaboración.",
+        "correcta": false,
+        "explicacion": "Incorrecto. Facilitan comunicación."
+      },
+      {
+        "texto": "Herramientas DevOps.",
         "correcta": true,
-        "explicacion": "Correcto. Jenkins es un servidor de integración continua/entrega continua (CI/CD) típico de entornos DevOps."
-      },
-      {
-        "texto": "Jira",
-        "correcta": false,
-        "explicacion": "No. Jira es una herramienta de gestión de proyectos/anomalías, no de integración continua."
-      },
-      {
-        "texto": "TestRail",
-        "correcta": false,
-        "explicacion": "No. TestRail es una herramienta de gestión de pruebas, no una herramienta de CI/CD."
+        "explicacion": "Correcto. Apoyan canalización de entrega, flujo, construcción e IC/EC."
       }
-    ]
+    ],
+    "nota": "Apoyan canalización de entrega, flujo, construcción e IC/EC."
   }
 ]);
 })(typeof window !== 'undefined' ? window : globalThis);

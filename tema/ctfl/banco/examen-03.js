@@ -1220,106 +1220,106 @@
   },
   {
     "id": "ctfl-e03-q38",
-    "enunciado": "¿Qué tipo de herramienta es Selenium?",
+    "enunciado": "Un equipo necesita ejecutar automáticamente casos existentes y medir cuántas ramas se practican. ¿Qué grupo apoya ambas actividades?",
     "facetas": {
       "capitulo": "cap6",
       "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §6.1.1, p. 74; FL-6.1.1 (K2).",
     "origen": "autorada",
-    "varianteDe": "que-tipo-de-herramienta-es-selenium",
     "opciones": [
       {
-        "texto": "Herramienta de gestión de pruebas",
+        "texto": "Herramientas de colaboración.",
         "correcta": false,
-        "explicacion": "No. Selenium no gestiona casos ni defectos."
+        "explicacion": "Incorrecto. Facilitan comunicación."
       },
       {
-        "texto": "Herramienta de ejecución de pruebas (automatización de interfaz web)",
+        "texto": "Herramientas de diseño e implementación.",
+        "correcta": false,
+        "explicacion": "Incorrecto. Facilitan generación de casos y datos."
+      },
+      {
+        "texto": "Herramientas de gestión de configuración.",
+        "correcta": false,
+        "explicacion": "Incorrecto. Gestionan elementos y versiones."
+      },
+      {
+        "texto": "Herramientas de ejecución y cobertura.",
         "correcta": true,
-        "explicacion": "Correcto. Selenium es una herramienta de ejecución/automatización de pruebas sobre la interfaz web."
-      },
-      {
-        "texto": "Herramienta de prueba estática",
-        "correcta": false,
-        "explicacion": "No. Selenium ejecuta pruebas, no analiza código estáticamente."
-      },
-      {
-        "texto": "Herramienta de pruebas de rendimiento",
-        "correcta": false,
-        "explicacion": "No. La automatización de carga/rendimiento corresponde a JMeter u otras; Selenium se usa para la interacción funcional con el navegador."
+        "explicacion": "Correcto. Facilitan ejecución automatizada y medición de cobertura."
       }
-    ]
+    ],
+    "nota": "Facilitan ejecución automatizada y medición de cobertura."
   },
   {
     "id": "ctfl-e03-q39",
-    "enunciado": "¿Cuál de los siguientes es un beneficio de la automatización de pruebas?",
+    "enunciado": "¿Cuál es un beneficio potencial de la automatización indicado por el syllabus?",
     "facetas": {
       "capitulo": "cap6",
-      "nivel": "K2"
+      "nivel": "K1"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §6.2.1, p. 75; FL-6.2.1 (K1).",
     "origen": "autorada",
-    "varianteDe": "cual-de-los-siguientes-es-un-beneficio-de-la-automatizacion-",
     "opciones": [
       {
-        "texto": "Elimina la necesidad de probadores manuales",
+        "texto": "Eliminar coste de mantenimiento.",
         "correcta": false,
-        "explicacion": "No. La automatización complementa al probador manual; la exploración y el criterio humano siguen siendo necesarios."
+        "explicacion": "Incorrecto. Los guiones requieren mantenimiento."
       },
       {
-        "texto": "Reduce el esfuerzo en pruebas repetitivas y proporciona retroalimentación rápida",
+        "texto": "Garantizar compatibilidad con cualquier plataforma.",
+        "correcta": false,
+        "explicacion": "Incorrecto. La incompatibilidad es un riesgo."
+      },
+      {
+        "texto": "Más tiempo para que los probadores diseñen pruebas nuevas, profundas y eficaces.",
         "correcta": true,
-        "explicacion": "Correcto. Entre los beneficios están: reducir el trabajo repetitivo, dar retroalimentación rápida, aumentar la cobertura y ejecutar pruebas difíciles manualmente."
+        "explicacion": "Correcto. Reducir trabajo repetitivo puede liberar tiempo."
       },
       {
-        "texto": "Garantiza que no hay defectos",
+        "texto": "Garantizar ausencia de defectos.",
         "correcta": false,
-        "explicacion": "No. Ninguna prueba (automática o manual) puede garantizar la ausencia de defectos."
-      },
-      {
-        "texto": "Es más barata que las pruebas manuales en el corto plazo",
-        "correcta": false,
-        "explicacion": "No. La automatización exige una inversión inicial de desarrollo y mantenimiento; su rentabilidad se obtiene a medio/largo plazo."
+        "explicacion": "Incorrecto. No proporciona esa garantía."
       }
-    ]
+    ],
+    "nota": "Reducir trabajo repetitivo puede liberar tiempo."
   },
   {
     "id": "ctfl-e03-q40",
-    "enunciado": "Seleccionar DOS opciones. ¿Cuáles son ejemplos de herramientas de gestión de pruebas?",
+    "enunciado": "Seleccionar DOS opciones. ¿Qué dos funciones describe el syllabus dentro de las herramientas de gestión?",
     "facetas": {
       "capitulo": "cap6",
       "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §6.1.1, p. 74; FL-6.1.1 (K2).",
     "origen": "autorada",
     "seleccionar": 2,
-    "nota": "a y c (Jira y TestRail son de gestión; Jenkins CI/CD, Selenium ejecución, JMeter rendimiento)",
+    "nota": "La gestión de requisitos y pruebas forma parte de la categoría. Ambos son ámbitos de gestión descritos.",
     "opciones": [
       {
-        "texto": "Jira",
+        "texto": "Detectar sintaxis incorrecta mediante análisis estático.",
+        "correcta": false,
+        "explicacion": "Incorrecto. Es apoyo a prueba estática."
+      },
+      {
+        "texto": "Generar procedimientos de prueba.",
+        "correcta": false,
+        "explicacion": "Incorrecto. Es diseño e implementación."
+      },
+      {
+        "texto": "Gestionar requisitos y su relación con pruebas.",
         "correcta": true,
-        "explicacion": "Correcto. Jira (con complementos como Xray/Zephyr) se usa para gestión de proyectos y de pruebas/defectos."
+        "explicacion": "Correcto. La gestión de requisitos y pruebas forma parte de la categoría."
       },
       {
-        "texto": "Jenkins",
-        "correcta": false,
-        "explicacion": "No. Jenkins es un servidor de CI/CD, no una herramienta de gestión de pruebas."
-      },
-      {
-        "texto": "TestRail",
+        "texto": "Gestionar defectos y configuración.",
         "correcta": true,
-        "explicacion": "Correcto. TestRail es una herramienta específica de gestión de pruebas (planificación de casos y ejecuciones)."
+        "explicacion": "Correcto. Ambos son ámbitos de gestión descritos."
       },
       {
-        "texto": "Selenium",
+        "texto": "Generar carga para medir tiempos.",
         "correcta": false,
-        "explicacion": "No. Selenium es de ejecución/automatización de pruebas web."
-      },
-      {
-        "texto": "JMeter",
-        "correcta": false,
-        "explicacion": "No. JMeter es de pruebas de rendimiento, no de gestión."
+        "explicacion": "Incorrecto. Es apoyo a pruebas no funcionales."
       }
     ]
   }

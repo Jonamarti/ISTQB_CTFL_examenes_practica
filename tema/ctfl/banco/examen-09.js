@@ -1220,105 +1220,108 @@
   },
   {
     "id": "ctfl-e09-q38",
-    "enunciado": "¿Qué tipo de herramienta es GitLab CI en el contexto de DevOps?",
+    "enunciado": "Se necesitan entornos de prueba escalables y desplegados de forma normalizada. ¿Qué herramientas se corresponden específicamente con esa necesidad?",
     "facetas": {
       "capitulo": "cap6",
       "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §6.1.1, p. 74; FL-6.1.1 (K2).",
     "origen": "autorada",
     "opciones": [
       {
-        "texto": "Herramienta de gestión de defectos",
+        "texto": "Sólo herramientas de comunicación.",
         "correcta": false,
-        "explicacion": "No. GitLab CI no gestiona defectos."
+        "explicacion": "Incorrecto. Facilitan colaboración."
       },
       {
-        "texto": "Herramienta de integración continua y entrega continua (CI/CD)",
+        "texto": "Máquinas virtuales y herramientas de contenerización.",
         "correcta": true,
-        "explicacion": "Correcto. GitLab CI/CD es una plataforma integrada en GitLab que orquesta integración continua, pruebas automatizadas y despliegue."
+        "explicacion": "Correcto. El catálogo las incluye como apoyo a escalabilidad y normalización de despliegue."
       },
       {
-        "texto": "Herramienta de análisis estático",
+        "texto": "Sólo herramientas de gestión de defectos.",
         "correcta": false,
-        "explicacion": "No. GitLab CI no analiza código estáticamente por sí misma (aunque puede integrar analizadores)."
+        "explicacion": "Incorrecto. Su finalidad principal es gestión."
       },
       {
-        "texto": "Herramienta de pruebas de rendimiento",
+        "texto": "Sólo comprobadores ortográficos.",
         "correcta": false,
-        "explicacion": "No. GitLab CI orquesta ejecuciones, no mide rendimiento directamente."
+        "explicacion": "Incorrecto. Son ejemplos de análisis estático."
       }
-    ]
+    ],
+    "nota": "El catálogo las incluye como apoyo a escalabilidad y normalización de despliegue."
   },
   {
     "id": "ctfl-e09-q39",
-    "enunciado": "En un pipeline de CI/CD, ¿para qué se usa una herramienta de automatización de pruebas?",
+    "enunciado": "¿Qué situación representa un riesgo de selección de una herramienta de automatización?",
     "facetas": {
       "capitulo": "cap6",
-      "nivel": "K2"
+      "nivel": "K1"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §6.2.1, p. 75; FL-6.2.1 (K1).",
     "origen": "autorada",
     "opciones": [
       {
-        "texto": "Para ejecutar automáticamente las pruebas en cada integración y dar retroalimentación rápida",
+        "texto": "No es compatible con la plataforma o no cumple requisitos regulatorios.",
         "correcta": true,
-        "explicacion": "Correcto. La automatización integrada en CI/CD ejecuta las pruebas de forma automática ante cada cambio, proporcionando retroalimentación rápida de calidad."
+        "explicacion": "Correcto. Ambos son riesgos explícitos."
       },
       {
-        "texto": "Para escribir automáticamente el código de producción",
+        "texto": "Reducir tiempos y acelerar retroalimentación.",
         "correcta": false,
-        "explicacion": "No. La automatización de pruebas ejecuta y verifica, no escribe el código de producción."
+        "explicacion": "Incorrecto. Es beneficio potencial."
       },
       {
-        "texto": "Para reemplazar el criterio humano de los testers",
+        "texto": "Facilitar comparación repetida de resultados.",
         "correcta": false,
-        "explicacion": "No. La automatización complementa el criterio humano; no lo reemplaza."
+        "explicacion": "Incorrecto. Es beneficio potencial."
       },
       {
-        "texto": "Para desplegar el software en producción",
+        "texto": "Obtener medidas de cobertura más objetivas.",
         "correcta": false,
-        "explicacion": "No. El despliegue es tarea de las herramientas de CI/CD, no de automatización de pruebas."
+        "explicacion": "Incorrecto. Es beneficio potencial."
       }
-    ]
+    ],
+    "nota": "Ambos son riesgos explícitos."
   },
   {
     "id": "ctfl-e09-q40",
-    "enunciado": "Seleccionar DOS opciones. ¿Cuáles son ejemplos de herramientas de análisis estático?",
+    "enunciado": "Seleccionar DOS opciones. ¿Qué dos riesgos deben considerarse al adoptar una herramienta de automatización?",
     "facetas": {
       "capitulo": "cap6",
-      "nivel": "K2"
+      "nivel": "K1"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §6.2.1, p. 75; FL-6.2.1 (K1).",
     "origen": "autorada",
     "seleccionar": 2,
     "opciones": [
       {
-        "texto": "PMD",
+        "texto": "Reducir tiempos de ejecución para obtener retroalimentación antes.",
+        "correcta": false,
+        "explicacion": "Incorrecto. Es beneficio potencial."
+      },
+      {
+        "texto": "Estimar de forma imprecisa tiempo y coste de introducción y mantenimiento.",
         "correcta": true,
-        "explicacion": "Correcto. PMD es una herramienta de análisis estático para Java que detecta code smells, código duplicado y problemas de estilo."
+        "explicacion": "Correcto. Es riesgo explícito."
       },
       {
-        "texto": "Jenkins",
-        "correcta": false,
-        "explicacion": "No. Jenkins es un servidor de CI/CD, no un analizador estático."
-      },
-      {
-        "texto": "Checkstyle",
+        "texto": "Seleccionar herramienta que no cumpla estándares o requisitos regulatorios.",
         "correcta": true,
-        "explicacion": "Correcto. Checkstyle es una herramienta de análisis estático que verifica estándares de codificación en Java."
+        "explicacion": "Correcto. Es riesgo explícito."
       },
       {
-        "texto": "Selenium",
+        "texto": "Comparar repetidamente resultados reales y esperados de forma automatizada.",
         "correcta": false,
-        "explicacion": "No. Selenium automatiza pruebas de interfaz web."
+        "explicacion": "Incorrecto. Es beneficio potencial."
       },
       {
-        "texto": "Postman",
+        "texto": "Obtener datos agregados para informes.",
         "correcta": false,
-        "explicacion": "No. Postman es una herramienta de prueba de APIs."
+        "explicacion": "Incorrecto. Es beneficio potencial."
       }
-    ]
+    ],
+    "nota": "Es riesgo explícito. Es riesgo explícito."
   }
 ]);
 })(typeof window !== 'undefined' ? window : globalThis);

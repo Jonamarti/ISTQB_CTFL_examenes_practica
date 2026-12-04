@@ -1282,40 +1282,40 @@
   },
   {
     "id": "ctfl-e05-q40",
-    "enunciado": "Seleccionar DOS opciones. ¿Cuáles de las siguientes son herramientas de GESTIÓN de defectos?",
+    "enunciado": "Seleccionar DOS opciones. ¿Cuáles son dos riesgos potenciales de la automatización de la prueba?",
     "facetas": {
       "capitulo": "cap6",
-      "nivel": "K2"
+      "nivel": "K1"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §6.2.1, p. 75; FL-6.2.1 (K1).",
     "origen": "autorada",
     "seleccionar": 2,
-    "nota": "c y e (Jira y MantisBT gestionan defectos; Jenkins, Selenium y JMeter son de otro tipo)",
+    "nota": "Es un riesgo explícito. Es un riesgo explícito.",
     "opciones": [
       {
-        "texto": "Selenium",
-        "correcta": false,
-        "explicacion": "No. Selenium automatiza pruebas de interfaz web; no gestiona defectos."
-      },
-      {
-        "texto": "Apache JMeter",
-        "correcta": false,
-        "explicacion": "No. JMeter se usa para pruebas de rendimiento y carga, no para la gestión de defectos."
-      },
-      {
-        "texto": "Jira",
+        "texto": "Usar una herramienta cuando sería más apropiada la prueba manual.",
         "correcta": true,
-        "explicacion": "Correcto. Jira es una herramienta de gestión de proyectos e incidencias usada habitualmente para gestionar defectos."
+        "explicacion": "Correcto. Es un riesgo explícito."
       },
       {
-        "texto": "Jenkins",
-        "correcta": false,
-        "explicacion": "No. Jenkins es un servidor de integración continua, no una herramienta de gestión de defectos."
-      },
-      {
-        "texto": "MantisBT",
+        "texto": "Confiar excesivamente en la herramienta e ignorar pensamiento crítico.",
         "correcta": true,
-        "explicacion": "Correcto. MantisBT es un sistema de seguimiento de defectos (issue tracker) de uso extendido."
+        "explicacion": "Correcto. Es un riesgo explícito."
+      },
+      {
+        "texto": "Reducir reintroducción manual de datos.",
+        "correcta": false,
+        "explicacion": "Incorrecto. Es beneficio potencial."
+      },
+      {
+        "texto": "Proporcionar medidas difíciles de obtener manualmente.",
+        "correcta": false,
+        "explicacion": "Incorrecto. Es beneficio potencial."
+      },
+      {
+        "texto": "Obtener retroalimentación más rápida.",
+        "correcta": false,
+        "explicacion": "Incorrecto. Es beneficio potencial."
       }
     ]
   }

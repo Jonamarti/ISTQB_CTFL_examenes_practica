@@ -1287,40 +1287,40 @@
   },
   {
     "id": "ctfl-e04-q40",
-    "enunciado": "Seleccionar DOS opciones. ¿Cuáles de las siguientes son herramientas de integración continua y entrega continua (CI/CD)?",
+    "enunciado": "Seleccionar DOS opciones. ¿Qué dos actividades corresponden al apoyo de herramientas DevOps en el catálogo?",
     "facetas": {
       "capitulo": "cap6",
       "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §6.1.1, p. 74; FL-6.1.1 (K2).",
     "origen": "autorada",
     "seleccionar": 2,
-    "nota": "b y c (Jenkins y GitLab CI son CI/CD; Jira y TestRail son de gestión; Selenium es de ejecución web)",
+    "nota": "Forma parte del canal DevOps. Son prácticas técnicas apoyadas.",
     "opciones": [
       {
-        "texto": "TestRail",
+        "texto": "Medir directamente usabilidad mediante observación manual como única función.",
         "correcta": false,
-        "explicacion": "No. TestRail es de gestión de pruebas, no CI/CD."
+        "explicacion": "Incorrecto. No es el apoyo DevOps descrito."
       },
       {
-        "texto": "Jenkins",
+        "texto": "Construcción automatizada del software.",
         "correcta": true,
-        "explicacion": "Correcto. Jenkins es un servidor de integración continua/entrega continua típico de DevOps."
+        "explicacion": "Correcto. Forma parte del canal DevOps."
       },
       {
-        "texto": "GitLab CI",
+        "texto": "Integración continua y entrega continua.",
         "correcta": true,
-        "explicacion": "Correcto. GitLab CI es una plataforma de integración continua/entrega continua integrada en GitLab."
+        "explicacion": "Correcto. Son prácticas técnicas apoyadas."
       },
       {
-        "texto": "Jira",
+        "texto": "Evaluar manualmente si una historia aporta valor.",
         "correcta": false,
-        "explicacion": "No. Jira es una herramienta de gestión de proyectos/defectos, no CI/CD."
+        "explicacion": "Incorrecto. Es actividad humana de colaboración y análisis."
       },
       {
-        "texto": "Selenium",
+        "texto": "Generar datos de prueba como única función.",
         "correcta": false,
-        "explicacion": "No. Selenium automatiza pruebas de interfaz web; no es una herramienta de CI/CD."
+        "explicacion": "Incorrecto. Es diseño e implementación."
       }
     ]
   }

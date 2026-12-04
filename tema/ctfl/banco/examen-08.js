@@ -1222,105 +1222,108 @@
   },
   {
     "id": "ctfl-e08-q38",
-    "enunciado": "¿Qué tipo de herramienta es Postman en el contexto de las pruebas de software?",
+    "enunciado": "Se necesita generar datos, casos y procedimientos de prueba antes de ejecutar. ¿Qué categoría apoya esas actividades?",
     "facetas": {
       "capitulo": "cap6",
       "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §6.1.1, p. 74; FL-6.1.1 (K2).",
     "origen": "autorada",
     "opciones": [
       {
-        "texto": "Herramienta de gestión de pruebas",
+        "texto": "Herramientas de pruebas no funcionales de carga.",
         "correcta": false,
-        "explicacion": "No. Postman no gestiona casos ni defectos."
+        "explicacion": "Incorrecto. Apoyan pruebas de carga."
       },
       {
-        "texto": "Herramienta de prueba de APIs (interfaces de programación)",
+        "texto": "Herramientas de gestión de defectos exclusivamente.",
+        "correcta": false,
+        "explicacion": "Incorrecto. Gestionan defectos."
+      },
+      {
+        "texto": "Herramientas de diseño e implementación.",
         "correcta": true,
-        "explicacion": "Correcto. Postman se usa para desarrollar, probar y documentar APIs, permitiendo enviar peticiones y validar respuestas."
+        "explicacion": "Correcto. Facilitan generación de casos, datos y procedimientos."
       },
       {
-        "texto": "Herramienta de análisis estático",
+        "texto": "Herramientas de colaboración.",
         "correcta": false,
-        "explicacion": "No. Postman ejecuta peticiones HTTP, no analiza código estáticamente."
-      },
-      {
-        "texto": "Herramienta de gestión de proyectos",
-        "correcta": false,
-        "explicacion": "No. Postman es una herramienta de prueba de APIs, no de gestión de proyectos."
+        "explicacion": "Incorrecto. Facilitan comunicación."
       }
-    ]
+    ],
+    "nota": "Facilitan generación de casos, datos y procedimientos."
   },
   {
     "id": "ctfl-e08-q39",
-    "enunciado": "¿Cuál de los siguientes es un riesgo de automatizar las pruebas?",
+    "enunciado": "¿Cuál es un riesgo potencial al seleccionar una herramienta de automatización de código abierto?",
     "facetas": {
       "capitulo": "cap6",
       "nivel": "K1"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §6.2.1, p. 75; FL-6.2.1 (K1).",
     "origen": "autorada",
     "opciones": [
       {
-        "texto": "Reduce el tiempo de ejecución de pruebas repetitivas",
+        "texto": "Obtener medidas difíciles de calcular manualmente.",
         "correcta": false,
-        "explicacion": "No es un riesgo, es una ventaja de la automatización."
+        "explicacion": "Incorrecto. Es beneficio potencial."
       },
       {
-        "texto": "Expectativas poco realistas sobre lo que la automatización puede lograr",
+        "texto": "Que se abandone el proyecto y dejen de publicarse actualizaciones.",
         "correcta": true,
-        "explicacion": "Correcto. Un riesgo típico es esperar que la automatización encuentre muchos defectos nuevos o que sustituya todo el esfuerzo de prueba manual; esas expectativas generan frustración."
+        "explicacion": "Correcto. El syllabus incluye abandono del software y actualización de dependencias."
       },
       {
-        "texto": "Proporciona retroalimentación más rápida",
+        "texto": "Acceder con facilidad a resultados.",
         "correcta": false,
-        "explicacion": "No es un riesgo, es una ventaja de la automatización."
+        "explicacion": "Incorrecto. Es beneficio potencial."
       },
       {
-        "texto": "Aumenta la cobertura de pruebas",
+        "texto": "Reducir tareas repetitivas.",
         "correcta": false,
-        "explicacion": "No es un riesgo, es una ventaja potencial."
+        "explicacion": "Incorrecto. Es beneficio potencial."
       }
-    ]
+    ],
+    "nota": "El syllabus incluye abandono del software y actualización de dependencias."
   },
   {
     "id": "ctfl-e08-q40",
-    "enunciado": "Seleccionar DOS opciones. ¿Cuáles de las siguientes son herramientas de pruebas de rendimiento?",
+    "enunciado": "Seleccionar DOS opciones. ¿Qué dos tareas se corresponden con la categoría de ejecución y cobertura?",
     "facetas": {
       "capitulo": "cap6",
       "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §6.1.1, p. 74; FL-6.1.1 (K2).",
     "origen": "autorada",
     "seleccionar": 2,
     "opciones": [
       {
-        "texto": "Apache JMeter",
+        "texto": "Generar datos de prueba como única función.",
+        "correcta": false,
+        "explicacion": "Incorrecto. Es diseño e implementación."
+      },
+      {
+        "texto": "Proporcionar mensajería al equipo exclusivamente.",
+        "correcta": false,
+        "explicacion": "Incorrecto. Es colaboración."
+      },
+      {
+        "texto": "Ejecutar casos de prueba automáticamente.",
         "correcta": true,
-        "explicacion": "Correcto. JMeter genera carga masiva y mide tiempos de respuesta, throughput y utilización de recursos."
+        "explicacion": "Correcto. Es función de ejecución."
       },
       {
-        "texto": "Selenium",
-        "correcta": false,
-        "explicacion": "No. Selenium automatiza pruebas de interfaz web; no mide rendimiento."
-      },
-      {
-        "texto": "Gatling",
+        "texto": "Medir elementos de cobertura alcanzados.",
         "correcta": true,
-        "explicacion": "Correcto. Gatling es una herramienta de pruebas de rendimiento basada en Scala, Akka y Netty."
+        "explicacion": "Correcto. Es función de medición de cobertura."
       },
       {
-        "texto": "Jira",
+        "texto": "Administrar contratos como única función.",
         "correcta": false,
-        "explicacion": "No. Jira es una herramienta de gestión de proyectos y defectos."
-      },
-      {
-        "texto": "Postman",
-        "correcta": false,
-        "explicacion": "No. Postman es una herramienta de prueba de APIs, no de rendimiento."
+        "explicacion": "Incorrecto. No es función de ejecución ni cobertura."
       }
-    ]
+    ],
+    "nota": "Es función de ejecución. Es función de medición de cobertura."
   }
 ]);
 })(typeof window !== 'undefined' ? window : globalThis);
