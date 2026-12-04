@@ -10,7 +10,7 @@
       "capitulo": "cap1",
       "nivel": "K1"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §1.1.1, pp. 16–17; FL-1.1.1 (K1).",
     "origen": "autorada",
     "opciones": [
       {
@@ -26,7 +26,7 @@
       {
         "texto": "Encontrar fallos antes de la entrega",
         "correcta": true,
-        "explicacion": "Correcto. La prueba busca detectar defectos y fallos lo antes posible para reducir el coste y el riesgo."
+        "explicacion": "Correcto. Provocar fallos y encontrar defectos, evaluar la calidad y reducir riesgos son objetivos de prueba."
       },
       {
         "texto": "Eliminar la necesidad de escribir código",
@@ -37,67 +37,69 @@
   },
   {
     "id": "ctfl-e06-q02",
-    "enunciado": "¿Qué actividad pertenece a la depuración y no a la prueba de software?",
+    "enunciado": "Tras observar un fallo en una prueba dinámica se reproduce, diagnostica y corrige su causa. ¿Qué actividad posterior comprueba específicamente que esa corrección resolvió el problema original?",
     "facetas": {
       "capitulo": "cap1",
-      "nivel": "K1"
+      "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §1.1.2, p. 17; FL-1.1.2 (K2).",
     "origen": "autorada",
     "opciones": [
       {
-        "texto": "Diseñar casos de prueba",
-        "correcta": false,
-        "explicacion": "No. Diseñar casos es una actividad del proceso de prueba."
-      },
-      {
-        "texto": "Ejecutar los casos de prueba",
-        "correcta": false,
-        "explicacion": "No. La ejecución es una actividad propia de la prueba."
-      },
-      {
-        "texto": "Reportar los fallos observados",
-        "correcta": false,
-        "explicacion": "No. Registrar y comunicar los fallos es tarea de la prueba."
-      },
-      {
-        "texto": "Localizar y corregir la causa raíz de un defecto",
+        "texto": "Prueba de confirmación",
         "correcta": true,
-        "explicacion": "Correcto. La depuración encuentra, analiza y corrige la causa del defecto; la prueba lo detecta y reporta."
+        "explicacion": "Correcto. La confirmación comprueba si la corrección solucionó el problema; una regresión puede comprobar efectos en otras partes."
+      },
+      {
+        "texto": "Corrección de la causa como parte de la depuración",
+        "correcta": false,
+        "explicacion": "Incorrecto. La corrección ya se realizó; confirmarla es una actividad de prueba distinta."
+      },
+      {
+        "texto": "Planificación del presupuesto",
+        "correcta": false,
+        "explicacion": "Incorrecto. No comprueba la resolución del fallo."
+      },
+      {
+        "texto": "Análisis estático como requisito obligatorio",
+        "correcta": false,
+        "explicacion": "Incorrecto. La confirmación no exige necesariamente esa técnica."
       }
-    ]
+    ],
+    "nota": "La confirmación comprueba si la corrección solucionó el problema; una regresión puede comprobar efectos en otras partes."
   },
   {
     "id": "ctfl-e06-q03",
-    "enunciado": "¿Qué principio de prueba afirma que probar en etapas tempranas reduce el coste de corrección?",
+    "enunciado": "Una revisión temprana detecta un defecto en un requisito antes de que se derive de él el diseño y el código. ¿Por qué encaja con el principio de prueba temprana?",
     "facetas": {
       "capitulo": "cap1",
-      "nivel": "K1"
+      "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §1.3.1, p. 20; FL-1.3.1 (K2).",
     "origen": "autorada",
     "opciones": [
       {
-        "texto": "Pruebas tempranas (early testing)",
+        "texto": "Porque evita toda necesidad de probar el código",
+        "correcta": false,
+        "explicacion": "Incorrecto. Siguen siendo necesarias pruebas posteriores."
+      },
+      {
+        "texto": "Porque garantiza que el requisito restante sea perfecto",
+        "correcta": false,
+        "explicacion": "Incorrecto. No demuestra ausencia de defectos."
+      },
+      {
+        "texto": "Porque eliminar el defecto temprano puede evitar que se propague a productos derivados y reducir costes de calidad",
         "correcta": true,
-        "explicacion": "Correcto. Cuanto antes se empiece a probar, antes se detectan defectos y más barato es corregirlos."
+        "explicacion": "Correcto. Detectar y eliminar defectos pronto reduce el retrabajo y los fallos posteriores."
       },
       {
-        "texto": "Agrupación de defectos",
+        "texto": "Porque sólo la prueba estática puede realizarse tempranamente",
         "correcta": false,
-        "explicacion": "No. Describe la concentración de defectos en pocas áreas."
-      },
-      {
-        "texto": "Falacia de ausencia de errores",
-        "correcta": false,
-        "explicacion": "No. Advierte de que un sistema sin errores conocidos puede seguir siendo inadecuado."
-      },
-      {
-        "texto": "Paradoja del pesticida",
-        "correcta": false,
-        "explicacion": "No. Se refiere a que las pruebas repetidas dejan de encontrar defectos nuevos."
+        "explicacion": "Incorrecto. Tanto pruebas estáticas como dinámicas deben iniciarse lo antes posible cuando sea viable."
       }
-    ]
+    ],
+    "nota": "Detectar y eliminar defectos pronto reduce el retrabajo y los fallos posteriores."
   },
   {
     "id": "ctfl-e06-q04",
@@ -106,18 +108,18 @@
       "capitulo": "cap1",
       "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §1.3.1, p. 20; FL-1.3.1 (K2).",
     "origen": "autorada",
     "opciones": [
       {
-        "texto": "Paradoja del pesticida",
+        "texto": "Las pruebas se desgastan",
         "correcta": false,
         "explicacion": "No. Esa paradoja habla de pruebas repetidas que pierden eficacia."
       },
       {
-        "texto": "Falacia de ausencia de errores",
+        "texto": "Falacia de la ausencia de defectos",
         "correcta": true,
-        "explicacion": "Correcto. Encontrar y corregir defectos no sirve si el sistema no satisface las necesidades del usuario: sin errores no implica sistema utilizable."
+        "explicacion": "Correcto. La falacia de la ausencia de defectos advierte que verificar lo especificado no garantiza satisfacer las necesidades y expectativas; también debe validarse."
       },
       {
         "texto": "Agrupación de defectos",
@@ -125,7 +127,7 @@
         "explicacion": "No. La agrupación trata de la concentración de defectos, no de la utilidad del sistema."
       },
       {
-        "texto": "Pruebas exhaustivas imposibles",
+        "texto": "La prueba exhaustiva es imposible",
         "correcta": false,
         "explicacion": "No. Aquí el problema no es la cantidad de pruebas, sino la adecuación al usuario."
       }
@@ -138,7 +140,7 @@
       "capitulo": "cap1",
       "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §1.2.1, p. 18; FL-1.2.1 (K2).",
     "origen": "autorada",
     "opciones": [
       {
@@ -154,78 +156,80 @@
       {
         "texto": "Permitir decisiones informadas sobre el riesgo residual",
         "correcta": true,
-        "explicacion": "Correcto. La información de las pruebas ayuda a evaluar el riesgo residual y a decidir si el producto está listo."
+        "explicacion": "Correcto. Los resultados de prueba ayudan a evaluar la calidad del objeto y apoyar decisiones informadas sobre el riesgo y la entrega."
       },
       {
         "texto": "Garantizar la ausencia total de riesgos",
         "correcta": false,
-        "explicacion": "No. El riesgo residual siempre existe; la prueba solo lo reduce o lo hace visible."
+        "explicacion": "No. Los resultados aportan información para valorar y reducir riesgo residual, no garantizan la ausencia de riesgos."
       }
     ]
   },
   {
     "id": "ctfl-e06-q06",
-    "enunciado": "¿Cuál de las siguientes refleja correctamente la relación entre aseguramiento de la calidad (QA) y prueba?",
+    "enunciado": "¿Para qué se utilizan los resultados de prueba dentro del aseguramiento de la calidad?",
     "facetas": {
       "capitulo": "cap1",
-      "nivel": "K2"
+      "nivel": "K1"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §1.2.2, p. 18; FL-1.2.2 (K1).",
     "origen": "autorada",
     "opciones": [
       {
-        "texto": "Son exactamente lo mismo",
+        "texto": "Para eliminar toda responsabilidad sobre el producto",
         "correcta": false,
-        "explicacion": "No. Son complementarias pero distintas en foco y actividades."
+        "explicacion": "Incorrecto. Todos comparten responsabilidad por la calidad."
       },
       {
-        "texto": "La prueba mejora los procesos; QA evalúa los productos",
-        "correcta": false,
-        "explicacion": "No. Está invertido: la prueba evalúa el producto y QA orienta los procesos."
-      },
-      {
-        "texto": "Nunca se relacionan entre sí",
-        "correcta": false,
-        "explicacion": "No. La prueba es una fuente de información valiosa para las decisiones de QA."
-      },
-      {
-        "texto": "QA mejora los procesos para prevenir defectos; la prueba evalúa el producto",
+        "texto": "Para aportar retroalimentación sobre el rendimiento de los procesos de desarrollo y prueba",
         "correcta": true,
-        "explicacion": "Correcto. QA es proactiva sobre los procesos de desarrollo y entrega; la prueba, producto o sistema, evalúa mediante su ejecución y análisis."
+        "explicacion": "Correcto. En AC los resultados sirven como información para mejorar procesos; en CC ayudan a corregir defectos."
+      },
+      {
+        "texto": "Para sustituir cualquier mejora de proceso",
+        "correcta": false,
+        "explicacion": "Incorrecto. Son una fuente de información para mejorar procesos."
+      },
+      {
+        "texto": "Exclusivamente para corregir código, sin evaluar procesos",
+        "correcta": false,
+        "explicacion": "Incorrecto. Corregir defectos es el uso de CC; AC se orienta a procesos."
       }
-    ]
+    ],
+    "nota": "En AC los resultados sirven como información para mejorar procesos; en CC ayudan a corregir defectos."
   },
   {
     "id": "ctfl-e06-q07",
-    "enunciado": "¿Qué nivel de independencia suele aportar MÁS objetividad a la prueba?",
+    "enunciado": "¿Cuál de estas situaciones representa el grado de independencia más alto de los enumerados por el syllabus, sin que ello garantice mejores resultados en todos los contextos?",
     "facetas": {
       "capitulo": "cap1",
       "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §1.5.3, p. 26; FL-1.5.3 (K2).",
     "origen": "autorada",
     "opciones": [
       {
-        "texto": "Un tester independiente externo a la organización",
+        "texto": "El propio autor prueba su trabajo",
+        "correcta": false,
+        "explicacion": "Incorrecto. No existe independencia respecto al autor."
+      },
+      {
+        "texto": "Un compañero del mismo equipo prueba el producto",
+        "correcta": false,
+        "explicacion": "Incorrecto. Existe cierta independencia."
+      },
+      {
+        "texto": "Una persona ajena al equipo del autor, pero de la misma organización, prueba el producto",
+        "correcta": false,
+        "explicacion": "Incorrecto. Es un grado alto, pero dentro de la organización."
+      },
+      {
+        "texto": "Una persona probadora ajena a la organización prueba el producto",
         "correcta": true,
-        "explicacion": "Correcto. La máxima independencia (probadores externos) reduce el sesgo y aporta la mayor objetividad, aunque puede comprometer la colaboración."
-      },
-      {
-        "texto": "El propio desarrollador que escribió el código",
-        "correcta": false,
-        "explicacion": "No. Es el nivel de menor independencia y el más expuesto al sesgo."
-      },
-      {
-        "texto": "Un desarrollador del mismo equipo",
-        "correcta": false,
-        "explicacion": "No. Aporta cierta independencia, pero menos que un tester externo."
-      },
-      {
-        "texto": "Ninguna: la independencia no influye en la objetividad",
-        "correcta": false,
-        "explicacion": "No. La independencia influye directamente en el sesgo de la evaluación."
+        "explicacion": "Correcto. El syllabus lo denomina independencia muy alta. La independencia no sustituye la familiaridad."
       }
-    ]
+    ],
+    "nota": "El syllabus lo denomina independencia muy alta. La independencia no sustituye la familiaridad."
   },
   {
     "id": "ctfl-e06-q08",

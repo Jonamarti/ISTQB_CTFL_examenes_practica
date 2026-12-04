@@ -10,7 +10,7 @@
       "capitulo": "cap1",
       "nivel": "K1"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §1.1.1, pp. 16–17; FL-1.1.1 (K1).",
     "origen": "autorada",
     "opciones": [
       {
@@ -26,46 +26,47 @@
       {
         "texto": "Generar confianza en el nivel de calidad del producto",
         "correcta": false,
-        "explicacion": "No. Proporcionar confianza sobre el nivel de riesgo residual es otro objetivo típico."
+        "explicacion": "No. Generar confianza en la calidad del objeto de prueba es un objetivo característico."
       },
       {
         "texto": "Aumentar el número de defectos en la aplicación",
         "correcta": true,
-        "explicacion": "Correcto. La prueba busca detectar defectos, no incrementarlos; además se espera prevenir defectos con actividades tempranas."
+        "explicacion": "Correcto. La prueba busca evaluar productos y detectar defectos, no introducirlos."
       }
     ]
   },
   {
     "id": "ctfl-e05-q02",
-    "enunciado": "Una prueba automatizada termina en estado \"fallida\". El técnico revisa el código y descubre una variable no inicializada que causa los resultados incorrectos. Según la terminología ISTQB, ¿cómo se denominan la variable mal inicializada, la prueba en estado \"fallida\" y la acción del programador que la dejó sin inicializar?",
+    "enunciado": "Un caso de prueba automatizado aparece en rojo. Después se confirma que el objeto de prueba genera una factura por 80 € cuando el requisito exige 60 €, debido a una fórmula incorrecta escrita por una equivocación humana. ¿Qué elemento es el fallo del objeto de prueba?",
     "facetas": {
       "capitulo": "cap1",
       "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §1.2.3, pp. 18–19; FL-1.2.3 (K2).",
     "origen": "autorada",
     "opciones": [
       {
-        "texto": "Defecto, fallo y error",
+        "texto": "La etiqueta roja por sí sola, sin investigar el resultado",
+        "correcta": false,
+        "explicacion": "Incorrecto. Una prueba fallida puede deberse al propio test, entorno u otras causas; su estado no basta para atribuir un fallo al objeto."
+      },
+      {
+        "texto": "La factura incorrecta de 80 € generada en la ejecución",
         "correcta": true,
-        "explicacion": "Correcto. El programador cometió un error que introdujo un defecto (variable sin inicializar en el código); al ejecutarse, la prueba finalizada en \"fallida\" muestra el fallo."
+        "explicacion": "Correcto. La desviación confirmada del comportamiento requerido es el fallo observado."
       },
       {
-        "texto": "Error, defecto y fallo",
+        "texto": "La fórmula incorrecta almacenada en el código",
         "correcta": false,
-        "explicacion": "No. El orden está invertido: el defecto está en el código, el fallo es el resultado observable y el error es la acción humana que lo originó."
+        "explicacion": "Incorrecto. La fórmula es el defecto."
       },
       {
-        "texto": "Fallo, error y defecto",
+        "texto": "La equivocación al escribir la fórmula",
         "correcta": false,
-        "explicacion": "No. La variable sin inicializar es el defecto (en el producto), no el fallo."
-      },
-      {
-        "texto": "Incidencia, anomalía y error",
-        "correcta": false,
-        "explicacion": "No. Esos términos operativos no sustituyen a la terminología formal error, defecto y fallo del programa de estudios."
+        "explicacion": "Incorrecto. La equivocación humana es el error."
       }
-    ]
+    ],
+    "nota": "La desviación confirmada del comportamiento requerido es el fallo observado."
   },
   {
     "id": "ctfl-e05-q03",
@@ -74,7 +75,7 @@
       "capitulo": "cap1",
       "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §1.3.1, p. 20; FL-1.3.1 (K2).",
     "origen": "autorada",
     "opciones": [
       {
@@ -83,12 +84,12 @@
         "explicacion": "No. Este principio recomienda probar pronto, no abordar la exhaustividad."
       },
       {
-        "texto": "Pruebas exhaustivas imposibles",
+        "texto": "La prueba exhaustiva es imposible",
         "correcta": true,
-        "explicacion": "Correcto. Probar todas las combinaciones de entradas, estados y datos es inviable; la prueba debe priorizar atendiendo al riesgo."
+        "explicacion": "Correcto. Salvo casos triviales, probarlo todo no es factible; se aplican técnicas, priorización y pruebas basadas en riesgo."
       },
       {
-        "texto": "Paradoja del pesticida",
+        "texto": "Las pruebas se desgastan",
         "correcta": false,
         "explicacion": "No. Esa paradoja se refiere a que las pruebas repetidas dejan de descubrir defectos nuevos."
       },
@@ -106,11 +107,11 @@
       "capitulo": "cap1",
       "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §1.3.1, p. 20; FL-1.3.1 (K2).",
     "origen": "autorada",
     "opciones": [
       {
-        "texto": "Falacia de ausencia de errores",
+        "texto": "Falacia de la ausencia de defectos",
         "correcta": false,
         "explicacion": "No. Esa falacia advierte de que corregir defectos no sirve si el sistema no satisface al usuario."
       },
@@ -122,10 +123,10 @@
       {
         "texto": "Agrupación de defectos",
         "correcta": true,
-        "explicacion": "Correcto. La agrupación de defectos señala que una pequeña parte de las áreas suele contener la mayoría de los defectos; hay que priorizarlas."
+        "explicacion": "Correcto. La concentración de defectos descubiertos en pocos componentes ilustra que los defectos se agrupan; es una entrada importante para pruebas basadas en riesgo."
       },
       {
-        "texto": "Paradoja del pesticida",
+        "texto": "Las pruebas se desgastan",
         "correcta": false,
         "explicacion": "No. Habla de la pérdida de eficacia de las pruebas repetidas, no de la concentración de defectos."
       }
@@ -133,67 +134,69 @@
   },
   {
     "id": "ctfl-e05-q05",
-    "enunciado": "¿Cuál es la diferencia principal entre una prueba dinámica y una prueba estática?",
+    "enunciado": "¿Qué ventaja caracteriza al enfoque de equipo completo descrito en CTFL?",
     "facetas": {
       "capitulo": "cap1",
-      "nivel": "K2"
+      "nivel": "K1"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §1.5.2, pp. 25–26; FL-1.5.2 (K1).",
     "origen": "autorada",
     "opciones": [
       {
-        "texto": "La estática la realizan únicamente los desarrolladores",
+        "texto": "Permite que sólo el equipo de prueba sea responsable de la calidad",
         "correcta": false,
-        "explicacion": "No. Cualquier rol con la preparación adecuada puede realizar análisis estático o revisiones."
+        "explicacion": "Incorrecto. Toda persona comparte la responsabilidad de la calidad."
       },
       {
-        "texto": "La dinámica siempre precede a la estática",
+        "texto": "Obliga a eliminar cualquier grado de independencia",
         "correcta": false,
-        "explicacion": "No. Es al contrario: la estática se puede (y suele) aplicar antes, sobre requisitos y diseños."
+        "explicacion": "Incorrecto. En contextos críticos puede necesitarse independencia alta."
       },
       {
-        "texto": "No existe diferencia entre ambas",
-        "correcta": false,
-        "explicacion": "No. Se distinguen por el hecho de ejecutar o no el componente o sistema."
-      },
-      {
-        "texto": "La dinámica ejecuta el código; la estática analiza productos de trabajo sin ejecutarlos",
+        "texto": "Mejora comunicación y colaboración y aprovecha las distintas competencias del equipo",
         "correcta": true,
-        "explicacion": "Correcto. La prueba dinámica requiere ejecutar el software; la estática (revisiones y análisis) se aplica a requisitos, código u otros productos sin ejecución."
+        "explicacion": "Correcto. El trabajo conjunto aprovecha competencias y mejora la dinámica del equipo."
+      },
+      {
+        "texto": "Impide que un desarrollador realice tareas de prueba",
+        "correcta": false,
+        "explicacion": "Incorrecto. Cualquier miembro con conocimientos y competencias necesarios puede asumir tareas."
       }
-    ]
+    ],
+    "nota": "El trabajo conjunto aprovecha competencias y mejora la dinámica del equipo."
   },
   {
     "id": "ctfl-e05-q06",
-    "enunciado": "El equipo de prueba depende del director de desarrollo y prueba el producto que él mismo contribuyó a construir. ¿Qué consecuencia suele tener este esquema de independencia BAJA?",
+    "enunciado": "¿Qué afirma CTFL sobre la prueba realizada por el propio autor de un producto de trabajo?",
     "facetas": {
       "capitulo": "cap1",
       "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §1.5.3, p. 26; FL-1.5.3 (K2).",
     "origen": "autorada",
     "opciones": [
       {
-        "texto": "Menor objetividad al evaluar su propio trabajo",
+        "texto": "No aporta ninguna información útil",
+        "correcta": false,
+        "explicacion": "Incorrecto. La familiaridad con el producto puede ser útil."
+      },
+      {
+        "texto": "Es siempre el nivel con independencia muy alta",
+        "correcta": false,
+        "explicacion": "Incorrecto. Probar el propio trabajo es el nivel sin independencia."
+      },
+      {
+        "texto": "Debe prohibirse cuando hay personas probadoras independientes",
+        "correcta": false,
+        "explicacion": "Incorrecto. En la mayoría de proyectos se combinan niveles de independencia."
+      },
+      {
+        "texto": "No tiene independencia respecto al autor, pero su familiaridad puede ayudarle a encontrar muchos defectos",
         "correcta": true,
-        "explicacion": "Correcto. A menor independencia, mayor riesgo de sesgo porque quien prueba tiene menos distancia frente al trabajo que él mismo produjo."
-      },
-      {
-        "texto": "Mayor velocidad garantizada en la ejecución",
-        "correcta": false,
-        "explicacion": "No. La independencia no determina la velocidad de ejecución."
-      },
-      {
-        "texto": "Eliminación de la necesidad de documentar",
-        "correcta": false,
-        "explicacion": "No. La documentación de las pruebas sigue siendo necesaria en cualquier esquema."
-      },
-      {
-        "texto": "Pérdida del acceso a la especificación",
-        "correcta": false,
-        "explicacion": "No. El acceso a la especificación depende de la organización, no del grado de independencia."
+        "explicacion": "Correcto. La independencia aporta perspectivas distintas, pero no sustituye la familiaridad."
       }
-    ]
+    ],
+    "nota": "La independencia aporta perspectivas distintas, pero no sustituye la familiaridad."
   },
   {
     "id": "ctfl-e05-q07",
@@ -202,7 +205,7 @@
       "capitulo": "cap1",
       "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §1.2.1, p. 18; FL-1.2.1 (K2).",
     "origen": "autorada",
     "opciones": [
       {

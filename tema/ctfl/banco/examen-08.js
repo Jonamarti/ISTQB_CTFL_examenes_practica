@@ -10,7 +10,7 @@
       "capitulo": "cap1",
       "nivel": "K1"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §1.1.1, pp. 16–17; FL-1.1.1 (K1).",
     "origen": "autorada",
     "opciones": [
       {
@@ -21,7 +21,7 @@
       {
         "texto": "Para reducir el nivel de riesgo del software proporcionando información",
         "correcta": true,
-        "explicacion": "Correcto. La prueba reduce el riesgo al proporcionar información objetiva sobre la calidad que apoya las decisiones de liberación."
+        "explicacion": "Correcto. Reducir el nivel de riesgo asociado a calidad inadecuada y proporcionar información para decisiones son objetivos característicos."
       },
       {
         "texto": "Para encontrar todos los defectos posibles antes de la entrega",
@@ -37,151 +37,155 @@
   },
   {
     "id": "ctfl-e08-q02",
-    "enunciado": "Según la terminología ISTQB, ¿cuál es la secuencia correcta que va desde la acción humana hasta el comportamiento observable del sistema?",
+    "enunciado": "Una perturbación electromagnética produce un funcionamiento incorrecto de un sistema. No se ha identificado una equivocación de programación. ¿Qué permite concluir el syllabus?",
     "facetas": {
       "capitulo": "cap1",
       "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §1.2.3, pp. 18–19; FL-1.2.3 (K2).",
     "origen": "autorada",
     "opciones": [
       {
-        "texto": "Fallo → Defecto → Error",
+        "texto": "Un fallo sólo puede proceder de un error humano",
         "correcta": false,
-        "explicacion": "No. El fallo es la manifestación final del defecto; el error es el punto de partida (acción humana)."
+        "explicacion": "Incorrecto. La cadena error humano–defecto–fallo no es el único origen posible."
       },
       {
-        "texto": "Defecto → Error → Fallo",
-        "correcta": false,
-        "explicacion": "No. El defecto no causa un error; es el error humano el que crea el defecto."
-      },
-      {
-        "texto": "Error → Defecto → Fallo",
+        "texto": "Los fallos también pueden deberse a condiciones ambientales",
         "correcta": true,
-        "explicacion": "Correcto. Una persona comete un error que introduce un defecto en el código; al ejecutarlo bajo ciertas condiciones se manifiesta un fallo observable."
+        "explicacion": "Correcto. El syllabus cita condiciones ambientales que pueden provocar defectos o fallos."
       },
       {
-        "texto": "Fallo → Error → Defecto",
+        "texto": "Si hay fallo debe haber un programador culpable",
         "correcta": false,
-        "explicacion": "No. El fallo es la manifestación final, no el punto de partida."
+        "explicacion": "Incorrecto. No corresponde atribuir una acción humana sin evidencia."
+      },
+      {
+        "texto": "No puede existir fallo si no se ha encontrado un defecto en el código fuente",
+        "correcta": false,
+        "explicacion": "Incorrecto. La existencia de un fallo no exige localizar previamente un defecto del código."
       }
-    ]
+    ],
+    "nota": "El syllabus cita condiciones ambientales que pueden provocar defectos o fallos."
   },
   {
     "id": "ctfl-e08-q03",
-    "enunciado": "Un equipo prueba repetidamente el mismo módulo de facturación durante 6 meses y ya no encuentra defectos nuevos. ¿Qué principio de prueba describe esta situación?",
+    "enunciado": "En un equipo ágil una misma persona asume parte de la planificación de prueba y también diseña y ejecuta casos. ¿Qué afirma CTFL sobre los roles?",
     "facetas": {
       "capitulo": "cap1",
       "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §1.4.5, p. 24; FL-1.4.5 (K2).",
     "origen": "autorada",
     "opciones": [
       {
-        "texto": "Pruebas tempranas",
+        "texto": "El rol de prueba no puede planificar nunca",
         "correcta": false,
-        "explicacion": "No. El principio de pruebas tempranas aconseja empezar a probar pronto, no explica la pérdida de eficacia."
+        "explicacion": "Incorrecto. Las tareas concretas se asignan según contexto y organización."
       },
       {
-        "texto": "Agrupación de defectos",
+        "texto": "La planificación convierte toda su actividad en depuración",
         "correcta": false,
-        "explicacion": "No. La agrupación habla de la concentración de defectos en pocas áreas."
+        "explicacion": "Incorrecto. Planificar es una actividad de prueba, no depuración."
       },
       {
-        "texto": "Paradoja del pesticida",
+        "texto": "Los roles no pueden coexistir en una persona",
+        "correcta": false,
+        "explicacion": "Incorrecto. El syllabus admite que una persona asuma ambos roles."
+      },
+      {
+        "texto": "La misma persona puede asumir roles de prueba y de gestión de prueba; su reparto depende del contexto",
         "correcta": true,
-        "explicacion": "Correcto. La paradoja del pesticida explica que las pruebas repetidas pierden eficacia; hay que revisarlas, actualizarlas y ampliarlas para encontrar defectos nuevos."
-      },
-      {
-        "texto": "Falacia de ausencia de errores",
-        "correcta": false,
-        "explicacion": "No. La falacia advierte que un sistema sin errores conocidos puede no ser utilizable."
+        "explicacion": "Correcto. Los roles definen responsabilidades, no cargos obligatoriamente separados."
       }
-    ]
+    ],
+    "nota": "Los roles definen responsabilidades, no cargos obligatoriamente separados."
   },
   {
     "id": "ctfl-e08-q04",
-    "enunciado": "¿Cuál de las siguientes es una actividad del proceso de prueba según ISTQB?",
+    "enunciado": "¿Qué productos de trabajo corresponden típicamente a la implementación de la prueba, frente al diseño?",
     "facetas": {
       "capitulo": "cap1",
       "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §1.4.3, p. 23; FL-1.4.3 (K2).",
     "origen": "autorada",
     "opciones": [
       {
-        "texto": "Implementación de la prueba",
+        "texto": "Datos de prueba preparados, guiones, procedimientos y elementos del entorno",
         "correcta": true,
-        "explicacion": "Correcto. Las actividades del proceso de prueba son: planificación, monitorización y control, análisis, diseño, implementación, ejecución y compleción."
+        "explicacion": "Correcto. La implementación crea o adquiere productos para ejecutar, organiza casos y construye el entorno."
       },
       {
-        "texto": "Codificación del software",
+        "texto": "Sólo criterios de salida del proyecto",
         "correcta": false,
-        "explicacion": "No. Codificar es una actividad de desarrollo, no de prueba."
+        "explicacion": "Incorrecto. Los criterios de salida suelen formar parte de planificación."
       },
       {
-        "texto": "Despliegue en producción",
+        "texto": "Únicamente requisitos de datos todavía por definir",
         "correcta": false,
-        "explicacion": "No. El despliegue es una actividad de liberación/operaciones, no del proceso de prueba."
+        "explicacion": "Incorrecto. Los requisitos de datos se definen en el diseño; los datos se preparan en implementación."
       },
       {
-        "texto": "Diseño de la arquitectura del sistema",
+        "texto": "Informes de compleción y lecciones aprendidas",
         "correcta": false,
-        "explicacion": "No. El diseño de arquitectura es una actividad de desarrollo/diseño del producto."
+        "explicacion": "Incorrecto. Esos productos son de compleción."
       }
-    ]
+    ],
+    "nota": "La implementación crea o adquiere productos para ejecutar, organiza casos y construye el entorno."
   },
   {
     "id": "ctfl-e08-q05",
-    "enunciado": "¿Qué describe la \"falacia de ausencia de errores\" como principio de prueba?",
+    "enunciado": "Un probador comunica una anomalía y el autor del software percibe la información como una crítica personal. ¿Qué competencia y práctica favorecen la colaboración?",
     "facetas": {
       "capitulo": "cap1",
       "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §1.5.1, p. 25; FL-1.5.1 (K2).",
     "origen": "autorada",
     "opciones": [
       {
-        "texto": "Que es posible encontrar y corregir todos los defectos del software",
+        "texto": "Ocultar el resultado hasta que se entregue el producto",
         "correcta": false,
-        "explicacion": "No. La falacia advierte precisamente de lo contrario: no basta con encontrar defectos."
+        "explicacion": "Incorrecto. La ocultación dificulta decisiones informadas."
       },
       {
-        "texto": "Que encontrar y corregir defectos no sirve de nada si el sistema no satisface las necesidades del usuario",
+        "texto": "Acusar al autor para demostrar independencia",
+        "correcta": false,
+        "explicacion": "Incorrecto. Se comunica la información sobre el producto, evitando personalizarla."
+      },
+      {
+        "texto": "Comunicación constructiva, escucha activa y explicación de hechos y resultados",
         "correcta": true,
-        "explicacion": "Correcto. La falacia de ausencia de errores: un sistema sin defectos conocidos puede seguir siendo inútil si no cubre las necesidades del usuario."
+        "explicacion": "Correcto. El syllabus destaca comunicación y escucha activa, especialmente al transmitir noticias negativas."
       },
       {
-        "texto": "Que los defectos siempre son fáciles de encontrar",
+        "texto": "Eliminar toda discusión con otros implicados",
         "correcta": false,
-        "explicacion": "No. No es lo que describe la falacia; esta se centra en la utilidad del sistema."
-      },
-      {
-        "texto": "Que la ausencia de defectos demuestra la calidad del software",
-        "correcta": false,
-        "explicacion": "No. Justamente al revés: la ausencia de defectos no implica calidad ni utilidad."
+        "explicacion": "Incorrecto. La comunicación con implicados es importante."
       }
-    ]
+    ],
+    "nota": "El syllabus destaca comunicación y escucha activa, especialmente al transmitir noticias negativas."
   },
   {
     "id": "ctfl-e08-q06",
-    "enunciado": "¿Cuál es una consecuencia de aumentar la independencia del equipo de prueba?",
+    "enunciado": "¿Cuál es un posible equilibrio al incorporar probadores independientes?",
     "facetas": {
       "capitulo": "cap1",
       "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §1.5.3, p. 26; FL-1.5.3 (K2).",
     "origen": "autorada",
     "opciones": [
       {
         "texto": "Mayor sesgo y menos objetividad",
         "correcta": false,
-        "explicacion": "No. Es al revés: mayor independencia reduce el sesgo y aumenta la objetividad."
+        "explicacion": "No. No se establece una relación universal de mayor sesgo al incorporar independencia."
       },
       {
-        "texto": "Mayor objetividad pero posible reducción de la colaboración con desarrollo",
+        "texto": "Perspectivas y sesgos diferentes, pero posible reducción de colaboración con desarrollo",
         "correcta": true,
-        "explicacion": "Correcto. A mayor independencia, mayor objetividad y menor sesgo, pero como contrapartida puede empeorar la comunicación y colaboración con el equipo de desarrollo."
+        "explicacion": "Correcto. La independencia puede aportar distintos tipos de defectos detectados y cuestionar suposiciones; el aislamiento puede dificultar colaboración y comunicación."
       },
       {
         "texto": "Eliminación de la necesidad de pruebas manuales",
@@ -191,41 +195,42 @@
       {
         "texto": "Reducción automática del coste del proyecto",
         "correcta": false,
-        "explicacion": "No. La independencia no garantiza menor coste; puede incluso incrementarlo por duplicación de roles."
+        "explicacion": "No. La independencia no determina automáticamente el coste del proyecto."
       }
     ]
   },
   {
     "id": "ctfl-e08-q07",
-    "enunciado": "¿Cómo se relacionan la prueba y QA (aseguramiento de la calidad)?",
+    "enunciado": "¿Cuál de las siguientes afirmaciones distingue correctamente AC y prueba?",
     "facetas": {
       "capitulo": "cap1",
-      "nivel": "K2"
+      "nivel": "K1"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §1.2.2, p. 18; FL-1.2.2 (K1).",
     "origen": "autorada",
     "opciones": [
       {
-        "texto": "La prueba sustituye completamente a QA",
+        "texto": "AC y prueba son idénticos",
         "correcta": false,
-        "explicacion": "No. Son complementarias: QA mejora procesos, la prueba evalúa el producto."
+        "explicacion": "Incorrecto. Son enfoques distintos."
       },
       {
-        "texto": "QA se centra en procesos; la prueba evalúa el producto",
+        "texto": "La prueba es una forma de control de calidad orientado al producto; AC es preventivo y orientado a procesos",
         "correcta": true,
-        "explicacion": "Correcto. QA orienta actividades a mejorar los procesos para prevenir defectos; la prueba se enfoca en el producto, evaluándolo y detectando defectos."
+        "explicacion": "Correcto. El AC se aplica a procesos de desarrollo y prueba y los resultados de prueba aportan información a ambos."
       },
       {
-        "texto": "Ambas realizan exactamente las mismas actividades",
+        "texto": "AC es exclusivo de proyectos ágiles",
         "correcta": false,
-        "explicacion": "No. Son actividades distintas, aunque complementarias."
+        "explicacion": "Incorrecto. Se aplica en diferentes contextos de desarrollo."
       },
       {
-        "texto": "QA solo se aplica en proyectos ágiles",
+        "texto": "La prueba hace innecesario el AC",
         "correcta": false,
-        "explicacion": "No. QA es aplicable en cualquier methodology o contexto de desarrollo."
+        "explicacion": "Incorrecto. No se sustituyen mutuamente."
       }
-    ]
+    ],
+    "nota": "El AC se aplica a procesos de desarrollo y prueba y los resultados de prueba aportan información a ambos."
   },
   {
     "id": "ctfl-e08-q08",

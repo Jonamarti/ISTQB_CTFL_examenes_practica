@@ -10,7 +10,7 @@
       "capitulo": "cap1",
       "nivel": "K1"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §1.1.1, pp. 16–17; FL-1.1.1 (K1).",
     "origen": "autorada",
     "varianteDe": "cual-de-los-siguientes-es-un-objetivo-de-la-prueba-de-softwa",
     "opciones": [
@@ -22,7 +22,7 @@
       {
         "texto": "Ofrecer datos objetivos sobre la calidad del software que se está probando",
         "correcta": true,
-        "explicacion": "Correcto. Uno de los objetivos principales de la prueba es evaluar los productos de trabajo y aportar datos objetivos sobre su calidad, que se usan para decidir, generar confianza, prevenir y detectar defectos."
+        "explicacion": "Correcto. Evaluar productos de trabajo y proporcionar información a los implicados para tomar decisiones informadas son objetivos de prueba."
       },
       {
         "texto": "Garantizar que el software está libre de defectos antes de la entrega",
@@ -38,99 +38,102 @@
   },
   {
     "id": "ctfl-e01-q02",
-    "enunciado": "¿Cuál es la diferencia principal entre probar y depurar?",
+    "enunciado": "Una prueba dinámica revela que un pedido válido no puede confirmarse. ¿Qué distingue las actividades de prueba y depuración?",
     "facetas": {
       "capitulo": "cap1",
       "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §1.1.2, p. 17; FL-1.1.2 (K2).",
     "origen": "autorada",
     "opciones": [
       {
-        "texto": "Probar encuentra defectos; depurar localiza y corrige la causa raíz de los fallos",
+        "texto": "La prueba reproduce el comportamiento para evaluar y revelar fallos; la depuración reproduce el fallo, diagnostica y corrige su causa",
         "correcta": true,
-        "explicacion": "Correcto. Probar se centra en detectar defectos mediante la ejecución/análisis; depurar es la actividad de los desarrolladores que localiza, analiza y corrige la causa raíz del defecto que provocó el fallo."
+        "explicacion": "Correcto. Son actividades distintas; tras corregir, la prueba de confirmación comprueba si se resolvió el problema."
       },
       {
-        "texto": "Probar y depurar son exactamente lo mismo",
+        "texto": "La prueba debe modificar el código para que el resultado pase",
         "correcta": false,
-        "explicacion": "No. Son actividades diferentes: probar puede desencadenar fallos, pero es depurar quien los diagnostica y corrige su causa raíz."
+        "explicacion": "Incorrecto. Corregir la causa del fallo es depuración, no la actividad de prueba."
       },
       {
-        "texto": "Depurar encuentra defectos; probar los corrige",
+        "texto": "Depurar es medir la cobertura de requisitos",
         "correcta": false,
-        "explicacion": "No. Es al revés: la prueba es quien detecta los defectos; la depuración los localiza y corrige."
+        "explicacion": "Incorrecto. La cobertura es una medida de prueba."
       },
       {
-        "texto": "Probar solo lo hacen los testers; depurar solo lo hacen los desarrolladores",
+        "texto": "La diferencia depende exclusivamente de quién realiza la actividad",
         "correcta": false,
-        "explicacion": "No. Aunque depurar la suele hacer quien desarrolla, los testers también pueden probar y contribuir al análisis; la distinción no es de \"quién\" lo hace, sino de qué actividad es cada una."
+        "explicacion": "Incorrecto. Los roles no definen por sí solos la actividad."
       }
-    ]
+    ],
+    "nota": "Son actividades distintas; tras corregir, la prueba de confirmación comprueba si se resolvió el problema."
   },
   {
     "id": "ctfl-e01-q03",
-    "enunciado": "Un programador se distrae y escribe una condición incorrecta en un bucle. Más tarde, durante la ejecución, el sistema muestra resultados incorrectos. Según la terminología ISTQB, ¿cómo se denomina cada elemento?",
+    "enunciado": "Por presión de tiempo, una persona interpreta mal una regla y escribe una condición invertida. Al ejecutar el programa, se aplica un descuento incorrecto. ¿Qué clasificación es adecuada si el análisis confirma que la presión de tiempo es la razón fundamental?",
     "facetas": {
       "capitulo": "cap1",
       "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §1.2.3, pp. 18–19; FL-1.2.3 (K2).",
     "origen": "autorada",
     "opciones": [
       {
-        "texto": "La distracción es un error, la condición incorrecta es un defecto, el resultado incorrecto es un fallo",
+        "texto": "Presión = defecto; equivocación = fallo; condición = error; descuento = causa raíz",
+        "correcta": false,
+        "explicacion": "Incorrecto. La presión es un factor causal, no un defecto del producto."
+      },
+      {
+        "texto": "Presión = causa raíz; interpretación equivocada = error; condición invertida = defecto; descuento incorrecto observado = fallo",
         "correcta": true,
-        "explicacion": "Correcto. Según ISTQB: una persona comete un error (la distracción) que introduce un defecto (la condición incorrecta en el código, también llamado bug o fault); al ejecutarlo en condiciones concretas se manifiesta como un fallo (los resultados incorrectos)."
+        "explicacion": "Correcto. La equivocación humana introduce un defecto del producto de trabajo que, bajo las condiciones descritas, da lugar al fallo observado."
       },
       {
-        "texto": "La distracción es un fallo, la condición incorrecta es un error, el resultado incorrecto es un defecto",
+        "texto": "Presión = fallo; interpretación = defecto; condición = causa raíz; descuento = error",
         "correcta": false,
-        "explicacion": "No. Mezcla los términos: el fallo no es la distracción (causa humana), la condición incorrecta no es un \"error\" en el código (es el defecto) y el resultado incorrecto es la manifestación (fallo), no el defecto."
+        "explicacion": "Incorrecto. La condición invertida es el defecto y el descuento incorrecto es el fallo."
       },
       {
-        "texto": "La distracción es un defecto, la condición incorrecta es un fallo, el resultado incorrecto es un error",
+        "texto": "Presión = error; interpretación = fallo; condición = defecto; descuento = causa raíz",
         "correcta": false,
-        "explicacion": "No. La distracción es una acción humana (error) que crea el defecto; la condición incorrecta es el defecto y el resultado incorrecto es el fallo observable."
-      },
-      {
-        "texto": "La distracción es una causa raíz, la condición incorrecta es un fallo, el resultado incorrecto es un error",
-        "correcta": false,
-        "explicacion": "No. La causa raíz es el origen último del defecto (podría rastrearse hasta la distracción, pero no es la denominación estándar del elemento), y fallo/error están intercambiados."
+        "explicacion": "Incorrecto. La causa raíz es la razón fundamental confirmada, no el resultado observable."
       }
-    ]
+    ],
+    "nota": "La equivocación humana introduce un defecto del producto de trabajo que, bajo las condiciones descritas, da lugar al fallo observado."
   },
   {
     "id": "ctfl-e01-q04",
-    "enunciado": "¿Cuál de los siguientes principios de prueba establece que las pruebas exhaustivas son imposibles?",
+    "enunciado": "Un equipo pretende probar todas las combinaciones de un sistema complejo, aunque el número es inabarcable. ¿Qué principio orienta mejor la decisión?",
     "facetas": {
       "capitulo": "cap1",
       "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §1.3.1, p. 20; FL-1.3.1 (K2).",
     "origen": "autorada",
     "opciones": [
       {
-        "texto": "La paradoja del pesticida",
+        "texto": "Las pruebas se desgastan",
         "correcta": false,
-        "explicacion": "No. La paradoja del pesticida se refiere a que repetir las mismas pruebas hace que dejen de descubrir defectos nuevos, no a la imposibilidad de probar todo."
+        "explicacion": "Incorrecto. El desgaste afecta a la detección de nuevos defectos al repetir pruebas."
       },
       {
-        "texto": "La agrupación de defectos",
+        "texto": "Los defectos se agrupan",
         "correcta": false,
-        "explicacion": "No. La agrupación de defectos afirma que un pequeño número de módulos contiene la mayoría de defectos (Pareto), no que probar todo sea imposible."
+        "explicacion": "Incorrecto. La agrupación describe la concentración de defectos o fallos."
       },
       {
-        "texto": "Las pruebas exhaustivas son imposibles",
+        "texto": "La prueba exhaustiva es imposible salvo en casos triviales",
         "correcta": true,
-        "explicacion": "Correcto. Es uno de los siete principios: probar todas las combinaciones de entradas, estados y precondiciones es imposible; hay que priorizar los esfuerzos según el riesgo."
+        "explicacion": "Correcto. En sistemas no triviales se seleccionan y priorizan pruebas usando técnicas y riesgos."
       },
       {
-        "texto": "La prueba depende del contexto",
+        "texto": "La falacia de la ausencia de defectos",
         "correcta": false,
-        "explicacion": "No. Ese principio indica que la estrategia de prueba debe adaptarse al contexto (una app web no se prueba igual que un sistema crítico), pero no habla de la imposibilidad de probarlo todo."
+        "explicacion": "Incorrecto. La falacia se refiere a que verificar requisitos no garantiza satisfacer necesidades."
       }
-    ]
+    ],
+    "nota": "En sistemas no triviales se seleccionan y priorizan pruebas usando técnicas y riesgos."
   },
   {
     "id": "ctfl-e01-q05",
@@ -139,7 +142,7 @@
       "capitulo": "cap1",
       "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §1.3.1, p. 20; FL-1.3.1 (K2).",
     "origen": "autorada",
     "opciones": [
       {
@@ -150,7 +153,7 @@
       {
         "texto": "Un pequeño número de módulos contiene la mayoría de los defectos",
         "correcta": true,
-        "explicacion": "Correcto. El principio de agrupación de defectos (basado en la ley de Pareto) afirma que una pequeña parte de las áreas o módulos concentra la mayoría de los defectos encontrados."
+        "explicacion": "Correcto. Una pequeña parte de los componentes suele contener la mayoría de defectos descubiertos o causar la mayoría de fallos operativos; ilustra el principio de Pareto, sin exigir un porcentaje fijo."
       },
       {
         "texto": "Los defectos se distribuyen uniformemente entre todos los módulos",
@@ -160,41 +163,42 @@
       {
         "texto": "Los módulos más grandes siempre tienen más defectos",
         "correcta": false,
-        "explicacion": "No. El tamaño no determina por sí solo la cantidad de defectos: la complejidad, la frecuencia de cambios y la densidad de código influyen más."
+        "explicacion": "No. El tamaño por sí solo no garantiza mayor número de defectos; la agrupación se observa o estima y sirve para orientar la prueba basada en riesgos."
       }
     ]
   },
   {
     "id": "ctfl-e01-q06",
-    "enunciado": "¿Cuál de las siguientes NO es una actividad del proceso de prueba según ISTQB?",
+    "enunciado": "Los casos ya están diseñados. El equipo prepara datos, crea guiones, agrupa casos en procedimientos y comprueba la configuración del entorno. ¿A qué actividad corresponde principalmente ese trabajo?",
     "facetas": {
       "capitulo": "cap1",
       "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §1.4.1, pp. 21–22; FL-1.4.1 (K2).",
     "origen": "autorada",
     "opciones": [
       {
-        "texto": "Planificación de la prueba",
+        "texto": "Análisis de la prueba",
         "correcta": false,
-        "explicacion": "Correcta, pero no es la respuesta. La planificación sí es una actividad del proceso de prueba (definir objetivos, estrategia, recursos y cronograma)."
-      },
-      {
-        "texto": "Análisis y diseño de la prueba",
-        "correcta": false,
-        "explicacion": "Correcta, pero no es la respuesta. El análisis (identificar condiciones de prueba) y el diseño (crear casos de prueba) son actividades del proceso."
-      },
-      {
-        "texto": "Codificación del software",
-        "correcta": true,
-        "explicacion": "Correcto. La codificación es una actividad de desarrollo, no de prueba. El proceso de prueba incluye: planificación, monitorización y control, análisis, diseño, implementación, ejecución y compleción."
+        "explicacion": "Incorrecto. El análisis identifica y prioriza condiciones a partir de la base de prueba."
       },
       {
         "texto": "Compleción de la prueba",
         "correcta": false,
-        "explicacion": "Correcta, pero no es la respuesta. La compleción es la última actividad del proceso (cerrar y reportar, garantizar que quedó documentado)."
+        "explicacion": "Incorrecto. La compleción archiva productos y extrae lecciones en hitos."
+      },
+      {
+        "texto": "Monitorización de la prueba",
+        "correcta": false,
+        "explicacion": "Incorrecto. La monitorización compara el avance con el plan."
+      },
+      {
+        "texto": "Implementación de la prueba",
+        "correcta": true,
+        "explicacion": "Correcto. La implementación prepara los productos y el entorno necesarios para ejecutar los casos."
       }
-    ]
+    ],
+    "nota": "La implementación prepara los productos y el entorno necesarios para ejecutar los casos."
   },
   {
     "id": "ctfl-e01-q07",
@@ -203,7 +207,7 @@
       "capitulo": "cap1",
       "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §1.4.4, p. 24; FL-1.4.4 (K2).",
     "origen": "autorada",
     "opciones": [
       {

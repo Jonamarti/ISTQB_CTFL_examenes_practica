@@ -5,67 +5,69 @@
   g.PREGUNTAS.push(...[
   {
     "id": "ctfl-e03-q01",
-    "enunciado": "Un equipo de prueba ha estado ejecutando el mismo conjunto de pruebas durante varias iteraciones y ya no encuentra defectos nuevos. ¿Qué principio de prueba explica esta situación?",
+    "enunciado": "Después de muchas iteraciones, los mismos datos de prueba apenas permiten descubrir defectos nuevos. ¿Qué medida encaja con el principio «las pruebas se desgastan»?",
     "facetas": {
       "capitulo": "cap1",
       "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §1.3.1, p. 20; FL-1.3.1 (K2).",
     "origen": "autorada",
     "opciones": [
       {
-        "texto": "Pruebas tempranas",
+        "texto": "Congelar para siempre los datos",
         "correcta": false,
-        "explicacion": "No. El principio de pruebas tempranas se refiere a que probar pronto ahorra costes, no a que dejen de aparecer defectos nuevos."
+        "explicacion": "Incorrecto. Los datos pueden necesitar revisión."
       },
       {
-        "texto": "Paradoja del pesticida",
+        "texto": "Actualizar datos y casos existentes e incorporar pruebas nuevas cuando sea necesario",
         "correcta": true,
-        "explicacion": "Correcto. La paradoja del pesticida explica que repetir las mismas pruebas hace que dejen de descubrir defectos nuevos; es necesario revisar y actualizar el conjunto de pruebas."
+        "explicacion": "Correcto. Modificar datos y diseñar nuevos casos puede ayudar a encontrar defectos no descubiertos."
       },
       {
-        "texto": "Agrupación de defectos",
+        "texto": "Aumentar exclusivamente el número de ejecuciones de los mismos casos",
         "correcta": false,
-        "explicacion": "No. La agrupación de defectos afirma que la mayoría de defectos se concentran en pocas áreas, no que desaparezcan con la repetición."
+        "explicacion": "Incorrecto. Repetir sin cambios no aborda por sí mismo el desgaste."
       },
       {
-        "texto": "La prueba depende del contexto",
+        "texto": "Eliminar todas las pruebas automatizadas",
         "correcta": false,
-        "explicacion": "No. Ese principio afirma que la estrategia depende del contexto, no explica la pérdida de eficacia por repetición."
+        "explicacion": "Incorrecto. La regresión automatizada repetida sigue siendo útil."
       }
-    ]
+    ],
+    "nota": "Modificar datos y diseñar nuevos casos puede ayudar a encontrar defectos no descubiertos."
   },
   {
     "id": "ctfl-e03-q02",
-    "enunciado": "¿Cuál de las siguientes afirmaciones sobre probar y depurar es CORRECTA?",
+    "enunciado": "En una revisión estática se identifica directamente una condición incorrecta en el código. ¿Qué diferencia existe respecto a depurar un fallo provocado por prueba dinámica?",
     "facetas": {
       "capitulo": "cap1",
       "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §1.1.2, p. 17; FL-1.1.2 (K2).",
     "origen": "autorada",
     "opciones": [
       {
-        "texto": "La depuración incluye la corrección de la causa raíz del defecto",
+        "texto": "Hay que ejecutar el defecto hasta observar un fallo antes de corregirlo",
+        "correcta": false,
+        "explicacion": "Incorrecto. La prueba estática identifica el defecto directamente."
+      },
+      {
+        "texto": "Una revisión estática no puede detectar defectos",
+        "correcta": false,
+        "explicacion": "Incorrecto. Puede encontrar defectos en productos de trabajo sin ejecutarlos."
+      },
+      {
+        "texto": "La corrección se considera parte de ejecutar una prueba dinámica",
+        "correcta": false,
+        "explicacion": "Incorrecto. La eliminación del defecto pertenece a la depuración."
+      },
+      {
+        "texto": "Puede eliminarse el defecto directamente, sin reproducir ni diagnosticar previamente un fallo",
         "correcta": true,
-        "explicacion": "Correcto. Depurar es la actividad que localiza y corrige la causa raíz del defecto que produjo el fallo; probar solo lo detecta."
-      },
-      {
-        "texto": "Probar y depurar son actividades idénticas",
-        "correcta": false,
-        "explicacion": "No. Probar busca defectos; depurar los diagnostica y corrige. Son actividades distintas."
-      },
-      {
-        "texto": "La depuración encuentra defectos mediante la ejecución de pruebas",
-        "correcta": false,
-        "explicacion": "No. Esa descripción corresponde a la prueba: la depuración viene DESPUÉS para analizar y corregir."
-      },
-      {
-        "texto": "Probar repara los defectos encontrados",
-        "correcta": false,
-        "explicacion": "No. Probar detecta y reporta; quien repara es depurando (desarrollo)."
+        "explicacion": "Correcto. No se necesita reproducir ni diagnosticar un fallo cuando el defecto ya fue identificado estáticamente."
       }
-    ]
+    ],
+    "nota": "No se necesita reproducir ni diagnosticar un fallo cuando el defecto ya fue identificado estáticamente."
   },
   {
     "id": "ctfl-e03-q03",
@@ -74,7 +76,7 @@
       "capitulo": "cap1",
       "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §1.2.1, p. 18; FL-1.2.1 (K2).",
     "origen": "autorada",
     "opciones": [
       {
@@ -90,7 +92,7 @@
       {
         "texto": "Identificando defectos tempranamente para reducir costes de corrección",
         "correcta": true,
-        "explicacion": "Correcto. La prueba contribuye al éxito detectando defectos lo antes posible, lo que abarata su corrección y reduce el riesgo de fallos en producción."
+        "explicacion": "Correcto. Detectar defectos pronto permite corregirlos mediante depuración y puede reducir costes y riesgos; la prueba contribuye indirectamente a la mejora del producto."
       },
       {
         "texto": "Eliminando la necesidad de desarrolladores",
@@ -101,67 +103,69 @@
   },
   {
     "id": "ctfl-e03-q04",
-    "enunciado": "¿Cuál es la diferencia entre un fallo y un defecto?",
+    "enunciado": "Una especificación de requisitos incluye por equivocación una tasa del 15 % en vez del 5 % acordado. La revisión descubre la discrepancia antes de implementar. ¿Qué se ha encontrado?",
     "facetas": {
       "capitulo": "cap1",
       "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §1.2.3, pp. 18–19; FL-1.2.3 (K2).",
     "origen": "autorada",
     "opciones": [
       {
-        "texto": "Son el mismo concepto",
-        "correcta": false,
-        "explicacion": "No. Son conceptos distintos: el defecto es la causa en el código y el fallo es su efecto observable."
-      },
-      {
-        "texto": "Un defecto es una anomalía en el código; un fallo es la manifestación observable del defecto durante la ejecución",
+        "texto": "Un defecto de un producto de trabajo, sin necesidad de que exista un fallo en ejecución",
         "correcta": true,
-        "explicacion": "Correcto. El defecto (bug/fault) es la anomalía, normalmente en el código, introducida por un error; el fallo es el comportamiento erróneo que se observa al ejecutarlo."
+        "explicacion": "Correcto. La especificación es un producto de trabajo y puede contener defectos."
       },
       {
-        "texto": "Un fallo está en el código; un defecto es observable en la ejecución",
+        "texto": "Un fallo operativo ya observado",
         "correcta": false,
-        "explicacion": "No. Está invertido: el defecto está en el código y el fallo se observa en la ejecución."
+        "explicacion": "Incorrecto. No se describe ninguna ejecución ni fallo observado."
       },
       {
-        "texto": "Un defecto siempre causa un fallo inmediato",
+        "texto": "La demostración de que el producto final no tendrá defectos",
         "correcta": false,
-        "explicacion": "No. Un defecto solo se manifiesta como fallo cuando se ejecuta en las condiciones adecuadas; puede permanecer latente mucho tiempo."
+        "explicacion": "Incorrecto. La revisión no demuestra ausencia futura de defectos."
+      },
+      {
+        "texto": "Un defecto exclusivamente posible en código ejecutable",
+        "correcta": false,
+        "explicacion": "Incorrecto. Los defectos también existen en documentación y artefactos de soporte."
       }
-    ]
+    ],
+    "nota": "La especificación es un producto de trabajo y puede contener defectos."
   },
   {
     "id": "ctfl-e03-q05",
-    "enunciado": "¿Qué principio de prueba indica que un sistema que funciona perfectamente pero no satisface las necesidades del usuario no tiene valor?",
+    "enunciado": "Un sistema verifica todas las reglas especificadas de un informe, pero los usuarios necesitaban otro tipo de informe para realizar su trabajo. ¿Qué principio explica que verificar no sea suficiente?",
     "facetas": {
       "capitulo": "cap1",
       "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §1.3.1, p. 20; FL-1.3.1 (K2).",
     "origen": "autorada",
     "opciones": [
       {
-        "texto": "Pruebas tempranas",
+        "texto": "La prueba depende del contexto exclusivamente",
         "correcta": false,
-        "explicacion": "No. El principio de pruebas tempranas habla de empezar a probar pronto, no de la satisfacción del usuario."
+        "explicacion": "Incorrecto. El contexto influye en el enfoque, pero el supuesto contrasta requisitos verificados y necesidades no satisfechas."
       },
       {
-        "texto": "Falacia de ausencia de errores",
+        "texto": "Falacia de la ausencia de defectos",
         "correcta": true,
-        "explicacion": "Correcto. La falacia de ausencia de errores: encontrar y corregir defectos no sirve de nada si el sistema no es usable ni satisface las necesidades del usuario (que no haya errores detectados no implica valor)."
+        "explicacion": "Correcto. Además de verificar lo especificado, hay que validar necesidades y objetivos de negocio."
       },
       {
-        "texto": "Agrupación de defectos",
+        "texto": "Las pruebas se desgastan",
         "correcta": false,
-        "explicacion": "No. La agrupación de defectos habla de dónde se concentran los defectos, no del valor para el usuario."
+        "explicacion": "Incorrecto. No se describe repetición de pruebas."
       },
       {
-        "texto": "Pruebas exhaustivas son imposibles",
+        "texto": "Los defectos se agrupan",
         "correcta": false,
-        "explicacion": "No. Ese principio trata de la imposibilidad de probarlo todo, no del valor para el usuario."
+        "explicacion": "Incorrecto. No se describe concentración de defectos."
       }
-    ]
+    ],
+    "nota": "Además de verificar lo especificado, hay que validar necesidades y objetivos de negocio."
   },
   {
     "id": "ctfl-e03-q06",
@@ -170,7 +174,7 @@
       "capitulo": "cap1",
       "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §1.4.1, pp. 21–22; FL-1.4.1 (K2).",
     "origen": "autorada",
     "opciones": [
       {
@@ -181,12 +185,12 @@
       {
         "texto": "Diseño de la prueba",
         "correcta": false,
-        "explicacion": "No. En el diseño se crean y priorizan casos y datos de prueba."
+        "explicacion": "No. El diseño elabora casos y define requisitos de datos y entorno; la implementación crea o adquiere los datos y prepara el entorno."
       },
       {
         "texto": "Ejecución de la prueba",
         "correcta": true,
-        "explicacion": "Correcto. En la ejecución se ejecutan los casos y se comparan los resultados reales con los esperados para decidir si la prueba pasa o falla."
+        "explicacion": "Correcto. En ejecución se comparan resultados reales y esperados, se registran resultados y se analizan anomalías."
       },
       {
         "texto": "Planificación de la prueba",
@@ -197,35 +201,36 @@
   },
   {
     "id": "ctfl-e03-q07",
-    "enunciado": "¿Cuál de los siguientes es un producto de prueba según ISTQB?",
+    "enunciado": "En el catálogo de productos de trabajo de §1.4.3, ¿cuál es una salida típica del diseño de la prueba?",
     "facetas": {
       "capitulo": "cap1",
       "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §1.4.3, p. 23; FL-1.4.3 (K2).",
     "origen": "autorada",
     "opciones": [
       {
-        "texto": "Código fuente",
+        "texto": "Registro de las ejecuciones realizadas",
         "correcta": false,
-        "explicacion": "No. El código fuente es un producto de desarrollo, no un producto de prueba."
+        "explicacion": "Incorrecto. Los registros son productos de ejecución."
       },
       {
-        "texto": "Manual de usuario",
+        "texto": "Informe de compleción",
         "correcta": false,
-        "explicacion": "No. El manual de usuario es documentación del producto, no un producto de prueba."
+        "explicacion": "Incorrecto. El informe de compleción se produce en esa actividad."
       },
       {
-        "texto": "Caso de prueba",
+        "texto": "Calendario de ejecución de los procedimientos",
+        "correcta": false,
+        "explicacion": "Incorrecto. El calendario de ejecución se prepara en implementación."
+      },
+      {
+        "texto": "Casos de prueba priorizados y requisitos de datos de prueba",
         "correcta": true,
-        "explicacion": "Correcto. Son productos de prueba: el plan, las condiciones, los casos, los procedimientos y los informes, entre otros."
-      },
-      {
-        "texto": "Especificación de requisitos",
-        "correcta": false,
-        "explicacion": "No. La especificación de requisitos es la base de prueba (entrada), no un producto de prueba."
+        "explicacion": "Correcto. El diseño elabora condiciones en casos y define requisitos de datos y entorno."
       }
-    ]
+    ],
+    "nota": "El diseño elabora condiciones en casos y define requisitos de datos y entorno."
   },
   {
     "id": "ctfl-e03-q08",

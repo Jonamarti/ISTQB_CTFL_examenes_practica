@@ -10,7 +10,7 @@
       "capitulo": "cap1",
       "nivel": "K1"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §1.1.1, pp. 16–17; FL-1.1.1 (K1).",
     "origen": "autorada",
     "opciones": [
       {
@@ -26,7 +26,7 @@
       {
         "texto": "Reemplazar al equipo de desarrollo en la corrección de errores",
         "correcta": false,
-        "explicacion": "No. La prueba detecta y reporta; la corrección es responsabilidad del desarrollo (depuración)."
+        "explicacion": "No. La corrección de defectos corresponde a la depuración, no a la prueba, con independencia de quién la realice."
       },
       {
         "texto": "Asegurar que el software se entregará antes del plazo previsto",
@@ -42,7 +42,7 @@
       "capitulo": "cap1",
       "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §1.2.3, pp. 18–19; FL-1.2.3 (K2).",
     "origen": "autorada",
     "opciones": [
       {
@@ -53,7 +53,7 @@
       {
         "texto": "El cálculo erróneo es el defecto; el resultado incorrecto es el fallo",
         "correcta": true,
-        "explicacion": "Correcto. El defecto es la anomalía en el código (cálculo erróneo); el fallo es la manifestación observable del defecto durante la ejecución (resultado incorrecto)."
+        "explicacion": "Correcto. La fórmula incorrecta es un defecto del producto de trabajo; el comportamiento incorrecto observado al ejecutarlo es un fallo."
       },
       {
         "texto": "Ambos son la misma cosa: un defecto",
@@ -61,7 +61,7 @@
         "explicacion": "No. Son conceptos distintos: uno está en el producto (defecto) y el otro es observable al ejecutar (fallo)."
       },
       {
-        "texto": "El cálculo errócono es un error humano; el resultado incorrecto es un defecto",
+        "texto": "El cálculo erróneo es un error humano; el resultado incorrecto es un defecto",
         "correcta": false,
         "explicacion": "No. El error humano es la acción que creó el defecto; el defecto está en el código y el fallo es observable."
       }
@@ -74,23 +74,23 @@
       "capitulo": "cap1",
       "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §1.3.1, p. 20; FL-1.3.1 (K2).",
     "origen": "autorada",
     "opciones": [
       {
-        "texto": "Paradoja del pesticida",
+        "texto": "Las pruebas se desgastan",
         "correcta": false,
-        "explicacion": "No. La paradoja del pesticida habla de la pérdida de eficacia de las pruebas repetidas."
+        "explicacion": "No. La principio de que las pruebas se desgastan habla de la pérdida de eficacia de las pruebas repetidas."
       },
       {
-        "texto": "Falacia de ausencia de errores",
+        "texto": "Falacia de la ausencia de defectos",
         "correcta": false,
         "explicacion": "No. La falacia advierte que un sistema sin errores conocidos puede no ser utilizable."
       },
       {
         "texto": "Agrupación de defectos",
         "correcta": true,
-        "explicacion": "Correcto. El principio de agrupación de defectos (basado en la ley de Pareto 80/20) establece que un pequeño porcentaje de módulos contiene la mayoría de los defectos."
+        "explicacion": "Correcto. El syllabus describe una concentración frecuente de defectos descubiertos o fallos operativos en pocos componentes. Es una ilustración de Pareto, no una proporción 80/20 obligatoria."
       },
       {
         "texto": "Pruebas dependientes del contexto",
@@ -101,131 +101,135 @@
   },
   {
     "id": "ctfl-e07-q04",
-    "enunciado": "¿Cuál es una característica de una buena práctica de prueba?",
+    "enunciado": "En el enfoque de equipo completo, ¿quién puede asumir una tarea de prueba?",
     "facetas": {
       "capitulo": "cap1",
-      "nivel": "K2"
+      "nivel": "K1"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §1.5.2, pp. 25–26; FL-1.5.2 (K1).",
     "origen": "autorada",
     "opciones": [
       {
-        "texto": "Ejecutar las mismas pruebas una y otra vez hasta encontrar todos los defectos",
-        "correcta": false,
-        "explicacion": "No. Repetir las mismas pruebas es ineficaz por la paradoja del pesticida; hay que actualizarlas."
-      },
-      {
-        "texto": "Incluir tanto prueba dinámica como estática durante el ciclo de vida",
+        "texto": "Cualquier integrante que posea los conocimientos y competencias necesarios",
         "correcta": true,
-        "explicacion": "Correcto. Las buenas prácticas combinan ambas: la estática (revisiones, análisis) para defectos tempranos y la dinámica (ejecución) para defectos de comportamiento."
+        "explicacion": "Correcto. El equipo comparte la responsabilidad de la calidad; los probadores pueden transferir sus conocimientos."
       },
       {
-        "texto": "Realizar todas las pruebas al final del proyecto",
+        "texto": "Exclusivamente una persona con el cargo formal de probador",
         "correcta": false,
-        "explicacion": "No. Las pruebas al final son tardías y caras; el enfoque recomendado es el shift-left."
+        "explicacion": "Incorrecto. El enfoque no restringe tareas a un único cargo."
       },
       {
-        "texto": "Evitar documentar los resultados de la prueba",
+        "texto": "Sólo el jefe de desarrollo",
         "correcta": false,
-        "explicacion": "No. La documentación es esencial para trazabilidad, comunicación y aprendizaje del proyecto."
+        "explicacion": "Incorrecto. La asignación depende de competencias."
+      },
+      {
+        "texto": "Nadie del equipo; todas las pruebas deben externalizarse",
+        "correcta": false,
+        "explicacion": "Incorrecto. Algunos contextos requieren independencia elevada, pero no es una obligación universal."
       }
-    ]
+    ],
+    "nota": "El equipo comparte la responsabilidad de la calidad; los probadores pueden transferir sus conocimientos."
   },
   {
     "id": "ctfl-e07-q05",
-    "enunciado": "¿Qué nivel de independencia de la prueba aporta la mayor objetividad y menor sesgo?",
+    "enunciado": "Un proyecto desea beneficiarse de la familiaridad del autor y de las perspectivas de probadores independientes. ¿Qué organización de pruebas recomienda normalmente CTFL?",
     "facetas": {
       "capitulo": "cap1",
       "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §1.5.3, p. 26; FL-1.5.3 (K2).",
     "origen": "autorada",
     "opciones": [
       {
-        "texto": "El desarrollador que escribió el código se prueba a sí mismo",
+        "texto": "Sustituir toda prueba del autor por pruebas externas",
         "correcta": false,
-        "explicacion": "No. Es el nivel de menor independencia y mayor sesgo."
+        "explicacion": "Incorrecto. La familiaridad del autor puede ayudar a descubrir defectos."
       },
       {
-        "texto": "Un par del mismo equipo de desarrollo",
+        "texto": "Usar exclusivamente pruebas del autor",
         "correcta": false,
-        "explicacion": "No. Aporta cierta independencia, pero menos que un rol externo."
+        "explicacion": "Incorrecto. Se desaprovecharían perspectivas diferentes."
       },
       {
-        "texto": "Un tester independiente externo a la organización",
+        "texto": "Combinar varios niveles de independencia, adecuados al contexto",
         "correcta": true,
-        "explicacion": "Correcto. Un tester externo es el nivel con máxima independencia, menor sesgo y mayor objetividad."
+        "explicacion": "Correcto. Para la mayoría de proyectos se recomienda combinar grados de independencia."
       },
       {
-        "texto": "El director del proyecto que supervisa la prueba",
+        "texto": "Elegir siempre el nivel más alto para todas las pruebas",
         "correcta": false,
-        "explicacion": "No. El director puede tener conflictos de interés entre calidad y plazos/presupuesto."
+        "explicacion": "Incorrecto. El contexto determina qué grado resulta apropiado; no existe un único nivel óptimo."
       }
-    ]
+    ],
+    "nota": "Para la mayoría de proyectos se recomienda combinar grados de independencia."
   },
   {
     "id": "ctfl-e07-q06",
-    "enunciado": "Un equipo de prueba ejecuta 500 casos de prueba y encuentra 15 defectos. Sin embargo, la dirección se sorprende cuando los usuarios reportan 30 defectos más en producción. ¿Qué afirmación es más coherente con la situación?",
+    "enunciado": "Una suite pasa todos los casos planificados y el equipo afirma que no puede haber ningún defecto. ¿Qué principio refuta más directamente esa conclusión?",
     "facetas": {
       "capitulo": "cap1",
       "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §1.3.1, p. 20; FL-1.3.1 (K2).",
     "origen": "autorada",
     "opciones": [
       {
-        "texto": "Las pruebas exhaustivas son imposibles; siempre puede haber defectos no detectados",
+        "texto": "Las pruebas se desgastan",
+        "correcta": false,
+        "explicacion": "Incorrecto. El desgaste trata la detección de nuevos defectos al repetir pruebas."
+      },
+      {
+        "texto": "La prueba muestra la presencia de defectos, no su ausencia",
         "correcta": true,
-        "explicacion": "Correcto. Este escenario ilustra que probarlo todo es imposible y siempre existe un riesgo residual de defectos no detectados, especialmente en áreas no cubiertas por las pruebas."
+        "explicacion": "Correcto. Un conjunto sin fallos observados no demuestra que el objeto carezca de defectos."
       },
       {
-        "texto": "La prueba de aceptación siempre detecta todos los defectos",
+        "texto": "Los defectos se agrupan",
         "correcta": false,
-        "explicacion": "No. Ninguna fase de prueba garantiza la detección completa de defectos."
+        "explicacion": "Incorrecto. La agrupación describe su concentración."
       },
       {
-        "texto": "Los usuarios finales no deberían encontrar defectos",
+        "texto": "La prueba depende del contexto",
         "correcta": false,
-        "explicacion": "No. Es normal que los usuarios encuentren defectos que las pruebas formales no cubrieron."
-      },
-      {
-        "texto": "Los 15 defectos encontrados invalidan todo el trabajo de prueba",
-        "correcta": false,
-        "explicacion": "No. La prueba reduce el riesgo, pero no lo elimina; encontrar defectos es parte del proceso normal."
+        "explicacion": "Incorrecto. El contexto influye en el enfoque, pero el principio sobre presencia y ausencia refuta directamente la conclusión."
       }
-    ]
+    ],
+    "nota": "Un conjunto sin fallos observados no demuestra que el objeto carezca de defectos."
   },
   {
     "id": "ctfl-e07-q07",
-    "enunciado": "¿Cuál de los siguientes describe correctamente la relación entre los defectos encontrados y el coste de corrección a lo largo del ciclo de vida?",
+    "enunciado": "Se detecta un defecto de especificación después de haber derivado numerosos productos de trabajo de ella. ¿Por qué la prueba temprana podría haber ahorrado tiempo y dinero?",
     "facetas": {
       "capitulo": "cap1",
       "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §1.3.1, p. 20; FL-1.3.1 (K2).",
     "origen": "autorada",
     "opciones": [
       {
-        "texto": "El coste es el mismo en cualquier fase del desarrollo",
+        "texto": "Porque el coste crece siempre según una fórmula exponencial",
         "correcta": false,
-        "explicacion": "No. El coste de corrección crece exponencialmente cuanto más tarde se detecta el defecto."
+        "explicacion": "Incorrecto. El syllabus no establece una ley matemática universal de crecimiento del coste."
       },
       {
-        "texto": "Es más barato corregir defectos detectados en producción que en fase de requisitos",
+        "texto": "Porque los defectos de requisitos sólo se pueden corregir antes de programar",
         "correcta": false,
-        "explicacion": "No. Es al revés: en producción el coste es máximo por cambios, retrabajo y daños colaterales."
+        "explicacion": "Incorrecto. También pueden corregirse después, aunque puede haber más retrabajo."
       },
       {
-        "texto": "El coste de corrección crece cuanto más tarde se detecta el defecto",
+        "texto": "Porque detectar temprano garantiza cero fallos operativos",
+        "correcta": false,
+        "explicacion": "Incorrecto. No se garantiza ausencia de fallos."
+      },
+      {
+        "texto": "Porque eliminarlo antes puede evitar defectos derivados, retrabajo y costes de fallos posteriores",
         "correcta": true,
-        "explicacion": "Correcto. La curva de coste de corrección muestra que un defecto detectado en requisitos cuesta mucho menos que uno detectado en producción."
-      },
-      {
-        "texto": "Detectar defectos tempranos siempre es más caro que detectarlos tarde",
-        "correcta": false,
-        "explicacion": "No. Es al revés: detectar temprano reduce el coste de corrección, re-trabajo y daños colaterales."
+        "explicacion": "Correcto. El principio explica el ahorro mediante prevención de propagación y reducción de costes de calidad."
       }
-    ]
+    ],
+    "nota": "El principio explica el ahorro mediante prevención de propagación y reducción de costes de calidad."
   },
   {
     "id": "ctfl-e07-q08",

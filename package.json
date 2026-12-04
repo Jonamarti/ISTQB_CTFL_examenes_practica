@@ -11,7 +11,7 @@
     "humo": "quiz-humo web/ctfl",
     "build": "npm run generar-txt && npm run validar-txt && npm run blueprint && npm run validar-tecnicas && npm run validar && npm run construir",
     "test": "npm run build && npm run humo",
-    "validar-tecnicas": "node --test scripts/tecnicas-caja-negra.test.js scripts/tecnicas-decision-estados.test.js scripts/gestion-pruebas.test.js scripts/colaboracion.test.js",
+    "validar-tecnicas": "node --test scripts/tecnicas-caja-negra.test.js scripts/tecnicas-decision-estados.test.js scripts/gestion-pruebas.test.js scripts/colaboracion.test.js scripts/fundamentos.test.js",
     "validar-txt": "node scripts/validar-txt.js"
   },
   "license": "MIT",

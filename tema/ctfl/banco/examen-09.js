@@ -10,16 +10,16 @@
       "capitulo": "cap1",
       "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §1.3.1, p. 20; FL-1.3.1 (K2).",
     "origen": "autorada",
     "opciones": [
       {
-        "texto": "Falacia de ausencia de errores",
+        "texto": "Falacia de la ausencia de defectos",
         "correcta": true,
-        "explicacion": "Correcto. La falacia de ausencia de errores: que el sistema pase las pruebas sin errores no implica que sea válido; si no satisface las necesidades del usuario, no tiene valor."
+        "explicacion": "Correcto. Aunque las pruebas realizadas no revelen defectos, verificar lo especificado no asegura satisfacer necesidades ni objetivos de negocio. También debe validarse."
       },
       {
-        "texto": "Paradoja del pesticida",
+        "texto": "Las pruebas se desgastan",
         "correcta": false,
         "explicacion": "No. Esa paradoja habla de las pruebas repetidas que pierden eficacia, no de la validez del producto."
       },
@@ -29,7 +29,7 @@
         "explicacion": "No. La agrupación describe la concentración de defectos en pocas áreas."
       },
       {
-        "texto": "Pruebas exhaustivas imposibles",
+        "texto": "La prueba exhaustiva es imposible",
         "correcta": false,
         "explicacion": "No. Ese principio trata de la imposibilidad de probar todo, no de la validez del producto."
       }
@@ -42,7 +42,7 @@
       "capitulo": "cap1",
       "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §1.2.3, pp. 18–19; FL-1.2.3 (K2).",
     "origen": "autorada",
     "opciones": [
       {
@@ -63,74 +63,76 @@
       {
         "texto": "Una causa raíz",
         "correcta": false,
-        "explicacion": "No. La causa raíz es el origen último, no la denominación de la anomalía del código."
+        "explicacion": "No. La causa raíz es la razón fundamental por la que se produjo el problema y no se ha establecido aquí."
       }
     ]
   },
   {
     "id": "ctfl-e09-q03",
-    "enunciado": "¿Cuál de las siguientes opciones describe una estrategia de prueba basada en el riesgo?",
+    "enunciado": "Dos proyectos usan la misma herramienta de automatización: uno es una aplicación sencilla y otro un sistema crítico con requisitos regulatorios. ¿Qué efecto pueden tener esos contextos sobre el proceso de prueba?",
     "facetas": {
       "capitulo": "cap1",
       "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §1.4.2, pp. 22–23; FL-1.4.2 (K2).",
     "origen": "autorada",
     "opciones": [
       {
-        "texto": "Probar todo de manera uniforme sin priorización",
+        "texto": "Ninguno: una herramienta impone el mismo proceso",
         "correcta": false,
-        "explicacion": "No. Probar todo uniformemente no considera el riesgo; la estrategia por riesgo prioriza áreas."
+        "explicacion": "Incorrecto. La disponibilidad de herramientas es sólo un factor contextual."
       },
       {
-        "texto": "Priorizar las pruebas en función de la probabilidad e impacto de los fallos",
+        "texto": "Únicamente cambian los nombres de las personas",
+        "correcta": false,
+        "explicacion": "Incorrecto. La criticidad, normativa y restricciones pueden cambiar decisiones de prueba."
+      },
+      {
+        "texto": "Pueden cambiar las técnicas, cobertura, documentación, grado de automatización y forma de informar",
         "correcta": true,
-        "explicacion": "Correcto. La prueba basada en riesgo prioriza las áreas con mayor probabilidad e impacto de fallo, concentrando el esfuerzo donde más se reduce el riesgo."
+        "explicacion": "Correcto. El syllabus enumera estos efectos del contexto en la estrategia y actividades."
       },
       {
-        "texto": "Probar solo al final del proyecto",
+        "texto": "Los requisitos legales nunca influyen",
         "correcta": false,
-        "explicacion": "No. Probar al final es tardío y no refleja una gestión de riesgo."
-      },
-      {
-        "texto": "Eliminar las pruebas no funcionales",
-        "correcta": false,
-        "explicacion": "No. Una estrategia por riesgo puede incluir pruebas no funcionales según el riesgo identificado."
+        "explicacion": "Incorrecto. El dominio y la normativa son factores contextuales."
       }
-    ]
+    ],
+    "nota": "El syllabus enumera estos efectos del contexto en la estrategia y actividades."
   },
   {
     "id": "ctfl-e09-q04",
-    "enunciado": "¿Cuál de las siguientes es una actividad del proceso de prueba?",
+    "enunciado": "Se han identificado y priorizado condiciones de prueba a partir de requisitos, y se han registrado defectos encontrados en esos requisitos. ¿Qué actividad produce normalmente esos productos de trabajo?",
     "facetas": {
       "capitulo": "cap1",
-      "nivel": "K1"
+      "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §1.4.3, p. 23; FL-1.4.3 (K2).",
     "origen": "autorada",
     "varianteDe": "cual-de-las-siguientes-es-una-actividad-del-proceso-de-prueb",
     "opciones": [
       {
-        "texto": "Análisis y diseño de la prueba",
+        "texto": "Análisis de la prueba",
         "correcta": true,
-        "explicacion": "Correcto. El proceso de prueba incluye planificación, monitorización y control, análisis, diseño, implementación, ejecución y compleción."
+        "explicacion": "Correcto. El análisis identifica condiciones y evalúa base y objetos de prueba para detectar defectos."
       },
       {
-        "texto": "Redacción de la documentación de usuario",
+        "texto": "Ejecución de la prueba exclusivamente",
         "correcta": false,
-        "explicacion": "No. La documentación de usuario es un producto de desarrollo, no una actividad del proceso de prueba."
+        "explicacion": "Incorrecto. También se pueden generar informes de defecto durante análisis de la base."
       },
       {
-        "texto": "Definición de la arquitectura del sistema",
+        "texto": "Compleción de la prueba",
         "correcta": false,
-        "explicacion": "No. La arquitectura es parte del diseño del producto."
+        "explicacion": "Incorrecto. La compleción archiva y comunica resultados en hitos."
       },
       {
-        "texto": "Gestión de ventas del producto",
+        "texto": "Implementación de la prueba",
         "correcta": false,
-        "explicacion": "No. La gestión comercial no es una actividad del proceso de prueba."
+        "explicacion": "Incorrecto. La implementación organiza y prepara productos de ejecución."
       }
-    ]
+    ],
+    "nota": "El análisis identifica condiciones y evalúa base y objetos de prueba para detectar defectos."
   },
   {
     "id": "ctfl-e09-q05",
@@ -139,7 +141,7 @@
       "capitulo": "cap1",
       "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §1.2.3, pp. 18–19; FL-1.2.3 (K2).",
     "origen": "autorada",
     "opciones": [
       {
@@ -160,73 +162,75 @@
       {
         "texto": "El defecto se observa al ejecutar; el error es la causa raíz del fallo",
         "correcta": false,
-        "explicacion": "No. El fallo es lo que se observa al ejecutar; el debido error es la acción humana."
+        "explicacion": "No. El fallo es la desviación observable del comportamiento requerido; el error es la equivocación humana y la causa raíz es la razón fundamental."
       }
     ]
   },
   {
     "id": "ctfl-e09-q06",
-    "enunciado": "¿Qué ventaja supone contar con un equipo de prueba independiente?",
+    "enunciado": "¿Qué ventaja aporta una persona probadora independiente con antecedentes técnicos distintos a los del autor?",
     "facetas": {
       "capitulo": "cap1",
       "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §1.5.3, p. 26; FL-1.5.3 (K2).",
     "origen": "autorada",
     "opciones": [
       {
-        "texto": "Elimina la necesidad de probar el software",
+        "texto": "Garantiza menor duración de todas las pruebas",
         "correcta": false,
-        "explicacion": "No. La independencia cambia quién prueba, no si se prueba."
+        "explicacion": "Incorrecto. La independencia no garantiza rapidez."
       },
       {
-        "texto": "Aporta menor sesgo y mayor objetividad al evaluar el producto",
+        "texto": "Hace innecesario conocer la especificación",
+        "correcta": false,
+        "explicacion": "Incorrecto. La familiaridad y la base de prueba siguen siendo útiles."
+      },
+      {
+        "texto": "Puede reconocer tipos de defectos diferentes y cuestionar suposiciones sobre la implementación",
         "correcta": true,
-        "explicacion": "Correcto. Quien no participó en la creación del producto tiene más distancia y, por tanto, menos sesgo y más objetividad para detectar defectos."
+        "explicacion": "Correcto. Las perspectivas y sesgos diferentes pueden aumentar la eficacia de detección."
       },
       {
-        "texto": "Garantiza que todos los defectos se encontraron",
+        "texto": "Elimina la responsabilidad del autor sobre la calidad",
         "correcta": false,
-        "explicacion": "No. Ninguna estrategia garantiza la detección completa de defectos."
-      },
-      {
-        "texto": "Reduce automáticamente el tiempo total del proyecto",
-        "correcta": false,
-        "explicacion": "No. La independencia no garantiza la reducción de tiempo; puede incluso requerir más coordinación."
+        "explicacion": "Incorrecto. Perder responsabilidad por la calidad es un inconveniente potencial, no una ventaja."
       }
-    ]
+    ],
+    "nota": "Las perspectivas y sesgos diferentes pueden aumentar la eficacia de detección."
   },
   {
     "id": "ctfl-e09-q07",
-    "enunciado": "¿Cuál es el objetivo de la trazabilidad en las pruebas?",
+    "enunciado": "Se mantiene trazabilidad entre riesgos identificados, casos y resultados de prueba. ¿Qué uso respalda específicamente esa relación?",
     "facetas": {
       "capitulo": "cap1",
       "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §1.4.4, p. 24; FL-1.4.4 (K2).",
     "origen": "autorada",
     "opciones": [
       {
-        "texto": "Eliminar los defectos encontrados en el código",
+        "texto": "Corregir automáticamente todos los defectos",
         "correcta": false,
-        "explicacion": "No. La trazabilidad no corrige defectos."
+        "explicacion": "Incorrecto. La trazabilidad relaciona información, no modifica código."
       },
       {
-        "texto": "Conectar la base de prueba con las condiciones, casos y resultados de la prueba",
+        "texto": "Evaluar el nivel de riesgo residual considerando los resultados de las pruebas relacionadas",
         "correcta": true,
-        "explicacion": "Correcto. La trazabilidad vincula base de prueba, condiciones, casos de prueba y resultados para evaluar el impacto de los cambios y la cobertura."
+        "explicacion": "Correcto. El syllabus cita los vínculos resultados–riesgos como ayuda para evaluar riesgo residual."
       },
       {
-        "texto": "Asegurar que todos los testers tienen el mismo equipo",
+        "texto": "Demostrar que no quedan riesgos",
         "correcta": false,
-        "explicacion": "No. La trazabilidad no trata sobre el equipamiento de los testers."
+        "explicacion": "Incorrecto. No prueba ausencia de riesgos."
       },
       {
-        "texto": "Reducir el número de casos de prueba necesarios",
+        "texto": "Sustituir la evaluación de la cobertura",
         "correcta": false,
-        "explicacion": "No. La trazabilidad no reduce casos; ayuda a determinar la cobertura y el impacto."
+        "explicacion": "Incorrecto. La trazabilidad también ayuda a evaluar cobertura mediante criterios medibles."
       }
-    ]
+    ],
+    "nota": "El syllabus cita los vínculos resultados–riesgos como ayuda para evaluar riesgo residual."
   },
   {
     "id": "ctfl-e09-q08",

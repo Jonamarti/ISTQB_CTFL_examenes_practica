@@ -5,163 +5,168 @@
   g.PREGUNTAS.push(...[
   {
     "id": "ctfl-e02-q01",
-    "enunciado": "¿Cuál de los siguientes NO es un objetivo de la prueba de software?",
+    "enunciado": "¿Cuál de los siguientes NO figura entre los objetivos de prueba característicos de CTFL?",
     "facetas": {
       "capitulo": "cap1",
       "nivel": "K1"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §1.1.1, pp. 16–17; FL-1.1.1 (K1).",
     "origen": "autorada",
     "opciones": [
-      {
-        "texto": "Prevenir defectos",
-        "correcta": false,
-        "explicacion": "Sí es un objetivo (no es la respuesta). Prevenir defectos, mediante el análisis de la base de prueba y las actividades tempranas, es uno de los objetivos de la prueba."
-      },
-      {
-        "texto": "Generar confianza en el nivel de calidad",
-        "correcta": false,
-        "explicacion": "Sí es un objetivo (no es la respuesta). La prueba aporta datos objetivos que inspiran confianza en la calidad del software."
-      },
-      {
-        "texto": "Garantizar que el software no tenga defectos",
-        "correcta": true,
-        "explicacion": "Correcto. Garantizar la ausencia total de defectos NO es un objetivo (de hecho es imposible): la prueba muestra la presencia, no la ausencia de defectos."
-      },
       {
         "texto": "Evaluar productos de trabajo",
         "correcta": false,
-        "explicacion": "Sí es un objetivo (no es la respuesta). Evaluar productos de trabajo (requisitos, casos de uso, diseño, código) es uno de los objetivos de la prueba."
+        "explicacion": "Incorrecto. Evaluar requisitos, diseños o código es un objetivo."
+      },
+      {
+        "texto": "Proporcionar información para decisiones informadas",
+        "correcta": false,
+        "explicacion": "Incorrecto. Informar a los implicados es un objetivo."
+      },
+      {
+        "texto": "Garantizar que no quede ningún defecto",
+        "correcta": true,
+        "explicacion": "Correcto. La prueba no puede garantizar la ausencia total de defectos."
+      },
+      {
+        "texto": "Validar que el objeto funciona como esperan los implicados",
+        "correcta": false,
+        "explicacion": "Incorrecto. La validación de expectativas de los implicados es un objetivo."
       }
-    ]
+    ],
+    "nota": "La prueba no puede garantizar la ausencia total de defectos."
   },
   {
     "id": "ctfl-e02-q02",
-    "enunciado": "¿Cuál es la relación entre aseguramiento de la calidad (QA) y prueba?",
+    "enunciado": "¿Cómo distingue CTFL el aseguramiento de la calidad (AC) del control de calidad (CC) mediante la prueba?",
     "facetas": {
       "capitulo": "cap1",
-      "nivel": "K2"
+      "nivel": "K1"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §1.2.2, p. 18; FL-1.2.2 (K1).",
     "origen": "autorada",
     "opciones": [
       {
-        "texto": "Son exactamente lo mismo",
-        "correcta": false,
-        "explicacion": "No. QA y prueba son actividades distintas, aunque complementarias."
-      },
-      {
-        "texto": "QA se centra en los procesos; la prueba se centra en detectar defectos en el producto",
+        "texto": "AC es preventivo y orientado a procesos; la prueba es una forma correctiva de CC orientada al producto",
         "correcta": true,
-        "explicacion": "Correcto. La gestión de calidad (QA) apunta a los procesos para prevenir defectos; la prueba se centra en el producto, detectando defectos y evaluándolo. La prueba es una medida importante del nivel de calidad."
+        "explicacion": "Correcto. Los resultados de prueba pueden alimentar tanto la corrección de defectos como la mejora de procesos."
       },
       {
-        "texto": "La prueba se centra en procesos; QA se centra en productos",
+        "texto": "AC sólo ejecuta pruebas; CC sólo mejora procesos",
         "correcta": false,
-        "explicacion": "No. Está invertido: QA se ocupa de los procesos; la prueba, del producto."
+        "explicacion": "Incorrecto. Los enfoques están invertidos."
       },
       {
-        "texto": "No están relacionados",
+        "texto": "La prueba y AC son términos equivalentes",
         "correcta": false,
-        "explicacion": "No. Están relacionados: la prueba contribuye a alcanzar la calidad del proceso y del producto, y sus resultados alimentan las decisiones de calidad."
+        "explicacion": "Incorrecto. Están relacionados, pero no son lo mismo."
+      },
+      {
+        "texto": "AC sólo es responsabilidad del equipo de prueba",
+        "correcta": false,
+        "explicacion": "Incorrecto. AC es responsabilidad de todas las personas que participan en el proyecto."
       }
-    ]
+    ],
+    "nota": "Los resultados de prueba pueden alimentar tanto la corrección de defectos como la mejora de procesos."
   },
   {
     "id": "ctfl-e02-q03",
-    "enunciado": "Complete la secuencia: ______ → ______ → ______",
+    "enunciado": "Una persona copia equivocadamente un valor de una especificación al código. La constante incorrecta sólo afecta a pedidos internacionales; los pedidos nacionales funcionan. ¿Qué afirmación es correcta?",
     "facetas": {
       "capitulo": "cap1",
       "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §1.2.3, pp. 18–19; FL-1.2.3 (K2).",
     "origen": "autorada",
     "opciones": [
       {
-        "texto": "Fallo → Error → Defecto",
+        "texto": "El defecto sólo existe cuando un pedido falla",
         "correcta": false,
-        "explicacion": "No. La secuencia comienza con la acción humana (error), no con el fallo observable."
+        "explicacion": "Incorrecto. El defecto existe en el producto de trabajo aunque no se manifieste."
       },
       {
-        "texto": "Error → Defecto → Fallo",
+        "texto": "La constante incorrecta es el error humano",
+        "correcta": false,
+        "explicacion": "Incorrecto. El error es la acción equivocada."
+      },
+      {
+        "texto": "Los pedidos nacionales correctos demuestran que no hay defecto",
+        "correcta": false,
+        "explicacion": "Incorrecto. Una ejecución correcta no demuestra ausencia de defectos."
+      },
+      {
+        "texto": "Copiar mal es el error, la constante incorrecta es el defecto y puede causar un fallo en ciertas condiciones",
         "correcta": true,
-        "explicacion": "Correcto. Una persona comete un error que introduce un defecto en el código; al ejecutarlo en las condiciones adecuadas se produce un fallo observable."
-      },
-      {
-        "texto": "Defecto → Error → Fallo",
-        "correcta": false,
-        "explicacion": "No. El defecto no \"causa\" un error; es el error humano el que crea el defecto."
-      },
-      {
-        "texto": "Fallo → Defecto → Error",
-        "correcta": false,
-        "explicacion": "No. El fallo es la manifestación final del defecto, no el punto de partida."
+        "explicacion": "Correcto. Algunos defectos sólo provocan fallos bajo determinadas condiciones."
       }
-    ]
+    ],
+    "nota": "Algunos defectos sólo provocan fallos bajo determinadas condiciones."
   },
   {
     "id": "ctfl-e02-q04",
-    "enunciado": "¿Qué principio de prueba advierte que repetir las mismas pruebas una y otra vez termina siendo ineficaz para encontrar nuevos defectos?",
+    "enunciado": "Un conjunto de regresión se ejecuta en cada integración y detecta pocas clases nuevas de defecto. ¿Qué decisión es coherente con el principio de que las pruebas se desgastan?",
     "facetas": {
       "capitulo": "cap1",
       "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §1.3.1, p. 20; FL-1.3.1 (K2).",
     "origen": "autorada",
     "opciones": [
       {
-        "texto": "Pruebas exhaustivas son imposibles",
+        "texto": "Eliminar toda regresión repetida",
         "correcta": false,
-        "explicacion": "No. Ese principio se refiere a que no se puede probar todo y hay que priorizar por riesgo."
+        "explicacion": "Incorrecto. La repetición puede seguir siendo beneficiosa para regresión."
       },
       {
-        "texto": "Paradoja del pesticida",
+        "texto": "Mantener las regresiones útiles y revisar datos y casos o añadir otros para descubrir defectos nuevos",
         "correcta": true,
-        "explicacion": "Correcto. La paradoja del pesticida: repetir las mismas pruebas \"envenena\" la eficacia de búsqueda; con el tiempo dejan de encontrar defectos nuevos y hay que revisarlas/ampliarlas."
+        "explicacion": "Correcto. Actualizar y ampliar las pruebas combate el desgaste sin perder la protección de regresión."
       },
       {
-        "texto": "Agrupación de defectos",
+        "texto": "Dejar de probar al alcanzar varios pases consecutivos",
         "correcta": false,
-        "explicacion": "No. La agrupación de defectos afirma que los defectos se concentran en unas pocas áreas."
+        "explicacion": "Incorrecto. No detectar nuevos defectos no garantiza ausencia de defectos."
       },
       {
-        "texto": "Falacia de ausencia de errores",
+        "texto": "Repetir exclusivamente esos casos hasta demostrar ausencia de defectos",
         "correcta": false,
-        "explicacion": "No. Esa falacia indica que no sirve de nada encontrar y corregir defectos si el sistema no satisface las necesidades del usuario."
+        "explicacion": "Incorrecto. La repetición no permite demostrar ausencia de defectos."
       }
-    ]
+    ],
+    "nota": "Actualizar y ampliar las pruebas combate el desgaste sin perder la protección de regresión."
   },
   {
     "id": "ctfl-e02-q05",
-    "enunciado": "El principio de \"falacia de ausencia de errores\" establece que:",
+    "enunciado": "Se verifican todos los requisitos especificados, se corrigen los defectos encontrados y aun así el producto no ayuda a lograr el objetivo de negocio del cliente. ¿Qué falta considerar?",
     "facetas": {
       "capitulo": "cap1",
       "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §1.3.1, p. 20; FL-1.3.1 (K2).",
     "origen": "autorada",
     "opciones": [
       {
-        "texto": "Si el sistema no es usable ni satisface las necesidades del usuario, encontrar y corregir defectos no sirve de nada",
+        "texto": "Validar si satisface necesidades y expectativas de los implicados",
         "correcta": true,
-        "explicacion": "Correcto. La falacia de ausencia de errores: un sistema sin defectos detectados puede seguir siendo inútil si el usuario no puede usarlo o no cubre sus necesidades."
+        "explicacion": "Correcto. La falacia de la ausencia de defectos consiste en esperar que la verificación asegure el éxito; también se necesita validación."
       },
       {
-        "texto": "Siempre hay errores en el software",
+        "texto": "Medir exclusivamente líneas de código",
         "correcta": false,
-        "explicacion": "No. El principio no afirma que siempre existan errores, sino que \"que no se encuentren\" no equivale a \"es útil\"."
+        "explicacion": "Incorrecto. Una medida estructural no sustituye la validación."
       },
       {
-        "texto": "Las pruebas pueden demostrar que no hay errores",
+        "texto": "Demostrar ausencia total de defectos",
         "correcta": false,
-        "explicacion": "No. Justamente al revés: las pruebas demuestran la presencia de defectos, nunca su ausencia."
+        "explicacion": "Incorrecto. No se puede garantizar esa ausencia."
       },
       {
-        "texto": "Los errores son imposibles de prevenir",
+        "texto": "Eliminar la verificación de requisitos",
         "correcta": false,
-        "explicacion": "No. La prevención de defectos es posible (mejora de procesos, pruebas tempranas); la falacia trata de otra cosa."
+        "explicacion": "Incorrecto. Verificación y validación son complementarias."
       }
-    ]
+    ],
+    "nota": "La falacia de la ausencia de defectos consiste en esperar que la verificación asegure el éxito; también se necesita validación."
   },
   {
     "id": "ctfl-e02-q06",
@@ -170,13 +175,13 @@
       "capitulo": "cap1",
       "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §1.4.1, pp. 21–22; FL-1.4.1 (K2).",
     "origen": "autorada",
     "opciones": [
       {
         "texto": "Planificación de la prueba",
         "correcta": false,
-        "explicacion": "No. En la planificación se definen objetivos, estrategia, recursos y cronograma; no se identifican aún las condiciones de prueba."
+        "explicacion": "No. La planificación define objetivos y enfoque; identificar condiciones a partir de la base corresponde principalmente al análisis."
       },
       {
         "texto": "Análisis de la prueba",
@@ -186,7 +191,7 @@
       {
         "texto": "Implementación de la prueba",
         "correcta": false,
-        "explicacion": "No. En la implementación se crean procedimientos y se organizan los ciclos; las condiciones ya se identificaron antes."
+        "explicacion": "No. En implementación se preparan productos para ejecutar. Aunque las actividades pueden solaparse, definir condiciones es propio del análisis."
       },
       {
         "texto": "Ejecución de la prueba",
@@ -197,35 +202,36 @@
   },
   {
     "id": "ctfl-e02-q07",
-    "enunciado": "¿Cuál es una ventaja de tener un equipo de prueba independiente?",
+    "enunciado": "¿Cuál es una ventaja potencial de incorporar a una persona probadora ajena al equipo que creó el producto de trabajo?",
     "facetas": {
       "capitulo": "cap1",
       "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §1.5.3, p. 26; FL-1.5.3 (K2).",
     "origen": "autorada",
     "opciones": [
       {
-        "texto": "Mayor comunicación con los desarrolladores",
+        "texto": "Garantiza encontrar todos los defectos",
         "correcta": false,
-        "explicacion": "No. El aumento de independencia suele reducir la cercanía/comunicación con quienes desarrollan; esa es, de hecho, una desventaja potencial."
+        "explicacion": "Incorrecto. Ningún grado de independencia garantiza exhaustividad."
       },
       {
-        "texto": "Menor coste del proyecto",
+        "texto": "Elimina la necesidad de conocer el dominio",
         "correcta": false,
-        "explicacion": "No. La independencia no garantiza menor coste; puede incluso incrementarlo por duplicar roles."
+        "explicacion": "Incorrecto. La independencia no sustituye a la familiaridad."
       },
       {
-        "texto": "Menor sesgo y mayor objetividad al evaluar el producto",
+        "texto": "Puede reconocer defectos diferentes y cuestionar las suposiciones del autor",
         "correcta": true,
-        "explicacion": "Correcto. La independencia aporta menor sesgo y mayor objetividad: quien no participó en la creación del producto ve los defectos con más claridad."
+        "explicacion": "Correcto. Las diferentes perspectivas y sesgos ayudan a identificar otros tipos de problemas."
       },
       {
-        "texto": "Eliminación de la necesidad de desarrolladores",
+        "texto": "Obliga a que toda la comunicación sea formal",
         "correcta": false,
-        "explicacion": "No. La prueba independiente complementa al equipo de desarrollo; nunca lo sustituye."
+        "explicacion": "Incorrecto. El formato de comunicación depende del contexto."
       }
-    ]
+    ],
+    "nota": "Las diferentes perspectivas y sesgos ayudan a identificar otros tipos de problemas."
   },
   {
     "id": "ctfl-e02-q08",

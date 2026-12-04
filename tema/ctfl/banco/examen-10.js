@@ -5,132 +5,136 @@
   g.PREGUNTAS.push(...[
   {
     "id": "ctfl-e10-q01",
-    "enunciado": "¿Cuál de los siguientes es un objetivo de la prueba de software?",
+    "enunciado": "¿Cuál de estos objetivos de prueba característicos se refiere expresamente a la información para los implicados?",
     "facetas": {
       "capitulo": "cap1",
       "nivel": "K1"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §1.1.1, pp. 16–17; FL-1.1.1 (K1).",
     "origen": "autorada",
     "varianteDe": "cual-de-los-siguientes-es-un-objetivo-de-la-prueba-de-softwa",
     "opciones": [
       {
-        "texto": "Prevenir defectos mediante actividades de prueba tempranas",
+        "texto": "Proporcionar información que permita tomar decisiones informadas",
         "correcta": true,
-        "explicacion": "Correcto. Prevenir defectos, mediante reviews de especificación, análisis y actividades tempranas, es uno de los objetivos de la prueba."
+        "explicacion": "Correcto. La información de calidad apoya decisiones como la entrega."
       },
       {
-        "texto": "Garantizar la ausencia total de defectos en el software",
+        "texto": "Garantizar que todas las combinaciones del sistema se ejecutan",
         "correcta": false,
-        "explicacion": "No. La prueba muestra la presencia, no la ausencia de defectos; es imposible demostrar ausencia total."
+        "explicacion": "Incorrecto. La prueba exhaustiva no suele ser factible."
       },
       {
-        "texto": "Reemplazar al equipo de desarrollo",
+        "texto": "Implementar todas las funcionalidades ausentes",
         "correcta": false,
-        "explicacion": "No. La prueba complementa al desarrollo, no lo sustituye."
+        "explicacion": "Incorrecto. La implementación del producto no es ese objetivo de prueba."
       },
       {
-        "texto": "Probar todas las combinaciones posibles de entradas",
+        "texto": "Asegurar que no se encuentra ningún defecto",
         "correcta": false,
-        "explicacion": "No. Las pruebas exhaustivas son imposibles; se prioriza por riesgo."
+        "explicacion": "Incorrecto. La prueba busca descubrir defectos y evaluar calidad, no ocultarlos."
       }
-    ]
+    ],
+    "nota": "La información de calidad apoya decisiones como la entrega."
   },
   {
     "id": "ctfl-e10-q02",
-    "enunciado": "Un tester ejecuta un caso de prueba y el sistema entrega un resultado distinto al parámetro esperado. Según ISTQB, ¿qué representa ese resultado distinto?",
+    "enunciado": "Una prueba compara la salida con el requisito verificado y confirma que el sistema devuelve un saldo incorrecto durante la ejecución. ¿Cómo se denomina esa desviación observada del comportamiento requerido?",
     "facetas": {
       "capitulo": "cap1",
       "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §1.2.3, pp. 18–19; FL-1.2.3 (K2).",
     "origen": "autorada",
     "opciones": [
       {
-        "texto": "Un defecto",
+        "texto": "Causa raíz",
         "correcta": false,
-        "explicacion": "No. El resultado distinto es la manifestación observable (fallo); el defecto está en el código."
+        "explicacion": "Incorrecto. La causa raíz es la razón fundamental del problema, no su manifestación."
       },
       {
-        "texto": "Un fallo",
+        "texto": "Error humano",
+        "correcta": false,
+        "explicacion": "Incorrecto. El error es la equivocación humana."
+      },
+      {
+        "texto": "Defecto en el código identificado directamente",
+        "correcta": false,
+        "explicacion": "Incorrecto. La salida observada no identifica por sí misma la anomalía de código."
+      },
+      {
+        "texto": "Fallo",
         "correcta": true,
-        "explicacion": "Correcto. El fallo es el comportamiento erróneo observable del sistema durante la ejecución; el defecto es la causa en el código."
-      },
-      {
-        "texto": "Un error",
-        "correcta": false,
-        "explicacion": "No. El error es la acción humana; el resultado incorrecto es el fallo."
-      },
-      {
-        "texto": "Una causa raíz",
-        "correcta": false,
-        "explicacion": "No. La causa raíz es el origen último del defecto, no la manifestación observable."
+        "explicacion": "Correcto. El sistema no realiza lo que debería durante la ejecución; es un fallo."
       }
-    ]
+    ],
+    "nota": "El sistema no realiza lo que debería durante la ejecución; es un fallo."
   },
   {
     "id": "ctfl-e10-q03",
-    "enunciado": "¿Qué principio de prueba establece que la estrategia de prueba debe adaptarse al tipo de sistema y al contexto?",
+    "enunciado": "Una organización dispone de un presupuesto limitado y un equipo con poca experiencia en una tecnología. ¿Qué afirma CTFL sobre estos factores?",
     "facetas": {
       "capitulo": "cap1",
       "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §1.4.2, pp. 22–23; FL-1.4.2 (K2).",
     "origen": "autorada",
     "opciones": [
       {
-        "texto": "La prueba depende del contexto",
+        "texto": "No forman parte del contexto de prueba",
+        "correcta": false,
+        "explicacion": "Incorrecto. Ambos se enumeran entre factores contextuales."
+      },
+      {
+        "texto": "Las restricciones del proyecto y competencias del equipo pueden influir en el enfoque de prueba",
         "correcta": true,
-        "explicacion": "Correcto. Este principio indica que la estrategia y técnicas de prueba se adaptan al contexto: no se prueba igual una app web crítica que un sistema bancario o un juego."
+        "explicacion": "Correcto. Disponibilidad, competencias y restricciones influyen, por ejemplo, en técnicas, recursos y automatización."
       },
       {
-        "texto": "Agrupación de defectos",
+        "texto": "Sólo cuentan cuando se usa un ciclo de vida secuencial",
         "correcta": false,
-        "explicacion": "No. La agrupación describe la concentración de defectos en pocas áreas."
+        "explicacion": "Incorrecto. No se restringen a un modelo de ciclo de vida."
       },
       {
-        "texto": "Paradoja del pesticida",
+        "texto": "Determinan una única técnica válida para todo el proyecto",
         "correcta": false,
-        "explicacion": "No. La paradoja del pesticida habla de pruebas repetidas que pierden eficacia."
-      },
-      {
-        "texto": "Pruebas tempranas",
-        "correcta": false,
-        "explicacion": "No. Las pruebas tempranas recomiendan probar pronto para abaratar correcciones."
+        "explicacion": "Incorrecto. El enfoque se adapta al conjunto de factores, no a una regla universal."
       }
-    ]
+    ],
+    "nota": "Disponibilidad, competencias y restricciones influyen, por ejemplo, en técnicas, recursos y automatización."
   },
   {
     "id": "ctfl-e10-q04",
-    "enunciado": "El proceso de prueba según ISTQB incluye, entre otras, la actividad de:",
+    "enunciado": "Al acabar una iteración, el equipo archiva los productos reutilizables, identifica lecciones aprendidas y comunica el informe de compleción. ¿Qué actividad está realizando?",
     "facetas": {
       "capitulo": "cap1",
-      "nivel": "K1"
+      "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §1.4.1, pp. 21–22; FL-1.4.1 (K2).",
     "origen": "autorada",
     "opciones": [
       {
-        "texto": "Compleción de la prueba",
+        "texto": "Análisis de prueba",
+        "correcta": false,
+        "explicacion": "Incorrecto. El análisis examina base y condiciones."
+      },
+      {
+        "texto": "Ejecución de prueba",
+        "correcta": false,
+        "explicacion": "Incorrecto. La ejecución compara resultados y registra anomalías."
+      },
+      {
+        "texto": "Compleción de prueba",
         "correcta": true,
-        "explicacion": "Correcto. La compleción es una de las actividades del proceso: cierre y reporte, garantizando que todo quedó documentado."
+        "explicacion": "Correcto. La compleción se produce en hitos, incluye archivo, lecciones e informe."
       },
       {
-        "texto": "Definición de la arquitectura del software",
+        "texto": "Diseño de prueba",
         "correcta": false,
-        "explicacion": "No. La arquitectura es del desarrollo, no del proceso de prueba."
-      },
-      {
-        "texto": "Codificación del módulo",
-        "correcta": false,
-        "explicacion": "No. Codificar es del desarrollo."
-      },
-      {
-        "texto": "Diseño de la interfaz de usuario",
-        "correcta": false,
-        "explicacion": "No. El diseño de UI es del desarrollo."
+        "explicacion": "Incorrecto. El diseño convierte condiciones en casos y otros productos."
       }
-    ]
+    ],
+    "nota": "La compleción se produce en hitos, incluye archivo, lecciones e informe."
   },
   {
     "id": "ctfl-e10-q05",
@@ -139,23 +143,23 @@
       "capitulo": "cap1",
       "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §1.5.3, p. 26; FL-1.5.3 (K2).",
     "origen": "autorada",
     "opciones": [
       {
         "texto": "Menor objetividad",
         "correcta": false,
-        "explicacion": "No. La mayor independencia aporta objetividad, no la reduce."
+        "explicacion": "No. El problema observado es el aislamiento y los retrasos de comunicación, no una medida de objetividad."
       },
       {
         "texto": "Reducción del sesgo",
         "correcta": false,
-        "explicacion": "No. Eso es una ventaja, no una desventaja."
+        "explicacion": "No. Las perspectivas y sesgos distintos son una ventaja potencial, pero no explican el aislamiento descrito."
       },
       {
         "texto": "Menor colaboración y comunicación con el desarrollo",
         "correcta": true,
-        "explicacion": "Correcto. Aumentar la independencia puede reducir la colaboración, comunicación y la cercanía con el equipo de desarrollo, ralentizando la resolución de defectos."
+        "explicacion": "Correcto. El aislamiento puede causar falta de colaboración, problemas de comunicación y percepción del equipo de prueba como cuello de botella."
       },
       {
         "texto": "Eliminación de pruebas manuales",
@@ -166,67 +170,69 @@
   },
   {
     "id": "ctfl-e10-q06",
-    "enunciado": "¿Qué proporciona la trazabilidad entre los productos de prueba y la base de prueba?",
+    "enunciado": "Un requisito cambia tras haberse diseñado varias pruebas. ¿Por qué ayuda mantener la trazabilidad entre base, casos, resultados y defectos?",
     "facetas": {
       "capitulo": "cap1",
       "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §1.4.4, p. 24; FL-1.4.4 (K2).",
     "origen": "autorada",
     "opciones": [
       {
-        "texto": "La garantía de que no existen defectos",
-        "correcta": false,
-        "explicacion": "No. La trazabilidad no garantiza ausencia de defectos."
-      },
-      {
-        "texto": "La capacidad de evaluar el impacto de los cambios y la cobertura alcanzada",
+        "texto": "Permite identificar pruebas afectadas y facilitar auditorías y comunicación de cobertura",
         "correcta": true,
-        "explicacion": "Correcto. La trazabilidad conecta base de prueba, condiciones, casos y resultados, permitiendo evaluar el impacto de cambios y medir la cobertura."
+        "explicacion": "Correcto. La trazabilidad ayuda a analizar impacto, medir cobertura y cumplir criterios de gobernanza."
       },
       {
-        "texto": "El control del presupuesto del proyecto",
+        "texto": "Garantiza que ningún defecto nuevo será introducido",
         "correcta": false,
-        "explicacion": "No. El presupuesto se controla en la gestión de proyecto."
+        "explicacion": "Incorrecto. No garantiza ausencia de defectos."
       },
       {
-        "texto": "La automatización automática de las pruebas",
+        "texto": "Hace innecesaria la regresión",
         "correcta": false,
-        "explicacion": "No. La trazabilidad es un vínculo entre artefactos, no automatiza pruebas."
+        "explicacion": "Incorrecto. Ayuda a seleccionar regresión; no la elimina."
+      },
+      {
+        "texto": "Determina por sí sola el coste total del proyecto",
+        "correcta": false,
+        "explicacion": "Incorrecto. No calcula por sí sola el coste."
       }
-    ]
+    ],
+    "nota": "La trazabilidad ayuda a analizar impacto, medir cobertura y cumplir criterios de gobernanza."
   },
   {
     "id": "ctfl-e10-q07",
-    "enunciado": "En un análisis de código se encuentra que una variable se usa sin haber sido inicializada. Este hallazgo se detectó mediante:",
+    "enunciado": "Un probador encuentra difícil entender las reglas de un sector y explicarlas a representantes de negocio. ¿Qué competencia debería desarrollar especialmente?",
     "facetas": {
       "capitulo": "cap1",
       "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §1.5.1, p. 25; FL-1.5.1 (K2).",
     "origen": "autorada",
     "opciones": [
       {
-        "texto": "Prueba de carga",
+        "texto": "Sólo velocidad de escritura",
         "correcta": false,
-        "explicacion": "No. La carga es una prueba dinámica no funcional."
+        "explicacion": "Incorrecto. No aborda la comprensión del negocio."
       },
       {
-        "texto": "Análisis estático",
+        "texto": "Únicamente conocimiento de sintaxis de un lenguaje",
+        "correcta": false,
+        "explicacion": "Incorrecto. La competencia técnica ayuda, pero no sustituye al conocimiento del dominio."
+      },
+      {
+        "texto": "Capacidad de evitar preguntar al usuario",
+        "correcta": false,
+        "explicacion": "Incorrecto. La comunicación con usuarios e implicados es esencial."
+      },
+      {
+        "texto": "Conocimiento del dominio y habilidades de comunicación",
         "correcta": true,
-        "explicacion": "Correcto. El uso de una variable sin inicializar se detecta mediante análisis estático (sin ejecutar el código)."
-      },
-      {
-        "texto": "Prueba de aceptación",
-        "correcta": false,
-        "explicacion": "No. La aceptación es una prueba dinámica del usuario."
-      },
-      {
-        "texto": "Prueba de usabilidad",
-        "correcta": false,
-        "explicacion": "No. La usabilidad es una prueba no funcional dinámica."
+        "explicacion": "Correcto. El conocimiento del dominio ayuda a comprender y comunicarse con usuarios y negocio."
       }
-    ]
+    ],
+    "nota": "El conocimiento del dominio ayuda a comprender y comunicarse con usuarios y negocio."
   },
   {
     "id": "ctfl-e10-q08",

@@ -10,7 +10,7 @@
       "capitulo": "cap1",
       "nivel": "K1"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §1.1.1, pp. 16–17; FL-1.1.1 (K1).",
     "origen": "autorada",
     "varianteDe": "cual-de-los-siguientes-es-un-objetivo-de-la-prueba-de-softwa",
     "opciones": [
@@ -22,12 +22,12 @@
       {
         "texto": "Detectar defectos y proporcionar información sobre el nivel de calidad",
         "correcta": true,
-        "explicacion": "Correcto. Los objetivos de la prueba incluyen detectar defectos, evaluar productos de trabajo, proporcionar información sobre la calidad, generar confianza y prevenir defectos."
+        "explicacion": "Correcto. Detectar defectos, evaluar productos de trabajo y proporcionar información para decisiones informadas son objetivos característicos."
       },
       {
         "texto": "Corregir la causa raíz de los defectos encontrados",
         "correcta": false,
-        "explicacion": "No. Corregir la causa raíz es depurar, no probar. La prueba detecta y reporta; quien corrige es desarrollo."
+        "explicacion": "No. Corregir la causa del fallo es depuración, una actividad distinta de probar, con independencia del rol que la realice."
       },
       {
         "texto": "Demostrar que el software funciona en todas las situaciones posibles",
@@ -38,99 +38,102 @@
   },
   {
     "id": "ctfl-e04-q02",
-    "enunciado": "Durante la ejecución de una prueba, el sistema muestra resultados incorrectos en un informe. El analista descubre que la condición del informe fue escrita al revés por quien la programó. Según la terminología ISTQB, ¿cómo se denomina cada elemento?",
+    "enunciado": "Durante una prueba dinámica, un informe muestra totales incorrectos. Se comprueba que una persona confundió la regla de cálculo al escribir una condición. ¿Cuál es la clasificación correcta?",
     "facetas": {
       "capitulo": "cap1",
       "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §1.2.3, pp. 18–19; FL-1.2.3 (K2).",
     "origen": "autorada",
     "opciones": [
       {
-        "texto": "Condición al revés = fallo; resultados incorrectos = defecto",
+        "texto": "La persona es el error; la condición es el fallo",
         "correcta": false,
-        "explicacion": "No. La condición invertida es el defecto (en el código); los resultados incorrectos son el fallo."
+        "explicacion": "Incorrecto. Una persona no es un error; la condición defectuosa no es el comportamiento observado."
       },
       {
-        "texto": "Quien la programó = defecto; condición al revés = error",
+        "texto": "El total incorrecto es el error; la condición es la causa raíz",
         "correcta": false,
-        "explicacion": "No. Quien programa es la fuente del error; el defecto es la condición incorrecta en el producto de trabajo."
+        "explicacion": "Incorrecto. El total incorrecto es la manifestación observable; no se ha establecido una causa raíz fundamental."
       },
       {
-        "texto": "Condición escrita al revés = defecto; resultados incorrectos = fallo; quien la programó = error",
+        "texto": "Confundir la regla al programar es el error; la condición incorrecta es el defecto; el total incorrecto observado es el fallo",
         "correcta": true,
-        "explicacion": "Correcto. El programador comete un error (acción humana), que introduce un defecto (la condición invertida en el código); al ejecutarse se manifiesta como un fallo (resultados incorrectos)."
+        "explicacion": "Correcto. Se distingue la acción humana del defecto del producto y de su manifestación."
       },
       {
-        "texto": "Resultados incorrectos = defecto; condición al revés = fallo; quien la programó = causa raíz",
+        "texto": "La condición es el fallo; la persona es el defecto",
         "correcta": false,
-        "explicacion": "No. Los términos están intercambiados: el defecto está en el código, el fallo es el resultado observable y el error es la acción humana."
+        "explicacion": "Incorrecto. La condición es el defecto y el fallo se observa al ejecutar."
       }
-    ]
+    ],
+    "nota": "Se distingue la acción humana del defecto del producto y de su manifestación."
   },
   {
     "id": "ctfl-e04-q03",
-    "enunciado": "Un proyecto repite el mismo conjunto de pruebas en cada iteración y deja de encontrar defectos nuevos. ¿Qué principio de prueba recomienda revisar y ampliar el conjunto de pruebas?",
+    "enunciado": "¿Qué diferencia principal hay entre el rol de gestión de prueba y el rol de prueba según el syllabus?",
     "facetas": {
       "capitulo": "cap1",
       "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §1.4.5, p. 24; FL-1.4.5 (K2).",
     "origen": "autorada",
     "opciones": [
       {
-        "texto": "Agrupación de defectos",
-        "correcta": false,
-        "explicacion": "No. La agrupación de defectos trata sobre la concentración de defectos en pocas áreas, no sobre la pérdida de eficacia de pruebas repetidas."
-      },
-      {
-        "texto": "Pruebas tempranas",
-        "correcta": false,
-        "explicacion": "No. El principio de pruebas tempranas aconseja probar pronto para ahorrar costes."
-      },
-      {
-        "texto": "Falacia de ausencia de errores",
-        "correcta": false,
-        "explicacion": "No. Esa falacia señala que no basta con encontrar y corregir defectos si el sistema no satisface al usuario."
-      },
-      {
-        "texto": "Paradoja del pesticida",
+        "texto": "El primero se concentra en planificación, monitorización, control y compleción; el segundo en análisis, diseño, implementación y ejecución",
         "correcta": true,
-        "explicacion": "Correcto. La paradoja del pesticida: las pruebas repetidas una y otra vez dejan de detectar defectos nuevos; hay que revisarlas, actualizarlas y ampliarlas."
+        "explicacion": "Correcto. Gestión asume responsabilidad general del proceso; prueba asume el aspecto de ingeniería técnica."
+      },
+      {
+        "texto": "El primero corrige todos los defectos; el segundo sólo aprueba presupuestos",
+        "correcta": false,
+        "explicacion": "Incorrecto. No es la división de responsabilidades definida."
+      },
+      {
+        "texto": "El rol de prueba no realiza actividades técnicas",
+        "correcta": false,
+        "explicacion": "Incorrecto. El rol de prueba se centra en actividades técnicas."
+      },
+      {
+        "texto": "Deben asignarse siempre a dos personas diferentes",
+        "correcta": false,
+        "explicacion": "Incorrecto. Una persona puede asumir ambos roles y su reparto depende del contexto."
       }
-    ]
+    ],
+    "nota": "Gestión asume responsabilidad general del proceso; prueba asume el aspecto de ingeniería técnica."
   },
   {
     "id": "ctfl-e04-q04",
-    "enunciado": "¿Cuál de las siguientes NO es una actividad del proceso de prueba?",
+    "enunciado": "El panel muestra que la ejecución está retrasada respecto al plan. A partir de esa información el equipo decide cambiar el calendario y reasignar recursos. ¿Cómo se clasifican respectivamente esas acciones?",
     "facetas": {
       "capitulo": "cap1",
       "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §1.4.1, pp. 21–22; FL-1.4.1 (K2).",
     "origen": "autorada",
     "opciones": [
       {
-        "texto": "Codificación del software",
-        "correcta": true,
-        "explicacion": "Correcto. Codificar es una actividad de desarrollo. Las actividades de prueba son: planificación, monitorización y control, análisis, diseño, implementación, ejecución y compleción."
-      },
-      {
-        "texto": "Ejecución de la prueba",
+        "texto": "Diseño y análisis",
         "correcta": false,
-        "explicacion": "Correcta, pero no es la respuesta: la ejecución sí es una actividad del proceso de prueba."
+        "explicacion": "Incorrecto. El diseño y análisis elaboran casos y condiciones."
       },
       {
         "texto": "Monitorización y control",
-        "correcta": false,
-        "explicacion": "Correcta, pero no es la respuesta: la monitorización y el control sí son actividades del proceso de prueba."
+        "correcta": true,
+        "explicacion": "Correcto. Monitorizar comprueba el avance; controlar adopta las medidas necesarias para los objetivos."
       },
       {
-        "texto": "Análisis y diseño de la prueba",
+        "texto": "Implementación y compleción",
         "correcta": false,
-        "explicacion": "Correcta, pero no es la respuesta: análisis y diseño son actividades del proceso, junto con implementación, ejecución y compleción."
+        "explicacion": "Incorrecto. No se describe preparar productos ni cerrar pruebas."
+      },
+      {
+        "texto": "Ejecución y diseño",
+        "correcta": false,
+        "explicacion": "Incorrecto. No se describe ejecutar casos ni diseñarlos."
       }
-    ]
+    ],
+    "nota": "Monitorizar comprueba el avance; controlar adopta las medidas necesarias para los objetivos."
   },
   {
     "id": "ctfl-e04-q05",
@@ -139,7 +142,7 @@
       "capitulo": "cap1",
       "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §1.4.4, p. 24; FL-1.4.4 (K2).",
     "origen": "autorada",
     "opciones": [
       {
@@ -166,35 +169,36 @@
   },
   {
     "id": "ctfl-e04-q06",
-    "enunciado": "¿Qué diferencia principal hay entre aseguramiento de la calidad (QA) y prueba?",
+    "enunciado": "¿Qué responsabilidad establece el syllabus para el aseguramiento de la calidad?",
     "facetas": {
       "capitulo": "cap1",
-      "nivel": "K2"
+      "nivel": "K1"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §1.2.2, p. 18; FL-1.2.2 (K1).",
     "origen": "autorada",
     "opciones": [
       {
-        "texto": "QA detecta defectos; la prueba mejora los procesos",
+        "texto": "Sólo el responsable de calidad mejora los procesos",
         "correcta": false,
-        "explicacion": "No. Está invertido: la prueba detecta defectos en el producto; QA mejora los procesos."
+        "explicacion": "Incorrecto. El aseguramiento de la calidad no se restringe a un cargo."
       },
       {
-        "texto": "No tienen ninguna relación",
+        "texto": "Sólo los probadores son responsables de los procesos de prueba",
         "correcta": false,
-        "explicacion": "No. Están relacionadas: la prueba es una medida importante del nivel de calidad y sus resultados alimentan las decisiones de QA."
+        "explicacion": "Incorrecto. Toda persona implicada tiene responsabilidad en AC."
       },
       {
-        "texto": "QA se centra en los procesos; la prueba se centra en el producto",
+        "texto": "Se limita a comprobar el producto terminado",
+        "correcta": false,
+        "explicacion": "Incorrecto. AC es preventivo y orientado a procesos."
+      },
+      {
+        "texto": "Es responsabilidad de todas las personas del proyecto y se aplica a procesos de desarrollo y prueba",
         "correcta": true,
-        "explicacion": "Correcto. QA orienta sus actividades a mejorar los procesos para prevenir defectos; la prueba se enfoca en el producto, detectando y evaluando defectos."
-      },
-      {
-        "texto": "Son exactamente lo mismo",
-        "correcta": false,
-        "explicacion": "No. Son complementarias pero distintas: QA es proactiva sobre procesos; la prueba evalúa el producto."
+        "explicacion": "Correcto. El aseguramiento mejora procesos y recibe información de las pruebas."
       }
-    ]
+    ],
+    "nota": "El aseguramiento mejora procesos y recibe información de las pruebas."
   },
   {
     "id": "ctfl-e04-q07",
@@ -203,13 +207,13 @@
       "capitulo": "cap1",
       "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §1.5.3, p. 26; FL-1.5.3 (K2).",
     "origen": "autorada",
     "opciones": [
       {
         "texto": "Aumenta el sesgo al evaluar el producto",
         "correcta": false,
-        "explicacion": "No. La independencia reduce el sesgo, no lo aumenta."
+        "explicacion": "No. La ventaja típica son perspectivas y sesgos diferentes que pueden ayudar a descubrir otros defectos; no se garantiza una reducción uniforme del sesgo."
       },
       {
         "texto": "Se elimina la necesidad de probar",
@@ -224,7 +228,7 @@
       {
         "texto": "Puede reducirse la colaboración y la comunicación con quienes desarrollan",
         "correcta": true,
-        "explicacion": "Correcto. Cuanta más independencia, menor sesgo y mayor objetividad, pero como contrapartida puede empeorar la comunicación y la colaboración con el equipo de desarrollo."
+        "explicacion": "Correcto. La independencia aporta perspectivas distintas, pero el aislamiento puede dificultar la comunicación y colaboración con desarrollo."
       }
     ]
   },
