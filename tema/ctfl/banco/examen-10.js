@@ -815,67 +815,69 @@
   },
   {
     "id": "ctfl-e10-q26",
-    "enunciado": "¿Qué técnica de prueba basada en la experiencia se caracteriza por usar un \"charter\" que define la misión y el límite de tiempo de una sesión?",
+    "enunciado": "¿Qué competencias favorecen la eficacia de la prueba exploratoria según el programa de estudio?",
     "facetas": {
       "capitulo": "cap4",
       "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §4.4.2, pp. 53–54; FL-4.4.2 (K2).",
     "origen": "autorada",
     "opciones": [
       {
-        "texto": "Prueba exploratoria",
+        "texto": "Sólo saber repetir un guion sin desviarse",
+        "correcta": false,
+        "explicacion": "Incorrecto. La exploración requiere aprender y adaptar el diseño."
+      },
+      {
+        "texto": "Sólo saber medir tiempo de ejecución",
+        "correcta": false,
+        "explicacion": "Incorrecto. Medir tiempos no sustituye las competencias descritas."
+      },
+      {
+        "texto": "No conocer el dominio para evitar cualquier expectativa",
+        "correcta": false,
+        "explicacion": "Incorrecto. Conocer el dominio ayuda al probador."
+      },
+      {
+        "texto": "Experiencia, conocimiento del dominio, capacidad analítica, curiosidad y creatividad",
         "correcta": true,
-        "explicacion": "Correcto. La prueba exploratoria organiza sesiones con un charter que define la misión, el área y el tiempo; el tester decide cómo explorar dentro de esa guía."
-      },
-      {
-        "texto": "Tabla de decisión",
-        "correcta": false,
-        "explicacion": "No. La tabla de decisión es una técnica de caja negra."
-      },
-      {
-        "texto": "Predicción de errores",
-        "correcta": false,
-        "explicacion": "No. La predicción de errores no usa charters."
-      },
-      {
-        "texto": "Cobertura de rama",
-        "correcta": false,
-        "explicacion": "No. Es una técnica de caja blanca."
+        "explicacion": "Correcto. El syllabus destaca esas competencias para explorar y aprender eficazmente."
       }
-    ]
+    ],
+    "nota": "El syllabus destaca esas competencias para explorar y aprender eficazmente."
   },
   {
     "id": "ctfl-e10-q27",
-    "enunciado": "En ATDD, ¿qué relación existe entre los criterios de aceptación y los casos de prueba?",
+    "enunciado": "En un taller de DGPA (ATDD) se acuerda esta historia: Como usuario quiero programar avisos según mis preferencias. Criterios de aceptación: C1: aviso activo y hora válida → guardar aviso; C2: aviso activo y hora no válida → rechazar y explicar el error; C3: aviso desactivado → guardar preferencia sin programar aviso. La suite contiene casos correctos para C1, C2. Antes de implementar, ¿qué caso de prueba nuevo cubre el criterio pendiente sin salirse del alcance ni duplicar los ya cubiertos?",
     "facetas": {
       "capitulo": "cap4",
-      "nivel": "K2"
+      "nivel": "K3"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §4.5.3, pp. 56–57; FL-4.5.3 (K3).",
     "origen": "autorada",
     "opciones": [
       {
-        "texto": "Los casos de prueba se derivan de los criterios de aceptación",
+        "texto": "aviso activo y hora válida → guardar aviso",
+        "correcta": false,
+        "explicacion": "Incorrecto. Duplica el criterio C1, ya cubierto."
+      },
+      {
+        "texto": "aviso desactivado → programar aviso",
+        "correcta": false,
+        "explicacion": "Incorrecto. El resultado esperado no coincide con C3: guardar preferencia sin programar aviso."
+      },
+      {
+        "texto": "aviso desactivado → guardar preferencia sin programar aviso",
         "correcta": true,
-        "explicacion": "Correcto. En ATDD los casos de prueba de aceptación se derivan directamente de los criterios de aceptación de la historia de usuario, antes de implementar."
+        "explicacion": "Correcto. Cubre C3, aún pendiente, con el resultado esperado acordado. La prueba puede ejecutarse manualmente o automatizarse posteriormente."
       },
       {
-        "texto": "Los criterios de aceptación se derivan de los casos de prueba",
+        "texto": "aviso activo y hora no válida → rechazar y explicar el error",
         "correcta": false,
-        "explicacion": "No. Es al revés: los casos de prueba provienen de los criterios."
-      },
-      {
-        "texto": "No hay relación entre ambos",
-        "correcta": false,
-        "explicacion": "No. Los casos de prueba son la materialización verificable de los criterios."
-      },
-      {
-        "texto": "Solo los desarrolladores crean los criterios",
-        "correcta": false,
-        "explicacion": "No. En ATDD los criterios se acuerdan colaborativamente entre negocio, desarrollo y prueba."
+        "explicacion": "Incorrecto. Duplica el criterio C2, ya cubierto."
       }
-    ]
+    ],
+    "nota": "Cubre C3, aún pendiente, con el resultado esperado acordado. La prueba puede ejecutarse manualmente o automatizarse posteriormente."
   },
   {
     "id": "ctfl-e10-q28",

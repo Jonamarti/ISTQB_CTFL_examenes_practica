@@ -582,35 +582,36 @@
   },
   {
     "id": "ctfl-e05-q19",
-    "enunciado": "¿Cuál es la diferencia esencial entre la partición de equivalencia (PE) y el análisis del valor frontera (AVF)?",
+    "enunciado": "Un equipo alcanza una cobertura estructural alta pero descubre después que una funcionalidad exigida nunca se implementó. ¿Por qué la prueba de caja blanca pudo no detectar esa omisión?",
     "facetas": {
       "capitulo": "cap4",
       "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §4.3.3, pp. 51–52; FL-4.3.3 (K2).",
     "origen": "autorada",
     "opciones": [
       {
-        "texto": "Son exactamente la misma técnica",
-        "correcta": false,
-        "explicacion": "No. Se complementan, pero PE elige representantes de clase y AVF trabaja sobre las fronteras."
-      },
-      {
-        "texto": "PE usa un valor representativo por partición; AVF se centra en los límites de cada partición",
+        "texto": "Porque analiza la estructura existente y puede no revelar requisitos ausentes",
         "correcta": true,
-        "explicacion": "Correcto. La partición divide el dominio y toma un valor por clase; el valor frontera explora justo en y junto a los límites."
+        "explicacion": "Correcto. Una funcionalidad omitida puede no estar representada en la estructura analizada."
       },
       {
-        "texto": "PE es de caja blanca y AVF de caja negra",
+        "texto": "Porque una cobertura alta impide ejecutar pruebas de caja negra",
         "correcta": false,
-        "explicacion": "No. Ambas son técnicas de caja negra basadas en la especificación."
+        "explicacion": "Incorrecto. Las técnicas son complementarias."
       },
       {
-        "texto": "AVF no necesita la especificación del sistema",
+        "texto": "Porque la prueba de caja blanca sólo se aplica a comentarios",
         "correcta": false,
-        "explicacion": "No. AVF deriva los límites de la especificación."
+        "explicacion": "Incorrecto. Puede analizar código, pseudocódigo y otros modelos estructurales."
+      },
+      {
+        "texto": "Porque no permite obtener ninguna medición objetiva",
+        "correcta": false,
+        "explicacion": "Incorrecto. Proporciona medidas objetivas de cobertura estructural."
       }
-    ]
+    ],
+    "nota": "Una funcionalidad omitida puede no estar representada en la estructura analizada."
   },
   {
     "id": "ctfl-e05-q20",
@@ -845,35 +846,36 @@
   },
   {
     "id": "ctfl-e05-q27",
-    "enunciado": "Durante una sesión guiada por un charter con misión y límite de tiempo, el tester aprende la aplicación mientras la prueba. ¿Qué técnica está empleando?",
+    "enunciado": "Durante una sesión exploratoria se identifica un campo con grupos de entradas equivalentes y se decide aplicar partición de equivalencia. ¿Qué afirmación es correcta?",
     "facetas": {
       "capitulo": "cap4",
       "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §4.4.2, pp. 53–54; FL-4.4.2 (K2).",
     "origen": "autorada",
     "opciones": [
       {
-        "texto": "Análisis del valor frontera",
+        "texto": "Deja necesariamente de ser exploratoria",
         "correcta": false,
-        "explicacion": "No. Es una técnica de caja negra derivada de la especificación."
+        "explicacion": "Incorrecto. El diseño adaptativo durante la sesión puede integrar técnicas formales."
       },
       {
-        "texto": "Prueba exploratoria",
+        "texto": "La partición de equivalencia sólo puede emplearse con cobertura de rama",
+        "correcta": false,
+        "explicacion": "Incorrecto. PE es caja negra y no depende de la cobertura de rama."
+      },
+      {
+        "texto": "No se permite combinar técnicas dentro de una sesión",
+        "correcta": false,
+        "explicacion": "Incorrecto. El syllabus admite incorporar otras técnicas."
+      },
+      {
+        "texto": "La prueba exploratoria puede incorporar otras técnicas, incluida la partición de equivalencia",
         "correcta": true,
-        "explicacion": "Correcto. La prueba exploratoria combina diseño y ejecución simultáneos, dirigida por un charter con misión, área de exploración y tiempo."
-      },
-      {
-        "texto": "Predicción de errores",
-        "correcta": false,
-        "explicacion": "No. La predicción de errores anticipa defectos por experiencia, sin sesiones con charter."
-      },
-      {
-        "texto": "Prueba basada en lista de comprobación",
-        "correcta": false,
-        "explicacion": "No. La lista de comprobación sigue una guía fija, no una exploración libre."
+        "explicacion": "Correcto. La exploración puede aprovechar la PE para crear nuevas pruebas a medida que se aprende."
       }
-    ]
+    ],
+    "nota": "La exploración puede aprovechar la PE para crear nuevas pruebas a medida que se aprende."
   },
   {
     "id": "ctfl-e05-q28",
@@ -882,7 +884,7 @@
       "capitulo": "cap4",
       "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §4.4.1, p. 53; FL-4.4.1 (K2).",
     "origen": "autorada",
     "opciones": [
       {
@@ -893,7 +895,7 @@
       {
         "texto": "Transición de estados",
         "correcta": false,
-        "explicacion": "No. Se apoya en el modelo de estados del sistema, no en la intuición del tester."
+        "explicacion": "No. La técnica de transición de estado utiliza un modelo de estados y eventos; el supuesto se centra en defectos típicos conocidos por experiencia."
       },
       {
         "texto": "Predicción de errores",
@@ -909,99 +911,102 @@
   },
   {
     "id": "ctfl-e05-q29",
-    "enunciado": "Ante cada nueva versión, el equipo recorre una lista predefinida de aspectos a comprobar en la instalación del sistema. ¿Qué técnica de prueba es?",
+    "enunciado": "Una lista de comprobación contiene entradas sobre defectos que el equipo ya evita y ha aparecido un tipo nuevo de defecto grave. ¿Qué mantenimiento es apropiado?",
     "facetas": {
       "capitulo": "cap4",
       "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §4.4.3, p. 54; FL-4.4.3 (K2).",
     "origen": "autorada",
     "opciones": [
       {
-        "texto": "Prueba exploratoria",
+        "texto": "Conservar indefinidamente cada entrada y añadir todas las nuevas sin límite",
         "correcta": false,
-        "explicacion": "No. La exploratoria es libre y no se limita a una lista fija."
+        "explicacion": "Incorrecto. Una lista excesivamente larga pierde practicidad."
       },
       {
-        "texto": "Partición de equivalencia",
-        "correcta": false,
-        "explicacion": "No. Deriva valores de prueba de las particiones de la especificación."
-      },
-      {
-        "texto": "Revisión informal",
-        "correcta": false,
-        "explicacion": "No. Es una revisión estática de producto de trabajo, no una prueba de instalación."
-      },
-      {
-        "texto": "Prueba basada en lista de comprobación",
+        "texto": "Revisar las entradas a partir del análisis de defectos, retirar las poco útiles cuando proceda y añadir las relevantes",
         "correcta": true,
-        "explicacion": "Correcto. La técnica basada en una lista de comprobación (checklist) encamina la verificación mediante criterios predefinidos."
+        "explicacion": "Correcto. El syllabus recomienda actualizar periódicamente las listas en función de los defectos y controlar su longitud."
+      },
+      {
+        "texto": "Descartar toda la lista tras la primera ejecución",
+        "correcta": false,
+        "explicacion": "Incorrecto. La lista puede seguir proporcionando directrices útiles."
+      },
+      {
+        "texto": "Incluir cualquier comprobación automatizada como tarea manual adicional",
+        "correcta": false,
+        "explicacion": "Incorrecto. Las comprobaciones automatizables no son buenas candidatas para estas listas."
       }
-    ]
+    ],
+    "nota": "El syllabus recomienda actualizar periódicamente las listas en función de los defectos y controlar su longitud."
   },
   {
     "id": "ctfl-e05-q30",
-    "enunciado": "En ATDD, ¿cuándo se escriben los casos de prueba de aceptación?",
+    "enunciado": "En un taller de DGPA (ATDD) se acuerda esta historia: Como suscriptor quiero cambiar de plan con una respuesta comprensible y un rendimiento aceptable. Criterios de aceptación: C1: plan disponible → confirmar cambio; C2: plan retirado → informar indisponibilidad; C3: cambio válido bajo carga especificada de 100 usuarios simultáneos → confirmar cambio con respuesta no superior a 2 segundos. La suite contiene casos correctos para C1, C2. Antes de implementar, ¿qué caso de prueba nuevo cubre el criterio pendiente sin salirse del alcance ni duplicar los ya cubiertos?",
     "facetas": {
       "capitulo": "cap4",
-      "nivel": "K2"
+      "nivel": "K3"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §4.5.3, pp. 56–57; FL-4.5.3 (K3).",
     "origen": "autorada",
     "opciones": [
       {
-        "texto": "Antes de codificar, a partir de los criterios de aceptación",
+        "texto": "cambio válido bajo carga especificada de 100 usuarios simultáneos → confirmar cambio sin comprobar el tiempo",
+        "correcta": false,
+        "explicacion": "Incorrecto. El resultado esperado no coincide con C3: confirmar cambio con respuesta no superior a 2 segundos."
+      },
+      {
+        "texto": "cambio válido bajo carga especificada de 100 usuarios simultáneos → confirmar cambio con respuesta no superior a 2 segundos",
         "correcta": true,
-        "explicacion": "Correcto. En ATDD los casos de aceptación se definen y acuerdan antes de implementar, derivados de los criterios de aceptación."
+        "explicacion": "Correcto. Cubre C3, aún pendiente, con el resultado esperado acordado. La prueba puede ejecutarse manualmente o automatizarse posteriormente."
       },
       {
-        "texto": "Después de codificar la funcionalidad",
+        "texto": "plan disponible → confirmar cambio",
         "correcta": false,
-        "explicacion": "No. El sentido de ATDD es definir la verificación antes del código."
+        "explicacion": "Incorrecto. Duplica el criterio C1, ya cubierto."
       },
       {
-        "texto": "Solo al final del proyecto",
+        "texto": "plan retirado → informar indisponibilidad",
         "correcta": false,
-        "explicacion": "No. Se hacen de forma iterativa junto con cada historia, no al final."
-      },
-      {
-        "texto": "En el entorno de producción",
-        "correcta": false,
-        "explicacion": "No. Se diseñan y ejecutan en entornos de prueba, no en producción."
+        "explicacion": "Incorrecto. Duplica el criterio C2, ya cubierto."
       }
-    ]
+    ],
+    "nota": "Cubre C3, aún pendiente, con el resultado esperado acordado. La prueba puede ejecutarse manualmente o automatizarse posteriormente."
   },
   {
     "id": "ctfl-e05-q31",
-    "enunciado": "¿Qué formato debe seguir una buena historia de usuario?",
+    "enunciado": "¿Por qué resulta útil redactar una historia de usuario de forma colaborativa antes de implementarla?",
     "facetas": {
       "capitulo": "cap4",
       "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §4.5.1, p. 55; FL-4.5.1 (K2).",
     "origen": "autorada",
     "opciones": [
       {
-        "texto": "SI/ENTONCES/SINO",
+        "texto": "Para eliminar toda conversación posterior",
         "correcta": false,
-        "explicacion": "No. Es una construcción de programación, no una historia de usuario."
+        "explicacion": "Incorrecto. La conversación forma parte del enfoque."
       },
       {
-        "texto": "Como [rol], quiero [función], para [beneficio]",
+        "texto": "Para obligar al probador a aprobar todo sin conocer el negocio",
+        "correcta": false,
+        "explicacion": "Incorrecto. La perspectiva de prueba complementa a negocio y desarrollo."
+      },
+      {
+        "texto": "Para alcanzar una visión compartida del valor, la implementación y la comprobación desde negocio, desarrollo y prueba",
         "correcta": true,
-        "explicacion": "Correcto. La estructura clásica de historia de usuario es \"Como [rol] quiero [funcionalidad] para [beneficio]\"."
+        "explicacion": "Correcto. La colaboración integra perspectivas y ayuda a aclarar la prestación que se entregará."
       },
       {
-        "texto": "Dado/cuando/entonces",
+        "texto": "Para sustituir los criterios de aceptación por estimaciones",
         "correcta": false,
-        "explicacion": "No. Ese es el formato de los criterios de aceptación."
-      },
-      {
-        "texto": "START/STOP/CONTINUE",
-        "correcta": false,
-        "explicacion": "No. Es un formato de retrospectiva, no de historias de usuario."
+        "explicacion": "Incorrecto. Los criterios de aceptación son la confirmación de la historia."
       }
-    ]
+    ],
+    "nota": "La colaboración integra perspectivas y ayuda a aclarar la prestación que se entregará."
   },
   {
     "id": "ctfl-e05-q32",
@@ -1010,7 +1015,7 @@
       "capitulo": "cap4",
       "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §4.5.1, p. 55; FL-4.5.1 (K2).",
     "origen": "autorada",
     "opciones": [
       {
@@ -1037,68 +1042,70 @@
   },
   {
     "id": "ctfl-e05-q33",
-    "enunciado": "¿En qué formato se expresan habitualmente los criterios de aceptación?",
+    "enunciado": "¿Cuál es un propósito de los criterios de aceptación de una historia de usuario?",
     "facetas": {
       "capitulo": "cap4",
       "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §4.5.2, p. 56; FL-4.5.2 (K2).",
     "origen": "autorada",
     "varianteDe": "en-que-formato-se-expresan-habitualmente-los-criterios-de-ac",
     "opciones": [
       {
-        "texto": "Como/quiero/para",
-        "correcta": false,
-        "explicacion": "No. Ese es el formato de la historia de usuario."
-      },
-      {
-        "texto": "Registrar/analizar/seguir",
-        "correcta": false,
-        "explicacion": "No. Es un flujo de gestión de incidencias, no el formato estándar de criterios."
-      },
-      {
-        "texto": "Rojo/verde/refactorizar",
-        "correcta": false,
-        "explicacion": "No. Es el ciclo TDD, no el formato de los criterios de aceptación."
-      },
-      {
-        "texto": "Dado/cuando/entonces (Given/When/Then)",
+        "texto": "Definir su alcance y servir de base a la prueba de aceptación",
         "correcta": true,
-        "explicacion": "Correcto. Los criterios de aceptación se escriben como Given/When/Then: precondición, acción y resultado observable."
+        "explicacion": "Correcto. También permiten acordar escenarios positivos y negativos y apoyar la planificación."
+      },
+      {
+        "texto": "Especificar obligatoriamente cada línea de código",
+        "correcta": false,
+        "explicacion": "Incorrecto. Describen condiciones de aceptación, no necesariamente implementación."
+      },
+      {
+        "texto": "Eliminar la necesidad de consenso entre implicados",
+        "correcta": false,
+        "explicacion": "Incorrecto. Ayudan a alcanzar consenso."
+      },
+      {
+        "texto": "Sustituir todos los criterios de salida del proyecto",
+        "correcta": false,
+        "explicacion": "Incorrecto. No sustituyen todos los criterios de salida de otros niveles o actividades."
       }
-    ]
+    ],
+    "nota": "También permiten acordar escenarios positivos y negativos y apoyar la planificación."
   },
   {
     "id": "ctfl-e05-q34",
-    "enunciado": "¿Qué información es imprescindible en un informe de defecto bien documentado?",
+    "enunciado": "Antes de disponer de código ejecutable, un equipo analiza pseudocódigo representable como un grafo de flujo de control. ¿Qué afirma el syllabus sobre la prueba de caja blanca?",
     "facetas": {
       "capitulo": "cap4",
       "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §4.3.3, pp. 51–52; FL-4.3.3 (K2).",
     "origen": "autorada",
     "opciones": [
       {
-        "texto": "Pasos para reproducir y resultados esperado/actual",
+        "texto": "No se puede utilizar hasta tener una versión ejecutable",
+        "correcta": false,
+        "explicacion": "Incorrecto. La caja blanca puede analizar la estructura antes de ejecutar el software."
+      },
+      {
+        "texto": "Sólo se aplica mediante pruebas de aceptación de usuario",
+        "correcta": false,
+        "explicacion": "Incorrecto. No está limitada a un nivel de prueba."
+      },
+      {
+        "texto": "Es imposible usarla en actividades estáticas",
+        "correcta": false,
+        "explicacion": "Incorrecto. El syllabus menciona explícitamente su uso en prueba estática."
+      },
+      {
+        "texto": "Puede utilizarse también en actividades estáticas sobre código o lógica aún no ejecutable",
         "correcta": true,
-        "explicacion": "Correcto. Un buen informe incluye pasos de reproducción, resultado esperado y actual, severidad, prioridad y trazabilidad al requisito."
-      },
-      {
-        "texto": "Únicamente la fecha en que se encontró",
-        "correcta": false,
-        "explicacion": "No. La fecha es un dato, pero sin pasos de reproducción el defecto no se puede diagnosticar."
-      },
-      {
-        "texto": "El nombre del responsable del entorno",
-        "correcta": false,
-        "explicacion": "No. Eso no describe el fallo ni cómo reproducirlo."
-      },
-      {
-        "texto": "El presupuesto del módulo implicado",
-        "correcta": false,
-        "explicacion": "No. El coste no es parte del contenido técnico del informe de defecto."
+        "explicacion": "Correcto. La estructura interna y el flujo de control pueden examinarse incluso sobre pseudocódigo."
       }
-    ]
+    ],
+    "nota": "La estructura interna y el flujo de control pueden examinarse incluso sobre pseudocódigo."
   },
   {
     "id": "ctfl-e05-q35",

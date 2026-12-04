@@ -780,99 +780,102 @@
   },
   {
     "id": "ctfl-e03-q25",
-    "enunciado": "¿Qué técnica de prueba se caracteriza por usar un \"contrato de prueba\" (charter) que define la misión de una sesión de prueba?",
+    "enunciado": "¿Cuál es la función del contrato de prueba en una prueba exploratoria basada en sesiones?",
     "facetas": {
       "capitulo": "cap4",
       "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §4.4.2, pp. 53–54; FL-4.4.2 (K2).",
     "origen": "autorada",
     "opciones": [
       {
-        "texto": "Prueba basada en lista de comprobación",
+        "texto": "Enumerar obligatoriamente todos los pasos detallados que se seguirán",
         "correcta": false,
-        "explicacion": "No. La de lista de comprobación sigue una checklist guiada, no un charter libre."
+        "explicacion": "Incorrecto. El contrato orienta la sesión; no obliga a predeterminar todos los pasos."
       },
       {
-        "texto": "Prueba exploratoria",
+        "texto": "Indicar los objetivos de la sesión que guiarán la exploración",
         "correcta": true,
-        "explicacion": "Correcto. La prueba exploratoria organiza sesiones con un contrato de prueba (charter): un objetivo, un área y un límite de tiempo; dentro de esa misión el tester decide cómo explorar."
+        "explicacion": "Correcto. El contrato contiene objetivos de prueba; la sesión tiene un marco temporal y puede documentarse y recapitulase."
       },
       {
-        "texto": "Predicción de errores",
+        "texto": "Sustituir la evaluación de resultados",
         "correcta": false,
-        "explicacion": "No. La predicción de errores se basa en el conocimiento de defectos típicos, no en charters."
+        "explicacion": "Incorrecto. La evaluación forma parte de la prueba exploratoria."
       },
       {
-        "texto": "Prueba de rama",
+        "texto": "Impedir que se apliquen otras técnicas",
         "correcta": false,
-        "explicacion": "No. La de rama es una técnica de caja blanca sobre el código."
+        "explicacion": "Incorrecto. Es posible incorporar otras técnicas, como PE."
       }
-    ]
+    ],
+    "nota": "El contrato contiene objetivos de prueba; la sesión tiene un marco temporal y puede documentarse y recapitulase."
   },
   {
     "id": "ctfl-e03-q26",
-    "enunciado": "Dado el criterio de aceptación: \"Dado que el usuario está registrado, cuando inicia sesión correctamente, entonces se muestra el panel principal\". ¿Qué caso de prueba se deriva usando ATDD?",
+    "enunciado": "En un taller de DGPA (ATDD) se acuerda esta historia: Como usuario quiero iniciar sesión y recibir información cuando no sea posible. Criterios de aceptación: C1: cuenta activa y contraseña válida → mostrar panel; C2: cuenta activa y contraseña errónea → mostrar aviso de credenciales incorrectas; C3: cuenta bloqueada y contraseña válida → mostrar aviso de cuenta bloqueada. La suite contiene casos correctos para C1, C3. Antes de implementar, ¿qué caso de prueba nuevo cubre el criterio pendiente sin salirse del alcance ni duplicar los ya cubiertos?",
     "facetas": {
       "capitulo": "cap4",
       "nivel": "K3"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §4.5.3, pp. 56–57; FL-4.5.3 (K3).",
     "origen": "autorada",
     "opciones": [
       {
-        "texto": "Usuario no registrado intenta iniciar sesión",
+        "texto": "cuenta activa y contraseña errónea → mostrar panel",
         "correcta": false,
-        "explicacion": "No. El criterio dado describe el flujo feliz del usuario registrado; el caso \"no registrado\" no se deriva de este criterio concreto."
+        "explicacion": "Incorrecto. El resultado esperado no coincide con C2: mostrar aviso de credenciales incorrectas."
       },
       {
-        "texto": "Usuario registrado inicia sesión con credenciales correctas y se muestra el panel principal",
+        "texto": "cuenta activa y contraseña válida → mostrar panel",
+        "correcta": false,
+        "explicacion": "Incorrecto. Duplica el criterio C1, ya cubierto."
+      },
+      {
+        "texto": "cuenta bloqueada y contraseña válida → mostrar aviso de cuenta bloqueada",
+        "correcta": false,
+        "explicacion": "Incorrecto. Duplica el criterio C3, ya cubierto."
+      },
+      {
+        "texto": "cuenta activa y contraseña errónea → mostrar aviso de credenciales incorrectas",
         "correcta": true,
-        "explicacion": "Correcto. En ATDD los casos de prueba se derivan directamente del criterio de aceptación (Given/When/Then): precondición (registrado), acción (inicia sesión correctamente) y resultado esperado (panel principal)."
-      },
-      {
-        "texto": "El sistema muestra un mensaje de error",
-        "correcta": false,
-        "explicacion": "No. El criterio no describe ningún mensaje de error; ese caso no se deriva de este criterio."
-      },
-      {
-        "texto": "La base de datos se actualiza",
-        "correcta": false,
-        "explicacion": "No. Ese es un efecto técnico interno; el criterio describe el comportamiento observable para el usuario."
+        "explicacion": "Correcto. Cubre C2, aún pendiente, con el resultado esperado acordado. La prueba puede ejecutarse manualmente o automatizarse posteriormente."
       }
-    ]
+    ],
+    "nota": "Cubre C2, aún pendiente, con el resultado esperado acordado. La prueba puede ejecutarse manualmente o automatizarse posteriormente."
   },
   {
     "id": "ctfl-e03-q27",
-    "enunciado": "En la redacción de historias de usuario, ¿cuál es la forma de trabajo colaborativo correcta?",
+    "enunciado": "En la redacción colaborativa, el equipo registra la historia en una ficha, debate cómo se usará la prestación y acuerda criterios de aceptación. ¿Qué relación con las 3 C es correcta?",
     "facetas": {
       "capitulo": "cap4",
       "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §4.5.1, p. 55; FL-4.5.1 (K2).",
     "origen": "autorada",
     "opciones": [
       {
-        "texto": "Las escriben los desarrolladores solos",
-        "correcta": false,
-        "explicacion": "No. Sin la perspectiva del negocio y de prueba, la historia pierde valor."
-      },
-      {
-        "texto": "Las escriben los representantes de negocio solos",
-        "correcta": false,
-        "explicacion": "No. El enfoque colaborativo exige más voces que solo el negocio."
-      },
-      {
-        "texto": "Las crean conjuntamente representantes de negocio, desarrolladores y probadores",
+        "texto": "Cuartilla = ficha; Conversación = debate; Confirmación = criterios",
         "correcta": true,
-        "explicacion": "Correcto. El enfoque colaborativo de \"equipo completo\" implica que negocio, desarrollo y prueba trabajan juntos para escribir y aclarar historias de usuario."
+        "explicacion": "Correcto. Las tres C son Card, Conversation y Confirmation; el debate integra perspectivas de negocio, desarrollo y prueba."
       },
       {
-        "texto": "Las escriben los probadores y las aprueban los desarrolladores",
+        "texto": "Cuartilla = código; Conversación = compilación; Confirmación = corrección",
         "correcta": false,
-        "explicacion": "No. Ese flujo excluye al negocio y no refleja la colaboración real."
+        "explicacion": "Incorrecto. No son fases de programación."
+      },
+      {
+        "texto": "Cuartilla = criterios; Conversación = ficha; Confirmación = debate",
+        "correcta": false,
+        "explicacion": "Incorrecto. El orden y significado están intercambiados."
+      },
+      {
+        "texto": "Confirmación = sólo ejecutar pruebas de regresión",
+        "correcta": false,
+        "explicacion": "Incorrecto. La confirmación de las 3 C representa los criterios de aceptación, no la prueba de confirmación de un defecto."
       }
-    ]
+    ],
+    "nota": "Las tres C son Card, Conversation y Confirmation; el debate integra perspectivas de negocio, desarrollo y prueba."
   },
   {
     "id": "ctfl-e03-q28",

@@ -582,35 +582,36 @@
   },
   {
     "id": "ctfl-e08-q19",
-    "enunciado": "¿Qué técnica de caja negra modela el comportamiento del sistema como una tabla que combina condiciones con acciones?",
+    "enunciado": "Un equipo deriva pruebas de una tabla que combina condiciones de negocio con acciones especificadas, sin consultar código. ¿Qué familia aplica?",
     "facetas": {
       "capitulo": "cap4",
       "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §4.1.1, p. 46; FL-4.1.1 (K2).",
     "origen": "autorada",
     "opciones": [
       {
-        "texto": "Partición de equivalencia",
+        "texto": "Caja blanca",
         "correcta": false,
-        "explicacion": "No. La partición de equivalencia divide el dominio de entrada en clases."
+        "explicacion": "Incorrecto. No se analiza estructura interna."
       },
       {
-        "texto": "Análisis del valor frontera",
+        "texto": "Prueba basada sólo en experiencia",
         "correcta": false,
-        "explicacion": "No. El AVF se centra en los límites de las particiones."
+        "explicacion": "Incorrecto. No se describe experiencia como base principal."
       },
       {
-        "texto": "Tabla de decisión",
+        "texto": "Caja negra",
         "correcta": true,
-        "explicacion": "Correcto. La tabla de decisión modela el sistema como una combinación de condiciones (entradas) con acciones (salidas) en formato de tabla."
+        "explicacion": "Correcto. Se aplica una tabla de decisión, técnica de caja negra basada en el comportamiento especificado."
       },
       {
-        "texto": "Transición de estados",
+        "texto": "Análisis estático estructural",
         "correcta": false,
-        "explicacion": "No. La transición de estados modela estados y transiciones, no combinaciones de condiciones."
+        "explicacion": "Incorrecto. El supuesto no analiza código ni otro modelo estructural."
       }
-    ]
+    ],
+    "nota": "Se aplica una tabla de decisión, técnica de caja negra basada en el comportamiento especificado."
   },
   {
     "id": "ctfl-e08-q20",
@@ -812,99 +813,102 @@
   },
   {
     "id": "ctfl-e08-q26",
-    "enunciado": "¿Qué técnica basada en la experiencia utiliza un contrato de prueba (charter) que define la misión, el área de exploración y el límite de tiempo?",
+    "enunciado": "¿Qué puede utilizar un probador para documentar los pasos y descubrimientos durante una sesión exploratoria?",
     "facetas": {
       "capitulo": "cap4",
       "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §4.4.2, pp. 53–54; FL-4.4.2 (K2).",
     "origen": "autorada",
     "opciones": [
       {
-        "texto": "Predicción de errores",
+        "texto": "Únicamente un informe presupuestario",
         "correcta": false,
-        "explicacion": "No. La predicción de errores anticipa defectos típicos, sin charters."
+        "explicacion": "Incorrecto. No describe los pasos y hallazgos de la sesión."
       },
       {
-        "texto": "Prueba basada en lista de comprobación",
-        "correcta": false,
-        "explicacion": "No. La lista de comprobación sigue una checklist predefinida."
-      },
-      {
-        "texto": "Prueba exploratoria",
+        "texto": "Una hoja de sesión de prueba",
         "correcta": true,
-        "explicacion": "Correcto. La prueba exploratoria organiza sesiones guiadas por un charter: un objetivo, un área y un tiempo definidos; dentro de la misión el tester decide cómo explorar."
+        "explicacion": "Correcto. Las hojas de sesión permiten registrar pasos seguidos y descubrimientos."
       },
       {
-        "texto": "Partición de equivalencia",
+        "texto": "Sólo un registro de cobertura de rama obligatorio",
         "correcta": false,
-        "explicacion": "No. La partición de equivalencia es una técnica de caja negra."
+        "explicacion": "Incorrecto. La cobertura estructural no es un requisito universal de esta actividad."
+      },
+      {
+        "texto": "Nada, porque la exploración prohíbe documentar",
+        "correcta": false,
+        "explicacion": "Incorrecto. Explorar no significa trabajar sin documentación."
       }
-    ]
+    ],
+    "nota": "Las hojas de sesión permiten registrar pasos seguidos y descubrimientos."
   },
   {
     "id": "ctfl-e08-q27",
-    "enunciado": "¿Qué defectos son especialmente susceptibles de encontrarse mediante la prueba estática?",
+    "enunciado": "Un equipo dispone de una especificación incompleta, pero sí puede analizar la estructura del software. ¿Qué ventaja ofrece la prueba de caja blanca?",
     "facetas": {
       "capitulo": "cap4",
       "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §4.3.3, pp. 51–52; FL-4.3.3 (K2).",
     "origen": "autorada",
     "opciones": [
       {
-        "texto": "Problemas de rendimiento bajo carga",
+        "texto": "Garantiza detectar todas las funcionalidades omitidas",
         "correcta": false,
-        "explicacion": "No. El rendimiento requiere prueba dinámica con carga real."
+        "explicacion": "Incorrecto. Las funcionalidades ausentes pueden escapar al análisis estructural."
       },
       {
-        "texto": "Inconsistencias y omisiones en la especificación de requisitos",
+        "texto": "Elimina la necesidad de usar otras técnicas",
+        "correcta": false,
+        "explicacion": "Incorrecto. Caja negra y otras técnicas siguen siendo complementarias."
+      },
+      {
+        "texto": "Demuestra que el código carece de defectos",
+        "correcta": false,
+        "explicacion": "Incorrecto. La cobertura no demuestra ausencia de defectos."
+      },
+      {
+        "texto": "Permite diseñar pruebas de la implementación y medir objetivamente su cobertura, incluso con una especificación deficiente",
         "correcta": true,
-        "explicacion": "Correcto. La revisión de requisitos detecta inconsistencias, ambigüedades y omisiones que una prueba dinámica difícilmente encontraría."
-      },
-      {
-        "texto": "Fugas de memoria tras uso prolongado",
-        "correcta": false,
-        "explicacion": "No. Las fugas de memoria solo se evidencian tras ejecutar el sistema."
-      },
-      {
-        "texto": "Comportamiento erróneo en condiciones de carga extrema",
-        "correcta": false,
-        "explicacion": "No. La carga requiere prueba dinámica; la estática no ejecuta el sistema."
+        "explicacion": "Correcto. El conocimiento de la implementación ayuda a detectar defectos y orientar pruebas adicionales."
       }
-    ]
+    ],
+    "nota": "El conocimiento de la implementación ayuda a detectar defectos y orientar pruebas adicionales."
   },
   {
     "id": "ctfl-e08-q28",
-    "enunciado": "En ATDD, ¿qué se define ANTES de escribir el código?",
+    "enunciado": "En un taller de DGPA (ATDD) se acuerda esta historia: Como usuario quiero elegir la modalidad de recogida de un pedido. Criterios de aceptación: C1: modalidad tienda y tienda abierta → confirmar recogida; C2: modalidad tienda y tienda cerrada → informar indisponibilidad; C3: modalidad taquilla y taquilla disponible → confirmar recogida en taquilla. La suite contiene casos correctos para C1, C2. Antes de implementar, ¿qué caso de prueba nuevo cubre el criterio pendiente sin salirse del alcance ni duplicar los ya cubiertos?",
     "facetas": {
       "capitulo": "cap4",
-      "nivel": "K2"
+      "nivel": "K3"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §4.5.3, pp. 56–57; FL-4.5.3 (K3).",
     "origen": "autorada",
     "opciones": [
       {
-        "texto": "La estrategia de despliegue en producción",
-        "correcta": false,
-        "explicacion": "No. El despliegue es posterior a la implementación."
-      },
-      {
-        "texto": "Los casos de prueba de aceptación derivados de los criterios de aceptación",
+        "texto": "modalidad taquilla y taquilla disponible → confirmar recogida en taquilla",
         "correcta": true,
-        "explicacion": "Correcto. En ATDD los casos de aceptación se definen y acuerdan ANTES de codificar, derivados de los criterios de aceptación de la historia de usuario."
+        "explicacion": "Correcto. Cubre C3, aún pendiente, con el resultado esperado acordado. La prueba puede ejecutarse manualmente o automatizarse posteriormente."
       },
       {
-        "texto": "El esquema de la base de datos",
+        "texto": "modalidad taquilla y taquilla disponible → informar indisponibilidad",
         "correcta": false,
-        "explicacion": "No. El diseño de base de datos es un detalle técnico de implementación."
+        "explicacion": "Incorrecto. El resultado esperado no coincide con C3: confirmar recogida en taquilla."
       },
       {
-        "texto": "La documentación de usuario final",
+        "texto": "modalidad tienda y tienda cerrada → informar indisponibilidad",
         "correcta": false,
-        "explicacion": "No. La documentación se escribe durante o después de la implementación."
+        "explicacion": "Incorrecto. Duplica el criterio C2, ya cubierto."
+      },
+      {
+        "texto": "modalidad tienda y tienda abierta → confirmar recogida",
+        "correcta": false,
+        "explicacion": "Incorrecto. Duplica el criterio C1, ya cubierto."
       }
-    ]
+    ],
+    "nota": "Cubre C3, aún pendiente, con el resultado esperado acordado. La prueba puede ejecutarse manualmente o automatizarse posteriormente."
   },
   {
     "id": "ctfl-e08-q29",

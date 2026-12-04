@@ -582,35 +582,36 @@
   },
   {
     "id": "ctfl-e07-q19",
-    "enunciado": "¿Cuál de las siguientes técnicas de caja negra se basa en modelar el comportamiento del sistema como una serie de estados y transiciones?",
+    "enunciado": "Se diseña una prueba a partir de un modelo especificado de estados y eventos, sin utilizar información sobre la implementación. ¿A qué familia de técnicas pertenece?",
     "facetas": {
       "capitulo": "cap4",
       "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §4.1.1, p. 46; FL-4.1.1 (K2).",
     "origen": "autorada",
     "opciones": [
       {
-        "texto": "Partición de equivalencia",
+        "texto": "Caja blanca",
         "correcta": false,
-        "explicacion": "No. La partición de equivalencia divide el dominio de entrada en clases."
+        "explicacion": "Incorrecto. No se utiliza la estructura interna."
       },
       {
-        "texto": "Análisis del valor frontera",
-        "correcta": false,
-        "explicacion": "No. El AVF se centra en los límites de las particiones."
-      },
-      {
-        "texto": "Transición de estados",
+        "texto": "Caja negra",
         "correcta": true,
-        "explicacion": "Correcto. La transición de estados modela el sistema como un conjunto de estados con transiciones entre ellos; los casos de prueba se derivan de transiciones válidas e inválidas."
+        "explicacion": "Correcto. La base es el comportamiento especificado; la transición de estado es una técnica de caja negra."
       },
       {
-        "texto": "Tabla de decisión",
+        "texto": "Basada exclusivamente en la experiencia",
         "correcta": false,
-        "explicacion": "No. La tabla de decisión modela combinaciones de condiciones y acciones, no estados y transiciones."
+        "explicacion": "Incorrecto. No se describe como base el conocimiento del probador."
+      },
+      {
+        "texto": "Análisis estático de código",
+        "correcta": false,
+        "explicacion": "Incorrecto. No se analiza código en el supuesto."
       }
-    ]
+    ],
+    "nota": "La base es el comportamiento especificado; la transición de estado es una técnica de caja negra."
   },
   {
     "id": "ctfl-e07-q20",
@@ -812,67 +813,69 @@
   },
   {
     "id": "ctfl-e07-q26",
-    "enunciado": "¿Qué técnica de prueba basada en la experiencia se apoya en listas de comprobación (checklists) construidas a partir de la experiencia previa del equipo?",
+    "enunciado": "¿De qué fuentes se puede construir una lista de comprobación de prueba?",
     "facetas": {
       "capitulo": "cap4",
       "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §4.4.3, p. 54; FL-4.4.3 (K2).",
     "origen": "autorada",
     "opciones": [
       {
-        "texto": "Prueba exploratoria",
+        "texto": "Sólo de las instrucciones del fabricante de una herramienta",
         "correcta": false,
-        "explicacion": "No. La exploratoria usa charters, no listas de comprobación."
+        "explicacion": "Incorrecto. No se restringe a una herramienta."
       },
       {
-        "texto": "Predicción de errores",
+        "texto": "Sólo de las sentencias de código",
         "correcta": false,
-        "explicacion": "No. La predicción de errores anticipa defectos típicos, no usa una lista de verificación."
+        "explicacion": "Incorrecto. No requiere estructura interna como única fuente."
       },
       {
-        "texto": "Prueba basada en lista de comprobación",
+        "texto": "Sólo de los tiempos de ejecución",
+        "correcta": false,
+        "explicacion": "Incorrecto. El tiempo no es su única fuente."
+      },
+      {
+        "texto": "De experiencia, necesidades del usuario y conocimiento de cómo puede fallar el software",
         "correcta": true,
-        "explicacion": "Correcto. La prueba basada en lista de comprobación usa una checklist de aspectos a verificar, construida a partir de la experiencia previa en proyectos similares."
-      },
-      {
-        "texto": "Análisis del valor frontera",
-        "correcta": false,
-        "explicacion": "No. El AVF es una técnica de caja negra basada en la especificación."
+        "explicacion": "Correcto. Estas fuentes ayudan a seleccionar condiciones de prueba concretas y relevantes."
       }
-    ]
+    ],
+    "nota": "Estas fuentes ayudan a seleccionar condiciones de prueba concretas y relevantes."
   },
   {
     "id": "ctfl-e07-q27",
-    "enunciado": "En el contexto de historias de usuario, ¿qué significa que una historia sea \"Negotiable\" según INVEST?",
+    "enunciado": "En una historia de usuario negociable, ¿qué papel tiene la conversación?",
     "facetas": {
       "capitulo": "cap4",
       "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §4.5.1, p. 55; FL-4.5.1 (K2).",
     "origen": "autorada",
     "opciones": [
       {
-        "texto": "Que se puede implementar de forma independiente",
-        "correcta": false,
-        "explicacion": "No. Eso corresponde a Independent (la I de INVEST)."
-      },
-      {
-        "texto": "Que los detalles de la implementación se pueden negociar entre negocio y desarrollo",
+        "texto": "Permite a negocio, desarrollo y prueba acordar y aclarar detalles de la prestación y sus criterios",
         "correcta": true,
-        "explicacion": "Correcto. Negotiable significa que la historia no es un contrato fijo; los detalles de implementación se pueden discutir y negociar entre las partes."
+        "explicacion": "Correcto. La negociación y las perspectivas diversas ayudan a compartir comprensión."
       },
       {
-        "texto": "Que tiene un valor comercial medible",
+        "texto": "Impide modificar cualquier detalle una vez escrita la ficha",
         "correcta": false,
-        "explicacion": "No. Eso se refiere más a Valuable (la V de INVEST)."
+        "explicacion": "Incorrecto. La historia no debe cerrarse a la discusión."
       },
       {
-        "texto": "Que se puede probar de forma verificable",
+        "texto": "Excluye a los probadores de las decisiones",
         "correcta": false,
-        "explicacion": "No. Eso corresponde a Testable (la T de INVEST)."
+        "explicacion": "Incorrecto. La perspectiva de prueba participa en la colaboración."
+      },
+      {
+        "texto": "Sustituye el valor de negocio por el diseño del código",
+        "correcta": false,
+        "explicacion": "Incorrecto. El valor para el usuario sigue siendo esencial."
       }
-    ]
+    ],
+    "nota": "La negociación y las perspectivas diversas ayudan a compartir comprensión."
   },
   {
     "id": "ctfl-e07-q28",
@@ -881,7 +884,7 @@
       "capitulo": "cap4",
       "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §4.5.1, p. 55; FL-4.5.1 (K2).",
     "origen": "autorada",
     "opciones": [
       {
@@ -892,7 +895,7 @@
       {
         "texto": "Que sea lo bastante pequeña como para completarse en una iteración",
         "correcta": true,
-        "explicacion": "Correcto. La S de INVEST es Small: una historia debe ser lo bastante pequeña para estimarla y completarla dentro de una iteración."
+        "explicacion": "Correcto. Small significa que la historia debe ser pequeña. Completarla en una iteración es un ejemplo práctico de tamaño manejable, no una definición adicional del syllabus."
       },
       {
         "texto": "Que dependa de otras historias para poder implementarse",
@@ -902,7 +905,7 @@
       {
         "texto": "Que tenga un plazo de entrega fijo e inamovible",
         "correcta": false,
-        "explicacion": "No. INVEST no habla de plazos fijos; las historias deben ser Negotiables."
+        "explicacion": "No. Un plazo fijo no es uno de los criterios INVEST."
       }
     ]
   },

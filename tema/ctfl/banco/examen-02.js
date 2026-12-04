@@ -588,7 +588,7 @@
       "capitulo": "cap4",
       "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §4.1.1, p. 46; FL-4.1.1 (K2).",
     "origen": "autorada",
     "opciones": [
       {
@@ -599,7 +599,7 @@
       {
         "texto": "Técnicas basadas en la experiencia",
         "correcta": false,
-        "explicacion": "No. Esas técnicas (predicción de errores, exploratoria, listas) se apoyan en el conocimiento del tester, no en la especificación."
+        "explicacion": "No. La base principal de estas cuatro técnicas es el comportamiento especificado; las técnicas basadas en experiencia aprovechan conocimientos del probador. Pueden combinarse."
       },
       {
         "texto": "Técnicas de caja negra",
@@ -780,35 +780,36 @@
   },
   {
     "id": "ctfl-e02-q25",
-    "enunciado": "¿Qué técnica de prueba basada en la experiencia se apoya en el conocimiento del tester sobre defectos típicos en sistemas similares?",
+    "enunciado": "Un probador consulta los defectos históricos de aplicaciones parecidas, identifica desajustes de parámetros y diseña pruebas específicamente para provocarlos. ¿Qué técnica describe mejor este enfoque?",
     "facetas": {
       "capitulo": "cap4",
       "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §4.4.1, p. 53; FL-4.4.1 (K2).",
     "origen": "autorada",
     "opciones": [
       {
-        "texto": "Prueba basada en lista de comprobación",
+        "texto": "Prueba de rama",
         "correcta": false,
-        "explicacion": "No. La de lista de comprobación usa una checklist de aspectos, no el conocimiento de defectos típicos pasados."
-      },
-      {
-        "texto": "Prueba exploratoria",
-        "correcta": false,
-        "explicacion": "No. La exploratoria es de aprendizaje y ejecución conjuntas; no se basa en predecir defectos típicos."
+        "explicacion": "Incorrecto. La prueba de rama parte del flujo de control del código."
       },
       {
         "texto": "Predicción de errores",
         "correcta": true,
-        "explicacion": "Correcto. La predicción de errores (error guessing) usa la experiencia y conocimiento del tester para anticipar dónde suelen aparecer defectos y diseñar pruebas dirigidas."
+        "explicacion": "Correcto. La predicción de errores usa conocimiento de errores, defectos y fallos probables para orientar pruebas."
       },
       {
-        "texto": "Partición de equivalencia",
+        "texto": "Prueba de tabla de decisión",
         "correcta": false,
-        "explicacion": "No. La partición de equivalencia es una técnica de caja negra basada en la especificación, no en la experiencia."
+        "explicacion": "Incorrecto. No se describe una combinación sistemática de condiciones y acciones."
+      },
+      {
+        "texto": "Análisis del valor frontera",
+        "correcta": false,
+        "explicacion": "Incorrecto. No se han identificado fronteras de particiones ordenadas."
       }
-    ]
+    ],
+    "nota": "La predicción de errores usa conocimiento de errores, defectos y fallos probables para orientar pruebas."
   },
   {
     "id": "ctfl-e02-q26",
@@ -817,7 +818,7 @@
       "capitulo": "cap4",
       "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §4.5.1, p. 55; FL-4.5.1 (K2).",
     "origen": "autorada",
     "opciones": [
       {
@@ -844,35 +845,36 @@
   },
   {
     "id": "ctfl-e02-q27",
-    "enunciado": "¿Qué significa el acrónimo INVEST en el contexto de historias de usuario?",
+    "enunciado": "¿Qué criterio INVEST resulta cuestionado cuando ningún implicado sabe cómo comprobar una historia de usuario?",
     "facetas": {
       "capitulo": "cap4",
       "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §4.5.1, p. 55; FL-4.5.1 (K2).",
     "origen": "autorada",
     "opciones": [
       {
-        "texto": "Un conjunto de criterios de calidad para historias de usuario",
+        "texto": "Valiosa (Valuable) necesariamente",
+        "correcta": false,
+        "explicacion": "Incorrecto. Puede haber un problema de valor, pero el hecho descrito afecta directamente a la comprobabilidad."
+      },
+      {
+        "texto": "Pequeña (Small) necesariamente",
+        "correcta": false,
+        "explicacion": "Incorrecto. El tamaño no se deduce de la imposibilidad de probarla."
+      },
+      {
+        "texto": "Estimable (Estimable) exclusivamente",
+        "correcta": false,
+        "explicacion": "Incorrecto. Puede afectar la estimación, pero el criterio directamente afectado es la comprobabilidad."
+      },
+      {
+        "texto": "Comprobable (Testable)",
         "correcta": true,
-        "explicacion": "Correcto. INVEST (Independent, Negotiable, Valuable, Estimable, Small, Testable) es un conjunto de criterios de calidad que debe cumplir una buena historia de usuario."
-      },
-      {
-        "texto": "Una técnica de estimación",
-        "correcta": false,
-        "explicacion": "No. INVEST se aplica a la calidad de las historias de usuario, no a la estimación (esa función la cubren el póker de planificación o los story points)."
-      },
-      {
-        "texto": "Un tipo de prueba estática",
-        "correcta": false,
-        "explicacion": "No. INVEST no es una técnica de prueba."
-      },
-      {
-        "texto": "Una herramienta de automatización",
-        "correcta": false,
-        "explicacion": "No. INVEST no es una herramienta."
+        "explicacion": "Correcto. El equipo debe poder comprobar la historia; la dificultad puede revelar ambigüedad, falta de valor claro o necesidad de ayuda."
       }
-    ]
+    ],
+    "nota": "El equipo debe poder comprobar la historia; la dificultad puede revelar ambigüedad, falta de valor claro o necesidad de ayuda."
   },
   {
     "id": "ctfl-e02-q28",

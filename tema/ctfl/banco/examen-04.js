@@ -588,7 +588,7 @@
       "capitulo": "cap4",
       "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §4.1.1, p. 46; FL-4.1.1 (K2).",
     "origen": "autorada",
     "opciones": [
       {
@@ -846,196 +846,202 @@
   },
   {
     "id": "ctfl-e04-q27",
-    "enunciado": "¿Qué técnica de prueba basada en la experiencia se organiza en sesiones guiadas por un contrato (charter) con una misión y un límite de tiempo?",
+    "enunciado": "Después de una sesión exploratoria, el probador y los implicados debaten los resultados y descubrimientos. ¿Qué finalidad tiene esa actividad?",
     "facetas": {
       "capitulo": "cap4",
       "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §4.4.2, pp. 53–54; FL-4.4.2 (K2).",
     "origen": "autorada",
     "opciones": [
       {
-        "texto": "Predicción de errores",
+        "texto": "Impedir documentar lo aprendido",
         "correcta": false,
-        "explicacion": "No. La predicción de errores se basa en anticipar defectos típicos, no en sesiones con charter."
+        "explicacion": "Incorrecto. Las hojas de sesión y el debate ayudan a conservar los descubrimientos."
       },
       {
-        "texto": "Prueba basada en lista de comprobación",
+        "texto": "Convertir todos los hallazgos automáticamente en defectos",
         "correcta": false,
-        "explicacion": "No. Sigue una checklist predefinida."
+        "explicacion": "Incorrecto. Un hallazgo debe valorarse; no siempre es un defecto."
       },
       {
-        "texto": "Partición de equivalencia",
-        "correcta": false,
-        "explicacion": "No. Es una técnica de caja negra, no basada en la experiencia."
-      },
-      {
-        "texto": "Prueba exploratoria",
+        "texto": "Recapitular los resultados de la sesión y compartir lo aprendido",
         "correcta": true,
-        "explicacion": "Correcto. La prueba exploratoria usa sesiones con un charter que define la misión, el área de exploración y el tiempo; el tester aprende y prueba a la vez."
+        "explicacion": "Correcto. La recapitulación es una actividad habitual del enfoque basado en sesiones."
+      },
+      {
+        "texto": "Demostrar que ya se ejecutaron todas las pruebas posibles",
+        "correcta": false,
+        "explicacion": "Incorrecto. El debate no demuestra exhaustividad."
       }
-    ]
+    ],
+    "nota": "La recapitulación es una actividad habitual del enfoque basado en sesiones."
   },
   {
     "id": "ctfl-e04-q28",
-    "enunciado": "¿Qué técnica se apoya en el conocimiento del tester para anticipar defectos típicos en sistemas similares?",
+    "enunciado": "¿Qué caracteriza a los ataques de defecto como forma metódica de predicción de errores?",
     "facetas": {
       "capitulo": "cap4",
       "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §4.4.1, p. 53; FL-4.4.1 (K2).",
     "origen": "autorada",
     "opciones": [
       {
-        "texto": "Predicción de errores",
+        "texto": "Generar todos los caminos del código",
+        "correcta": false,
+        "explicacion": "Incorrecto. Eso corresponde a otro objetivo de cobertura estructural."
+      },
+      {
+        "texto": "Crear o adquirir una lista de posibles errores, defectos y fallos y diseñar pruebas para exponerlos",
         "correcta": true,
-        "explicacion": "Correcto. La predicción de errores (error guessing) usa la experiencia en sistemas parecidos para adivinar dónde suelen aparecer defectos y dirigir pruebas."
+        "explicacion": "Correcto. Se utilizan conocimientos y datos de defectos para orientar pruebas que los expongan o provoquen fallos."
       },
       {
-        "texto": "Análisis del valor frontera",
+        "texto": "Probar únicamente condiciones de salida",
         "correcta": false,
-        "explicacion": "No. El AVF deriva valores de las fronteras de las particiones, no de la experiencia."
+        "explicacion": "Incorrecto. No se limitan a criterios de salida."
       },
       {
-        "texto": "Cobertura de rama",
+        "texto": "Ejecutar casos de prueba elegidos al azar sin considerar defectos conocidos",
         "correcta": false,
-        "explicacion": "No. La cobertura de rama es estructural (caja blanca)."
-      },
-      {
-        "texto": "Tabla de decisión",
-        "correcta": false,
-        "explicacion": "No. La tabla de decisión se construye a partir de la lógica de negocio."
+        "explicacion": "Incorrecto. La lista de posibles problemas orienta el diseño."
       }
-    ]
+    ],
+    "nota": "Se utilizan conocimientos y datos de defectos para orientar pruebas que los expongan o provoquen fallos."
   },
   {
     "id": "ctfl-e04-q29",
-    "enunciado": "En el desarrollo guiado por prueba de aceptación (ATDD), ¿de dónde se obtienen los casos de prueba de aceptación?",
+    "enunciado": "En un taller de DGPA (ATDD) se acuerda esta historia: Como comprador quiero reservar existencias sin adquirir más unidades de las disponibles. Criterios de aceptación: C1: stock 8 y petición 3 → reserva confirmada y stock 5; C2: stock 8 y petición 8 → reserva confirmada y stock 0; C3: stock 8 y petición 9 → reserva rechazada y stock 8. La suite contiene casos correctos para C1, C3. Antes de implementar, ¿qué caso de prueba nuevo cubre el criterio pendiente sin salirse del alcance ni duplicar los ya cubiertos?",
     "facetas": {
       "capitulo": "cap4",
-      "nivel": "K2"
+      "nivel": "K3"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §4.5.3, pp. 56–57; FL-4.5.3 (K3).",
     "origen": "autorada",
     "opciones": [
       {
-        "texto": "De las herramientas de CI",
-        "correcta": false,
-        "explicacion": "No. Las herramientas ejecutan, no originan, los casos de prueba."
-      },
-      {
-        "texto": "De los criterios de aceptación de la historia de usuario",
+        "texto": "stock 8 y petición 8 → reserva confirmada y stock 0",
         "correcta": true,
-        "explicacion": "Correcto. En ATDD los casos de prueba se escriben ANTES de codificar, derivados de los criterios de aceptación acordados por el equipo."
+        "explicacion": "Correcto. Cubre C2, aún pendiente, con el resultado esperado acordado. La prueba puede ejecutarse manualmente o automatizarse posteriormente."
       },
       {
-        "texto": "Del código fuente",
+        "texto": "stock 8 y petición 8 → reserva rechazada y stock 8",
         "correcta": false,
-        "explicacion": "No. El código no existe aún cuando se definen los casos en ATDD."
+        "explicacion": "Incorrecto. El resultado esperado no coincide con C2: reserva confirmada y stock 0."
       },
       {
-        "texto": "De la base de datos",
+        "texto": "stock 8 y petición 9 → reserva rechazada y stock 8",
         "correcta": false,
-        "explicacion": "No. Los casos de aceptación describen comportamiento, no esquemas de base de datos."
+        "explicacion": "Incorrecto. Duplica el criterio C3, ya cubierto."
+      },
+      {
+        "texto": "stock 8 y petición 3 → reserva confirmada y stock 5",
+        "correcta": false,
+        "explicacion": "Incorrecto. Duplica el criterio C1, ya cubierto."
       }
-    ]
+    ],
+    "nota": "Cubre C2, aún pendiente, con el resultado esperado acordado. La prueba puede ejecutarse manualmente o automatizarse posteriormente."
   },
   {
     "id": "ctfl-e04-q30",
-    "enunciado": "¿Qué formato se emplea habitualmente para escribir historias de usuario?",
+    "enunciado": "¿Cuál de las siguientes formulaciones expresa una historia de usuario con el formato habitual del syllabus?",
     "facetas": {
       "capitulo": "cap4",
       "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §4.5.1, p. 55; FL-4.5.1 (K2).",
     "origen": "autorada",
     "opciones": [
       {
-        "texto": "Si/entonces/sino",
-        "correcta": false,
-        "explicacion": "No. No es el formato estándar de historias de usuario."
-      },
-      {
-        "texto": "Título + lista de criterios sin formato",
-        "correcta": false,
-        "explicacion": "No. Aunque se use un título, el formato recomendado es el de tres partes: rol, función, beneficio."
-      },
-      {
-        "texto": "Como [rol] quiero [función] para [beneficio]",
+        "texto": "Como cliente, quiero consultar mis recibos para controlar mis gastos",
         "correcta": true,
-        "explicacion": "Correcto. La estructura clásica de historia de usuario es \"Como [rol] quiero [funcionalidad] para [beneficio]\"."
+        "explicacion": "Correcto. Identifica rol, objetivo y valor de negocio; puede ir seguida de criterios de aceptación."
       },
       {
-        "texto": "Dado/cuando/entonces",
+        "texto": "Dado un recibo, cuando lo descargo, entonces se genera un PDF",
         "correcta": false,
-        "explicacion": "No. Ese formato es para criterios de aceptación."
+        "explicacion": "Incorrecto. Es un criterio orientado al escenario, no la estructura de historia pedida."
+      },
+      {
+        "texto": "Si la variable es nula, retornar un error",
+        "correcta": false,
+        "explicacion": "Incorrecto. Es lógica de implementación."
+      },
+      {
+        "texto": "Prioridad alta, duración estimada dos días",
+        "correcta": false,
+        "explicacion": "Incorrecto. Son datos de planificación, no una formulación completa de la historia."
       }
-    ]
+    ],
+    "nota": "Identifica rol, objetivo y valor de negocio; puede ir seguida de criterios de aceptación."
   },
   {
     "id": "ctfl-e04-q31",
-    "enunciado": "¿Qué representa INVEST en el contexto de las historias de usuario?",
+    "enunciado": "Una historia fija de antemano todos los detalles técnicos y no permite debatir alternativas con el equipo. ¿Qué criterio INVEST contradice más directamente este planteamiento?",
     "facetas": {
       "capitulo": "cap4",
       "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §4.5.1, p. 55; FL-4.5.1 (K2).",
     "origen": "autorada",
     "opciones": [
       {
-        "texto": "La necesidad de invertir más presupuesto en pruebas",
+        "texto": "Independiente",
         "correcta": false,
-        "explicacion": "No. INVEST no habla de presupuesto."
+        "explicacion": "Incorrecto. No se describe su dependencia de otras historias."
       },
       {
-        "texto": "Un conjunto de herramientas de automatización",
+        "texto": "Estimable",
         "correcta": false,
-        "explicacion": "No. No es una lista de herramientas."
+        "explicacion": "Incorrecto. No se indica si es posible estimarla."
       },
       {
-        "texto": "Una técnica de estimación de esfuerzo",
+        "texto": "Comprobable",
         "correcta": false,
-        "explicacion": "No. La estimación usa póker de planificación o puntos de historia, no INVEST."
+        "explicacion": "Incorrecto. No se indica si es posible probarla."
       },
       {
-        "texto": "Un conjunto de criterios de calidad que debe cumplir una historia de usuario",
+        "texto": "Negociable",
         "correcta": true,
-        "explicacion": "Correcto. INVEST: Independent, Negotiable, Valuable, Estimable, Small, Testable; son criterios de calidad de las historias de usuario."
+        "explicacion": "Correcto. Una historia negociable permite aclarar y acordar detalles mediante la conversación entre perspectivas."
       }
-    ]
+    ],
+    "nota": "Una historia negociable permite aclarar y acordar detalles mediante la conversación entre perspectivas."
   },
   {
     "id": "ctfl-e04-q32",
-    "enunciado": "¿En qué formato se expresan habitualmente los criterios de aceptación?",
+    "enunciado": "Se redacta un criterio de aceptación como una tabla que relaciona cada modalidad de entrega con sus opciones permitidas. ¿Qué afirmación es correcta?",
     "facetas": {
       "capitulo": "cap4",
       "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §4.5.2, p. 56; FL-4.5.2 (K2).",
     "origen": "autorada",
     "varianteDe": "en-que-formato-se-expresan-habitualmente-los-criterios-de-ac",
     "opciones": [
       {
-        "texto": "Dado/cuando/entonces (Given/When/Then)",
+        "texto": "Es inválido porque no usa Dado/Cuando/Entonces",
+        "correcta": false,
+        "explicacion": "Incorrecto. El syllabus admite formatos orientados a reglas y otros formatos claros."
+      },
+      {
+        "texto": "Es un formato orientado a reglas, válido si es inequívoco",
         "correcta": true,
-        "explicacion": "Correcto. Los criterios de aceptación se escriben en Given/When/Then: precondiciones, acción y resultado observable."
+        "explicacion": "Correcto. Las correspondencias tabuladas entrada-salida son un ejemplo de criterio orientado a reglas."
       },
       {
-        "texto": "Como/quiero/para",
+        "texto": "Es necesariamente una prueba de caja blanca",
         "correcta": false,
-        "explicacion": "No. Ese es el formato de la historia de usuario, no de sus criterios de aceptación."
+        "explicacion": "Incorrecto. La tabla describe comportamiento, no estructura interna."
       },
       {
-        "texto": "Si/entonces/sino",
+        "texto": "Es una historia de usuario completa por sí sola",
         "correcta": false,
-        "explicacion": "No. Es una estructura de programación, no el estándar de criterios."
-      },
-      {
-        "texto": "Start/stop/continue",
-        "correcta": false,
-        "explicacion": "No. Eso es un formato de retrospectiva, no de criterios de aceptación."
+        "explicacion": "Incorrecto. El criterio complementa la historia; no sustituye necesariamente su objetivo y valor."
       }
-    ]
+    ],
+    "nota": "Las correspondencias tabuladas entrada-salida son un ejemplo de criterio orientado a reglas."
   },
   {
     "id": "ctfl-e04-q33",
@@ -1072,35 +1078,36 @@
   },
   {
     "id": "ctfl-e04-q34",
-    "enunciado": "¿Qué técnica de prueba basada en la experiencia recorre una lista predefinida de aspectos a comprobar?",
+    "enunciado": "¿Cuál sería un elemento apropiado de una lista de comprobación para una revisión manual de usabilidad de un formulario?",
     "facetas": {
       "capitulo": "cap4",
       "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §4.4.3, p. 54; FL-4.4.3 (K2).",
     "origen": "autorada",
     "opciones": [
       {
-        "texto": "Predicción de errores",
+        "texto": "¿Es toda la aplicación perfecta?",
         "correcta": false,
-        "explicacion": "No. Se basa en anticipar defectos por experiencia, no en una checklist."
+        "explicacion": "Incorrecto. Es demasiado general y no se puede comprobar directamente."
       },
       {
-        "texto": "Caja blanca",
+        "texto": "¿Está disponible el entorno de prueba antes de empezar?",
         "correcta": false,
-        "explicacion": "No. La caja blanca se apoya en la estructura del código."
+        "explicacion": "Incorrecto. Es más adecuado como criterio de entrada."
       },
       {
-        "texto": "Prueba basada en lista de comprobación (checklist)",
+        "texto": "¿Pueden distinguirse visualmente los mensajes de error del texto ordinario, sin depender sólo del color?",
         "correcta": true,
-        "explicacion": "Correcto. La técnica basada en una lista de comprobación (conocida también como checklist) guía al probador por una serie de puntos o criterios ya fijados."
+        "explicacion": "Correcto. Es una condición concreta, independiente y comprobable directamente en la actividad manual descrita."
       },
       {
-        "texto": "Prueba exploratoria",
+        "texto": "¿Se ejecutó automáticamente la compilación en CI?",
         "correcta": false,
-        "explicacion": "No. La exploratoria es libre y guiada por un charter, no por una lista fija."
+        "explicacion": "Incorrecto. Es una comprobación automatizable, que el syllabus recomienda no introducir en estas listas."
       }
-    ]
+    ],
+    "nota": "Es una condición concreta, independiente y comprobable directamente en la actividad manual descrita."
   },
   {
     "id": "ctfl-e04-q35",

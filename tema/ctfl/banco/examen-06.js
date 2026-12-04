@@ -581,35 +581,36 @@
   },
   {
     "id": "ctfl-e06-q19",
-    "enunciado": "¿A qué categoría de técnicas de caja negra pertenece la transición de estados?",
+    "enunciado": "Se modifica la estructura interna de una aplicación sin cambiar sus requisitos de comportamiento. ¿Qué afirmación describe las técnicas de caja negra?",
     "facetas": {
       "capitulo": "cap4",
       "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §4.1.1, p. 46; FL-4.1.1 (K2).",
     "origen": "autorada",
     "opciones": [
       {
-        "texto": "Técnicas basadas en la especificación",
+        "texto": "Todos sus casos quedan automáticamente invalidados",
+        "correcta": false,
+        "explicacion": "Incorrecto. El cambio de implementación no invalida por sí solo pruebas de comportamiento."
+      },
+      {
+        "texto": "Los casos derivados del comportamiento requerido pueden seguir siendo útiles",
         "correcta": true,
-        "explicacion": "Correcto. La transición de estados deriva sus casos del modelo de estados definido en la especificación: es una técnica de caja negra."
+        "explicacion": "Correcto. Los casos de caja negra son independientes de cómo se implemente el comportamiento especificado."
       },
       {
-        "texto": "Técnicas estructurales (caja blanca)",
+        "texto": "Sólo pueden diseñarse después de conocer la nueva estructura interna",
         "correcta": false,
-        "explicacion": "No. La caja blanca usa la estructura interna del código."
+        "explicacion": "Incorrecto. Esa dependencia caracteriza a caja blanca."
       },
       {
-        "texto": "Técnicas basadas en la experiencia",
+        "texto": "Su base de prueba es siempre el grafo de flujo de control",
         "correcta": false,
-        "explicacion": "No. La experiencia (exploratoria, error guessing) no requiere modelo de estados."
-      },
-      {
-        "texto": "Técnicas de colaboración",
-        "correcta": false,
-        "explicacion": "No. Las colaborativas (historias, ATDD) acuerdan el comportamiento, pero no modelan transiciones."
+        "explicacion": "Incorrecto. El grafo de flujo de control es una base estructural."
       }
-    ]
+    ],
+    "nota": "Los casos de caja negra son independientes de cómo se implemente el comportamiento especificado."
   },
   {
     "id": "ctfl-e06-q20",
@@ -844,35 +845,36 @@
   },
   {
     "id": "ctfl-e06-q27",
-    "enunciado": "¿Qué técnica se caracteriza por diseñar y ejecutar las pruebas de forma simultánea, sin casos predefinidos redactados de antemano?",
+    "enunciado": "¿Qué situación hace particularmente útil la prueba exploratoria según el syllabus?",
     "facetas": {
       "capitulo": "cap4",
       "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §4.4.2, pp. 53–54; FL-4.4.2 (K2).",
     "origen": "autorada",
     "opciones": [
       {
-        "texto": "Prueba exploratoria",
+        "texto": "Disponer siempre de guiones completos y prohibir modificarlos",
+        "correcta": false,
+        "explicacion": "Incorrecto. La exploración no exige guiones detallados previamente."
+      },
+      {
+        "texto": "Necesitar probar únicamente una única sentencia",
+        "correcta": false,
+        "explicacion": "Incorrecto. No se restringe a un elemento estructural."
+      },
+      {
+        "texto": "Especificaciones escasas o inadecuadas y presión importante de tiempo",
         "correcta": true,
-        "explicacion": "Correcto. La prueba exploratoria diseña y ejecuta al mismo tiempo: los casos surgen a medida que se explora el sistema, guiados por un charter."
+        "explicacion": "Correcto. Permite aprender sobre el objeto de prueba mientras se diseñan, ejecutan y evalúan pruebas."
       },
       {
-        "texto": "Prueba basada en lista de comprobación",
+        "texto": "Tener que demostrar exhaustividad de todos los caminos",
         "correcta": false,
-        "explicacion": "No. La lista define de antemano qué comprobar."
-      },
-      {
-        "texto": "Partición de equivalencia",
-        "correcta": false,
-        "explicacion": "No. Proviene de la especificación, no de la exploración."
-      },
-      {
-        "texto": "Cobertura de sentencia",
-        "correcta": false,
-        "explicacion": "No. Es una medida estructural, no una técnica exploratoria."
+        "explicacion": "Incorrecto. No garantiza exhaustividad."
       }
-    ]
+    ],
+    "nota": "Permite aprender sobre el objeto de prueba mientras se diseñan, ejecutan y evalúan pruebas."
   },
   {
     "id": "ctfl-e06-q28",
@@ -881,7 +883,7 @@
       "capitulo": "cap4",
       "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §4.4.1, p. 53; FL-4.4.1 (K2).",
     "origen": "autorada",
     "opciones": [
       {
@@ -908,82 +910,84 @@
   },
   {
     "id": "ctfl-e06-q29",
-    "enunciado": "¿Qué defectos ayuda a encontrar especialmente la prueba basada en listas de comprobación construidas con experiencia previa?",
+    "enunciado": "¿Qué describe una limitación de las listas de comprobación de alto nivel?",
     "facetas": {
       "capitulo": "cap4",
       "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §4.4.3, p. 54; FL-4.4.3 (K2).",
     "origen": "autorada",
     "opciones": [
       {
-        "texto": "Degradación del rendimiento bajo carga",
-        "correcta": false,
-        "explicacion": "No. La carga es una prueba no funcional dinámica."
-      },
-      {
-        "texto": "Problemas de cifrado en las comunicaciones",
-        "correcta": false,
-        "explicacion": "No. Susceptible a pruebas técnicas específicas, no a una checklist general."
-      },
-      {
-        "texto": "Omisiones e inconsistencias respecto a la especificación",
+        "texto": "Pueden aportar mayor cobertura por la variabilidad de las pruebas, pero reducir la repetibilidad",
         "correcta": true,
-        "explicacion": "Correcto. Las listas de comprobación ayudan a detectar omisiones y fallos de consistencia cubriendo áreas repetidamente probadas."
+        "explicacion": "Correcto. Con condiciones de alto nivel los probadores pueden desarrollar pruebas distintas."
       },
       {
-        "texto": "Fugas de memoria en tareas prolongadas",
+        "texto": "Sólo permiten pruebas funcionales",
         "correcta": false,
-        "explicacion": "No. Eso requiere pruebas dinámicas de larga ejecución."
+        "explicacion": "Incorrecto. También pueden apoyar pruebas no funcionales."
+      },
+      {
+        "texto": "Garantizan que dos probadores siempre ejecuten exactamente los mismos pasos",
+        "correcta": false,
+        "explicacion": "Incorrecto. La variabilidad puede reducir la repetibilidad."
+      },
+      {
+        "texto": "No pueden construirse a partir de defectos conocidos",
+        "correcta": false,
+        "explicacion": "Incorrecto. La experiencia y el análisis de defectos son fuentes apropiadas."
       }
-    ]
+    ],
+    "nota": "Con condiciones de alto nivel los probadores pueden desarrollar pruebas distintas."
   },
   {
     "id": "ctfl-e06-q30",
-    "enunciado": "En ATDD, ¿qué práctica permite automatizar la verificación de los criterios de aceptación?",
+    "enunciado": "En un taller de DGPA (ATDD) se acuerda esta historia: Como usuario quiero obtener una factura en el idioma seleccionado. Criterios de aceptación: C1: factura emitida e idioma ES → factura en español; C2: factura emitida e idioma EN → factura en inglés; C3: pedido sin factura emitida → informar que la factura no está disponible. La suite contiene casos correctos para C1, C2. Antes de implementar, ¿qué caso de prueba nuevo cubre el criterio pendiente sin salirse del alcance ni duplicar los ya cubiertos?",
     "facetas": {
       "capitulo": "cap4",
-      "nivel": "K2"
+      "nivel": "K3"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §4.5.3, pp. 56–57; FL-4.5.3 (K3).",
     "origen": "autorada",
     "opciones": [
       {
-        "texto": "Medir la cobertura de rama al final del proyecto",
+        "texto": "factura emitida e idioma EN → factura en inglés",
         "correcta": false,
-        "explicacion": "No. La cobertura de rama se mide sobre el código, no valida aceptación."
+        "explicacion": "Incorrecto. Duplica el criterio C2, ya cubierto."
       },
       {
-        "texto": "Realizar la prueba de carga manual de la historia",
+        "texto": "pedido sin factura emitida → generar una factura sin emisión",
         "correcta": false,
-        "explicacion": "No. La aceptación no se prueba con carga manual."
+        "explicacion": "Incorrecto. El resultado esperado no coincide con C3: informar que la factura no está disponible."
       },
       {
-        "texto": "Analizar estáticamente el código sin ejecutarlo",
-        "correcta": false,
-        "explicacion": "No. La verificación de criterios de aceptación requiere ejecutar."
-      },
-      {
-        "texto": "Escribir las pruebas con la técnica de caja negra y del comportamiento esperado antes de implementar cada historia",
+        "texto": "pedido sin factura emitida → informar que la factura no está disponible",
         "correcta": true,
-        "explicacion": "Correcto. En ATDD los casos de aceptación se definen y, a menudo, se automatizan antes de codificar para guiar la implementación."
+        "explicacion": "Correcto. Cubre C3, aún pendiente, con el resultado esperado acordado. La prueba puede ejecutarse manualmente o automatizarse posteriormente."
+      },
+      {
+        "texto": "factura emitida e idioma ES → factura en español",
+        "correcta": false,
+        "explicacion": "Incorrecto. Duplica el criterio C1, ya cubierto."
       }
-    ]
+    ],
+    "nota": "Cubre C3, aún pendiente, con el resultado esperado acordado. La prueba puede ejecutarse manualmente o automatizarse posteriormente."
   },
   {
     "id": "ctfl-e06-q31",
-    "enunciado": "¿Qué información detalla una historia de usuario de buena calidad?",
+    "enunciado": "En el formato habitual de historia de usuario, ¿qué aspectos del valor de negocio se describen?",
     "facetas": {
       "capitulo": "cap4",
       "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §4.5.1, p. 55; FL-4.5.1 (K2).",
     "origen": "autorada",
     "opciones": [
       {
         "texto": "Quién (rol), qué (función) y para qué (beneficio)",
         "correcta": true,
-        "explicacion": "Correcto. La historia responde a quién la necesita, qué necesita y qué beneficio obtiene: \"Como [rol] quiero [función] para [beneficio]\"."
+        "explicacion": "Correcto. El formato habitual identifica rol, objetivo y valor de negocio resultante; suele ir seguido de criterios de aceptación."
       },
       {
         "texto": "Cada línea de código a implementar",
@@ -1004,99 +1008,102 @@
   },
   {
     "id": "ctfl-e06-q32",
-    "enunciado": "¿Qué significa la letra \"T\" del acrónimo INVEST?",
+    "enunciado": "¿Qué significa la T de INVEST en el contexto de historias de usuario?",
     "facetas": {
       "capitulo": "cap4",
       "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §4.5.1, p. 55; FL-4.5.1 (K2).",
     "origen": "autorada",
     "opciones": [
       {
-        "texto": "Transaccional",
-        "correcta": false,
-        "explicacion": "No. No es uno de los criterios INVEST."
-      },
-      {
-        "texto": "Testable (probable)",
-        "correcta": true,
-        "explicacion": "Correcto. INVEST: Independent, Negotiable, Valuable, Estimable, Small y Testable; la T es Testable (que se puede probar)."
-      },
-      {
-        "texto": "Terrible",
-        "correcta": false,
-        "explicacion": "No. No forma parte del acrónimo."
-      },
-      {
         "texto": "Temporal",
         "correcta": false,
-        "explicacion": "No. INVEST no habla de duración."
+        "explicacion": "Incorrecto. No forma parte de INVEST."
+      },
+      {
+        "texto": "Transaccional",
+        "correcta": false,
+        "explicacion": "Incorrecto. No forma parte de INVEST."
+      },
+      {
+        "texto": "Testable: comprobable, que puede probarse",
+        "correcta": true,
+        "explicacion": "Correcto. La historia debe poder comprobarse; no significa «probable»."
+      },
+      {
+        "texto": "Técnica",
+        "correcta": false,
+        "explicacion": "Incorrecto. El criterio se refiere a capacidad de prueba, no a detalles técnicos."
       }
-    ]
+    ],
+    "nota": "La historia debe poder comprobarse; no significa «probable»."
   },
   {
     "id": "ctfl-e06-q33",
-    "enunciado": "¿Qué se entiende por criterios de aceptación en una historia de usuario?",
+    "enunciado": "¿Qué se entiende por criterios de aceptación de una historia de usuario?",
     "facetas": {
       "capitulo": "cap4",
       "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §4.5.2, p. 56; FL-4.5.2 (K2).",
     "origen": "autorada",
     "opciones": [
       {
         "texto": "Los nombres de las herramientas de integración continua",
         "correcta": false,
-        "explicacion": "No. La herramienta no define la aceptación de la funcionalidad."
+        "explicacion": "Incorrecto. Las herramientas no definen por sí mismas la aceptación."
       },
       {
-        "texto": "El número de horas estimadas para desarrollarla",
+        "texto": "El número de horas que se ha estimado para desarrollarla",
         "correcta": false,
-        "explicacion": "No. El esfuerzo estimado no verifica el comportamiento."
+        "explicacion": "Incorrecto. Una estimación no establece las condiciones de aceptación."
       },
       {
-        "texto": "Las condiciones que deben cumplirse para que la historia se considere completa y correcta",
+        "texto": "Las condiciones que debe cumplir su implementación para que los implicados la acepten",
         "correcta": true,
-        "explicacion": "Correcto. Los criterios de aceptación definen las condiciones verificables que marcan cuándo la historia satisface lo pedido."
+        "explicacion": "Correcto. Pueden servir como condiciones de prueba y base de pruebas de aceptación."
       },
       {
-        "texto": "El presupuesto asignado a la historia",
+        "texto": "La identidad de la persona que programará cada función",
         "correcta": false,
-        "explicacion": "No. El coste no es un criterio de aceptación funcional."
+        "explicacion": "Incorrecto. La asignación de una persona no define el comportamiento aceptado."
       }
-    ]
+    ],
+    "nota": "Pueden servir como condiciones de prueba y base de pruebas de aceptación."
   },
   {
     "id": "ctfl-e06-q34",
-    "enunciado": "En el ciclo de vida del defecto, ¿quién suele verificar la corrección y cerrar la incidencia una vez arreglada?",
+    "enunciado": "En un taller de DGPA (ATDD) se acuerda esta historia: Como persona usuaria quiero acceder al formulario de contacto con controles comprensibles. Criterios de aceptación: C1: uso mediante teclado desde el inicio del formulario → foco alcanza todos los campos y el botón de envío; C2: mensaje con campos obligatorios completos → confirmar envío; C3: envío con campo obligatorio vacío → identificar el campo sin enviar mensaje. La suite contiene casos correctos para C2, C3. Antes de implementar, ¿qué caso de prueba nuevo cubre el criterio pendiente sin salirse del alcance ni duplicar los ya cubiertos?",
     "facetas": {
       "capitulo": "cap4",
-      "nivel": "K2"
+      "nivel": "K3"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §4.5.3, pp. 56–57; FL-4.5.3 (K3).",
     "origen": "autorada",
     "opciones": [
       {
-        "texto": "El responsable de ventas siempre",
+        "texto": "envío con campo obligatorio vacío → identificar el campo sin enviar mensaje",
         "correcta": false,
-        "explicacion": "No. La verificación técnica corresponde al equipo de prueba."
+        "explicacion": "Incorrecto. Duplica el criterio C3, ya cubierto."
       },
       {
-        "texto": "El autor de la documentación técnica",
+        "texto": "mensaje con campos obligatorios completos → confirmar envío",
         "correcta": false,
-        "explicacion": "No. Documentar no conlleva cerrar defectos."
+        "explicacion": "Incorrecto. Duplica el criterio C2, ya cubierto."
       },
       {
-        "texto": "Cualquier usuario final sin ejecutar pruebas",
+        "texto": "uso mediante teclado desde el inicio del formulario → foco sólo alcanza el primer campo",
         "correcta": false,
-        "explicacion": "No. Para cerrarlo hay que verificar la corrección ejecutando la prueba."
+        "explicacion": "Incorrecto. El resultado esperado no coincide con C1: foco alcanza todos los campos y el botón de envío."
       },
       {
-        "texto": "La persona que reportó el defecto, re-ejecutando la prueba en la nueva versión",
+        "texto": "uso mediante teclado desde el inicio del formulario → foco alcanza todos los campos y el botón de envío",
         "correcta": true,
-        "explicacion": "Correcto. El tester que lo reportó verifica la corrección en la versión que la contiene y, si procede, cierra la incidencia."
+        "explicacion": "Correcto. Cubre C1, aún pendiente, con el resultado esperado acordado. La prueba puede ejecutarse manualmente o automatizarse posteriormente."
       }
-    ]
+    ],
+    "nota": "Cubre C1, aún pendiente, con el resultado esperado acordado. La prueba puede ejecutarse manualmente o automatizarse posteriormente."
   },
   {
     "id": "ctfl-e06-q35",

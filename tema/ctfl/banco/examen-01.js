@@ -588,7 +588,7 @@
       "capitulo": "cap4",
       "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §4.1.1, p. 46; FL-4.1.1 (K2).",
     "origen": "autorada",
     "opciones": [
       {
@@ -781,99 +781,102 @@
   },
   {
     "id": "ctfl-e01-q25",
-    "enunciado": "¿Qué técnica de prueba basada en la experiencia utiliza sesiones de prueba no predefinidas donde el tester aprende y prueba simultáneamente?",
+    "enunciado": "¿Qué diferencia a la prueba exploratoria de la simple ejecución de un guion detallado ya definido?",
     "facetas": {
       "capitulo": "cap4",
       "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §4.4.2, pp. 53–54; FL-4.4.2 (K2).",
     "origen": "autorada",
     "opciones": [
       {
-        "texto": "Predicción de errores",
-        "correcta": false,
-        "explicacion": "No. La predicción de errores usa la experiencia para anticipar defectos típicos y diseñar pruebas dirigidas a ellos, pero las sesiones no están tan libres."
-      },
-      {
-        "texto": "Prueba basada en lista de comprobación",
-        "correcta": false,
-        "explicacion": "No. Se apoya en una lista (checklist) de aspectos a probar; el recorrido está guiado por la lista, no es libre."
-      },
-      {
-        "texto": "Prueba exploratoria",
+        "texto": "Diseñar, ejecutar y evaluar pruebas mientras se aprende sobre el objeto de prueba",
         "correcta": true,
-        "explicacion": "Correcto. La prueba exploratoria usa sesiones no predefinidas: el tester aprende el sistema mientras prueba, guiado por un \"contrato de prueba\" (charter) con un objetivo y límites de tiempo."
+        "explicacion": "Correcto. El aprendizaje orienta el diseño, la ejecución y la evaluación simultáneos."
       },
       {
-        "texto": "Partición de equivalencia",
+        "texto": "No registrar los descubrimientos en ningún caso",
         "correcta": false,
-        "explicacion": "No. La partición de equivalencia es una técnica de caja negra (basada en especificación), no basada en la experiencia."
+        "explicacion": "Incorrecto. Es posible documentar pasos y hallazgos mediante hojas de sesión."
+      },
+      {
+        "texto": "Exigir un contrato y una sesión formal en toda prueba exploratoria",
+        "correcta": false,
+        "explicacion": "Incorrecto. Las sesiones con contrato son una forma de estructurarla, no una condición universal."
+      },
+      {
+        "texto": "Ejecutar pruebas sin objetivos ni evaluar resultados",
+        "correcta": false,
+        "explicacion": "Incorrecto. Explorar implica evaluar y aprender; puede haber objetivos y documentación."
       }
-    ]
+    ],
+    "nota": "El aprendizaje orienta el diseño, la ejecución y la evaluación simultáneos."
   },
   {
     "id": "ctfl-e01-q26",
-    "enunciado": "En el desarrollo guiado por prueba de aceptación (ATDD), ¿de dónde se derivan los casos de prueba?",
+    "enunciado": "En un taller de DGPA (ATDD) se acuerda esta historia: Como cliente quiero recuperar un recibo para consultarlo. Criterios de aceptación: C1: recibo propio existente → mostrar recibo; C2: recibo propio inexistente → mostrar aviso de no encontrado; C3: recibo de otro cliente → denegar acceso. La suite contiene casos correctos para C1, C2. Antes de implementar, ¿qué caso de prueba nuevo cubre el criterio pendiente sin salirse del alcance ni duplicar los ya cubiertos?",
     "facetas": {
       "capitulo": "cap4",
-      "nivel": "K2"
+      "nivel": "K3"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §4.5.3, pp. 56–57; FL-4.5.3 (K3).",
     "origen": "autorada",
     "opciones": [
       {
-        "texto": "Del código fuente",
+        "texto": "recibo propio existente → mostrar recibo",
         "correcta": false,
-        "explicacion": "No. Derivar del código sería una técnica de caja blanca; ATDD parte de ejemplos de comportamiento acordados."
+        "explicacion": "Incorrecto. Duplica el criterio C1, ya cubierto."
       },
       {
-        "texto": "De los criterios de aceptación",
+        "texto": "recibo de otro cliente → mostrar recibo",
+        "correcta": false,
+        "explicacion": "Incorrecto. El resultado esperado no coincide con C3: denegar acceso."
+      },
+      {
+        "texto": "recibo de otro cliente → denegar acceso",
         "correcta": true,
-        "explicacion": "Correcto. En ATDD los casos de prueba de aceptación se derivan de los criterios de aceptación de la historia de usuario, ANTES de escribir el código."
+        "explicacion": "Correcto. Cubre C3, aún pendiente, con el resultado esperado acordado. La prueba puede ejecutarse manualmente o automatizarse posteriormente."
       },
       {
-        "texto": "De la estructura interna del sistema",
+        "texto": "recibo propio inexistente → mostrar aviso de no encontrado",
         "correcta": false,
-        "explicacion": "No. Eso es caja blanca; ATDD es un enfoque colaborativo centrado en el comportamiento observable."
-      },
-      {
-        "texto": "De las herramientas de automatización",
-        "correcta": false,
-        "explicacion": "No. Las herramientas automatizan, pero no son la fuente de la que se derivan los casos de prueba."
+        "explicacion": "Incorrecto. Duplica el criterio C2, ya cubierto."
       }
-    ]
+    ],
+    "nota": "Cubre C3, aún pendiente, con el resultado esperado acordado. La prueba puede ejecutarse manualmente o automatizarse posteriormente."
   },
   {
     "id": "ctfl-e01-q27",
-    "enunciado": "¿Qué formato se utiliza comúnmente para escribir criterios de aceptación?",
+    "enunciado": "Una historia incluye un criterio escrito como «Dado un usuario autenticado, cuando solicita su recibo, entonces puede visualizarlo» y otro como una tabla que relaciona tipos de pedido con estados permitidos. ¿Cómo se clasifican respectivamente?",
     "facetas": {
       "capitulo": "cap4",
       "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §4.5.2, p. 56; FL-4.5.2 (K2).",
     "origen": "autorada",
     "opciones": [
       {
-        "texto": "Como/quiero/para",
+        "texto": "Ambos orientados a reglas",
         "correcta": false,
-        "explicacion": "No. Ese formato es para historias de usuario (\"Como [rol] quiero [función] para [beneficio]\"), no para los criterios de aceptación."
+        "explicacion": "Incorrecto. El primer criterio describe una secuencia contextualizada."
       },
       {
-        "texto": "Dado/cuando/entonces (Given/When/Then)",
+        "texto": "Orientado a reglas y orientado al escenario",
+        "correcta": false,
+        "explicacion": "Incorrecto. El orden está invertido."
+      },
+      {
+        "texto": "Orientado al escenario y orientado a reglas",
         "correcta": true,
-        "explicacion": "Correcto. Los criterios de aceptación suelen escribirse en formato Given/When/Then: precondiciones, acción y resultado esperado observable."
+        "explicacion": "Correcto. Dado/Cuando/Entonces ejemplifica un escenario; la tabla de correspondencias expresa reglas."
       },
       {
-        "texto": "Si/entonces/sino",
+        "texto": "Ninguno puede ser un criterio de aceptación",
         "correcta": false,
-        "explicacion": "No. \"Si/entonces/sino\" es una estructura de programación condiciona, no el formato estándar de criterios de aceptación."
-      },
-      {
-        "texto": "Para/cuando/por qué",
-        "correcta": false,
-        "explicacion": "No. No es un formato estándar reconocido para criterios de aceptación."
+        "explicacion": "Incorrecto. Ambos formatos pueden expresar condiciones de aceptación inequívocas."
       }
-    ]
+    ],
+    "nota": "Dado/Cuando/Entonces ejemplifica un escenario; la tabla de correspondencias expresa reglas."
   },
   {
     "id": "ctfl-e01-q28",

@@ -582,35 +582,36 @@
   },
   {
     "id": "ctfl-e09-q19",
-    "enunciado": "¿Qué técnica de caja negra divide el dominio de entrada en clases de datos equivalentes?",
+    "enunciado": "Un probador diseña casos utilizando su conocimiento de defectos frecuentes en el producto y no una estructura de código ni un modelo formal de requisitos. ¿Cuál es la base principal de la técnica?",
     "facetas": {
       "capitulo": "cap4",
       "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §4.1.1, p. 46; FL-4.1.1 (K2).",
     "origen": "autorada",
     "opciones": [
       {
-        "texto": "Partición de equivalencia",
+        "texto": "La experiencia del probador",
         "correcta": true,
-        "explicacion": "Correcto. La partición de equivalencia divide el rango de entrada en clases (particiones) donde un representante de cada clase se comporta de forma equivalente."
+        "explicacion": "Correcto. Las técnicas basadas en experiencia aprovechan conocimientos y competencias; complementan otras familias."
       },
       {
-        "texto": "Análisis del valor frontera",
+        "texto": "La estructura interna",
         "correcta": false,
-        "explicacion": "No. El AVF se centra en los límites de las particiones, no en su división."
+        "explicacion": "Incorrecto. No se describe análisis estructural."
       },
       {
-        "texto": "Tabla de decisión",
+        "texto": "La cobertura de ramas",
         "correcta": false,
-        "explicacion": "No. La tabla de decisión combina condiciones y acciones."
+        "explicacion": "Incorrecto. No se describe medición de flujo de control."
       },
       {
-        "texto": "Transición de estados",
+        "texto": "La especificación formal",
         "correcta": false,
-        "explicacion": "No. La transición de estados modela estados y transiciones, no divide entradas."
+        "explicacion": "Incorrecto. La base indicada es el conocimiento del probador."
       }
-    ]
+    ],
+    "nota": "Las técnicas basadas en experiencia aprovechan conocimientos y competencias; complementan otras familias."
   },
   {
     "id": "ctfl-e09-q20",
@@ -812,99 +813,102 @@
   },
   {
     "id": "ctfl-e09-q26",
-    "enunciado": "¿Qué técnica basada en la experiencia es útil cuando hay poca documentación y el tester aprende el sistema mientras lo prueba?",
+    "enunciado": "¿Qué relación existe entre la prueba exploratoria y las técnicas más formales?",
     "facetas": {
       "capitulo": "cap4",
       "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §4.4.2, pp. 53–54; FL-4.4.2 (K2).",
     "origen": "autorada",
     "opciones": [
       {
-        "texto": "Prueba exploratoria",
+        "texto": "La prueba exploratoria invalida todos los casos formales anteriores",
+        "correcta": false,
+        "explicacion": "Incorrecto. Puede apoyarse en conocimiento ya disponible."
+      },
+      {
+        "texto": "Son mutuamente excluyentes",
+        "correcta": false,
+        "explicacion": "Incorrecto. Es posible combinarlas."
+      },
+      {
+        "texto": "Puede complementar otras técnicas, especialmente cuando se necesita aprender sobre el objeto de prueba",
         "correcta": true,
-        "explicacion": "Correcto. La prueba exploratoria combina diseño y ejecución simultáneos; es ideal cuando la documentación es escasa y el tester aprende explorando."
+        "explicacion": "Correcto. La exploración puede complementar otras técnicas y generar pruebas para áreas no cubiertas."
       },
       {
-        "texto": "Tabla de decisión",
+        "texto": "La exploración sólo es útil cuando no existe ningún requisito",
         "correcta": false,
-        "explicacion": "No. La tabla de decisión requiere conocer la lógica de negocio especificada."
-      },
-      {
-        "texto": "Análisis del valor frontera",
-        "correcta": false,
-        "explicacion": "No. El AVF necesita conocer las fronteras de la especificación."
-      },
-      {
-        "texto": "Cobertura de rama",
-        "correcta": false,
-        "explicacion": "No. La cobertura de rama requiere acceso al código y a las herramientas de medición."
+        "explicacion": "Incorrecto. También es útil con especificaciones disponibles y durante pruebas más formales."
       }
-    ]
+    ],
+    "nota": "La exploración puede complementar otras técnicas y generar pruebas para áreas no cubiertas."
   },
   {
     "id": "ctfl-e09-q27",
-    "enunciado": "¿Qué formato se utiliza para los criterios de aceptación que permiten verificar el comportamiento observable?",
+    "enunciado": "Un equipo propone documentar criterios de aceptación en un formato propio, diferente de listas y Dado/Cuando/Entonces. ¿En qué condición es aceptable según el syllabus?",
     "facetas": {
       "capitulo": "cap4",
       "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §4.5.2, p. 56; FL-4.5.2 (K2).",
     "origen": "autorada",
     "opciones": [
       {
-        "texto": "Como/quiero/para",
+        "texto": "Nunca, sólo se admite Gherkin",
         "correcta": false,
-        "explicacion": "No. Ese formato es para historias de usuario."
+        "explicacion": "Incorrecto. El syllabus admite otros formatos claros."
       },
       {
-        "texto": "Dado/cuando/entonces (Given/When/Then)",
+        "texto": "Si quedan bien definidos y son inequívocos",
         "correcta": true,
-        "explicacion": "Correcto. Los criterios de aceptación se expresan en Given/When/Then: precondiciones, acción y resultado observable esperado."
+        "explicacion": "Correcto. La claridad y ausencia de ambigüedad importan más que imponer un único formato."
       },
       {
-        "texto": "Si/entonces/sino",
+        "texto": "Sólo si contienen todos los detalles técnicos de implementación",
         "correcta": false,
-        "explicacion": "No. Es una estructura de programación, no el estándar de criterios de aceptación."
+        "explicacion": "Incorrecto. No requieren necesariamente detallar la implementación."
       },
       {
-        "texto": "Rojo/verde/refactorizar",
+        "texto": "Sólo si el equipo evita discutirlos con negocio",
         "correcta": false,
-        "explicacion": "No. Es el ciclo de TDD, no el formato de criterios de aceptación."
+        "explicacion": "Incorrecto. Los criterios ayudan a alcanzar consenso."
       }
-    ]
+    ],
+    "nota": "La claridad y ausencia de ambigüedad importan más que imponer un único formato."
   },
   {
     "id": "ctfl-e09-q28",
-    "enunciado": "En el ciclo de vida de un defecto, ¿en qué estado suele quedar tras la corrección y verificación exitosa?",
+    "enunciado": "En un taller de DGPA (ATDD) se acuerda esta historia: Como empleado quiero exportar un listado dentro del alcance acordado. Criterios de aceptación: C1: listado de 10 filas y formato CSV → generar CSV con 10 filas; C2: listado de 0 filas y formato CSV → generar CSV sólo con cabecera; C3: listado de 10 filas y formato PDF → generar PDF con 10 filas. La suite contiene casos correctos para C1, C3. Antes de implementar, ¿qué caso de prueba nuevo cubre el criterio pendiente sin salirse del alcance ni duplicar los ya cubiertos?",
     "facetas": {
       "capitulo": "cap4",
-      "nivel": "K2"
+      "nivel": "K3"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §4.5.3, pp. 56–57; FL-4.5.3 (K3).",
     "origen": "autorada",
     "opciones": [
       {
-        "texto": "Abierto",
+        "texto": "listado de 0 filas y formato CSV → mostrar error de exportación",
         "correcta": false,
-        "explicacion": "No. \"Abierto\" es el estado inicial cuando se reporta."
+        "explicacion": "Incorrecto. El resultado esperado no coincide con C2: generar CSV sólo con cabecera."
       },
       {
-        "texto": "Cerrado",
+        "texto": "listado de 0 filas y formato CSV → generar CSV sólo con cabecera",
         "correcta": true,
-        "explicacion": "Correcto. Tras corregir el defecto y verificar (prueba de confirmación) que se resuelve, el defecto se marca como \"cerrado\"."
+        "explicacion": "Correcto. Cubre C2, aún pendiente, con el resultado esperado acordado. La prueba puede ejecutarse manualmente o automatizarse posteriormente."
       },
       {
-        "texto": "Duplicado",
+        "texto": "listado de 10 filas y formato PDF → generar PDF con 10 filas",
         "correcta": false,
-        "explicacion": "No. \"Duplicado\" indica que ya existe otro informe del mismo defecto."
+        "explicacion": "Incorrecto. Duplica el criterio C3, ya cubierto."
       },
       {
-        "texto": "Diferido",
+        "texto": "listado de 10 filas y envío por correo (no solicitado) → enviar automáticamente el listado por correo",
         "correcta": false,
-        "explicacion": "No. \"Diferido\" indica que se pospone la corrección, no que esté resuelto."
+        "explicacion": "Incorrecto. La condición no está en la historia acordada; no se debe ampliar el alcance sin acordarlo."
       }
-    ]
+    ],
+    "nota": "Cubre C2, aún pendiente, con el resultado esperado acordado. La prueba puede ejecutarse manualmente o automatizarse posteriormente."
   },
   {
     "id": "ctfl-e09-q29",
