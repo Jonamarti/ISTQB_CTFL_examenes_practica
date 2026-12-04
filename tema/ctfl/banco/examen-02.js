@@ -714,68 +714,69 @@
   },
   {
     "id": "ctfl-e02-q23",
-    "enunciado": "Un sistema tiene 3 condiciones booleanas (A, B, C). ¿Cuántas reglas tiene la tabla de decisión completa?",
+    "enunciado": "Un servicio tiene tres condiciones booleanas. A y B no pueden ser verdaderas simultáneamente; C es independiente. Condiciones (en este orden): A, B, C. V = verdadero, F = falso, - = condición irrelevante. Reglas factibles de la tabla: R1: FFF → denegar; R2: FFV → denegar; R3: FVF → revisar; R4: FVV → aceptar; R5: VFF → revisar; R6: VFV → aceptar. Las combinaciones no representadas son inviables. ¿Cuál es el número mínimo de casos de prueba para alcanzar el 100 % de cobertura de esta tabla?",
     "facetas": {
       "capitulo": "cap4",
       "nivel": "K3"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §4.2.3, pp. 48–49; FL-4.2.3 (K3).",
     "origen": "autorada",
-    "nota": "3 condiciones × 2 = 8 reglas",
+    "nota": "Reglas factibles: 6. ",
     "opciones": [
       {
         "texto": "4",
         "correcta": false,
-        "explicacion": "No. 4 sería el resultado con dos condiciones booleanas (2^2)."
-      },
-      {
-        "texto": "6",
-        "correcta": false,
-        "explicacion": "No. El número de reglas es el producto de los valores de todas las condiciones, no la suma ni un valor intermedio."
+        "explicacion": "Incorrecto. La tabla contiene 6 reglas factibles distintas; cada caso cubre una regla y no se requieren las combinaciones inviables ni volver a expandir las condiciones irrelevantes."
       },
       {
         "texto": "8",
-        "correcta": true,
-        "explicacion": "Correcto. Cada condición tiene 2 valores; reglas completas = 2 × 2 × 2 = 8 combinaciones únicas."
+        "correcta": false,
+        "explicacion": "Incorrecto. La tabla contiene 6 reglas factibles distintas; cada caso cubre una regla y no se requieren las combinaciones inviables ni volver a expandir las condiciones irrelevantes."
       },
       {
-        "texto": "12",
+        "texto": "3",
         "correcta": false,
-        "explicacion": "No. 12 no es resultado de combinar tres condiciones booleanas."
+        "explicacion": "Incorrecto. La tabla contiene 6 reglas factibles distintas; cada caso cubre una regla y no se requieren las combinaciones inviables ni volver a expandir las condiciones irrelevantes."
+      },
+      {
+        "texto": "6",
+        "correcta": true,
+        "explicacion": "Correcto. La tabla contiene 6 reglas factibles distintas; cada caso cubre una regla y no se requieren las combinaciones inviables ni volver a expandir las condiciones irrelevantes."
       }
     ]
   },
   {
     "id": "ctfl-e02-q24",
-    "enunciado": "Si se alcanza un 100% de cobertura de rama en un programa, ¿qué se puede afirmar sobre la cobertura de sentencia?",
+    "enunciado": "Una suite alcanza el 100 % de cobertura de rama. ¿Qué afirmación está garantizada?",
     "facetas": {
       "capitulo": "cap4",
       "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §4.3.2, p. 51; FL-4.3.2 (K2).",
     "origen": "autorada",
     "opciones": [
       {
-        "texto": "También será del 100%",
+        "texto": "Detectó todos los defectos",
+        "correcta": false,
+        "explicacion": "Incorrecto. Practicar una rama no garantiza detectar un defecto."
+      },
+      {
+        "texto": "Ejecutó cada sentencia ejecutable al menos una vez",
         "correcta": true,
-        "explicacion": "Correcto. La cobertura de rama subsume a la de sentencia: si se ejecutan todas las ramas (ambos resultados de cada decisión), todas las sentencias se ejecutan, por lo que la cobertura de sentencia será del 100%."
+        "explicacion": "Correcto. La cobertura de rama subsume a la de sentencia."
       },
       {
-        "texto": "Será como máximo del 50%",
+        "texto": "Ejecutó todos los caminos posibles",
         "correcta": false,
-        "explicacion": "No. Será como mínimo igual; nunca un tope del 50%."
+        "explicacion": "Incorrecto. La cobertura de ramas no garantiza todos los caminos."
       },
       {
-        "texto": "No se puede determinar",
+        "texto": "Probó todas las combinaciones de valores",
         "correcta": false,
-        "explicacion": "No. Sí se puede afirmar: 100% de rama implica 100% de sentencia (relación de subsumption)."
-      },
-      {
-        "texto": "Será del 0%",
-        "correcta": false,
-        "explicacion": "No. Al ejecutar todas las ramas se ejecutan también todas las sentencias, luego nunca será 0%."
+        "explicacion": "Incorrecto. Cubrir todas las ramas no implica probar todos los datos."
       }
-    ]
+    ],
+    "nota": "La cobertura de rama subsume a la de sentencia."
   },
   {
     "id": "ctfl-e02-q25",

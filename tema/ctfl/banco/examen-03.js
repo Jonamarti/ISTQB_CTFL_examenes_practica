@@ -582,35 +582,36 @@
   },
   {
     "id": "ctfl-e03-q19",
-    "enunciado": "¿Qué tipo de técnica de prueba es la prueba de rama?",
+    "enunciado": "¿Por qué la prueba de rama se clasifica como una técnica de caja blanca?",
     "facetas": {
       "capitulo": "cap4",
       "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §4.1, p. 46; FL-4.1.1 (K2).",
     "origen": "autorada",
     "opciones": [
       {
-        "texto": "Caja negra",
+        "texto": "Porque se basa en los criterios de aceptación",
         "correcta": false,
-        "explicacion": "No. La caja negra se basa en la especificación, no en los resultados de las decisiones del código."
+        "explicacion": "Incorrecto. Los criterios de aceptación pueden ser base de prueba de caja negra."
       },
       {
-        "texto": "Caja blanca",
+        "texto": "Porque sólo la ejecutan desarrolladores",
+        "correcta": false,
+        "explicacion": "Incorrecto. La clasificación depende de la base de prueba, no del rol."
+      },
+      {
+        "texto": "Porque utiliza la estructura interna del objeto de prueba",
         "correcta": true,
-        "explicacion": "Correcto. La prueba de rama (cobertura de decisión) es una técnica de caja blanca: se basa en la estructura interna del código (los resultados de cada decisión)."
+        "explicacion": "Correcto. La prueba de rama utiliza el grafo del flujo de control del código."
       },
       {
-        "texto": "Basada en experiencia",
+        "texto": "Porque se basa exclusivamente en la experiencia",
         "correcta": false,
-        "explicacion": "No. Las técnicas basadas en experiencia usan conocimiento del tester, no la estructura del código."
-      },
-      {
-        "texto": "Basada en colaboración",
-        "correcta": false,
-        "explicacion": "No. Las técnicas basadas en colaboración (ATDD, historias) no tienen que ver con la estructura del código."
+        "explicacion": "Incorrecto. La predicción de errores es una técnica basada en la experiencia."
       }
-    ]
+    ],
+    "nota": "La prueba de rama utiliza el grafo del flujo de control del código."
   },
   {
     "id": "ctfl-e03-q20",
@@ -713,68 +714,69 @@
   },
   {
     "id": "ctfl-e03-q23",
-    "enunciado": "Una tabla de decisión tiene 3 condiciones: \"Es usuario registrado\" (Sí/No), \"Tiene conexión VIP\" (Sí/No), \"Compra > 50€\" (Sí/No). El resultado es \"Envío gratis\" si es VIP O (registrado Y compra > 50€). ¿Cuántas reglas produce el 100% de cobertura de la tabla de decisión?",
+    "enunciado": "Una tienda utiliza una tabla de decisión minimizada para el envío. Condiciones (en este orden): registrado, VIP, compra superior a 50 €. V = verdadero, F = falso, - = condición irrelevante. Reglas factibles de la tabla: R1: -V- → gratis; R2: VFV → gratis; R3: FF- → con cargo; R4: VFF → con cargo. Las combinaciones no representadas son inviables. Casos ya ejecutados (vectores en ese mismo orden): VVV, FVF, VFV, FFF. ¿Qué fracción de las reglas factibles está cubierta por los casos ejecutados?",
     "facetas": {
       "capitulo": "cap4",
       "nivel": "K3"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §4.2.3, pp. 48–49; FL-4.2.3 (K3).",
     "origen": "autorada",
-    "nota": "3 condiciones × 2 = 8 reglas",
+    "nota": "Cobertura: 3/4 = 75 %.",
     "opciones": [
       {
-        "texto": "4",
+        "texto": "4/4",
         "correcta": false,
-        "explicacion": "No. Con tres condiciones booleanas, la cobertura completa requiere más de 4 reglas."
+        "explicacion": "Incorrecto. Las reglas distintas practicadas son R1, R2, R3 (3); la tabla tiene 4 reglas factibles. La cobertura es 3/4."
       },
       {
-        "texto": "6",
+        "texto": "2/4",
         "correcta": false,
-        "explicacion": "No. El número de reglas es el producto de los valores (2^3 = 8), no un valor intermedio."
+        "explicacion": "Incorrecto. Las reglas distintas practicadas son R1, R2, R3 (3); la tabla tiene 4 reglas factibles. La cobertura es 3/4."
       },
       {
-        "texto": "8",
+        "texto": "3/4",
         "correcta": true,
-        "explicacion": "Correcto. Cada condición tiene 2 valores: reglas = 2 × 2 × 2 = 8. El 100% de cobertura prueba las 8 combinaciones."
+        "explicacion": "Correcto. Las reglas distintas practicadas son R1, R2, R3 (3); la tabla tiene 4 reglas factibles. La cobertura es 3/4."
       },
       {
-        "texto": "3",
+        "texto": "1/4",
         "correcta": false,
-        "explicacion": "No. 3 sería el número de condiciones, no el de reglas."
+        "explicacion": "Incorrecto. Las reglas distintas practicadas son R1, R2, R3 (3); la tabla tiene 4 reglas factibles. La cobertura es 3/4."
       }
     ]
   },
   {
     "id": "ctfl-e03-q24",
-    "enunciado": "¿Qué afirmación sobre cobertura de sentencia y cobertura de rama es CORRECTA?",
+    "enunciado": "Una suite practica todas las sentencias pero omite una rama de una decisión. ¿Qué afirmación es correcta?",
     "facetas": {
       "capitulo": "cap4",
       "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §4.3.2, p. 51; FL-4.3.2 (K2).",
     "origen": "autorada",
     "opciones": [
       {
-        "texto": "100% de sentencia implica 100% de rama",
+        "texto": "Esto es imposible",
         "correcta": false,
-        "explicacion": "No. Es al revés: ejecutar todas las sentencias no garantiza ejecutar ambos resultados de cada decisión."
+        "explicacion": "Incorrecto. Practicar todas las sentencias no exige practicar todas las ramas."
       },
       {
-        "texto": "100% de rama implica 100% de sentencia",
+        "texto": "Tiene 100 % de rama",
+        "correcta": false,
+        "explicacion": "Incorrecto. Una rama omitida impide el 100 % de rama."
+      },
+      {
+        "texto": "No alcanza 100 % de sentencia",
+        "correcta": false,
+        "explicacion": "Incorrecto. El supuesto indica que todas las sentencias fueron practicadas."
+      },
+      {
+        "texto": "Puede tener 100 % de sentencia y menos de 100 % de rama",
         "correcta": true,
-        "explicacion": "Correcto. La cobertura de rama es más fuerte y subsume a la de sentencia: al ejecutar todas las ramas se ejecutan todas las sentencias."
-      },
-      {
-        "texto": "Ambas son independientes",
-        "correcta": false,
-        "explicacion": "No. Hay una relación de subsumption: rama subsumee a sentencia."
-      },
-      {
-        "texto": "La cobertura de sentencia siempre es mayor que la de rama",
-        "correcta": false,
-        "explicacion": "No. A igual esfuerzo, la de rama es más exigente; la de sentencia suele ser mayor o igual numéricamente, pero la afirmación general es incorrecta."
+        "explicacion": "Correcto. La cobertura de sentencia no subsume a la de rama."
       }
-    ]
+    ],
+    "nota": "La cobertura de sentencia no subsume a la de rama."
   },
   {
     "id": "ctfl-e03-q25",

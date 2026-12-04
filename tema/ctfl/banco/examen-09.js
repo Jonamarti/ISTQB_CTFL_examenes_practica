@@ -713,101 +713,102 @@
   },
   {
     "id": "ctfl-e09-q23",
-    "enunciado": "Un sistema de crédito usa 4 condiciones booleanas: \"ingresos altos\", \"buen historial\", \"empleo estable\" y \"edad > 21\". ¿Cuántas reglas tiene la tabla de decisión completa?",
+    "enunciado": "Un sistema de crédito utiliza una tabla minimizada. Condiciones (en este orden): ingresos altos, buen historial, empleo estable, edad superior a 21. V = verdadero, F = falso, - = condición irrelevante. Reglas factibles de la tabla: R1: F--- → rechazar; R2: VF-- → revisar; R3: VVF- → revisar; R4: VVVF → revisar; R5: VVVV → aceptar. Las combinaciones no representadas son inviables. Casos ya ejecutados (vectores en ese mismo orden): FVVV, VFFF, VVVV, VFFV. ¿Qué fracción de las reglas factibles está cubierta por los casos ejecutados?",
     "facetas": {
       "capitulo": "cap4",
       "nivel": "K3"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §4.2.3, pp. 48–49; FL-4.2.3 (K3).",
     "origen": "autorada",
-    "nota": "4 condiciones × 2 = 16 reglas",
+    "nota": "Cobertura: 3/5 = 60 %.",
     "opciones": [
       {
-        "texto": "8",
+        "texto": "4/5",
         "correcta": false,
-        "explicacion": "No. 8 sería para tres condiciones (2^3)."
+        "explicacion": "Incorrecto. Las reglas distintas practicadas son R1, R2, R5 (3); la tabla tiene 5 reglas factibles. La cobertura es 3/5."
       },
       {
-        "texto": "12",
+        "texto": "2/5",
         "correcta": false,
-        "explicacion": "No. 12 no resulta de combinar cuatro condiciones booleanas."
+        "explicacion": "Incorrecto. Las reglas distintas practicadas son R1, R2, R5 (3); la tabla tiene 5 reglas factibles. La cobertura es 3/5."
       },
       {
-        "texto": "16",
+        "texto": "5/5",
+        "correcta": false,
+        "explicacion": "Incorrecto. Las reglas distintas practicadas son R1, R2, R5 (3); la tabla tiene 5 reglas factibles. La cobertura es 3/5."
+      },
+      {
+        "texto": "3/5",
         "correcta": true,
-        "explicacion": "Correcto. Reglas = 2 × 2 × 2 × 2 = 16 combinaciones únicas de las cuatro condiciones."
-      },
-      {
-        "texto": "4",
-        "correcta": false,
-        "explicacion": "No. 4 es el número de condiciones, no de reglas."
+        "explicacion": "Correcto. Las reglas distintas practicadas son R1, R2, R5 (3); la tabla tiene 5 reglas factibles. La cobertura es 3/5."
       }
     ]
   },
   {
     "id": "ctfl-e09-q24",
-    "enunciado": "Un parking tiene dos condiciones: \"Es residente\" (sí/no) y \"Día festivo\" (sí/no). El descuento se aplica si es residente Y NO es día festivo. ¿Cuántas reglas tiene la tabla de decisión completa?",
+    "enunciado": "Un aparcamiento usa una tabla de decisión completa, con cuatro combinaciones factibles. Condiciones (en este orden): residente, festivo. V = verdadero, F = falso, - = condición irrelevante. Reglas factibles de la tabla: R1: VV → sin descuento; R2: VF → descuento; R3: FV → sin descuento; R4: FF → sin descuento. Las combinaciones no representadas son inviables. Para el vector VF, ¿cuál es la acción esperada del caso de prueba?",
     "facetas": {
       "capitulo": "cap4",
       "nivel": "K3"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §4.2.3, pp. 48–49; FL-4.2.3 (K3).",
     "origen": "autorada",
-    "nota": "2 condiciones × 2 = 4 reglas",
+    "nota": "Reglas factibles: 4. ",
     "opciones": [
       {
-        "texto": "2",
+        "texto": "sin descuento",
         "correcta": false,
-        "explicacion": "No. 2 es el número de condiciones, no de reglas."
+        "explicacion": "Incorrecto. VF satisface R2, cuya acción es «descuento»."
       },
       {
-        "texto": "8",
-        "correcta": false,
-        "explicacion": "No. 8 correspondería a tres condiciones (2^3)."
-      },
-      {
-        "texto": "4",
+        "texto": "descuento",
         "correcta": true,
-        "explicacion": "Correcto. Reglas = 2 × 2 = 4 combinaciones únicas de las dos condiciones booleanas."
+        "explicacion": "Correcto. VF satisface R2, cuya acción es «descuento»."
       },
       {
-        "texto": "6",
+        "texto": "rechazar entrada",
         "correcta": false,
-        "explicacion": "No. 6 no resulta de combinar dos condiciones booleanas."
+        "explicacion": "Incorrecto. VF satisface R2, cuya acción es «descuento»."
+      },
+      {
+        "texto": "pedir autorización",
+        "correcta": false,
+        "explicacion": "Incorrecto. VF satisface R2, cuya acción es «descuento»."
       }
     ]
   },
   {
     "id": "ctfl-e09-q25",
-    "enunciado": "¿Cuál de las siguientes técnicas de caja blanca mide el porcentaje de decisiones (resultados verdadero/falso) ejecutadas?",
+    "enunciado": "¿Qué mide el porcentaje de cobertura de rama definido en CTFL v4.0?",
     "facetas": {
       "capitulo": "cap4",
       "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §4.3.2, p. 51; FL-4.3.2 (K2).",
     "origen": "autorada",
     "opciones": [
       {
-        "texto": "Cobertura de sentencia",
-        "correcta": false,
-        "explicacion": "No. Mide sentencias ejecutadas, no decisiones."
-      },
-      {
-        "texto": "Cobertura de rama",
+        "texto": "Ramas distintas practicadas divididas por el total de ramas del grafo de flujo de control",
         "correcta": true,
-        "explicacion": "Correcto. La cobertura de rama (o de decisión) mide el porcentaje de resultados de las decisiones (true/false) que han sido ejecutados."
+        "explicacion": "Correcto. El denominador incluye ramas condicionales e incondicionales; se cuentan las ramas distintas practicadas."
       },
       {
-        "texto": "Partición de equivalencia",
+        "texto": "Resultados verdaderos divididos por los casos ejecutados",
         "correcta": false,
-        "explicacion": "No. La partición de equivalencia es una técnica de caja negra."
+        "explicacion": "Incorrecto. No mide solamente resultados verdaderos ni usa el número de casos como denominador."
       },
       {
-        "texto": "Tabla de decisión",
+        "texto": "Sentencias ejecutadas divididas por el total de líneas del fichero",
         "correcta": false,
-        "explicacion": "No. La tabla de decisión es una técnica de caja negra basada en la especificación."
+        "explicacion": "Incorrecto. Esta fórmula no corresponde a la cobertura de rama ni a la de sentencia correctamente definida."
+      },
+      {
+        "texto": "Defectos detectados divididos por los requisitos",
+        "correcta": false,
+        "explicacion": "Incorrecto. No es una métrica de cobertura estructural."
       }
-    ]
+    ],
+    "nota": "El denominador incluye ramas condicionales e incondicionales; se cuentan las ramas distintas practicadas."
   },
   {
     "id": "ctfl-e09-q26",

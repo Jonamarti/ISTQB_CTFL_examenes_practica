@@ -713,101 +713,102 @@
   },
   {
     "id": "ctfl-e07-q23",
-    "enunciado": "Un sistema deStreaming tiene dos condiciones: \"Suscriptor activo\" (sí/no) y \"Menor de edad\" (sí/no). El contenido se bloquea si es menor de edad Y no es suscriptor. ¿Cuántas reglas tiene la tabla de decisión completa?",
+    "enunciado": "Un servicio de streaming usa una tabla minimizada para decidir el bloqueo. Condiciones (en este orden): suscriptor activo, menor de edad. V = verdadero, F = falso, - = condición irrelevante. Reglas factibles de la tabla: R1: V- → permitir; R2: FV → bloquear; R3: FF → permitir. Las combinaciones no representadas son inviables. ¿Cuál es el número mínimo de casos de prueba para alcanzar el 100 % de cobertura de esta tabla?",
     "facetas": {
       "capitulo": "cap4",
       "nivel": "K3"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §4.2.3, pp. 48–49; FL-4.2.3 (K3).",
     "origen": "autorada",
-    "nota": "2 × 2 = 4 reglas",
+    "nota": "Reglas factibles: 3. ",
     "opciones": [
       {
-        "texto": "8",
-        "correcta": false,
-        "explicacion": "No. 8 correspondería a tres condiciones (2^3)."
-      },
-      {
-        "texto": "6",
-        "correcta": false,
-        "explicacion": "No. 6 no resulta de combinar dos condiciones booleanas."
+        "texto": "3",
+        "correcta": true,
+        "explicacion": "Correcto. La tabla contiene 3 reglas factibles distintas; cada caso cubre una regla y no se requieren las combinaciones inviables ni volver a expandir las condiciones irrelevantes."
       },
       {
         "texto": "4",
-        "correcta": true,
-        "explicacion": "Correcto. Reglas = 2 × 2 = 4 combinaciones únicas de las dos condiciones booleanas."
+        "correcta": false,
+        "explicacion": "Incorrecto. La tabla contiene 3 reglas factibles distintas; cada caso cubre una regla y no se requieren las combinaciones inviables ni volver a expandir las condiciones irrelevantes."
       },
       {
         "texto": "2",
         "correcta": false,
-        "explicacion": "No. 2 es el número de condiciones, no de reglas."
+        "explicacion": "Incorrecto. La tabla contiene 3 reglas factibles distintas; cada caso cubre una regla y no se requieren las combinaciones inviables ni volver a expandir las condiciones irrelevantes."
+      },
+      {
+        "texto": "1",
+        "correcta": false,
+        "explicacion": "Incorrecto. La tabla contiene 3 reglas factibles distintas; cada caso cubre una regla y no se requieren las combinaciones inviables ni volver a expandir las condiciones irrelevantes."
       }
     ]
   },
   {
     "id": "ctfl-e07-q24",
-    "enunciado": "Un reproductor de música tiene estados [Inicio], [Reproduciendo], [Pausado] y [Detenido]. Las acciones son: reproducir, pausar, reanudar y detener. ¿Cuántas transiciones válidas básicas existen como mínimo?",
+    "enunciado": "Reproductor de música. Estados: Inicio, Reproduciendo, Pausado, Detenido. Estado inicial: Inicio; cada caso nuevo comienza en él. Transiciones válidas (origen — evento → destino): Inicio — reproducir → Reproduciendo; Reproduciendo — pausar → Pausado; Pausado — reanudar → Reproduciendo; Reproduciendo — detener → Detenido; Pausado — detener → Detenido. No existen otras transiciones válidas. ¿Qué secuencia válida termina en Detenido?",
     "facetas": {
       "capitulo": "cap4",
       "nivel": "K3"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §4.2.4, pp. 49–50; FL-4.2.4 (K3).",
     "origen": "autorada",
-    "nota": "Inicio→Reproduciendo, Reproduciendo→Pausado, Pausado→Reproduciendo, Reproduciendo→Detenido, Pausado→Detenido = 5",
+    "nota": "Contar transiciones válidas únicas, no eventos repetidos. Total en el modelo: 5.",
     "opciones": [
       {
-        "texto": "6",
+        "texto": "pausar, detener",
         "correcta": false,
-        "explicacion": "No. No hay una sexta transición válida (Inicio no se conecta con Pausado ni Detenido directamente)."
+        "explicacion": "Incorrecto. El evento pausar no está permitido desde Inicio. La secuencia no es válida."
       },
       {
-        "texto": "4",
+        "texto": "reproducir, reanudar, detener",
         "correcta": false,
-        "explicacion": "No. Con 4 transiciones faltaría una de las acciones disponibles."
+        "explicacion": "Incorrecto. El evento reanudar no está permitido desde Reproduciendo. La secuencia no es válida."
       },
       {
-        "texto": "3",
-        "correcta": false,
-        "explicacion": "No. Con 3 transiciones no se cubren todas las acciones posibles."
-      },
-      {
-        "texto": "5",
+        "texto": "reproducir, pausar, reanudar, detener",
         "correcta": true,
-        "explicacion": "Correcto. Transiciones: Inicio→Reproduciendo, Reproduciendo→Pausado, Pausado→Reproduciendo, Reproduciendo→Detenido, Pausado→Detenido: 5 en total."
+        "explicacion": "Correcto. La secuencia termina en Detenido."
+      },
+      {
+        "texto": "reproducir, detener, pausar",
+        "correcta": false,
+        "explicacion": "Incorrecto. El evento pausar no está permitido desde Detenido. La secuencia no es válida."
       }
     ]
   },
   {
     "id": "ctfl-e07-q25",
-    "enunciado": "¿Qué afirmación es CORRECTA sobre la cobertura de rama y la cobertura de sentencia?",
+    "enunciado": "Una suite alcanza el 100 % de cobertura de sentencia y el 80 % de cobertura de rama. ¿Cómo debe interpretarse?",
     "facetas": {
       "capitulo": "cap4",
       "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §4.3.2, p. 51; FL-4.3.2 (K2).",
     "origen": "autorada",
     "opciones": [
       {
-        "texto": "La cobertura de sentencia subsume a la de rama",
+        "texto": "Es imposible porque ambas coberturas siempre coinciden",
         "correcta": false,
-        "explicacion": "No. Es al revés: la de rama es más exigente."
+        "explicacion": "Incorrecto. La cobertura de sentencia no subsume a la de rama."
       },
       {
-        "texto": "100% de cobertura de rama implica 100% de cobertura de sentencia",
+        "texto": "No se practicó ninguna sentencia",
+        "correcta": false,
+        "explicacion": "Incorrecto. Se practicaron todas las sentencias ejecutables."
+      },
+      {
+        "texto": "Es posible: algunas transferencias de control no se practicaron",
         "correcta": true,
-        "explicacion": "Correcto. Al ejecutar ambos resultados de cada decisión (rama), se ejecutan todas las sentencias; por tanto, 100% de rama implica 100% de sentencia."
+        "explicacion": "Correcto. La cobertura de rama puede ser inferior aunque estén cubiertas todas las sentencias."
       },
       {
-        "texto": "La cobertura de rama solo es aplicable a lenguajes procedimentales",
+        "texto": "La suite garantiza ausencia de defectos",
         "correcta": false,
-        "explicacion": "No. La cobertura de rama se aplica a cualquier lenguaje con decisiones (if, switch, bucles)."
-      },
-      {
-        "texto": "Ambas coberturas siempre tienen el mismo valor",
-        "correcta": false,
-        "explicacion": "No. La de rama puede ser menor que la de sentencia si no se ejecutan ambas ramas de alguna decisión."
+        "explicacion": "Incorrecto. Ninguna de estas coberturas garantiza ausencia de defectos."
       }
-    ]
+    ],
+    "nota": "La cobertura de rama puede ser inferior aunque estén cubiertas todas las sentencias."
   },
   {
     "id": "ctfl-e07-q26",

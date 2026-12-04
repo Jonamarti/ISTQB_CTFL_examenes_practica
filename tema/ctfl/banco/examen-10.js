@@ -583,35 +583,36 @@
   },
   {
     "id": "ctfl-e10-q19",
-    "enunciado": "¿A qué categoría de técnicas pertenece la cobertura de rama?",
+    "enunciado": "¿A qué familia de técnicas pertenece la prueba de rama?",
     "facetas": {
       "capitulo": "cap4",
       "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §4.1, p. 46; FL-4.1.1 (K2).",
     "origen": "autorada",
     "opciones": [
       {
         "texto": "Caja negra",
         "correcta": false,
-        "explicacion": "No. La caja negra se basa en la especificación."
-      },
-      {
-        "texto": "Basada en la experiencia",
-        "correcta": false,
-        "explicacion": "No. Se apoya en la estructura interna del código."
+        "explicacion": "Incorrecto. La caja negra deriva pruebas de la especificación sin usar la estructura interna."
       },
       {
         "texto": "Caja blanca",
         "correcta": true,
-        "explicacion": "Correcto. La cobertura de rama es una técnica de caja blanca que se basa en la estructura interna del código (los resultados de las decisiones)."
+        "explicacion": "Correcto. La prueba de rama usa la estructura interna del código y su flujo de control."
       },
       {
-        "texto": "Colaborativa",
+        "texto": "Basada en la experiencia",
         "correcta": false,
-        "explicacion": "No. Las colaborativas (ATDD) acuerdan comportamiento, no miden estructura."
+        "explicacion": "Incorrecto. La experiencia no es su base definitoria."
+      },
+      {
+        "texto": "Basada en la colaboración",
+        "correcta": false,
+        "explicacion": "Incorrecto. La colaboración es otro enfoque de diseño de pruebas."
       }
-    ]
+    ],
+    "nota": "La prueba de rama usa la estructura interna del código y su flujo de control."
   },
   {
     "id": "ctfl-e10-q20",
@@ -714,102 +715,103 @@
   },
   {
     "id": "ctfl-e10-q23",
-    "enunciado": "Un sistema de suscripciones tiene 3 condiciones: \"Tiene tarjeta\" (sí/no), \"Cobertura premium\" (sí/no) y \"Región soportada\" (sí/no). ¿Cuántas reglas produce la tabla de decisión 100% cubierta?",
+    "enunciado": "Un servicio de suscripciones aplica una tabla minimizada. Condiciones (en este orden): tarjeta válida, premium, región soportada. V = verdadero, F = falso, - = condición irrelevante. Reglas factibles de la tabla: R1: --F → rechazar región; R2: F-V → solicitar tarjeta; R3: VVV → activar premium; R4: VFV → activar básico. Las combinaciones no representadas son inviables. Casos ya ejecutados (vectores en ese mismo orden): VVF, FVV, VFV. ¿Cuál de los siguientes vectores añadiría la cobertura de una regla aún no practicada?",
     "facetas": {
       "capitulo": "cap4",
       "nivel": "K3"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §4.2.3, pp. 48–49; FL-4.2.3 (K3).",
     "origen": "autorada",
-    "nota": "3 condiciones × 2 = 8 reglas",
+    "nota": "Reglas factibles: 4. Reglas ya cubiertas: R1, R2, R4.",
     "opciones": [
       {
-        "texto": "6",
-        "correcta": false,
-        "explicacion": "No. El número de reglas es el producto de los valores (2^3 = 8)."
-      },
-      {
-        "texto": "8",
+        "texto": "VVV",
         "correcta": true,
-        "explicacion": "Correcto. Reglas = 2 × 2 × 2 = 8 combinaciones únicas de las tres condiciones."
+        "explicacion": "Correcto. VVV practica R3, aún no cubierta."
       },
       {
-        "texto": "12",
+        "texto": "FVF",
         "correcta": false,
-        "explicacion": "No. 12 no resulta de combinar tres condiciones booleanas."
+        "explicacion": "Incorrecto. FVF practica R1, ya cubierta por los casos ejecutados."
       },
       {
-        "texto": "3",
+        "texto": "FFV",
         "correcta": false,
-        "explicacion": "No. 3 es el número de condiciones, no de reglas."
+        "explicacion": "Incorrecto. FFV practica R2, ya cubierta por los casos ejecutados."
+      },
+      {
+        "texto": "VFV",
+        "correcta": false,
+        "explicacion": "Incorrecto. VFV practica R4, ya cubierta por los casos ejecutados."
       }
     ]
   },
   {
     "id": "ctfl-e10-q24",
-    "enunciado": "Un sistema de incidencias tiene estados [Abierto], [EnProceso], [Resuelto] y [Cerrado]. Un ticket se abre, se asigna a un técnico y se resuelve. El técnico puede reabrir si el problema persiste. ¿Cuántas transiciones válidas básicas existen como mínimo?",
+    "enunciado": "Sistema de incidencias. Estados: Abierto, EnProceso, Resuelto, Cerrado. Estado inicial: Abierto; cada caso nuevo comienza en él. Transiciones válidas (origen — evento → destino): Abierto — asignar → EnProceso; EnProceso — resolver → Resuelto; Resuelto — reabrir → Abierto; Resuelto — cerrar → Cerrado. No existen otras transiciones válidas. Caso ejecutado: asignar, resolver, reabrir, asignar, resolver, cerrar. ¿Qué fracción de las transiciones válidas únicas cubre el caso?",
     "facetas": {
       "capitulo": "cap4",
       "nivel": "K3"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §4.2.4, pp. 49–50; FL-4.2.4 (K3).",
     "origen": "autorada",
-    "nota": "Abierto→EnProceso, EnProceso→Resuelto, EnProceso→Abierto, Resuelto→Cerrado = 4",
+    "nota": "Contar transiciones válidas únicas, no eventos repetidos. Total en el modelo: 4.",
     "opciones": [
       {
-        "texto": "5",
+        "texto": "3/4",
         "correcta": false,
-        "explicacion": "No. Según el flujo descrito, hay 4 transiciones: no hay reapertura desde Cerrado."
+        "explicacion": "Incorrecto. Se practican 4 de 4 transiciones válidas distintas; las repeticiones no incrementan la cobertura."
       },
       {
-        "texto": "4",
+        "texto": "2/4",
+        "correcta": false,
+        "explicacion": "Incorrecto. Se practican 4 de 4 transiciones válidas distintas; las repeticiones no incrementan la cobertura."
+      },
+      {
+        "texto": "4/4",
         "correcta": true,
-        "explicacion": "Correcto. Transiciones: Abierto→EnProceso, EnProceso→Resuelto, EnProceso→Abierto (reabrir si persiste) y Resuelto→Cerrado: 4."
+        "explicacion": "Correcto. Se practican 4 de 4 transiciones válidas distintas; las repeticiones no incrementan la cobertura."
       },
       {
-        "texto": "3",
+        "texto": "1/4",
         "correcta": false,
-        "explicacion": "No. Con 3 transiciones faltaría la de reapertura o alguna otra."
-      },
-      {
-        "texto": "6",
-        "correcta": false,
-        "explicacion": "No. Un ticket cerrado no se reabre (según el enunciado), por lo que no hay sexta transición."
+        "explicacion": "Incorrecto. Se practican 4 de 4 transiciones válidas distintas; las repeticiones no incrementan la cobertura."
       }
     ]
   },
   {
     "id": "ctfl-e10-q25",
-    "enunciado": "¿Qué cobertura es MÁS fuerte (subsume a la otra)?",
+    "enunciado": "¿Cuál es una limitación de la cobertura de rama del 100 %?",
     "facetas": {
       "capitulo": "cap4",
       "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §4.3.2, p. 51; FL-4.3.2 (K2).",
     "origen": "autorada",
     "varianteDe": "que-cobertura-es-mas-fuerte-subsume-a-la-otra",
     "opciones": [
       {
-        "texto": "Cobertura de rama",
+        "texto": "No puede alcanzar cobertura de sentencia completa",
+        "correcta": false,
+        "explicacion": "Incorrecto. El 100 % de rama garantiza el 100 % de sentencia."
+      },
+      {
+        "texto": "Sólo practica las ramas falsas",
+        "correcta": false,
+        "explicacion": "Incorrecto. Se practican todas las ramas condicionales."
+      },
+      {
+        "texto": "No garantiza haber recorrido todos los caminos posibles del código",
         "correcta": true,
-        "explicacion": "Correcto. La cobertura de rama exige probar ambos resultados de cada decisión y, al hacerlo, ejecuta todas las sentencias: subsume a la cobertura de sentencia."
+        "explicacion": "Correcto. Las combinaciones y secuencias de ramas que forman caminos pueden no haberse recorrido todas."
       },
       {
-        "texto": "Cobertura de sentencia",
+        "texto": "No practica las transferencias incondicionales",
         "correcta": false,
-        "explicacion": "No. La de sentencia es la más débil: no garantiza probar ambas ramas de cada decisión."
-      },
-      {
-        "texto": "Ambas son equivalentes",
-        "correcta": false,
-        "explicacion": "No. La de rama impone más condiciones."
-      },
-      {
-        "texto": "Depende del tamaño del programa",
-        "correcta": false,
-        "explicacion": "No. La relación de subsumption es un concepto técnico independiente del tamaño."
+        "explicacion": "Incorrecto. El 100 % de rama incluye las transferencias incondicionales."
       }
-    ]
+    ],
+    "nota": "Las combinaciones y secuencias de ramas que forman caminos pueden no haberse recorrido todas."
   },
   {
     "id": "ctfl-e10-q26",
@@ -877,35 +879,36 @@
   },
   {
     "id": "ctfl-e10-q28",
-    "enunciado": "¿Qué evalúa la cobertura de sentencia en un conjunto de pruebas?",
+    "enunciado": "Una misma sentencia ejecutable se ejecuta diez veces. ¿Cómo se cuenta en la cobertura de sentencia?",
     "facetas": {
       "capitulo": "cap4",
       "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §4.3.1, p. 51; FL-4.3.1 (K2).",
     "origen": "autorada",
     "opciones": [
       {
-        "texto": "El porcentaje de sentencias ejecutables del código que se ejecutaron al menos una vez",
+        "texto": "Como diez sentencias diferentes",
+        "correcta": false,
+        "explicacion": "Incorrecto. Se cuentan sentencias distintas, no el número de ejecuciones."
+      },
+      {
+        "texto": "Como cero si no falla",
+        "correcta": false,
+        "explicacion": "Incorrecto. La detección de un fallo no es necesaria para cubrir una sentencia."
+      },
+      {
+        "texto": "Como diez defectos",
+        "correcta": false,
+        "explicacion": "Incorrecto. La métrica no cuenta defectos."
+      },
+      {
+        "texto": "Como una sentencia practicada",
         "correcta": true,
-        "explicacion": "Correcto. La cobertura de sentencia mide cuántas sentencias ejecutables se recorrieron al menos una vez durante las pruebas."
-      },
-      {
-        "texto": "El porcentaje de ramas de decisión probadas",
-        "correcta": false,
-        "explicacion": "No. Eso es la cobertura de rama."
-      },
-      {
-        "texto": "El número total de defectos encontrados",
-        "correcta": false,
-        "explicacion": "No. La cobertura no mide defectos; mide ejecución de código."
-      },
-      {
-        "texto": "El porcentaje de requisitos cumplidos",
-        "correcta": false,
-        "explicacion": "No. Eso es cobertura de requisitos, no de sentencia."
+        "explicacion": "Correcto. La sentencia ya fue practicada; repetir su ejecución no añade otra sentencia cubierta."
       }
-    ]
+    ],
+    "nota": "La sentencia ya fue practicada; repetir su ejecución no añade otra sentencia cubierta."
   },
   {
     "id": "ctfl-e10-q29",

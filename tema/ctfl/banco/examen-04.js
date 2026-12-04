@@ -714,133 +714,135 @@
   },
   {
     "id": "ctfl-e04-q23",
-    "enunciado": "Un club tiene dos condiciones: \"Socio activo\" (sí/no) y \"Invitado\" (sí/no). La entrada es libre si el asistente es socio o invitado. ¿Cuántas reglas tiene la tabla de decisión completa?",
+    "enunciado": "Un club utiliza una tabla de decisión minimizada para la entrada. Condiciones (en este orden): socio activo, invitado. V = verdadero, F = falso, - = condición irrelevante. Reglas factibles de la tabla: R1: V- → libre; R2: FV → libre; R3: FF → de pago. Las combinaciones no representadas son inviables. Casos ya ejecutados (vectores en ese mismo orden): VV, FF. ¿Cuál de los siguientes vectores añadiría la cobertura de una regla aún no practicada?",
     "facetas": {
       "capitulo": "cap4",
       "nivel": "K3"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §4.2.3, pp. 48–49; FL-4.2.3 (K3).",
     "origen": "autorada",
-    "nota": "2 condiciones × 2 = 4 reglas",
+    "nota": "Reglas factibles: 3. Reglas ya cubiertas: R1, R3.",
     "opciones": [
       {
-        "texto": "6",
-        "correcta": false,
-        "explicacion": "No. 6 no resulta de combinar dos condiciones booleanas."
-      },
-      {
-        "texto": "8",
-        "correcta": false,
-        "explicacion": "No. 8 correspondería a tres condiciones (2^3)."
-      },
-      {
-        "texto": "2",
-        "correcta": false,
-        "explicacion": "No. 2 es el número de condiciones, no de reglas."
-      },
-      {
-        "texto": "4",
+        "texto": "FV",
         "correcta": true,
-        "explicacion": "Correcto. Cada condición booleana aporta 2 valores: reglas = 2 × 2 = 4 combinaciones."
+        "explicacion": "Correcto. FV practica R2, aún no cubierta."
+      },
+      {
+        "texto": "VF",
+        "correcta": false,
+        "explicacion": "Incorrecto. VF practica R1, ya cubierta por los casos ejecutados."
+      },
+      {
+        "texto": "FF",
+        "correcta": false,
+        "explicacion": "Incorrecto. FF practica R3, ya cubierta por los casos ejecutados."
+      },
+      {
+        "texto": "VV",
+        "correcta": false,
+        "explicacion": "Incorrecto. VV practica R1, ya cubierta por los casos ejecutados."
       }
     ]
   },
   {
     "id": "ctfl-e04-q24",
-    "enunciado": "Una aplicación de juego tiene estados [Inicio], [Jugando], [EnPausa] y [Fin]. El jugador puede iniciar partida, pausar, reanudar y finalizar. ¿Cuántas transiciones válidas básicas existen como mínimo?",
+    "enunciado": "Aplicación de juego. Estados: Inicio, Jugando, EnPausa, Fin. Estado inicial: Inicio; cada caso nuevo comienza en él. Transiciones válidas (origen — evento → destino): Inicio — iniciar → Jugando; Jugando — pausar → EnPausa; EnPausa — reanudar → Jugando; Jugando — finalizar → Fin; EnPausa — finalizar → Fin. No existen otras transiciones válidas. ¿Qué secuencia de eventos válida logra la mayor cobertura de transiciones válidas únicas?",
     "facetas": {
       "capitulo": "cap4",
       "nivel": "K3"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §4.2.4, pp. 49–50; FL-4.2.4 (K3).",
     "origen": "autorada",
-    "nota": "Inicio→Jugando, Jugando→EnPausa, EnPausa→Jugando, Jugando→Fin, EnPausa→Fin = 5",
+    "nota": "Contar transiciones válidas únicas, no eventos repetidos. Total en el modelo: 5.",
     "opciones": [
       {
-        "texto": "5",
+        "texto": "iniciar, finalizar",
+        "correcta": false,
+        "explicacion": "Incorrecto. La secuencia practica 2 de 5 transiciones válidas distintas. La mayor cobertura disponible es 4/5."
+      },
+      {
+        "texto": "iniciar, pausar, finalizar",
+        "correcta": false,
+        "explicacion": "Incorrecto. La secuencia practica 3 de 5 transiciones válidas distintas. La mayor cobertura disponible es 4/5."
+      },
+      {
+        "texto": "iniciar, pausar, reanudar, finalizar",
         "correcta": true,
-        "explicacion": "Correcto. Transiciones válidas: Inicio→Jugando, Jugando→EnPausa, EnPausa→Jugando, Jugando→Fin y EnPausa→Fin: 5 en total."
+        "explicacion": "Correcto. La secuencia practica 4 de 5 transiciones válidas distintas. La mayor cobertura disponible es 4/5."
       },
       {
-        "texto": "6",
+        "texto": "iniciar, pausar, reanudar, pausar",
         "correcta": false,
-        "explicacion": "No. No hay una sexta transición básica válida adicional (Inicio no vuelve a Inicio ni Fin continúa)."
-      },
-      {
-        "texto": "3",
-        "correcta": false,
-        "explicacion": "No. Con 3 transiciones faltarían las de pausa/reanudación y las de finalización desde pausa."
-      },
-      {
-        "texto": "4",
-        "correcta": false,
-        "explicacion": "No. El flujo con pausa y dos formas de finalizar da más de 4 transiciones."
+        "explicacion": "Incorrecto. La secuencia practica 3 de 5 transiciones válidas distintas. La mayor cobertura disponible es 4/5."
       }
     ]
   },
   {
     "id": "ctfl-e04-q25",
-    "enunciado": "¿Qué cobertura es MÁS fuerte y subsume a la otra?",
+    "enunciado": "En el grafo de flujo de control, ¿qué se considera una rama según CTFL v4.0?",
     "facetas": {
       "capitulo": "cap4",
-      "nivel": "K3"
+      "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §4.3.2, p. 51; FL-4.3.2 (K2).",
     "origen": "autorada",
     "opciones": [
       {
-        "texto": "La de sentencia subsume a la de rama",
-        "correcta": false,
-        "explicacion": "No. Es al revés: rama subsumee a sentencia."
-      },
-      {
-        "texto": "Cobertura de rama",
+        "texto": "Una transferencia condicional o incondicional entre nodos",
         "correcta": true,
-        "explicacion": "Correcto. La cobertura de rama exige probar todos los resultados de cada decisión y, al hacerlo, ejecuta todas las sentencias: subsume a la de sentencia."
+        "explicacion": "Correcto. Las ramas son transferencias de control y pueden ser condicionales o incondicionales."
       },
       {
-        "texto": "Cobertura de sentencia",
+        "texto": "Sólo el resultado verdadero de una decisión",
         "correcta": false,
-        "explicacion": "No. La de sentencia es la más débil: no garantiza probar ambos resultados de una decisión."
+        "explicacion": "Incorrecto. También existen resultados falsos y transferencias incondicionales."
       },
       {
-        "texto": "Son equivalentes",
+        "texto": "Sólo una línea de código con if",
         "correcta": false,
-        "explicacion": "No. La de rama impone más condiciones que la de sentencia."
+        "explicacion": "Incorrecto. Una línea de código no es la definición de rama."
+      },
+      {
+        "texto": "Cualquier caso de prueba ejecutado",
+        "correcta": false,
+        "explicacion": "Incorrecto. Un caso de prueba puede practicar varias ramas."
       }
-    ]
+    ],
+    "nota": "Las ramas son transferencias de control y pueden ser condicionales o incondicionales."
   },
   {
     "id": "ctfl-e04-q26",
-    "enunciado": "Si se alcanza un 100% de cobertura de sentencia, ¿qué se puede afirmar de la cobertura de rama del programa?",
+    "enunciado": "Un programa contiene IF x > 0 THEN A; ENDIF. Una prueba con x = 1 ejecuta A y todas las sentencias ejecutables. ¿Qué limita la cobertura de sentencia?",
     "facetas": {
       "capitulo": "cap4",
-      "nivel": "K3"
+      "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §4.3.1, p. 51; FL-4.3.1 (K2).",
     "origen": "autorada",
     "opciones": [
       {
-        "texto": "Será del 0%",
+        "texto": "No se ha practicado ninguna sentencia",
         "correcta": false,
-        "explicacion": "No. Si se ejecutan sentencias, las ramas también se ejecutan parcialmente."
+        "explicacion": "Incorrecto. El enunciado afirma que se han practicado todas."
       },
       {
-        "texto": "No se podrá ejecutar nada más",
-        "correcta": false,
-        "explicacion": "No. Se pueden añadir pruebas para alcanzar las ramas restantes."
-      },
-      {
-        "texto": "Puede ser inferior al 100%",
+        "texto": "Puede faltar la rama correspondiente a x no positivo",
         "correcta": true,
-        "explicacion": "Correcto. Ejecutar todas las sentencias no garantiza probar ambos resultados de cada decisión; por tanto, la cobertura de rama puede quedar por debajo del 100%."
+        "explicacion": "Correcto. La rama que evita A no se practica con x = 1, aunque las sentencias estén cubiertas."
       },
       {
-        "texto": "Será también del 100%",
+        "texto": "Se ha probado necesariamente toda la lógica",
         "correcta": false,
-        "explicacion": "No. Solo la implicación contraria se cumple (100% rama implica 100% sentencia), no esta."
+        "explicacion": "Incorrecto. La cobertura de sentencia no garantiza toda la lógica de decisión."
+      },
+      {
+        "texto": "El resultado falso debe ejecutar A",
+        "correcta": false,
+        "explicacion": "Incorrecto. Con x no positivo no se ejecuta A."
       }
-    ]
+    ],
+    "nota": "La rama que evita A no se practica con x = 1, aunque las sentencias estén cubiertas."
   },
   {
     "id": "ctfl-e04-q27",
@@ -1037,34 +1039,34 @@
   },
   {
     "id": "ctfl-e04-q33",
-    "enunciado": "Un sistema de seguros calcula la prima según 3 condiciones booleanas: \"edad > 65\", \"conductor novel\" y \"tiene siniestros previos\". ¿Cuántas reglas tiene la tabla de decisión completa?",
+    "enunciado": "Una aseguradora aplica las siguientes reglas mutuamente excluyentes de cálculo de prima. Condiciones (en este orden): edad superior a 65, conductor novel, siniestros previos. V = verdadero, F = falso, - = condición irrelevante. Reglas factibles de la tabla: R1: V-- → prima alta; R2: FV- → prima media; R3: FFV → recargo; R4: FFF → prima base. Las combinaciones no representadas son inviables. Para el vector FFV, ¿cuál es la acción esperada del caso de prueba?",
     "facetas": {
       "capitulo": "cap4",
       "nivel": "K3"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §4.2.3, pp. 48–49; FL-4.2.3 (K3).",
     "origen": "autorada",
-    "nota": "3 condiciones × 2 = 8 reglas",
+    "nota": "Reglas factibles: 4. ",
     "opciones": [
       {
-        "texto": "6",
+        "texto": "prima base",
         "correcta": false,
-        "explicacion": "No. El número de reglas es el producto de los valores (2^3 = 8)."
+        "explicacion": "Incorrecto. FFV satisface R3, cuya acción es «recargo»."
       },
       {
-        "texto": "8",
+        "texto": "prima alta",
+        "correcta": false,
+        "explicacion": "Incorrecto. FFV satisface R3, cuya acción es «recargo»."
+      },
+      {
+        "texto": "recargo",
         "correcta": true,
-        "explicacion": "Correcto. Reglas = 2 × 2 × 2 = 8 combinaciones únicas de las tres condiciones."
+        "explicacion": "Correcto. FFV satisface R3, cuya acción es «recargo»."
       },
       {
-        "texto": "12",
+        "texto": "prima media",
         "correcta": false,
-        "explicacion": "No. 12 no resulta de combinar tres condiciones booleanas."
-      },
-      {
-        "texto": "3",
-        "correcta": false,
-        "explicacion": "No. 3 es el número de condiciones, no de reglas."
+        "explicacion": "Incorrecto. FFV satisface R3, cuya acción es «recargo»."
       }
     ]
   },

@@ -714,69 +714,70 @@
   },
   {
     "id": "ctfl-e01-q23",
-    "enunciado": "Un sistema tiene dos condiciones: \"Cliente premium\" (sí/no) y \"Compra > 100€\" (sí/no). La acción es \"Envío gratuito\" si es premium O la compra > 100€. ¿Cuántas reglas tiene la tabla de decisión completa?",
+    "enunciado": "Una tienda decide si cobra el envío. Condiciones (en este orden): cliente premium, compra superior a 100 €. V = verdadero, F = falso, - = condición irrelevante. Reglas factibles de la tabla: R1: VV → gratis; R2: VF → gratis; R3: FV → gratis; R4: FF → con cargo. Las combinaciones no representadas son inviables. Casos ya ejecutados (vectores en ese mismo orden): VV, VF, FF. ¿Cuál de los siguientes vectores añadiría la cobertura de una regla aún no practicada?",
     "facetas": {
       "capitulo": "cap4",
       "nivel": "K3"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §4.2.3, pp. 48–49; FL-4.2.3 (K3).",
     "origen": "autorada",
-    "nota": "2 condiciones × 2 valores = 4 reglas",
+    "nota": "Reglas factibles: 4. Reglas ya cubiertas: R1, R2, R4.",
     "opciones": [
       {
-        "texto": "2",
+        "texto": "FF",
         "correcta": false,
-        "explicacion": "No. El número de reglas no es el número de condiciones, sino el producto de los valores de cada condición."
+        "explicacion": "Incorrecto. FF practica R4, ya cubierta por los casos ejecutados."
       },
       {
-        "texto": "4",
+        "texto": "FV",
         "correcta": true,
-        "explicacion": "Correcto. Cada condición booleana tiene 2 valores. Reglas completas = 2 × 2 = 4 combinaciones únicas."
+        "explicacion": "Correcto. FV practica R3, aún no cubierta."
       },
       {
-        "texto": "6",
+        "texto": "VF",
         "correcta": false,
-        "explicacion": "No. 6 no resulta de multiplicar los valores de dos condiciones booleanas."
+        "explicacion": "Incorrecto. VF practica R2, ya cubierta por los casos ejecutados."
       },
       {
-        "texto": "8",
+        "texto": "VV",
         "correcta": false,
-        "explicacion": "No. 8 sería el resultado con TRES condiciones booleanas (2^3); con dos condiciones son 2^2 = 4."
+        "explicacion": "Incorrecto. VV practica R1, ya cubierta por los casos ejecutados."
       }
     ]
   },
   {
     "id": "ctfl-e01-q24",
-    "enunciado": "¿Qué cobertura es más fuerte (subsume a la otra)?",
+    "enunciado": "¿Qué relación existe entre la cobertura de rama y la cobertura de sentencia?",
     "facetas": {
       "capitulo": "cap4",
-      "nivel": "K3"
+      "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §4.3.2, p. 51; FL-4.3.2 (K2).",
     "origen": "autorada",
     "varianteDe": "que-cobertura-es-mas-fuerte-subsume-a-la-otra",
     "opciones": [
       {
-        "texto": "Cobertura de sentencia",
-        "correcta": false,
-        "explicacion": "No. La cobertura de sentencia es la más débil: solo exige ejecutar cada sentencia al menos una vez."
-      },
-      {
-        "texto": "Cobertura de rama",
+        "texto": "El 100 % de rama garantiza el 100 % de sentencia",
         "correcta": true,
-        "explicacion": "Correcto. La cobertura de rama exige probar todos los resultados de cada decisión (verdadero/falso) y, al hacerlo, ejecuta todas las sentencias: por tanto subsume a la cobertura de sentencia (100% rama implica 100% sentencia)."
+        "explicacion": "Correcto. Al practicar todas las ramas del flujo de control se practican todas las sentencias ejecutables."
       },
       {
-        "texto": "Ambas son equivalentes",
+        "texto": "El 100 % de sentencia garantiza el 100 % de rama",
         "correcta": false,
-        "explicacion": "No. La cobertura de rama es más exigente y subsume a la de sentencia; no son equivalentes."
+        "explicacion": "Incorrecto. Una sentencia puede ejecutarse aunque no se practiquen todas las ramas."
       },
       {
-        "texto": "Depende del lenguaje de programación",
+        "texto": "Ambas miden únicamente decisiones",
         "correcta": false,
-        "explicacion": "No. La relación de subsumptión entre cobertura de rama y de sentencia es un concepto de la técnica, independiente del lenguaje."
+        "explicacion": "Incorrecto. La cobertura de sentencia mide sentencias ejecutables; la de rama mide transferencias de control."
+      },
+      {
+        "texto": "No existe relación entre ellas",
+        "correcta": false,
+        "explicacion": "Incorrecto. La cobertura de rama subsume a la de sentencia."
       }
-    ]
+    ],
+    "nota": "Al practicar todas las ramas del flujo de control se practican todas las sentencias ejecutables."
   },
   {
     "id": "ctfl-e01-q25",
@@ -876,34 +877,34 @@
   },
   {
     "id": "ctfl-e01-q28",
-    "enunciado": "Una máquina expendedora tiene estados: [Esperando], [MonedaInsertada], [ProductoSeleccionado], [Entregado]. Si el usuario puede insertar moneda, seleccionar producto, cancelar y recibir cambio, ¿cuántas transiciones válidas básicas existen como mínimo?",
+    "enunciado": "Máquina expendedora. Estados: Esperando, MonedaInsertada, ProductoSeleccionado, Entregado. Estado inicial: Esperando; cada caso nuevo comienza en él. Transiciones válidas (origen — evento → destino): Esperando — insertar → MonedaInsertada; MonedaInsertada — seleccionar → ProductoSeleccionado; ProductoSeleccionado — entregar → Entregado; MonedaInsertada — cancelar → Esperando; ProductoSeleccionado — cancelar → Esperando. No existen otras transiciones válidas. Caso ejecutado: insertar, seleccionar, cancelar, insertar, seleccionar, entregar. ¿Qué fracción de las transiciones válidas únicas cubre el caso?",
     "facetas": {
       "capitulo": "cap4",
       "nivel": "K3"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §4.2.4, pp. 49–50; FL-4.2.4 (K3).",
     "origen": "autorada",
-    "nota": "Esperando→Moneda, Moneda→Producto, Producto→Entregado, Moneda→Esperando, Producto→Esperando = 5",
+    "nota": "Contar transiciones válidas únicas, no eventos repetidos. Total en el modelo: 5.",
     "opciones": [
       {
-        "texto": "3",
+        "texto": "3/5",
         "correcta": false,
-        "explicacion": "No. Con 3 transiciones faltarían, por ejemplo, las de cancelación y las secuencias de entrega."
+        "explicacion": "Incorrecto. Se practican 4 de 5 transiciones válidas distintas; las repeticiones no incrementan la cobertura."
       },
       {
-        "texto": "4",
+        "texto": "5/5",
         "correcta": false,
-        "explicacion": "No. El flujo feliz (3 transiciones) más las cancelaciones dan más de 4 transiciones mínimas válidas."
+        "explicacion": "Incorrecto. Se practican 4 de 5 transiciones válidas distintas; las repeticiones no incrementan la cobertura."
       },
       {
-        "texto": "5",
+        "texto": "4/5",
         "correcta": true,
-        "explicacion": "Correcto. Transiciones válidas básicas: Esperando→MonedaInsertada, MonedaInsertada→ProductoSeleccionado, ProductoSeleccionado→Entregado, MonedaInsertada→Esperando (cancelar), ProductoSeleccionado→Esperando (cancelar) = 5."
+        "explicacion": "Correcto. Se practican 4 de 5 transiciones válidas distintas; las repeticiones no incrementan la cobertura."
       },
       {
-        "texto": "6",
+        "texto": "2/5",
         "correcta": false,
-        "explicacion": "No. Contar \"recibir cambio\" como transición extra o duplicar el flujo daría 6, pero las válidas mínimas básicas son 5."
+        "explicacion": "Incorrecto. Se practican 4 de 5 transiciones válidas distintas; las repeticiones no incrementan la cobertura."
       }
     ]
   },

@@ -713,133 +713,135 @@
   },
   {
     "id": "ctfl-e05-q23",
-    "enunciado": "El descuento de una tienda depende de tres condiciones booleanas: \"cliente premium\", \"pedido mayor de 100 €\" y \"tiene cupón\". ¿Cuántas reglas tiene la tabla de decisión completa?",
+    "enunciado": "Una tienda usa una tabla de decisión completa, sin combinaciones inviables. Condiciones (en este orden): premium, pedido superior a 100 €, cupón. V = verdadero, F = falso, - = condición irrelevante. Reglas factibles de la tabla: R1: FFF → sin descuento; R2: FFV → 5 %; R3: FVF → 5 %; R4: FVV → 10 %; R5: VFF → 10 %; R6: VFV → 15 %; R7: VVF → 15 %; R8: VVV → 20 %. Las combinaciones no representadas son inviables. Casos ya ejecutados (vectores en ese mismo orden): FFF, FFV, FFF, VVV. ¿Qué fracción de las reglas factibles está cubierta por los casos ejecutados?",
     "facetas": {
       "capitulo": "cap4",
       "nivel": "K3"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §4.2.3, pp. 48–49; FL-4.2.3 (K3).",
     "origen": "autorada",
-    "nota": "2 × 2 × 2 = 8 reglas",
+    "nota": "Cobertura: 3/8 = 37,5 %.",
     "opciones": [
       {
-        "texto": "6",
+        "texto": "4/8",
         "correcta": false,
-        "explicacion": "No. El número de reglas es el producto de los valores posibles de cada condición (2^3 = 8)."
+        "explicacion": "Incorrecto. Las reglas distintas practicadas son R1, R2, R8 (3); la tabla tiene 8 reglas factibles. La cobertura es 3/8."
       },
       {
-        "texto": "8",
+        "texto": "3/8",
         "correcta": true,
-        "explicacion": "Correcto. Reglas = 2 × 2 × 2 = 8 combinaciones únicas de las tres condiciones."
+        "explicacion": "Correcto. Las reglas distintas practicadas son R1, R2, R8 (3); la tabla tiene 8 reglas factibles. La cobertura es 3/8."
       },
       {
-        "texto": "16",
+        "texto": "2/8",
         "correcta": false,
-        "explicacion": "No. 16 resultaría de combinar cuatro condiciones booleanas (2^4)."
+        "explicacion": "Incorrecto. Las reglas distintas practicadas son R1, R2, R8 (3); la tabla tiene 8 reglas factibles. La cobertura es 3/8."
       },
       {
-        "texto": "3",
+        "texto": "8/8",
         "correcta": false,
-        "explicacion": "No. 3 es el número de condiciones, no de reglas."
+        "explicacion": "Incorrecto. Las reglas distintas practicadas son R1, R2, R8 (3); la tabla tiene 8 reglas factibles. La cobertura es 3/8."
       }
     ]
   },
   {
     "id": "ctfl-e05-q24",
-    "enunciado": "Un semáforo tiene los estados [Rojo], [Ámbar] y [Verde]. La secuencia automática es Rojo→Verde→Ámbar→Rojo. ¿Cuántas transiciones forman este ciclo básico?",
+    "enunciado": "Semáforo. Estados: Rojo, Verde, Ámbar. Estado inicial: Rojo; cada caso nuevo comienza en él. Transiciones válidas (origen — evento → destino): Rojo — tick → Verde; Verde — tick → Ámbar; Ámbar — tick → Rojo. No existen otras transiciones válidas. Caso ejecutado: tick, tick. ¿Qué cobertura de estados y de transiciones válidas, respectivamente, consigue el caso?",
     "facetas": {
       "capitulo": "cap4",
       "nivel": "K3"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §4.2.4, pp. 49–50; FL-4.2.4 (K3).",
     "origen": "autorada",
-    "nota": "3 transiciones",
+    "nota": "Contar transiciones válidas únicas, no eventos repetidos. Total en el modelo: 3.",
     "opciones": [
       {
-        "texto": "6",
-        "correcta": false,
-        "explicacion": "No. Serían 6 si cada estado se conectara con los otros dos en ambos sentidos."
-      },
-      {
-        "texto": "2",
-        "correcta": false,
-        "explicacion": "No. Dos transiciones no bastan para recorrer los tres estados del ciclo."
-      },
-      {
-        "texto": "3",
+        "texto": "3/3 estados; 2/3 transiciones",
         "correcta": true,
-        "explicacion": "Correcto. Las transiciones son Rojo→Verde, Verde→Ámbar y Ámbar→Rojo: 3 en total."
+        "explicacion": "Correcto. Se visitan 3 de 3 estados (incluido el inicial) y se practican 2 de 3 transiciones válidas distintas."
       },
       {
-        "texto": "4",
+        "texto": "2/3 estados; 2/3 transiciones",
         "correcta": false,
-        "explicacion": "No. Habría una cuarta si el ciclo repitiera algún estado intermedio."
+        "explicacion": "Incorrecto. Se visitan 3 de 3 estados (incluido el inicial) y se practican 2 de 3 transiciones válidas distintas."
+      },
+      {
+        "texto": "3/3 estados; 3/3 transiciones",
+        "correcta": false,
+        "explicacion": "Incorrecto. Se visitan 3 de 3 estados (incluido el inicial) y se practican 2 de 3 transiciones válidas distintas."
+      },
+      {
+        "texto": "2/3 estados; 3/3 transiciones",
+        "correcta": false,
+        "explicacion": "Incorrecto. Se visitan 3 de 3 estados (incluido el inicial) y se practican 2 de 3 transiciones válidas distintas."
       }
     ]
   },
   {
     "id": "ctfl-e05-q25",
-    "enunciado": "¿Qué exige la cobertura de sentencia (cobertura de enunciado)?",
+    "enunciado": "¿Qué elementos se cuentan para medir la cobertura de sentencia?",
     "facetas": {
       "capitulo": "cap4",
       "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §4.3.1, p. 51; FL-4.3.1 (K2).",
     "origen": "autorada",
     "opciones": [
       {
-        "texto": "Que se hayan probado ambos resultados de cada decisión",
+        "texto": "Todas las líneas, incluso comentarios",
         "correcta": false,
-        "explicacion": "No. Eso lo exige la cobertura de rama, que es más fuerte."
+        "explicacion": "Incorrecto. Los comentarios no son sentencias ejecutables."
       },
       {
-        "texto": "Que se prueben todos los valores posibles de un rango",
+        "texto": "Todas las combinaciones de condiciones",
         "correcta": false,
-        "explicacion": "No. Eso sería una prueba exhaustiva por partición, no una medida estructural."
+        "explicacion": "Incorrecto. No se trata de la cobertura de combinaciones de condiciones."
       },
       {
-        "texto": "Que el código carezca por completo de defectos",
-        "correcta": false,
-        "explicacion": "No. Ninguna técnica de cobertura demuestra ausencia de defectos."
-      },
-      {
-        "texto": "Que toda sentencia ejecutable se haya ejecutado al menos una vez",
+        "texto": "Las sentencias ejecutables practicadas respecto al total de sentencias ejecutables",
         "correcta": true,
-        "explicacion": "Correcto. La cobertura de sentencia mide el porcentaje de sentencias ejecutables recorridas al menos una vez por las pruebas."
+        "explicacion": "Correcto. La cobertura de sentencia utiliza las sentencias ejecutables como elementos de cobertura."
+      },
+      {
+        "texto": "Los defectos detectados respecto a los existentes",
+        "correcta": false,
+        "explicacion": "Incorrecto. El número de defectos no es el denominador de esta métrica."
       }
-    ]
+    ],
+    "nota": "La cobertura de sentencia utiliza las sentencias ejecutables como elementos de cobertura."
   },
   {
     "id": "ctfl-e05-q26",
-    "enunciado": "Si un conjunto de pruebas alcanza el 100 % de cobertura de rama, ¿qué puede afirmarse de la cobertura de sentencia?",
+    "enunciado": "Una prueba logra el 100 % de cobertura de rama. ¿Qué NO puede concluirse únicamente con esa información?",
     "facetas": {
       "capitulo": "cap4",
       "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §4.3.2, p. 51; FL-4.3.2 (K2).",
     "origen": "autorada",
     "opciones": [
       {
-        "texto": "Será también del 100 %",
+        "texto": "Que se practicaron las ramas condicionales",
+        "correcta": false,
+        "explicacion": "Incorrecto. El 100 % de rama incluye las ramas condicionales."
+      },
+      {
+        "texto": "Que se practicaron las ramas incondicionales",
+        "correcta": false,
+        "explicacion": "Incorrecto. También incluye las transferencias incondicionales."
+      },
+      {
+        "texto": "Que se alcanzó el 100 % de sentencia",
+        "correcta": false,
+        "explicacion": "Incorrecto. La cobertura de rama subsume la de sentencia."
+      },
+      {
+        "texto": "Que se detectaron todos los defectos del código",
         "correcta": true,
-        "explicacion": "Correcto. Probar el resultado verdadero y falso de cada decisión obliga a ejecutar todas las sentencias: la cobertura de rama subsume a la de sentencia."
-      },
-      {
-        "texto": "Puede ser del 0 %",
-        "correcta": false,
-        "explicacion": "No. Es imposible: recorrer ambas ramas ejecuta necesariamente sentencias."
-      },
-      {
-        "texto": "No existe relación entre ambas",
-        "correcta": false,
-        "explicacion": "No. Una subsume a la otra: 100 % de rama implica 100 % de sentencia."
-      },
-      {
-        "texto": "Será exactamente la mitad",
-        "correcta": false,
-        "explicacion": "No. No hay una proporción fija entre ambas métricas."
+        "explicacion": "Correcto. Un defecto dependiente de ciertos datos o caminos podría pasar desapercibido."
       }
-    ]
+    ],
+    "nota": "Un defecto dependiente de ciertos datos o caminos podría pasar desapercibido."
   },
   {
     "id": "ctfl-e05-q27",

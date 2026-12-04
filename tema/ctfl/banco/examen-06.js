@@ -712,133 +712,135 @@
   },
   {
     "id": "ctfl-e06-q23",
-    "enunciado": "El acceso VIP de un hotel depende de dos condiciones booleanas: \"tiene reserva\" y \"es huésped VIP\". ¿Cuántas reglas tiene la tabla de decisión completa?",
+    "enunciado": "Un hotel evalúa el acceso a sus instalaciones. Condiciones (en este orden): reserva, huésped VIP. V = verdadero, F = falso, - = condición irrelevante. Reglas factibles de la tabla: R1: VV → acceso VIP; R2: VF → acceso normal; R3: FV → verificar reserva; R4: FF → denegar. Las combinaciones no representadas son inviables. Para el vector FV, ¿cuál es la acción esperada del caso de prueba?",
     "facetas": {
       "capitulo": "cap4",
       "nivel": "K3"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §4.2.3, pp. 48–49; FL-4.2.3 (K3).",
     "origen": "autorada",
-    "nota": "2 × 2 = 4 reglas",
+    "nota": "Reglas factibles: 4. ",
     "opciones": [
       {
-        "texto": "4",
+        "texto": "denegar",
+        "correcta": false,
+        "explicacion": "Incorrecto. FV satisface R3, cuya acción es «verificar reserva»."
+      },
+      {
+        "texto": "acceso VIP",
+        "correcta": false,
+        "explicacion": "Incorrecto. FV satisface R3, cuya acción es «verificar reserva»."
+      },
+      {
+        "texto": "acceso normal",
+        "correcta": false,
+        "explicacion": "Incorrecto. FV satisface R3, cuya acción es «verificar reserva»."
+      },
+      {
+        "texto": "verificar reserva",
         "correcta": true,
-        "explicacion": "Correcto. Reglas = 2 × 2 = 4 combinaciones de las dos condiciones booleanas."
-      },
-      {
-        "texto": "6",
-        "correcta": false,
-        "explicacion": "No. 6 no resulta del producto de dos condiciones booleanas."
-      },
-      {
-        "texto": "8",
-        "correcta": false,
-        "explicacion": "No. 8 correspondería a tres condiciones (2^3)."
-      },
-      {
-        "texto": "2",
-        "correcta": false,
-        "explicacion": "No. 2 es el número de condiciones, no de reglas."
+        "explicacion": "Correcto. FV satisface R3, cuya acción es «verificar reserva»."
       }
     ]
   },
   {
     "id": "ctfl-e06-q24",
-    "enunciado": "Una cuenta de streaming puede estar [Activa], [Pausada] o [Cancelada]. Las acciones posibles son pausar, reanudar y cancelar (desde los estados activos). ¿Cuántas transiciones válidas hay?",
+    "enunciado": "Cuenta de streaming. Estados: Activa, Pausada, Cancelada. Estado inicial: Activa; cada caso nuevo comienza en él. Transiciones válidas (origen — evento → destino): Activa — pausar → Pausada; Pausada — reanudar → Activa; Activa — cancelar → Cancelada; Pausada — cancelar → Cancelada. No existen otras transiciones válidas. ¿Qué secuencia de eventos válida logra la mayor cobertura de transiciones válidas únicas?",
     "facetas": {
       "capitulo": "cap4",
       "nivel": "K3"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §4.2.4, pp. 49–50; FL-4.2.4 (K3).",
     "origen": "autorada",
-    "nota": "Activa→Pausada, Pausada→Activa, Activa→Cancelada, Pausada→Cancelada = 4",
+    "nota": "Contar transiciones válidas únicas, no eventos repetidos. Total en el modelo: 4.",
     "opciones": [
       {
-        "texto": "3",
+        "texto": "pausar, cancelar",
         "correcta": false,
-        "explicacion": "No. Tres transiciones dejarían fuera un estado o una acción."
+        "explicacion": "Incorrecto. La secuencia practica 2 de 4 transiciones válidas distintas. La mayor cobertura disponible es 3/4."
       },
       {
-        "texto": "4",
+        "texto": "pausar, reanudar, pausar",
+        "correcta": false,
+        "explicacion": "Incorrecto. La secuencia practica 2 de 4 transiciones válidas distintas. La mayor cobertura disponible es 3/4."
+      },
+      {
+        "texto": "cancelar",
+        "correcta": false,
+        "explicacion": "Incorrecto. La secuencia practica 1 de 4 transiciones válidas distintas. La mayor cobertura disponible es 3/4."
+      },
+      {
+        "texto": "pausar, reanudar, cancelar",
         "correcta": true,
-        "explicacion": "Correcto. Transiciones válidas: Activa→Pausada, Pausada→Activa, Activa→Cancelada y Pausada→Cancelada: 4."
-      },
-      {
-        "texto": "5",
-        "correcta": false,
-        "explicacion": "No. No hay una quinta transición: una cuenta cancelada no se puede reactivar ni pausar."
-      },
-      {
-        "texto": "6",
-        "correcta": false,
-        "explicacion": "No. Eso asumiría conexiones entre los tres estados en ambos sentidos, incluidas las de una cuenta cancelada."
+        "explicacion": "Correcto. La secuencia practica 3 de 4 transiciones válidas distintas. La mayor cobertura disponible es 3/4."
       }
     ]
   },
   {
     "id": "ctfl-e06-q25",
-    "enunciado": "¿Qué se necesita para alcanzar el 100 % de cobertura de sentencia en un conjunto de pruebas?",
+    "enunciado": "Una sentencia calcula a / b. Una prueba la ejecuta con b = 2. ¿Qué demuestra esa ejecución respecto a la cobertura de sentencia?",
     "facetas": {
       "capitulo": "cap4",
       "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §4.3.1, p. 51; FL-4.3.1 (K2).",
     "origen": "autorada",
     "opciones": [
       {
-        "texto": "Probar todos los valores de las particiones",
-        "correcta": false,
-        "explicacion": "No. Se refiere a datos de entrada, no a la estructura del código."
-      },
-      {
-        "texto": "Ejecutar únicamente las ramas de error",
-        "correcta": false,
-        "explicacion": "No. Deben ejecutarse también las sentencias de las ramas normales."
-      },
-      {
-        "texto": "Ejecutar cada sentencia ejecutable del código al menos una vez",
+        "texto": "Que la sentencia fue practicada, no que sea correcta para todo b",
         "correcta": true,
-        "explicacion": "Correcto. La cobertura de sentencia se alcanza cuando cada línea ejecutable se recorre al menos en una ejecución."
+        "explicacion": "Correcto. La sentencia cuenta como practicada; la cobertura no demuestra ausencia de defectos dependientes de datos."
       },
       {
-        "texto": "Probar todos los caminos posibles del programa",
+        "texto": "Que se han cubierto todos los valores de b",
         "correcta": false,
-        "explicacion": "No. Eso es más exigente que la cobertura de sentencia."
+        "explicacion": "Incorrecto. Sólo se ha usado un valor de b."
+      },
+      {
+        "texto": "Que el programa no tiene defectos",
+        "correcta": false,
+        "explicacion": "Incorrecto. Ejecutar una sentencia no garantiza detectar todos sus defectos."
+      },
+      {
+        "texto": "Que se ha practicado una división por cero",
+        "correcta": false,
+        "explicacion": "Incorrecto. El denominador es 2, no 0."
       }
-    ]
+    ],
+    "nota": "La sentencia cuenta como practicada; la cobertura no demuestra ausencia de defectos dependientes de datos."
   },
   {
     "id": "ctfl-e06-q26",
-    "enunciado": "Si un conjunto de pruebas alcanza el 100 % de cobertura de rama, ¿qué afirmación es correcta?",
+    "enunciado": "Un grafo contiene transferencias incondicionales además de las salidas de decisiones. ¿Cuáles son los elementos de cobertura de rama?",
     "facetas": {
       "capitulo": "cap4",
       "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §4.3.2, p. 51; FL-4.3.2 (K2).",
     "origen": "autorada",
     "opciones": [
       {
-        "texto": "Es posible que ninguna sentencia se haya ejecutado",
+        "texto": "Sólo las salidas verdaderas",
         "correcta": false,
-        "explicacion": "No. Ambas ramas de una decisión contienen sentencias; deben haberse ejecutado."
+        "explicacion": "Incorrecto. Se omiten otras ramas."
       },
       {
-        "texto": "Se habrá probado exactamente la mitad de las sentencias",
-        "correcta": false,
-        "explicacion": "No. No existe una proporción fija entre ambas métricas."
-      },
-      {
-        "texto": "Equivale a no haber probado el código",
-        "correcta": false,
-        "explicacion": "No. 100 % de rama es una cobertura estructural exigente."
-      },
-      {
-        "texto": "También se habrán ejecutado todas las sentencias",
+        "texto": "Todas las transferencias de control del grafo, condicionales e incondicionales",
         "correcta": true,
-        "explicacion": "Correcto. Recorrer el resultado verdadero y falso de cada decisión ejecuta toda sentencia: la cobertura de rama subsume a la de sentencia."
+        "explicacion": "Correcto. CTFL define rama como transferencia entre nodos del grafo de flujo de control."
+      },
+      {
+        "texto": "Sólo las salidas falsas",
+        "correcta": false,
+        "explicacion": "Incorrecto. Se omiten otras ramas."
+      },
+      {
+        "texto": "Sólo las sentencias de asignación",
+        "correcta": false,
+        "explicacion": "Incorrecto. Las asignaciones son sentencias, no la definición de rama."
       }
-    ]
+    ],
+    "nota": "CTFL define rama como transferencia entre nodos del grafo de flujo de control."
   },
   {
     "id": "ctfl-e06-q27",
