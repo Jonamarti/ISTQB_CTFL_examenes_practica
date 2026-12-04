@@ -615,168 +615,169 @@
   },
   {
     "id": "ctfl-e01-q20",
-    "enunciado": "Un campo de entrada acepta valores del 1 al 100 inclusive. Aplicando partición de equivalencia, ¿cuál es el conjunto MÍNIMO de valores que debe probar?",
+    "enunciado": "Un campo numérico recibe cualquier número entero como entrada, sin límites adicionales. El sistema distingue tres resultados: menor que 1, válido de 1 a 100 inclusive y mayor que 100. ¿Cuál es el conjunto mínimo que consigue el 100 % de cobertura con particiones de equivalencia?",
     "facetas": {
       "capitulo": "cap4",
       "nivel": "K3"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §4.2.1, p. 47; FL-4.2.1 (K3).",
     "origen": "autorada",
-    "nota": "Particiones: inválida <1 → 0, válida → 1 y 100, inválida >100 → 101",
+    "nota": "PE: 0, 50, 101; un representante por cada una de las tres particiones.",
     "opciones": [
       {
         "texto": "0, 50, 101",
-        "correcta": false,
-        "explicacion": "No. Faltan representantes de los límites de la partición válida (1 y 100) y, tal y como se valora aquí, los límites deben quedar cubiertos al elegir representantes de la partición válida."
+        "correcta": true,
+        "explicacion": "Correcto. Las tres particiones están representadas por 0, 50 y 101, respectivamente. Basta un representante por partición; tres valores son necesarios y suficientes."
       },
       {
         "texto": "1, 100",
         "correcta": false,
-        "explicacion": "No. Cubre la partición válida pero omite las particiones inválidas (menor que 1, mayor que 100), que también deben probarse."
-      },
-      {
-        "texto": "0, 1, 50, 100, 101",
-        "correcta": false,
-        "explicacion": "No. Incluye de más: la partición válida basta con representarla (por ejemplo con 1 y 100); el 50 es redundante para el conjunto mínimo según el criterio seguido en este examen."
+        "explicacion": "Incorrecto. Ambos valores pertenecen a la partición válida; faltan las dos particiones inválidas."
       },
       {
         "texto": "0, 1, 100, 101",
-        "correcta": true,
-        "explicacion": "Correcto. Partición de equivalencia: una inválida por debajo (<1 → 0), la válida representada por sus límites (1 y 100) y una inválida por encima (>100 → 101). Con un valor por partición es suficiente."
+        "correcta": false,
+        "explicacion": "Incorrecto. Cubre las tres particiones, pero usa 4 valores; no es mínimo. Este conjunto corresponde al AVF-2 para el dominio indicado."
+      },
+      {
+        "texto": "0, 50",
+        "correcta": false,
+        "explicacion": "Incorrecto. Cubre la partición inferior y la válida, pero no la partición superior."
       }
     ]
   },
   {
     "id": "ctfl-e01-q21",
-    "enunciado": "Para el mismo campo del 1 al 100, aplicando análisis del valor frontera de 2 valores, ¿cuáles son los valores a probar?",
+    "enunciado": "Un campo numérico recibe cualquier número entero como entrada, sin límites adicionales. El sistema distingue tres resultados: menor que 1, válido de 1 a 100 inclusive y mayor que 100. ¿Cuál es el conjunto mínimo que consigue el 100 % de cobertura con análisis del valor frontera de 2 valores (AVF-2)?",
     "facetas": {
       "capitulo": "cap4",
       "nivel": "K3"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §4.2.2, p. 48; FL-4.2.2 (K3). Contraste: modelo B, Answers v1.6, pregunta 21, p. 25.",
     "origen": "autorada",
-    "nota": "AVF 2 valores: justo debajo y el límite: 0,1 y 100,101",
+    "nota": "AVF-2: 0, 1, 100, 101; todos los valores frontera.",
     "opciones": [
+      {
+        "texto": "0, 50, 101",
+        "correcta": false,
+        "explicacion": "Incorrecto. Un representante por partición basta para PE, pero no cubre los valores frontera 1, 100."
+      },
       {
         "texto": "0, 1, 100, 101",
         "correcta": true,
-        "explicacion": "Correcto. AVF de 2 valores: para cada frontera se prueba el valor justo fuera (0 y 101) y el límite de la partición válida (1 y 100). Resultado: 0,1,100,101."
-      },
-      {
-        "texto": "1, 2, 99, 100",
-        "correcta": false,
-        "explicacion": "No. Son valores internos a las particiones, pero con AVF de 2 valores no se incluyen los justamente fuera de los límites (0 y 101)."
+        "explicacion": "Correcto. Los valores frontera de las tres particiones son 0, 1, 100, 101. El AVF-2 cubre todos esos elementos sin repetirlos."
       },
       {
         "texto": "0, 1, 50, 100, 101",
         "correcta": false,
-        "explicacion": "No. Incluye el 50 de más; el AVF no necesita representantes intermedios."
+        "explicacion": "Incorrecto. Cubre todas las fronteras, pero 50 es un valor interior innecesario; no es un conjunto mínimo."
       },
       {
-        "texto": "0, 1, 2, 99, 100, 101",
+        "texto": "1, 2, 99, 100",
         "correcta": false,
-        "explicacion": "No. Ese conjunto corresponde al AVF de 3 valores (límite-1, límite, límite+1); para 2 valores basta con el justo fuera y el límite."
+        "explicacion": "Incorrecto. Faltan valores frontera del dominio: 0, 101."
       }
     ]
   },
   {
     "id": "ctfl-e01-q22",
-    "enunciado": "Aplicando análisis del valor frontera de 3 valores para el rango 1-100, ¿cuál es el conjunto MÍNIMO?",
+    "enunciado": "Un campo numérico recibe cualquier número entero como entrada, sin límites adicionales. El sistema distingue tres resultados: menor que 1, válido de 1 a 100 inclusive y mayor que 100. ¿Cuál es el conjunto mínimo que consigue el 100 % de cobertura con análisis del valor frontera de 3 valores (AVF-3)?",
     "facetas": {
       "capitulo": "cap4",
       "nivel": "K3"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §4.2.2, p. 48; FL-4.2.2 (K3). Contraste: modelo B, Answers v1.6, pregunta 21, p. 25.",
     "origen": "autorada",
-    "nota": "AVF 3 valores: límite-1, límite, límite+1 → 0,1,2 y 99,100,101",
+    "nota": "AVF-3: -1, 0, 1, 2, 99, 100, 101, 102; valores frontera y sus vecinos dentro del dominio.",
     "opciones": [
       {
         "texto": "0, 1, 2, 99, 100, 101",
-        "correcta": true,
-        "explicacion": "Correcto. AVF de 3 valores usa para cada frontera límite-1, límite y límite+1. Frontera inferior: 0,1,2. Frontera superior: 99,100,101."
-      },
-      {
-        "texto": "1, 2, 99, 100",
         "correcta": false,
-        "explicacion": "No. Con 3 valores faltan los adyacentes exteriores (0 y 101)."
-      },
-      {
-        "texto": "0, 50, 100",
-        "correcta": false,
-        "explicacion": "No. Mezcla partición de equivalencia con valores sueltos; le faltan los valores frontera +1 de ambas fronteras."
+        "explicacion": "Incorrecto. Se han tomado vecinos de los dos límites válidos, pero faltan estos elementos de cobertura: -1, 102."
       },
       {
         "texto": "0, 1, 100, 101",
         "correcta": false,
-        "explicacion": "No. Ese es el conjunto de AVF de 2 valores; el de 3 valores añade 2 y 99."
+        "explicacion": "Incorrecto. Sólo cubre el AVF-2; faltan los vecinos -1, 2, 99, 102."
+      },
+      {
+        "texto": "-1, 0, 1, 2, 99, 100, 101, 102",
+        "correcta": true,
+        "explicacion": "Correcto. Los valores frontera son 0, 1, 100, 101. Para cada uno se incluyen también sus vecinos inmediatos que pertenezcan al dominio; la unión sin duplicados es -1, 0, 1, 2, 99, 100, 101, 102."
+      },
+      {
+        "texto": "1, 2, 99, 100",
+        "correcta": false,
+        "explicacion": "Incorrecto. Sólo usa valores de la partición válida; faltan -1, 0, 101, 102."
       }
     ]
   },
   {
     "id": "ctfl-e01-q23",
-    "enunciado": "Un sistema tiene dos condiciones: \"Cliente premium\" (sí/no) y \"Compra > 100€\" (sí/no). La acción es \"Envío gratuito\" si es premium O la compra > 100€. ¿Cuántas reglas tiene la tabla de decisión completa?",
+    "enunciado": "Una tienda decide si cobra el envío. Condiciones (en este orden): cliente premium, compra superior a 100 €. V = verdadero, F = falso, - = condición irrelevante. Reglas factibles de la tabla: R1: VV → gratis; R2: VF → gratis; R3: FV → gratis; R4: FF → con cargo. Las combinaciones no representadas son inviables. Casos ya ejecutados (vectores en ese mismo orden): VV, VF, FF. ¿Cuál de los siguientes vectores añadiría la cobertura de una regla aún no practicada?",
     "facetas": {
       "capitulo": "cap4",
       "nivel": "K3"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §4.2.3, pp. 48–49; FL-4.2.3 (K3).",
     "origen": "autorada",
-    "nota": "2 condiciones × 2 valores = 4 reglas",
+    "nota": "Reglas factibles: 4. Reglas ya cubiertas: R1, R2, R4.",
     "opciones": [
       {
-        "texto": "2",
+        "texto": "FF",
         "correcta": false,
-        "explicacion": "No. El número de reglas no es el número de condiciones, sino el producto de los valores de cada condición."
+        "explicacion": "Incorrecto. FF practica R4, ya cubierta por los casos ejecutados."
       },
       {
-        "texto": "4",
+        "texto": "FV",
         "correcta": true,
-        "explicacion": "Correcto. Cada condición booleana tiene 2 valores. Reglas completas = 2 × 2 = 4 combinaciones únicas."
+        "explicacion": "Correcto. FV practica R3, aún no cubierta."
       },
       {
-        "texto": "6",
+        "texto": "VF",
         "correcta": false,
-        "explicacion": "No. 6 no resulta de multiplicar los valores de dos condiciones booleanas."
+        "explicacion": "Incorrecto. VF practica R2, ya cubierta por los casos ejecutados."
       },
       {
-        "texto": "8",
+        "texto": "VV",
         "correcta": false,
-        "explicacion": "No. 8 sería el resultado con TRES condiciones booleanas (2^3); con dos condiciones son 2^2 = 4."
+        "explicacion": "Incorrecto. VV practica R1, ya cubierta por los casos ejecutados."
       }
     ]
   },
   {
     "id": "ctfl-e01-q24",
-    "enunciado": "¿Qué cobertura es más fuerte (subsume a la otra)?",
+    "enunciado": "¿Qué relación existe entre la cobertura de rama y la cobertura de sentencia?",
     "facetas": {
       "capitulo": "cap4",
-      "nivel": "K3"
+      "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §4.3.2, p. 51; FL-4.3.2 (K2).",
     "origen": "autorada",
     "varianteDe": "que-cobertura-es-mas-fuerte-subsume-a-la-otra",
     "opciones": [
       {
-        "texto": "Cobertura de sentencia",
-        "correcta": false,
-        "explicacion": "No. La cobertura de sentencia es la más débil: solo exige ejecutar cada sentencia al menos una vez."
-      },
-      {
-        "texto": "Cobertura de rama",
+        "texto": "El 100 % de rama garantiza el 100 % de sentencia",
         "correcta": true,
-        "explicacion": "Correcto. La cobertura de rama exige probar todos los resultados de cada decisión (verdadero/falso) y, al hacerlo, ejecuta todas las sentencias: por tanto subsume a la cobertura de sentencia (100% rama implica 100% sentencia)."
+        "explicacion": "Correcto. Al practicar todas las ramas del flujo de control se practican todas las sentencias ejecutables."
       },
       {
-        "texto": "Ambas son equivalentes",
+        "texto": "El 100 % de sentencia garantiza el 100 % de rama",
         "correcta": false,
-        "explicacion": "No. La cobertura de rama es más exigente y subsume a la de sentencia; no son equivalentes."
+        "explicacion": "Incorrecto. Una sentencia puede ejecutarse aunque no se practiquen todas las ramas."
       },
       {
-        "texto": "Depende del lenguaje de programación",
+        "texto": "Ambas miden únicamente decisiones",
         "correcta": false,
-        "explicacion": "No. La relación de subsumptión entre cobertura de rama y de sentencia es un concepto de la técnica, independiente del lenguaje."
+        "explicacion": "Incorrecto. La cobertura de sentencia mide sentencias ejecutables; la de rama mide transferencias de control."
+      },
+      {
+        "texto": "No existe relación entre ellas",
+        "correcta": false,
+        "explicacion": "Incorrecto. La cobertura de rama subsume a la de sentencia."
       }
-    ]
+    ],
+    "nota": "Al practicar todas las ramas del flujo de control se practican todas las sentencias ejecutables."
   },
   {
     "id": "ctfl-e01-q25",
@@ -876,34 +877,34 @@
   },
   {
     "id": "ctfl-e01-q28",
-    "enunciado": "Una máquina expendedora tiene estados: [Esperando], [MonedaInsertada], [ProductoSeleccionado], [Entregado]. Si el usuario puede insertar moneda, seleccionar producto, cancelar y recibir cambio, ¿cuántas transiciones válidas básicas existen como mínimo?",
+    "enunciado": "Máquina expendedora. Estados: Esperando, MonedaInsertada, ProductoSeleccionado, Entregado. Estado inicial: Esperando; cada caso nuevo comienza en él. Transiciones válidas (origen — evento → destino): Esperando — insertar → MonedaInsertada; MonedaInsertada — seleccionar → ProductoSeleccionado; ProductoSeleccionado — entregar → Entregado; MonedaInsertada — cancelar → Esperando; ProductoSeleccionado — cancelar → Esperando. No existen otras transiciones válidas. Caso ejecutado: insertar, seleccionar, cancelar, insertar, seleccionar, entregar. ¿Qué fracción de las transiciones válidas únicas cubre el caso?",
     "facetas": {
       "capitulo": "cap4",
       "nivel": "K3"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §4.2.4, pp. 49–50; FL-4.2.4 (K3).",
     "origen": "autorada",
-    "nota": "Esperando→Moneda, Moneda→Producto, Producto→Entregado, Moneda→Esperando, Producto→Esperando = 5",
+    "nota": "Contar transiciones válidas únicas, no eventos repetidos. Total en el modelo: 5.",
     "opciones": [
       {
-        "texto": "3",
+        "texto": "3/5",
         "correcta": false,
-        "explicacion": "No. Con 3 transiciones faltarían, por ejemplo, las de cancelación y las secuencias de entrega."
+        "explicacion": "Incorrecto. Se practican 4 de 5 transiciones válidas distintas; las repeticiones no incrementan la cobertura."
       },
       {
-        "texto": "4",
+        "texto": "5/5",
         "correcta": false,
-        "explicacion": "No. El flujo feliz (3 transiciones) más las cancelaciones dan más de 4 transiciones mínimas válidas."
+        "explicacion": "Incorrecto. Se practican 4 de 5 transiciones válidas distintas; las repeticiones no incrementan la cobertura."
       },
       {
-        "texto": "5",
+        "texto": "4/5",
         "correcta": true,
-        "explicacion": "Correcto. Transiciones válidas básicas: Esperando→MonedaInsertada, MonedaInsertada→ProductoSeleccionado, ProductoSeleccionado→Entregado, MonedaInsertada→Esperando (cancelar), ProductoSeleccionado→Esperando (cancelar) = 5."
+        "explicacion": "Correcto. Se practican 4 de 5 transiciones válidas distintas; las repeticiones no incrementan la cobertura."
       },
       {
-        "texto": "6",
+        "texto": "2/5",
         "correcta": false,
-        "explicacion": "No. Contar \"recibir cambio\" como transición extra o duplicar el flujo daría 6, pero las válidas mínimas básicas son 5."
+        "explicacion": "Incorrecto. Se practican 4 de 5 transiciones válidas distintas; las repeticiones no incrementan la cobertura."
       }
     ]
   },
@@ -914,7 +915,7 @@
       "capitulo": "cap5",
       "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §5.2.2, pp. 65–66; FL-5.2.2 (K2).",
     "origen": "autorada",
     "varianteDe": "cual-de-los-siguientes-es-un-riesgo-de-producto",
     "opciones": [
@@ -942,143 +943,145 @@
   },
   {
     "id": "ctfl-e01-q30",
-    "enunciado": "¿Cuál de los siguientes es un riesgo de proyecto?",
+    "enunciado": "Se estima que un riesgo de producto tiene una probabilidad del 25 % y un impacto económico de 8000 euros si se materializa. En un análisis cuantitativo, ¿cuál es su nivel de riesgo, expresado en euros?",
     "facetas": {
       "capitulo": "cap5",
-      "nivel": "K2"
+      "nivel": "K1"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §5.2.1, pp. 65–66; FL-5.2.1 (K1).",
     "origen": "autorada",
     "varianteDe": "cual-de-los-siguientes-es-un-riesgo-de-proyecto",
     "opciones": [
       {
-        "texto": "El sistema incumple las normas de seguridad exigidas",
+        "texto": "200",
         "correcta": false,
-        "explicacion": "No. Incumplir estándares de seguridad es un riesgo de producto: afecta a la calidad y aceptación del sistema."
+        "explicacion": "Incorrecto. El resultado 200 no corresponde al procedimiento indicado. Nivel = probabilidad × impacto = 0,25 × 8000 = 2000 euros."
       },
       {
-        "texto": "Las personas discapacitadas tienen problemas al usar el sistema",
+        "texto": "32000",
         "correcta": false,
-        "explicacion": "No. Es un riesgo de producto (deficiencia de usabilidad/accesibilidad del propio sistema)."
+        "explicacion": "Incorrecto. El resultado 32000 no corresponde al procedimiento indicado. Nivel = probabilidad × impacto = 0,25 × 8000 = 2000 euros."
       },
       {
-        "texto": "El tiempo de respuesta supera los requisitos",
+        "texto": "8000",
         "correcta": false,
-        "explicacion": "No. El rendimiento insuficiente es un riesgo de producto, no de proyecto."
+        "explicacion": "Incorrecto. El resultado 8000 no corresponde al procedimiento indicado. Nivel = probabilidad × impacto = 0,25 × 8000 = 2000 euros."
       },
       {
-        "texto": "Los implicados tienen expectativas imprecisas",
+        "texto": "2000",
         "correcta": true,
-        "explicacion": "Correcto. Es un riesgo de proyecto: afecta a la planificación, el alcance y las posibilidades de entregar a tiempo; no es una amenaza directa a la calidad del producto."
+        "explicacion": "Correcto. Nivel = probabilidad × impacto = 0,25 × 8000 = 2000 euros."
       }
-    ]
+    ],
+    "nota": "Nivel = probabilidad × impacto = 0,25 × 8000 = 2000 euros."
   },
   {
     "id": "ctfl-e01-q31",
-    "enunciado": "Se estima una tarea con: optimista = 2 h, más probable = 11 h, pesimista = 14 h. ¿Cuál es la estimación según el método de tres puntos?",
+    "enunciado": "Para una tarea de prueba, las estimaciones optimista (a), más probable (m) y pesimista (b) son 2, 11 y 14 horas-persona, respectivamente. Con la versión ponderada de la estimación de tres puntos del syllabus, ¿cuál es la desviación estándar en horas-persona? Redondea a dos decimales si es necesario.",
     "facetas": {
       "capitulo": "cap5",
       "nivel": "K3"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §5.1.4, pp. 61–62; FL-5.1.4 (K3).",
     "origen": "autorada",
-    "nota": "E = (2 + 4×11 + 14) / 6 = (2+44+14)/6 = 60/6 = 10",
+    "nota": "SD = (b − a)/6 = (14 − 2)/6 = 2 horas-persona. La estimación ponderada E es 10, no SD.",
     "opciones": [
       {
-        "texto": "9 horas",
-        "correcta": false,
-        "explicacion": "No. 9 no es el resultado de la fórmula: (2 + 4·11 + 14)/6 = 60/6 = 10."
-      },
-      {
-        "texto": "10 horas",
+        "texto": "2",
         "correcta": true,
-        "explicacion": "Correcto. Estimación de tres puntos: E = (O + 4M + P)/6 = (2 + 4×11 + 14)/6 = 60/6 = 10."
+        "explicacion": "Correcto. SD = (b − a)/6 = (14 − 2)/6 = 2 horas-persona. La estimación ponderada E es 10, no SD."
       },
       {
-        "texto": "11 horas",
+        "texto": "1",
         "correcta": false,
-        "explicacion": "No. 11 es el valor \"más probable\" directamente, pero el método de tres puntos pondera con los valores optimista y pesimista."
+        "explicacion": "Incorrecto. El resultado 1 no corresponde al procedimiento indicado. SD = (b − a)/6 = (14 − 2)/6 = 2 horas-persona. La estimación ponderada E es 10, no SD."
       },
       {
-        "texto": "14 horas",
+        "texto": "3",
         "correcta": false,
-        "explicacion": "No. 14 es el pesimista; la fórmula pondera y combina los tres valores."
+        "explicacion": "Incorrecto. El resultado 3 no corresponde al procedimiento indicado. SD = (b − a)/6 = (14 − 2)/6 = 2 horas-persona. La estimación ponderada E es 10, no SD."
+      },
+      {
+        "texto": "4",
+        "correcta": false,
+        "explicacion": "Incorrecto. El resultado 4 no corresponde al procedimiento indicado. SD = (b − a)/6 = (14 − 2)/6 = 2 horas-persona. La estimación ponderada E es 10, no SD."
       }
     ]
   },
   {
     "id": "ctfl-e01-q32",
-    "enunciado": "Usando los mismos datos (O=2, M=11, P=14), ¿cuál es la desviación estándar?",
+    "enunciado": "Se aplica priorización basada en riesgo (mayor nivel de riesgo primero). Casos: A: riesgo 9, sin dependencias; B: riesgo 6, sin dependencias; C: riesgo 3, sin dependencias; D: riesgo 1, sin dependencias. Casos ya ejecutados: ninguno. Todos los recursos están disponibles; sólo pueden ejecutarse casos pendientes cuyas dependencias ya se hayan ejecutado. ¿Qué caso debe ejecutarse a continuación?",
     "facetas": {
       "capitulo": "cap5",
       "nivel": "K3"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §5.1.5, pp. 62–63; FL-5.1.5 (K3).",
     "origen": "autorada",
-    "nota": "SD = (14-2)/6 = 12/6 = 2",
+    "nota": "A tiene 9 puntos de riesgo; el máximo entre los casos disponibles es 9 (A).",
     "opciones": [
       {
-        "texto": "1",
-        "correcta": false,
-        "explicacion": "No. SD = (P - O)/6 = (14 - 2)/6 = 2, no 1."
-      },
-      {
-        "texto": "2",
+        "texto": "A",
         "correcta": true,
-        "explicacion": "Correcto. Desviación estándar = (P - O)/6 = (14 - 2)/6 = 12/6 = 2."
+        "explicacion": "Correcto. A tiene 9 puntos de riesgo; el máximo entre los casos disponibles es 9 (A)."
       },
       {
-        "texto": "3",
+        "texto": "B",
         "correcta": false,
-        "explicacion": "No. 3 no resulta de (14-2)/6."
+        "explicacion": "Incorrecto. B tiene 6 puntos de riesgo; el máximo entre los casos disponibles es 9 (A)."
       },
       {
-        "texto": "4",
+        "texto": "C",
         "correcta": false,
-        "explicacion": "No. 4 sería la semidiferencia (P-O)/3; la fórmula correcta divide entre 6."
+        "explicacion": "Incorrecto. C tiene 3 puntos de riesgo; el máximo entre los casos disponibles es 9 (A)."
+      },
+      {
+        "texto": "D",
+        "correcta": false,
+        "explicacion": "Incorrecto. D tiene 1 puntos de riesgo; el máximo entre los casos disponibles es 9 (A)."
       }
     ]
   },
   {
     "id": "ctfl-e01-q33",
-    "enunciado": "Según la pirámide de prueba, ¿qué tipo de pruebas debería haber en MAYOR cantidad?",
+    "enunciado": "En el modelo de pirámide de prueba con capas de componente, integración y E2E, ¿qué pruebas suelen ser más numerosas?",
     "facetas": {
       "capitulo": "cap5",
-      "nivel": "K2"
+      "nivel": "K1"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §5.1.6, p. 63; FL-5.1.6 (K1).",
     "origen": "autorada",
     "opciones": [
       {
         "texto": "Pruebas de sistema",
         "correcta": false,
-        "explicacion": "No. La cúspide de la pirámide (menos cantidad) corresponde a las pruebas de sistema/E2E."
+        "explicacion": "Incorrecto. Las pruebas de nivel superior suelen abarcar más funcionalidad y necesitarse en menor número que las de componente."
       },
       {
         "texto": "Pruebas de aceptación",
         "correcta": false,
-        "explicacion": "No. Las pruebas de aceptación están arriba en la pirámide: pocas y lentas."
+        "explicacion": "Incorrecto. Las pruebas de nivel superior suelen abarcar más funcionalidad y necesitarse en menor número que las de componente."
       },
       {
         "texto": "Pruebas de componente (unitarias)",
         "correcta": true,
-        "explicacion": "Correcto. La base de la pirámide son las pruebas de componente/unitarias: muchas, rápidas y baratas; hacia arriba van decreciendo hasta las pocas E2E."
+        "explicacion": "Correcto. Las pruebas de componente son pequeñas, aisladas y rápidas; suelen necesitarse muchas. La nomenclatura y el número de capas pueden variar entre modelos."
       },
       {
         "texto": "Pruebas de integración de sistemas",
         "correcta": false,
-        "explicacion": "No. Están en un nivel intermedio de la pirámide, en menor cantidad que las unitarias."
+        "explicacion": "Incorrecto. Las pruebas de nivel superior suelen abarcar más funcionalidad y necesitarse en menor número que las de componente."
       }
-    ]
+    ],
+    "nota": "La pirámide es un modelo orientativo; no prescribe un número fijo de capas."
   },
   {
     "id": "ctfl-e01-q34",
     "enunciado": "¿Cuál de las siguientes es una métrica de calidad de producto?",
     "facetas": {
       "capitulo": "cap5",
-      "nivel": "K2"
+      "nivel": "K1"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §5.3.1, p. 68; FL-5.3.1 (K1).",
     "origen": "autorada",
     "varianteDe": "cual-de-las-siguientes-es-una-metrica-de-calidad-de-producto",
     "opciones": [
@@ -1090,7 +1093,7 @@
       {
         "texto": "Número de defectos encontrados",
         "correcta": false,
-        "explicacion": "No. Contar defectos es una métrica de defectos/proceso; dice poco de la calidad del producto por sí sola."
+        "explicacion": "No. En el catálogo de §5.3.1 se clasifica como métrica de defectos, aunque aporta información sobre la calidad."
       },
       {
         "texto": "Tiempo medio entre fallos (MTBF)",
@@ -1109,9 +1112,9 @@
     "enunciado": "¿Qué documento se produce al finalizar las actividades de prueba de un proyecto?",
     "facetas": {
       "capitulo": "cap5",
-      "nivel": "K1"
+      "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §5.3.2, p. 69; FL-5.3.2 (K2).",
     "origen": "autorada",
     "opciones": [
       {
@@ -1127,7 +1130,7 @@
       {
         "texto": "Plan de prueba",
         "correcta": false,
-        "explicacion": "No. El plan de prueba se elabora al INICIO, antes de ejecutar las pruebas."
+        "explicacion": "No. El plan documenta objetivos, recursos y enfoque, y puede actualizarse durante el proyecto; no es el informe de cierre."
       },
       {
         "texto": "Informe de defectos",
@@ -1143,7 +1146,7 @@
       "capitulo": "cap5",
       "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §5.4.1, p. 71; FL-5.4.1 (K2).",
     "origen": "autorada",
     "opciones": [
       {
@@ -1170,35 +1173,36 @@
   },
   {
     "id": "ctfl-e01-q37",
-    "enunciado": "¿Qué información NO debería faltar en un informe de defecto?",
+    "enunciado": "Al probar el registro en la versión 2.4 con Chrome, al enviar un correo válido aparece un error 500, cuando debería crearse la cuenta. El informe ya tiene autor, fecha y estado inicial. ¿Qué descripción adicional permite reproducir y entender mejor la anomalía?",
     "facetas": {
       "capitulo": "cap5",
-      "nivel": "K2"
+      "nivel": "K3"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §5.5.1, p. 72; FL-5.5.1 (K3).",
     "origen": "autorada",
     "opciones": [
       {
-        "texto": "El nombre del desarrollador que debe corregirlo",
+        "texto": "La aplicación está mal",
         "correcta": false,
-        "explicacion": "No es lo esencial. El desarrollador se asigna posteriormente en el triaje; lo imprescindible es el contenido que permite reproducir y entender el defecto."
+        "explicacion": "Incorrecto. Faltan contexto, pasos y resultados."
       },
       {
-        "texto": "Pasos para reproducir el defecto y resultado esperado vs real",
+        "texto": "Versión 2.4, Chrome; introducir correo válido y pulsar Registrar; esperado: cuenta creada; real: error 500; adjuntar registro de red",
         "correcta": true,
-        "explicacion": "Correcto. Un informe de defecto debe incluir, como mínimo, pasos para reproducir, resultado esperado vs real, entorno, título y evidencias; la asignación del desarrollador se decide después."
+        "explicacion": "Correcto. Incluye identificación del entorno, pasos, resultados esperado/real y evidencia pertinente."
       },
       {
-        "texto": "El salario del tester que lo reporta",
+        "texto": "Asignar la incidencia al desarrollador principal sin indicar pasos",
         "correcta": false,
-        "explicacion": "No. Es un dato sin relación con el defecto y de carácter personal; no forma parte del informe."
+        "explicacion": "Incorrecto. Asignar un responsable no describe la anomalía."
       },
       {
-        "texto": "El nombre del proyecto completo",
+        "texto": "Registrar únicamente la severidad como alta",
         "correcta": false,
-        "explicacion": "No es lo esencial. Puede aparecer como contexto, pero no es la información crítica para reproducir el defecto."
+        "explicacion": "Incorrecto. La severidad no sustituye la descripción reproducible."
       }
-    ]
+    ],
+    "nota": "Incluye identificación del entorno, pasos, resultados esperado/real y evidencia pertinente."
   },
   {
     "id": "ctfl-e01-q38",

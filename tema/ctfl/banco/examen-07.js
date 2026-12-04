@@ -614,200 +614,201 @@
   },
   {
     "id": "ctfl-e07-q20",
-    "enunciado": "Un sistema de control de acceso acepta temperaturas de -5°C a 25°C inclusive. Aplicando partición de equivalencia, ¿cuál es el conjunto MÍNIMO de valores de prueba?",
+    "enunciado": "Un controlador que valida temperaturas recibe cualquier número entero como entrada, sin límites adicionales. El sistema distingue tres resultados: menor que -5, válido de -5 a 25 inclusive y mayor que 25. ¿Cuál es el conjunto mínimo que consigue el 100 % de cobertura con particiones de equivalencia?",
     "facetas": {
       "capitulo": "cap4",
       "nivel": "K3"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §4.2.1, p. 47; FL-4.2.1 (K3).",
     "origen": "autorada",
-    "nota": "Particiones: <-5→-6, -5 a 25→-5 y 25, >25→26",
+    "nota": "PE: -6, 10, 26; un representante por cada una de las tres particiones.",
     "opciones": [
-      {
-        "texto": "-6, -5, 10, 25, 26",
-        "correcta": false,
-        "explicacion": "No. El 10 es redundante en el conjunto mínimo; basta con representar la partición válida con sus límites."
-      },
       {
         "texto": "-5, 25",
         "correcta": false,
-        "explicacion": "No. Cubre la partición válida pero omite las particiones inválidas (menor de -5 y mayor de 25)."
+        "explicacion": "Incorrecto. Ambos valores pertenecen a la partición válida; faltan las dos particiones inválidas."
       },
       {
         "texto": "-6, -5, 25, 26",
-        "correcta": true,
-        "explicacion": "Correcto. Partición de equivalencia: inválida inferior (-6), válida representada por sus límites (-5 y 25) e inválida superior (26)."
+        "correcta": false,
+        "explicacion": "Incorrecto. Cubre las tres particiones, pero usa 4 valores; no es mínimo. Este conjunto corresponde al AVF-2 para el dominio indicado."
       },
       {
-        "texto": "-10, 0, 30",
+        "texto": "-6, 10, 26",
+        "correcta": true,
+        "explicacion": "Correcto. Las tres particiones están representadas por -6, 10 y 26, respectivamente. Basta un representante por partición; tres valores son necesarios y suficientes."
+      },
+      {
+        "texto": "-6, 10",
         "correcta": false,
-        "explicacion": "No. Los valores son inválidos pero no representan las fronteras de la partición válida de forma directa."
+        "explicacion": "Incorrecto. Cubre la partición inferior y la válida, pero no la partición superior."
       }
     ]
   },
   {
     "id": "ctfl-e07-q21",
-    "enunciado": "Para el mismo rango de temperatura (-5 a 25), aplicando AVF de 2 valores, ¿cuáles son los valores a probar?",
+    "enunciado": "Un controlador que valida temperaturas recibe cualquier número entero como entrada, sin límites adicionales. El sistema distingue tres resultados: menor que -5, válido de -5 a 25 inclusive y mayor que 25. ¿Cuál es el conjunto mínimo que consigue el 100 % de cobertura con análisis del valor frontera de 2 valores (AVF-2)?",
     "facetas": {
       "capitulo": "cap4",
       "nivel": "K3"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §4.2.2, p. 48; FL-4.2.2 (K3). Contraste: modelo B, Answers v1.6, pregunta 21, p. 25.",
     "origen": "autorada",
-    "nota": "AVF 2 valores: -6,-5 y 25,26",
+    "nota": "AVF-2: -6, -5, 25, 26; todos los valores frontera.",
     "opciones": [
       {
-        "texto": "-5, 0, 25",
+        "texto": "-6, 10, 26",
         "correcta": false,
-        "explicacion": "No. No incluye los valores inmediatamente exteriores a las fronteras (-6 y 26)."
+        "explicacion": "Incorrecto. Un representante por partición basta para PE, pero no cubre los valores frontera -5, 25."
       },
       {
-        "texto": "-6, -5, -4, 24, 25, 26",
+        "texto": "-6, -5, 10, 25, 26",
         "correcta": false,
-        "explicacion": "No. Ese es el AVF de 3 valores (límite-1, límite, límite+1)."
-      },
-      {
-        "texto": "-6, -5, 25, 26",
-        "correcta": true,
-        "explicacion": "Correcto. AVF de 2 valores: justo fuera y límite de cada frontera: (-6,-5) y (25,26)."
+        "explicacion": "Incorrecto. Cubre todas las fronteras, pero 10 es un valor interior innecesario; no es un conjunto mínimo."
       },
       {
         "texto": "-5, -4, 24, 25",
         "correcta": false,
-        "explicacion": "No. Son valores interiores; faltan los inmediatamente exteriores (-6 y 26)."
+        "explicacion": "Incorrecto. Faltan valores frontera del dominio: -6, 26."
+      },
+      {
+        "texto": "-6, -5, 25, 26",
+        "correcta": true,
+        "explicacion": "Correcto. Los valores frontera de las tres particiones son -6, -5, 25, 26. El AVF-2 cubre todos esos elementos sin repetirlos."
       }
     ]
   },
   {
     "id": "ctfl-e07-q22",
-    "enunciado": "Para el rango -5 a 25, aplicando AVF de 3 valores, ¿cuál es el conjunto MÍNIMO?",
+    "enunciado": "Un controlador que valida temperaturas recibe cualquier número entero como entrada, sin límites adicionales. El sistema distingue tres resultados: menor que -5, válido de -5 a 25 inclusive y mayor que 25. ¿Cuál es el conjunto mínimo que consigue el 100 % de cobertura con análisis del valor frontera de 3 valores (AVF-3)?",
     "facetas": {
       "capitulo": "cap4",
       "nivel": "K3"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §4.2.2, p. 48; FL-4.2.2 (K3). Contraste: modelo B, Answers v1.6, pregunta 21, p. 25.",
     "origen": "autorada",
-    "nota": "AVF 3 valores: -6,-5,-4 y 24,25,26",
+    "nota": "AVF-3: -7, -6, -5, -4, 24, 25, 26, 27; valores frontera y sus vecinos dentro del dominio.",
     "opciones": [
+      {
+        "texto": "-7, -6, -5, -4, 24, 25, 26, 27",
+        "correcta": true,
+        "explicacion": "Correcto. Los valores frontera son -6, -5, 25, 26. Para cada uno se incluyen también sus vecinos inmediatos que pertenezcan al dominio; la unión sin duplicados es -7, -6, -5, -4, 24, 25, 26, 27."
+      },
+      {
+        "texto": "-6, -5, -4, 24, 25, 26",
+        "correcta": false,
+        "explicacion": "Incorrecto. Se han tomado vecinos de los dos límites válidos, pero faltan estos elementos de cobertura: -7, 27."
+      },
       {
         "texto": "-6, -5, 25, 26",
         "correcta": false,
-        "explicacion": "No. Ese es el AVF de 2 valores; le faltan -4 y 24."
+        "explicacion": "Incorrecto. Sólo cubre el AVF-2; faltan los vecinos -7, -4, 24, 27."
       },
       {
         "texto": "-5, -4, 24, 25",
         "correcta": false,
-        "explicacion": "No. Le faltan los valores exteriores (-6 y 26)."
-      },
-      {
-        "texto": "-6, -5, -4, 24, 25, 26",
-        "correcta": true,
-        "explicacion": "Correcto. AVF de 3 valores: límite-1, límite y límite+1 por frontera: (-6,-5,-4) y (24,25,26)."
-      },
-      {
-        "texto": "-7, -6, -5, 25, 26, 27",
-        "correcta": false,
-        "explicacion": "No. Los extremos -7 y 27 están fuera del rango inmediato de las fronteras."
+        "explicacion": "Incorrecto. Sólo usa valores de la partición válida; faltan -7, -6, 26, 27."
       }
     ]
   },
   {
     "id": "ctfl-e07-q23",
-    "enunciado": "Un sistema deStreaming tiene dos condiciones: \"Suscriptor activo\" (sí/no) y \"Menor de edad\" (sí/no). El contenido se bloquea si es menor de edad Y no es suscriptor. ¿Cuántas reglas tiene la tabla de decisión completa?",
+    "enunciado": "Un servicio de streaming usa una tabla minimizada para decidir el bloqueo. Condiciones (en este orden): suscriptor activo, menor de edad. V = verdadero, F = falso, - = condición irrelevante. Reglas factibles de la tabla: R1: V- → permitir; R2: FV → bloquear; R3: FF → permitir. Las combinaciones no representadas son inviables. ¿Cuál es el número mínimo de casos de prueba para alcanzar el 100 % de cobertura de esta tabla?",
     "facetas": {
       "capitulo": "cap4",
       "nivel": "K3"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §4.2.3, pp. 48–49; FL-4.2.3 (K3).",
     "origen": "autorada",
-    "nota": "2 × 2 = 4 reglas",
+    "nota": "Reglas factibles: 3. ",
     "opciones": [
       {
-        "texto": "8",
-        "correcta": false,
-        "explicacion": "No. 8 correspondería a tres condiciones (2^3)."
-      },
-      {
-        "texto": "6",
-        "correcta": false,
-        "explicacion": "No. 6 no resulta de combinar dos condiciones booleanas."
+        "texto": "3",
+        "correcta": true,
+        "explicacion": "Correcto. La tabla contiene 3 reglas factibles distintas; cada caso cubre una regla y no se requieren las combinaciones inviables ni volver a expandir las condiciones irrelevantes."
       },
       {
         "texto": "4",
-        "correcta": true,
-        "explicacion": "Correcto. Reglas = 2 × 2 = 4 combinaciones únicas de las dos condiciones booleanas."
+        "correcta": false,
+        "explicacion": "Incorrecto. La tabla contiene 3 reglas factibles distintas; cada caso cubre una regla y no se requieren las combinaciones inviables ni volver a expandir las condiciones irrelevantes."
       },
       {
         "texto": "2",
         "correcta": false,
-        "explicacion": "No. 2 es el número de condiciones, no de reglas."
+        "explicacion": "Incorrecto. La tabla contiene 3 reglas factibles distintas; cada caso cubre una regla y no se requieren las combinaciones inviables ni volver a expandir las condiciones irrelevantes."
+      },
+      {
+        "texto": "1",
+        "correcta": false,
+        "explicacion": "Incorrecto. La tabla contiene 3 reglas factibles distintas; cada caso cubre una regla y no se requieren las combinaciones inviables ni volver a expandir las condiciones irrelevantes."
       }
     ]
   },
   {
     "id": "ctfl-e07-q24",
-    "enunciado": "Un reproductor de música tiene estados [Inicio], [Reproduciendo], [Pausado] y [Detenido]. Las acciones son: reproducir, pausar, reanudar y detener. ¿Cuántas transiciones válidas básicas existen como mínimo?",
+    "enunciado": "Reproductor de música. Estados: Inicio, Reproduciendo, Pausado, Detenido. Estado inicial: Inicio; cada caso nuevo comienza en él. Transiciones válidas (origen — evento → destino): Inicio — reproducir → Reproduciendo; Reproduciendo — pausar → Pausado; Pausado — reanudar → Reproduciendo; Reproduciendo — detener → Detenido; Pausado — detener → Detenido. No existen otras transiciones válidas. ¿Qué secuencia válida termina en Detenido?",
     "facetas": {
       "capitulo": "cap4",
       "nivel": "K3"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §4.2.4, pp. 49–50; FL-4.2.4 (K3).",
     "origen": "autorada",
-    "nota": "Inicio→Reproduciendo, Reproduciendo→Pausado, Pausado→Reproduciendo, Reproduciendo→Detenido, Pausado→Detenido = 5",
+    "nota": "Contar transiciones válidas únicas, no eventos repetidos. Total en el modelo: 5.",
     "opciones": [
       {
-        "texto": "6",
+        "texto": "pausar, detener",
         "correcta": false,
-        "explicacion": "No. No hay una sexta transición válida (Inicio no se conecta con Pausado ni Detenido directamente)."
+        "explicacion": "Incorrecto. El evento pausar no está permitido desde Inicio. La secuencia no es válida."
       },
       {
-        "texto": "4",
+        "texto": "reproducir, reanudar, detener",
         "correcta": false,
-        "explicacion": "No. Con 4 transiciones faltaría una de las acciones disponibles."
+        "explicacion": "Incorrecto. El evento reanudar no está permitido desde Reproduciendo. La secuencia no es válida."
       },
       {
-        "texto": "3",
-        "correcta": false,
-        "explicacion": "No. Con 3 transiciones no se cubren todas las acciones posibles."
-      },
-      {
-        "texto": "5",
+        "texto": "reproducir, pausar, reanudar, detener",
         "correcta": true,
-        "explicacion": "Correcto. Transiciones: Inicio→Reproduciendo, Reproduciendo→Pausado, Pausado→Reproduciendo, Reproduciendo→Detenido, Pausado→Detenido: 5 en total."
+        "explicacion": "Correcto. La secuencia termina en Detenido."
+      },
+      {
+        "texto": "reproducir, detener, pausar",
+        "correcta": false,
+        "explicacion": "Incorrecto. El evento pausar no está permitido desde Detenido. La secuencia no es válida."
       }
     ]
   },
   {
     "id": "ctfl-e07-q25",
-    "enunciado": "¿Qué afirmación es CORRECTA sobre la cobertura de rama y la cobertura de sentencia?",
+    "enunciado": "Una suite alcanza el 100 % de cobertura de sentencia y el 80 % de cobertura de rama. ¿Cómo debe interpretarse?",
     "facetas": {
       "capitulo": "cap4",
       "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §4.3.2, p. 51; FL-4.3.2 (K2).",
     "origen": "autorada",
     "opciones": [
       {
-        "texto": "La cobertura de sentencia subsume a la de rama",
+        "texto": "Es imposible porque ambas coberturas siempre coinciden",
         "correcta": false,
-        "explicacion": "No. Es al revés: la de rama es más exigente."
+        "explicacion": "Incorrecto. La cobertura de sentencia no subsume a la de rama."
       },
       {
-        "texto": "100% de cobertura de rama implica 100% de cobertura de sentencia",
+        "texto": "No se practicó ninguna sentencia",
+        "correcta": false,
+        "explicacion": "Incorrecto. Se practicaron todas las sentencias ejecutables."
+      },
+      {
+        "texto": "Es posible: algunas transferencias de control no se practicaron",
         "correcta": true,
-        "explicacion": "Correcto. Al ejecutar ambos resultados de cada decisión (rama), se ejecutan todas las sentencias; por tanto, 100% de rama implica 100% de sentencia."
+        "explicacion": "Correcto. La cobertura de rama puede ser inferior aunque estén cubiertas todas las sentencias."
       },
       {
-        "texto": "La cobertura de rama solo es aplicable a lenguajes procedimentales",
+        "texto": "La suite garantiza ausencia de defectos",
         "correcta": false,
-        "explicacion": "No. La cobertura de rama se aplica a cualquier lenguaje con decisiones (if, switch, bucles)."
-      },
-      {
-        "texto": "Ambas coberturas siempre tienen el mismo valor",
-        "correcta": false,
-        "explicacion": "No. La de rama puede ser menor que la de sentencia si no se ejecutan ambas ramas de alguna decisión."
+        "explicacion": "Incorrecto. Ninguna de estas coberturas garantiza ausencia de defectos."
       }
-    ]
+    ],
+    "nota": "La cobertura de rama puede ser inferior aunque estén cubiertas todas las sentencias."
   },
   {
     "id": "ctfl-e07-q26",
@@ -912,7 +913,7 @@
       "capitulo": "cap5",
       "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §5.2.2, pp. 65–66; FL-5.2.2 (K2).",
     "origen": "autorada",
     "varianteDe": "cual-de-las-siguientes-es-una-amenaza-al-producto-riesgo-de-",
     "opciones": [
@@ -943,9 +944,9 @@
     "enunciado": "¿Cuál de las siguientes es una métrica de avance de la prueba?",
     "facetas": {
       "capitulo": "cap5",
-      "nivel": "K2"
+      "nivel": "K1"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §5.3.1, p. 68; FL-5.3.1 (K1).",
     "origen": "autorada",
     "varianteDe": "cual-de-las-siguientes-es-una-metrica-de-avance-de-la-prueba",
     "opciones": [
@@ -957,7 +958,7 @@
       {
         "texto": "Porcentaje de casos de prueba ejecutados respecto al total planificado",
         "correcta": true,
-        "explicacion": "Correcto. El porcentaje de casos ejecutados, cobertura de requisitos y defectos abiertos son métricas de avance de las actividades de prueba."
+        "explicacion": "Correcto. El porcentaje de casos ejecutados es una métrica de avance de la prueba. Cobertura y defectos tienen categorías propias en §5.3.1."
       },
       {
         "texto": "Número total de requisitos del sistema",
@@ -973,67 +974,67 @@
   },
   {
     "id": "ctfl-e07-q31",
-    "enunciado": "Se estima una tarea con O=1, M=8 y P=17. ¿Cuál es la estimación por el método de tres puntos?",
+    "enunciado": "El equipo ha registrado 6, 9, 15, 10 horas-persona de prueba en las últimas 4 iteraciones, de alcance comparable. Usa extrapolación mediante la media aritmética. ¿Cuál es la estimación en horas-persona para la siguiente iteración?",
     "facetas": {
       "capitulo": "cap5",
       "nivel": "K3"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §5.1.4, pp. 61–62; FL-5.1.4 (K3).",
     "origen": "autorada",
-    "nota": "E = (1 + 4×8 + 17)/6 = (1+32+17)/6 = 50/6 = 8,33",
+    "nota": "Media = (6 + 9 + 15 + 10)/4 = 10 horas-persona.",
     "opciones": [
-      {
-        "texto": "8",
-        "correcta": false,
-        "explicacion": "No. 8 es el valor \"más probable\"; la fórmula pondera también lo optimista y lo pesimista."
-      },
-      {
-        "texto": "8,33",
-        "correcta": true,
-        "explicacion": "Correcto. E = (O + 4M + P)/6 = (1 + 32 + 17)/6 = 50/6 = 8,33."
-      },
       {
         "texto": "9",
         "correcta": false,
-        "explicacion": "No. 9 no resulta de dividir 50 entre 6."
+        "explicacion": "Incorrecto. El resultado 9 no corresponde al procedimiento indicado. Media = (6 + 9 + 15 + 10)/4 = 10 horas-persona."
+      },
+      {
+        "texto": "11",
+        "correcta": false,
+        "explicacion": "Incorrecto. El resultado 11 no corresponde al procedimiento indicado. Media = (6 + 9 + 15 + 10)/4 = 10 horas-persona."
       },
       {
         "texto": "10",
+        "correcta": true,
+        "explicacion": "Correcto. Media = (6 + 9 + 15 + 10)/4 = 10 horas-persona."
+      },
+      {
+        "texto": "40",
         "correcta": false,
-        "explicacion": "No. 10 no corresponde al resultado de la fórmula de tres puntos."
+        "explicacion": "Incorrecto. El resultado 40 no corresponde al procedimiento indicado. Media = (6 + 9 + 15 + 10)/4 = 10 horas-persona."
       }
     ]
   },
   {
     "id": "ctfl-e07-q32",
-    "enunciado": "Con los mismos datos (O=1, M=8, P=17), ¿cuál es la desviación estándar?",
+    "enunciado": "Se aplica priorización basada en riesgo (mayor nivel de riesgo primero). Casos: A: riesgo 10, depende de B; B: riesgo 2, sin dependencias; C: riesgo 5, sin dependencias; D: riesgo 7, sin dependencias. Casos ya ejecutados: B. Todos los recursos están disponibles; sólo pueden ejecutarse casos pendientes cuyas dependencias ya se hayan ejecutado. ¿Qué caso debe ejecutarse a continuación?",
     "facetas": {
       "capitulo": "cap5",
       "nivel": "K3"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §5.1.5, pp. 62–63; FL-5.1.5 (K3).",
     "origen": "autorada",
-    "nota": "SD = (17-1)/6 = 16/6 = 2,67",
+    "nota": "A tiene 10 puntos de riesgo; el máximo entre los casos disponibles es 10 (A).",
     "opciones": [
       {
-        "texto": "2",
-        "correcta": false,
-        "explicacion": "No. 2 surgiría con P-O = 12; aquí P-O = 16."
-      },
-      {
-        "texto": "2,67",
+        "texto": "A",
         "correcta": true,
-        "explicacion": "Correcto. Desviación estándar = (P - O)/6 = (17 - 1)/6 = 16/6 = 2,67."
+        "explicacion": "Correcto. A tiene 10 puntos de riesgo; el máximo entre los casos disponibles es 10 (A)."
       },
       {
-        "texto": "3",
+        "texto": "B",
         "correcta": false,
-        "explicacion": "No. 3 no resulta de dividir 16 entre 6."
+        "explicacion": "Incorrecto. B ya se ejecutó y no está pendiente."
       },
       {
-        "texto": "4",
+        "texto": "C",
         "correcta": false,
-        "explicacion": "No. 4 correspondería a (P-O) = 24."
+        "explicacion": "Incorrecto. C tiene 5 puntos de riesgo; el máximo entre los casos disponibles es 10 (A)."
+      },
+      {
+        "texto": "D",
+        "correcta": false,
+        "explicacion": "Incorrecto. D tiene 7 puntos de riesgo; el máximo entre los casos disponibles es 10 (A)."
       }
     ]
   },
@@ -1044,7 +1045,7 @@
       "capitulo": "cap5",
       "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §5.1.1, p. 60; FL-5.1.1 (K2).",
     "origen": "autorada",
     "opciones": [
       {
@@ -1071,99 +1072,102 @@
   },
   {
     "id": "ctfl-e07-q34",
-    "enunciado": "¿Qué información debería incluir un informe de defecto bien documentado?",
+    "enunciado": "Una prueba de exportación en la versión 3.1 falla sólo con archivos de más de 200 filas. El informe contiene autor, fecha, título y entorno, pero dice únicamente «exportación rota». ¿Qué añadido es más útil para resolverla?",
     "facetas": {
       "capitulo": "cap5",
-      "nivel": "K2"
+      "nivel": "K3"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §5.5.1, p. 72; FL-5.5.1 (K3).",
     "origen": "autorada",
     "opciones": [
       {
-        "texto": "Solo el nombre del tester que lo encontró",
+        "texto": "Indicar únicamente prioridad urgente",
         "correcta": false,
-        "explicacion": "No. Lo fundamental es la información técnica que permite reproducir y entender el defecto."
+        "explicacion": "Incorrecto. La prioridad no permite reproducir el fallo."
       },
       {
-        "texto": "Pasos para reproducir, resultado esperado vs real, evidencias y severidad",
+        "texto": "Eliminar el contexto porque hay un título",
+        "correcta": false,
+        "explicacion": "Incorrecto. El contexto es importante para reproducirlo."
+      },
+      {
+        "texto": "Registrar la versión siguiente aunque no se haya probado",
+        "correcta": false,
+        "explicacion": "Incorrecto. Debe registrarse la versión realmente probada."
+      },
+      {
+        "texto": "Datos de 201 filas, pasos de exportación, resultado esperado (archivo generado), resultado real (error) y log",
         "correcta": true,
-        "explicacion": "Correcto. Un buen informe incluye: título, pasos de reproducción, resultado esperado y actual, evidencias, severidad, prioridad y trazabilidad."
-      },
-      {
-        "texto": "El código fuente corregido",
-        "correcta": false,
-        "explicacion": "No. El informe describe el defecto; la corrección es responsabilidad del desarrollador."
-      },
-      {
-        "texto": "La fecha del informe sin más detalles",
-        "correcta": false,
-        "explicacion": "No. La fecha sola no permite reproducir ni diagnosticar el defecto."
+        "explicacion": "Correcto. Los datos, pasos, resultados y evidencia permiten reproducir y diagnosticar la anomalía."
       }
-    ]
+    ],
+    "nota": "Los datos, pasos, resultados y evidencia permiten reproducir y diagnosticar la anomalía."
   },
   {
     "id": "ctfl-e07-q35",
-    "enunciado": "¿Cuál de las siguientes describe la gestión de riesgos en el contexto de la prueba?",
+    "enunciado": "El análisis identifica un riesgo de producto alto en el cálculo de comisiones de una aplicación. ¿Cómo puede influir ese análisis en el enfoque de prueba?",
     "facetas": {
       "capitulo": "cap5",
       "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §5.2.3, p. 66; FL-5.2.3 (K2).",
     "origen": "autorada",
     "opciones": [
       {
-        "texto": "Identificar, analizar, priorizar y gestionar los riesgos del producto y del proyecto",
+        "texto": "Dedicar mayor esfuerzo y cobertura a los cálculos, y priorizar los casos que ejercitan ese riesgo",
         "correcta": true,
-        "explicacion": "Correcto. La gestión de riesgos en prueba implica identificar riesgos de producto y proyecto, analizar su probabilidad e impacto, priorizarlos y definir respuestas (mitigar, transferir, aceptar, evitar)."
+        "explicacion": "Correcto. El análisis permite determinar alcance, técnicas, cobertura, esfuerzo y prioridades."
       },
       {
-        "texto": "Ejecutar todas las pruebas posibles para eliminar el riesgo",
+        "texto": "Omitir las pruebas de la zona de mayor riesgo",
         "correcta": false,
-        "explicacion": "No. Las pruebas exhaustivas son imposibles; la gestión de riesgos prioriza, no elimina todo el riesgo."
+        "explicacion": "Incorrecto. Se busca detectar pronto los defectos críticos."
       },
       {
-        "texto": "Ignorar los riesgos hasta que se materialicen",
+        "texto": "Asignar exactamente la misma cobertura a todas las funciones sin considerar el riesgo",
         "correcta": false,
-        "explicacion": "No. Ignorar los riesgos es una mala práctica de gestión."
+        "explicacion": "Incorrecto. El análisis ayuda a diferenciar la minuciosidad según el riesgo."
       },
       {
-        "texto": "Asignar todos los riesgos a un solo responsable",
+        "texto": "Garantizar que no quedará riesgo residual tras una prueba",
         "correcta": false,
-        "explicacion": "No. Los riesgos se distribuyen entre los implicados según su naturaleza y capacidad de mitigación."
+        "explicacion": "Incorrecto. La prueba ayuda a reducir el riesgo, no garantiza eliminarlo."
       }
-    ]
+    ],
+    "nota": "El análisis permite determinar alcance, técnicas, cobertura, esfuerzo y prioridades."
   },
   {
     "id": "ctfl-e07-q36",
-    "enunciado": "¿Qué es el \"riesgo residual\" en la gestión de riesgos de prueba?",
+    "enunciado": "Se estima que un riesgo de producto tiene una probabilidad del 15 % y un impacto económico de 12000 euros si se materializa. En un análisis cuantitativo, ¿cuál es su nivel de riesgo, expresado en euros?",
     "facetas": {
       "capitulo": "cap5",
-      "nivel": "K2"
+      "nivel": "K1"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §5.2.1, pp. 65–66; FL-5.2.1 (K1).",
     "origen": "autorada",
     "opciones": [
       {
-        "texto": "El riesgo que queda después de aplicar todas las acciones de mitigación previstas",
+        "texto": "180",
+        "correcta": false,
+        "explicacion": "Incorrecto. El resultado 180 no corresponde al procedimiento indicado. Nivel = probabilidad × impacto = 0,15 × 12000 = 1800 euros."
+      },
+      {
+        "texto": "12000",
+        "correcta": false,
+        "explicacion": "Incorrecto. El resultado 12000 no corresponde al procedimiento indicado. Nivel = probabilidad × impacto = 0,15 × 12000 = 1800 euros."
+      },
+      {
+        "texto": "80000",
+        "correcta": false,
+        "explicacion": "Incorrecto. El resultado 80000 no corresponde al procedimiento indicado. Nivel = probabilidad × impacto = 0,15 × 12000 = 1800 euros."
+      },
+      {
+        "texto": "1800",
         "correcta": true,
-        "explicacion": "Correcto. El riesgo residual es el nivel de riesgo que permanece después de implementar las acciones de mitigación (por ejemplo, tras ejecutar las pruebas planificadas)."
-      },
-      {
-        "texto": "El riesgo identificado al inicio del proyecto antes de cualquier acción",
-        "correcta": false,
-        "explicacion": "No. Eso es el riesgo inherente o inicial, no el residual."
-      },
-      {
-        "texto": "El riesgo transferido a un proveedor externo",
-        "correcta": false,
-        "explicacion": "No. Transferir es una forma de responder al riesgo, distinta del concepto de residual."
-      },
-      {
-        "texto": "El riesgo que solo afecta al equipo de desarrollo",
-        "correcta": false,
-        "explicacion": "No. El riesgo residual puede afectar a cualquier área del producto o proyecto."
+        "explicacion": "Correcto. Nivel = probabilidad × impacto = 0,15 × 12000 = 1800 euros."
       }
-    ]
+    ],
+    "nota": "Nivel = probabilidad × impacto = 0,15 × 12000 = 1800 euros."
   },
   {
     "id": "ctfl-e07-q37",
@@ -1172,7 +1176,7 @@
       "capitulo": "cap5",
       "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §5.4.1, p. 71; FL-5.4.1 (K2).",
     "origen": "autorada",
     "opciones": [
       {

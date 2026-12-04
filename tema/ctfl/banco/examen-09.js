@@ -614,200 +614,201 @@
   },
   {
     "id": "ctfl-e09-q20",
-    "enunciado": "Un sistema de envío acepta pesos de 30 a 90 kg inclusive. Aplicando partición de equivalencia, ¿cuál es el conjunto MÍNIMO de valores de prueba?",
+    "enunciado": "Un formulario que valida pesos enteros recibe cualquier número entero como entrada, sin límites adicionales. El sistema distingue tres resultados: menor que 30, válido de 30 a 90 inclusive y mayor que 90. ¿Cuál es el conjunto mínimo que consigue el 100 % de cobertura con particiones de equivalencia?",
     "facetas": {
       "capitulo": "cap4",
       "nivel": "K3"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §4.2.1, p. 47; FL-4.2.1 (K3).",
     "origen": "autorada",
-    "nota": "Particiones: <30→29, 30-90→30 y 90, >90→91",
+    "nota": "PE: 29, 60, 91; un representante por cada una de las tres particiones.",
     "opciones": [
       {
-        "texto": "29, 30, 60, 90, 91",
-        "correcta": false,
-        "explicacion": "No. El 60 es redundante: la partición válida se representa con sus límites."
+        "texto": "29, 60, 91",
+        "correcta": true,
+        "explicacion": "Correcto. Las tres particiones están representadas por 29, 60 y 91, respectivamente. Basta un representante por partición; tres valores son necesarios y suficientes."
       },
       {
         "texto": "30, 90",
         "correcta": false,
-        "explicacion": "No. Cubre la partición válida pero omite las particiones inválidas."
+        "explicacion": "Incorrecto. Ambos valores pertenecen a la partición válida; faltan las dos particiones inválidas."
       },
       {
         "texto": "29, 30, 90, 91",
-        "correcta": true,
-        "explicacion": "Correcto. Partición de equivalencia: inválida inferior (29), válida con sus límites (30 y 90) e inválida superior (91)."
+        "correcta": false,
+        "explicacion": "Incorrecto. Cubre las tres particiones, pero usa 4 valores; no es mínimo. Este conjunto corresponde al AVF-2 para el dominio indicado."
       },
       {
-        "texto": "0, 50, 100",
+        "texto": "29, 60",
         "correcta": false,
-        "explicacion": "No. Los valores no representan las fronteras de las particiones de forma directa."
+        "explicacion": "Incorrecto. Cubre la partición inferior y la válida, pero no la partición superior."
       }
     ]
   },
   {
     "id": "ctfl-e09-q21",
-    "enunciado": "Para el mismo rango de peso (30-90 kg), aplicando AVF de 2 valores, ¿cuáles son los valores a probar?",
+    "enunciado": "Un formulario que valida pesos enteros recibe cualquier número entero como entrada, sin límites adicionales. El sistema distingue tres resultados: menor que 30, válido de 30 a 90 inclusive y mayor que 90. ¿Cuál es el conjunto mínimo que consigue el 100 % de cobertura con análisis del valor frontera de 2 valores (AVF-2)?",
     "facetas": {
       "capitulo": "cap4",
       "nivel": "K3"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §4.2.2, p. 48; FL-4.2.2 (K3). Contraste: modelo B, Answers v1.6, pregunta 21, p. 25.",
     "origen": "autorada",
-    "nota": "AVF 2 valores: 29,30 y 90,91",
+    "nota": "AVF-2: 29, 30, 90, 91; todos los valores frontera.",
     "opciones": [
       {
-        "texto": "30, 31, 89, 90",
+        "texto": "29, 60, 91",
         "correcta": false,
-        "explicacion": "No. Son valores interiores; faltan los inmediatamente exteriores (29 y 91)."
+        "explicacion": "Incorrecto. Un representante por partición basta para PE, pero no cubre los valores frontera 30, 90."
       },
       {
         "texto": "29, 30, 90, 91",
         "correcta": true,
-        "explicacion": "Correcto. AVF de 2 valores: justo fuera y límite de cada frontera: (29,30) y (90,91)."
+        "explicacion": "Correcto. Los valores frontera de las tres particiones son 29, 30, 90, 91. El AVF-2 cubre todos esos elementos sin repetirlos."
       },
       {
-        "texto": "29, 30, 31, 89, 90, 91",
+        "texto": "29, 30, 60, 90, 91",
         "correcta": false,
-        "explicacion": "No. Ese es el AVF de 3 valores."
+        "explicacion": "Incorrecto. Cubre todas las fronteras, pero 60 es un valor interior innecesario; no es un conjunto mínimo."
       },
       {
-        "texto": "30, 90, 91",
+        "texto": "30, 31, 89, 90",
         "correcta": false,
-        "explicacion": "No. Falta el 29, el vecino exterior de la frontera inferior."
+        "explicacion": "Incorrecto. Faltan valores frontera del dominio: 29, 91."
       }
     ]
   },
   {
     "id": "ctfl-e09-q22",
-    "enunciado": "Para el rango 30-90, aplicando AVF de 3 valores, ¿cuál es el conjunto MÍNIMO?",
+    "enunciado": "Un formulario que valida pesos enteros recibe cualquier número entero como entrada, sin límites adicionales. El sistema distingue tres resultados: menor que 30, válido de 30 a 90 inclusive y mayor que 90. ¿Cuál es el conjunto mínimo que consigue el 100 % de cobertura con análisis del valor frontera de 3 valores (AVF-3)?",
     "facetas": {
       "capitulo": "cap4",
       "nivel": "K3"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §4.2.2, p. 48; FL-4.2.2 (K3). Contraste: modelo B, Answers v1.6, pregunta 21, p. 25.",
     "origen": "autorada",
-    "nota": "AVF 3 valores: 29,30,31 y 89,90,91",
+    "nota": "AVF-3: 28, 29, 30, 31, 89, 90, 91, 92; valores frontera y sus vecinos dentro del dominio.",
     "opciones": [
+      {
+        "texto": "29, 30, 31, 89, 90, 91",
+        "correcta": false,
+        "explicacion": "Incorrecto. Se han tomado vecinos de los dos límites válidos, pero faltan estos elementos de cobertura: 28, 92."
+      },
       {
         "texto": "29, 30, 90, 91",
         "correcta": false,
-        "explicacion": "No. Ese es el AVF de 2 valores; le faltan 31 y 89."
+        "explicacion": "Incorrecto. Sólo cubre el AVF-2; faltan los vecinos 28, 31, 89, 92."
+      },
+      {
+        "texto": "28, 29, 30, 31, 89, 90, 91, 92",
+        "correcta": true,
+        "explicacion": "Correcto. Los valores frontera son 29, 30, 90, 91. Para cada uno se incluyen también sus vecinos inmediatos que pertenezcan al dominio; la unión sin duplicados es 28, 29, 30, 31, 89, 90, 91, 92."
       },
       {
         "texto": "30, 31, 89, 90",
         "correcta": false,
-        "explicacion": "No. Le faltan los valores exteriores (29 y 91)."
-      },
-      {
-        "texto": "29, 30, 31, 89, 90, 91",
-        "correcta": true,
-        "explicacion": "Correcto. AVF de 3 valores: límite-1, límite y límite+1 por frontera: (29,30,31) y (89,90,91)."
-      },
-      {
-        "texto": "28, 29, 30, 90, 91, 92",
-        "correcta": false,
-        "explicacion": "No. Los extremos 28 y 92 están fuera del rango inmediato de las fronteras."
+        "explicacion": "Incorrecto. Sólo usa valores de la partición válida; faltan 28, 29, 91, 92."
       }
     ]
   },
   {
     "id": "ctfl-e09-q23",
-    "enunciado": "Un sistema de crédito usa 4 condiciones booleanas: \"ingresos altos\", \"buen historial\", \"empleo estable\" y \"edad > 21\". ¿Cuántas reglas tiene la tabla de decisión completa?",
+    "enunciado": "Un sistema de crédito utiliza una tabla minimizada. Condiciones (en este orden): ingresos altos, buen historial, empleo estable, edad superior a 21. V = verdadero, F = falso, - = condición irrelevante. Reglas factibles de la tabla: R1: F--- → rechazar; R2: VF-- → revisar; R3: VVF- → revisar; R4: VVVF → revisar; R5: VVVV → aceptar. Las combinaciones no representadas son inviables. Casos ya ejecutados (vectores en ese mismo orden): FVVV, VFFF, VVVV, VFFV. ¿Qué fracción de las reglas factibles está cubierta por los casos ejecutados?",
     "facetas": {
       "capitulo": "cap4",
       "nivel": "K3"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §4.2.3, pp. 48–49; FL-4.2.3 (K3).",
     "origen": "autorada",
-    "nota": "4 condiciones × 2 = 16 reglas",
+    "nota": "Cobertura: 3/5 = 60 %.",
     "opciones": [
       {
-        "texto": "8",
+        "texto": "4/5",
         "correcta": false,
-        "explicacion": "No. 8 sería para tres condiciones (2^3)."
+        "explicacion": "Incorrecto. Las reglas distintas practicadas son R1, R2, R5 (3); la tabla tiene 5 reglas factibles. La cobertura es 3/5."
       },
       {
-        "texto": "12",
+        "texto": "2/5",
         "correcta": false,
-        "explicacion": "No. 12 no resulta de combinar cuatro condiciones booleanas."
+        "explicacion": "Incorrecto. Las reglas distintas practicadas son R1, R2, R5 (3); la tabla tiene 5 reglas factibles. La cobertura es 3/5."
       },
       {
-        "texto": "16",
+        "texto": "5/5",
+        "correcta": false,
+        "explicacion": "Incorrecto. Las reglas distintas practicadas son R1, R2, R5 (3); la tabla tiene 5 reglas factibles. La cobertura es 3/5."
+      },
+      {
+        "texto": "3/5",
         "correcta": true,
-        "explicacion": "Correcto. Reglas = 2 × 2 × 2 × 2 = 16 combinaciones únicas de las cuatro condiciones."
-      },
-      {
-        "texto": "4",
-        "correcta": false,
-        "explicacion": "No. 4 es el número de condiciones, no de reglas."
+        "explicacion": "Correcto. Las reglas distintas practicadas son R1, R2, R5 (3); la tabla tiene 5 reglas factibles. La cobertura es 3/5."
       }
     ]
   },
   {
     "id": "ctfl-e09-q24",
-    "enunciado": "Un parking tiene dos condiciones: \"Es residente\" (sí/no) y \"Día festivo\" (sí/no). El descuento se aplica si es residente Y NO es día festivo. ¿Cuántas reglas tiene la tabla de decisión completa?",
+    "enunciado": "Un aparcamiento usa una tabla de decisión completa, con cuatro combinaciones factibles. Condiciones (en este orden): residente, festivo. V = verdadero, F = falso, - = condición irrelevante. Reglas factibles de la tabla: R1: VV → sin descuento; R2: VF → descuento; R3: FV → sin descuento; R4: FF → sin descuento. Las combinaciones no representadas son inviables. Para el vector VF, ¿cuál es la acción esperada del caso de prueba?",
     "facetas": {
       "capitulo": "cap4",
       "nivel": "K3"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §4.2.3, pp. 48–49; FL-4.2.3 (K3).",
     "origen": "autorada",
-    "nota": "2 condiciones × 2 = 4 reglas",
+    "nota": "Reglas factibles: 4. ",
     "opciones": [
       {
-        "texto": "2",
+        "texto": "sin descuento",
         "correcta": false,
-        "explicacion": "No. 2 es el número de condiciones, no de reglas."
+        "explicacion": "Incorrecto. VF satisface R2, cuya acción es «descuento»."
       },
       {
-        "texto": "8",
-        "correcta": false,
-        "explicacion": "No. 8 correspondería a tres condiciones (2^3)."
-      },
-      {
-        "texto": "4",
+        "texto": "descuento",
         "correcta": true,
-        "explicacion": "Correcto. Reglas = 2 × 2 = 4 combinaciones únicas de las dos condiciones booleanas."
+        "explicacion": "Correcto. VF satisface R2, cuya acción es «descuento»."
       },
       {
-        "texto": "6",
+        "texto": "rechazar entrada",
         "correcta": false,
-        "explicacion": "No. 6 no resulta de combinar dos condiciones booleanas."
+        "explicacion": "Incorrecto. VF satisface R2, cuya acción es «descuento»."
+      },
+      {
+        "texto": "pedir autorización",
+        "correcta": false,
+        "explicacion": "Incorrecto. VF satisface R2, cuya acción es «descuento»."
       }
     ]
   },
   {
     "id": "ctfl-e09-q25",
-    "enunciado": "¿Cuál de las siguientes técnicas de caja blanca mide el porcentaje de decisiones (resultados verdadero/falso) ejecutadas?",
+    "enunciado": "¿Qué mide el porcentaje de cobertura de rama definido en CTFL v4.0?",
     "facetas": {
       "capitulo": "cap4",
       "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §4.3.2, p. 51; FL-4.3.2 (K2).",
     "origen": "autorada",
     "opciones": [
       {
-        "texto": "Cobertura de sentencia",
-        "correcta": false,
-        "explicacion": "No. Mide sentencias ejecutadas, no decisiones."
-      },
-      {
-        "texto": "Cobertura de rama",
+        "texto": "Ramas distintas practicadas divididas por el total de ramas del grafo de flujo de control",
         "correcta": true,
-        "explicacion": "Correcto. La cobertura de rama (o de decisión) mide el porcentaje de resultados de las decisiones (true/false) que han sido ejecutados."
+        "explicacion": "Correcto. El denominador incluye ramas condicionales e incondicionales; se cuentan las ramas distintas practicadas."
       },
       {
-        "texto": "Partición de equivalencia",
+        "texto": "Resultados verdaderos divididos por los casos ejecutados",
         "correcta": false,
-        "explicacion": "No. La partición de equivalencia es una técnica de caja negra."
+        "explicacion": "Incorrecto. No mide solamente resultados verdaderos ni usa el número de casos como denominador."
       },
       {
-        "texto": "Tabla de decisión",
+        "texto": "Sentencias ejecutadas divididas por el total de líneas del fichero",
         "correcta": false,
-        "explicacion": "No. La tabla de decisión es una técnica de caja negra basada en la especificación."
+        "explicacion": "Incorrecto. Esta fórmula no corresponde a la cobertura de rama ni a la de sentencia correctamente definida."
+      },
+      {
+        "texto": "Defectos detectados divididos por los requisitos",
+        "correcta": false,
+        "explicacion": "Incorrecto. No es una métrica de cobertura estructural."
       }
-    ]
+    ],
+    "nota": "El denominador incluye ramas condicionales e incondicionales; se cuentan las ramas distintas practicadas."
   },
   {
     "id": "ctfl-e09-q26",
@@ -912,7 +913,7 @@
       "capitulo": "cap5",
       "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §5.2.2, pp. 65–66; FL-5.2.2 (K2).",
     "origen": "autorada",
     "opciones": [
       {
@@ -942,9 +943,9 @@
     "enunciado": "¿Cuál de las siguientes es una métrica de defectos?",
     "facetas": {
       "capitulo": "cap5",
-      "nivel": "K2"
+      "nivel": "K1"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §5.3.1, p. 68; FL-5.3.1 (K1).",
     "origen": "autorada",
     "varianteDe": "cual-de-las-siguientes-es-una-metrica-de-defectos",
     "opciones": [
@@ -972,67 +973,67 @@
   },
   {
     "id": "ctfl-e09-q31",
-    "enunciado": "Se estima una tarea con O=2, M=10 y P=24. ¿Cuál es la estimación por el método de tres puntos?",
+    "enunciado": "Para una tarea de prueba, las estimaciones optimista (a), más probable (m) y pesimista (b) son 2, 10 y 24 horas-persona, respectivamente. Con la versión ponderada de la estimación de tres puntos del syllabus, ¿cuál es la desviación estándar en horas-persona? Redondea a dos decimales si es necesario.",
     "facetas": {
       "capitulo": "cap5",
       "nivel": "K3"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §5.1.4, pp. 61–62; FL-5.1.4 (K3).",
     "origen": "autorada",
-    "nota": "E = (2 + 4×10 + 24)/6 = (2+40+24)/6 = 66/6 = 11",
+    "nota": "SD = (b − a)/6 = (24 − 2)/6 = 3,67 horas-persona. La estimación ponderada E es 11, no SD.",
     "opciones": [
       {
-        "texto": "10",
-        "correcta": false,
-        "explicacion": "No. 10 es el valor \"más probable\"; la fórmula pondera también O y P."
-      },
-      {
-        "texto": "11",
+        "texto": "3,67",
         "correcta": true,
-        "explicacion": "Correcto. E = (O + 4M + P)/6 = (2 + 40 + 24)/6 = 66/6 = 11."
+        "explicacion": "Correcto. SD = (b − a)/6 = (24 − 2)/6 = 3,67 horas-persona. La estimación ponderada E es 11, no SD."
       },
       {
-        "texto": "12",
+        "texto": "2,67",
         "correcta": false,
-        "explicacion": "No. 12 no resulta de dividir 66 entre 6."
+        "explicacion": "Incorrecto. El resultado 2,67 no corresponde al procedimiento indicado. SD = (b − a)/6 = (24 − 2)/6 = 3,67 horas-persona. La estimación ponderada E es 11, no SD."
       },
       {
-        "texto": "13",
+        "texto": "3",
         "correcta": false,
-        "explicacion": "No. 13 no es el resultado de la fórmula."
+        "explicacion": "Incorrecto. El resultado 3 no corresponde al procedimiento indicado. SD = (b − a)/6 = (24 − 2)/6 = 3,67 horas-persona. La estimación ponderada E es 11, no SD."
+      },
+      {
+        "texto": "4",
+        "correcta": false,
+        "explicacion": "Incorrecto. El resultado 4 no corresponde al procedimiento indicado. SD = (b − a)/6 = (24 − 2)/6 = 3,67 horas-persona. La estimación ponderada E es 11, no SD."
       }
     ]
   },
   {
     "id": "ctfl-e09-q32",
-    "enunciado": "Con los mismos datos (O=2, M=10, P=24), ¿cuál es la desviación estándar?",
+    "enunciado": "Se aplica priorización basada en requisitos (mayor prioridad numérica primero). Casos: A: prioridad 6, sin dependencias; B: prioridad 9, depende de D; C: prioridad 4, sin dependencias; D: prioridad 8, sin dependencias. Casos ya ejecutados: D. Todos los recursos están disponibles; sólo pueden ejecutarse casos pendientes cuyas dependencias ya se hayan ejecutado. ¿Qué caso debe ejecutarse a continuación?",
     "facetas": {
       "capitulo": "cap5",
       "nivel": "K3"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §5.1.5, pp. 62–63; FL-5.1.5 (K3).",
     "origen": "autorada",
-    "nota": "SD = (24-2)/6 = 22/6 = 3,67",
+    "nota": "B tiene 9 puntos de prioridad; el máximo entre los casos disponibles es 9 (B).",
     "opciones": [
       {
-        "texto": "3,67",
+        "texto": "A",
+        "correcta": false,
+        "explicacion": "Incorrecto. A tiene 6 puntos de prioridad; el máximo entre los casos disponibles es 9 (B)."
+      },
+      {
+        "texto": "B",
         "correcta": true,
-        "explicacion": "Correcto. Desviación estándar = (P - O)/6 = (24 - 2)/6 = 22/6 = 3,67."
+        "explicacion": "Correcto. B tiene 9 puntos de prioridad; el máximo entre los casos disponibles es 9 (B)."
       },
       {
-        "texto": "4",
+        "texto": "C",
         "correcta": false,
-        "explicacion": "No. 4 no resulta de dividir 22 entre 6."
+        "explicacion": "Incorrecto. C tiene 4 puntos de prioridad; el máximo entre los casos disponibles es 9 (B)."
       },
       {
-        "texto": "3",
+        "texto": "D",
         "correcta": false,
-        "explicacion": "No. 3 no resulta de dividir 22 entre 6."
-      },
-      {
-        "texto": "2,67",
-        "correcta": false,
-        "explicacion": "No. 2,67 resultaría de (P-O)=16; aquí es 22/6 = 3,67."
+        "explicacion": "Incorrecto. D ya se ejecutó y no está pendiente."
       }
     ]
   },
@@ -1041,9 +1042,9 @@
     "enunciado": "Según la pirámide de prueba, ¿qué características tienen las pruebas de la base?",
     "facetas": {
       "capitulo": "cap5",
-      "nivel": "K2"
+      "nivel": "K1"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §5.1.6, p. 63; FL-5.1.6 (K1).",
     "origen": "autorada",
     "opciones": [
       {
@@ -1075,13 +1076,13 @@
       "capitulo": "cap5",
       "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §5.1.3, p. 61; FL-5.1.3 (K2).",
     "origen": "autorada",
     "opciones": [
       {
         "texto": "Que todos los defectos estén corregidos",
         "correcta": false,
-        "explicacion": "No. Eso es un criterio de salida, no de entrada."
+        "explicacion": "No. No es un criterio de entrada típico universal. Los criterios concretos se definen para cada nivel de prueba."
       },
       {
         "texto": "Que la base de prueba esté disponible y el entorno esté listo",
@@ -1102,99 +1103,102 @@
   },
   {
     "id": "ctfl-e09-q35",
-    "enunciado": "¿Qué diferencia hay entre la prioridad y la severidad de un defecto?",
+    "enunciado": "Un informe registra que los usuarios no pueden iniciar sesión con ninguna cuenta válida en la versión candidata. La entrega está bloqueada hasta resolverlo y se requiere corrección inmediata. ¿Qué combinación de campos es coherente?",
     "facetas": {
       "capitulo": "cap5",
-      "nivel": "K2"
+      "nivel": "K3"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §5.5.1, p. 72; FL-5.5.1 (K3).",
     "origen": "autorada",
     "opciones": [
       {
-        "texto": "Son sinónimos",
+        "texto": "Severidad baja y prioridad baja",
         "correcta": false,
-        "explicacion": "No. Son atributos distintos del defecto."
+        "explicacion": "Incorrecto. El impacto y la urgencia indicados son altos."
       },
       {
-        "texto": "La severidad mide el impacto; la prioridad mide la urgencia de corrección",
+        "texto": "Severidad baja y prioridad alta necesariamente",
+        "correcta": false,
+        "explicacion": "Incorrecto. La imposibilidad de iniciar sesión afecta a la funcionalidad principal."
+      },
+      {
+        "texto": "Severidad alta y prioridad baja",
+        "correcta": false,
+        "explicacion": "Incorrecto. Se ha indicado urgencia inmediata."
+      },
+      {
+        "texto": "Severidad alta por impacto y prioridad alta por bloqueo de la entrega",
         "correcta": true,
-        "explicacion": "Correcto. La severidad indica cuán grave es el defecto (impacto); la prioridad señala con qué urgencia debe corregirse, y pueden no coincidir."
-      },
-      {
-        "texto": "La prioridad mide el impacto; la severidad mide la urgencia",
-        "correcta": false,
-        "explicacion": "No. Está invertido: severidad = impacto, prioridad = urgencia."
-      },
-      {
-        "texto": "La severidad siempre es mayor que la prioridad",
-        "correcta": false,
-        "explicacion": "No. No hay una relación fija; pueden ser independientes."
+        "explicacion": "Correcto. El impacto sobre el requisito es alto y la corrección es urgente para la entrega."
       }
-    ]
+    ],
+    "nota": "El impacto sobre el requisito es alto y la corrección es urgente para la entrega."
   },
   {
     "id": "ctfl-e09-q36",
-    "enunciado": "¿Cuál de las siguientes es una respuesta al riesgo?",
+    "enunciado": "Se estima que un riesgo de producto tiene una probabilidad del 60 % y un impacto económico de 500 euros si se materializa. En un análisis cuantitativo, ¿cuál es su nivel de riesgo, expresado en euros?",
     "facetas": {
       "capitulo": "cap5",
-      "nivel": "K2"
+      "nivel": "K1"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §5.2.1, pp. 65–66; FL-5.2.1 (K1).",
     "origen": "autorada",
     "opciones": [
       {
-        "texto": "Mitigar",
+        "texto": "50",
+        "correcta": false,
+        "explicacion": "Incorrecto. El resultado 50 no corresponde al procedimiento indicado. Nivel = probabilidad × impacto = 0,6 × 500 = 300 euros."
+      },
+      {
+        "texto": "300",
         "correcta": true,
-        "explicacion": "Correcto. Las respuestas al riesgo incluyen: mitigar (reducir), transferir, aceptar y evitar."
+        "explicacion": "Correcto. Nivel = probabilidad × impacto = 0,6 × 500 = 300 euros."
       },
       {
-        "texto": "Diagnosticar",
+        "texto": "500",
         "correcta": false,
-        "explicacion": "No. Diagnosticar es del proceso de depuración, no una respuesta al riesgo."
+        "explicacion": "Incorrecto. El resultado 500 no corresponde al procedimiento indicado. Nivel = probabilidad × impacto = 0,6 × 500 = 300 euros."
       },
       {
-        "texto": "Versionar",
+        "texto": "800",
         "correcta": false,
-        "explicacion": "No. Versionar es de gestión de la configuración."
-      },
-      {
-        "texto": "Documentar",
-        "correcta": false,
-        "explicacion": "No. Documentar es una actividad general, no una respuesta específica al riesgo."
+        "explicacion": "Incorrecto. El resultado 800 no corresponde al procedimiento indicado. Nivel = probabilidad × impacto = 0,6 × 500 = 300 euros."
       }
-    ]
+    ],
+    "nota": "Nivel = probabilidad × impacto = 0,6 × 500 = 300 euros."
   },
   {
     "id": "ctfl-e09-q37",
-    "enunciado": "¿Qué documenta un informe de avance de la prueba?",
+    "enunciado": "Un equipo distribuido en diferentes husos horarios necesita que los implicados consulten el avance actualizado sin coincidir en una reunión. ¿Qué forma de comunicar el estado resulta apropiada?",
     "facetas": {
       "capitulo": "cap5",
       "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §5.3.3, p. 70; FL-5.3.3 (K2).",
     "origen": "autorada",
     "opciones": [
       {
-        "texto": "El resultado de todas las pruebas al final del proyecto",
-        "correcta": false,
-        "explicacion": "No. Eso lo cubre el informe de compleción al finalizar."
-      },
-      {
-        "texto": "El progreso real versus el plan, con métricas e impedimentos",
+        "texto": "Un cuadro de mando en línea con métricas y contexto, complementado con informes según las necesidades de los implicados",
         "correcta": true,
-        "explicacion": "Correcto. El informe de avance se genera periódicamente durante la prueba, comparando el progreso real con el plan e indicando métricas, riesgos e impedimentos."
+        "explicacion": "Correcto. El syllabus contempla cuadros de mando y documentación en línea; la comunicación se adapta a la audiencia."
       },
       {
-        "texto": "Solo los defectos críticos encontrados",
+        "texto": "Únicamente una explicación verbal presencial al final del proyecto",
         "correcta": false,
-        "explicacion": "No. El informe de avance cubre el progreso general, no solo defectos críticos."
+        "explicacion": "Incorrecto. La reunión presencial no satisface la disponibilidad asíncrona descrita."
       },
       {
-        "texto": "El presupuesto del proyecto",
+        "texto": "No comunicar el estado hasta que todas las pruebas terminen",
         "correcta": false,
-        "explicacion": "No. El presupuesto general no es el foco del informe de avance de la prueba."
+        "explicacion": "Incorrecto. La comunicación durante la prueba apoya el control."
+      },
+      {
+        "texto": "Entregar exclusivamente el código fuente sin información de prueba",
+        "correcta": false,
+        "explicacion": "Incorrecto. El código no comunica por sí solo el estado de prueba."
       }
-    ]
+    ],
+    "nota": "El syllabus contempla cuadros de mando y documentación en línea; la comunicación se adapta a la audiencia."
   },
   {
     "id": "ctfl-e09-q38",

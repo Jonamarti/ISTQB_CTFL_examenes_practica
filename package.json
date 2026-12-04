@@ -9,8 +9,10 @@
     "validar": "quiz-validar --tema tema/ctfl --cobertura capitulo,nivel",
     "construir": "quiz-construir --tema tema/ctfl --salida web/ctfl && node scripts/copiar-indice.js",
     "humo": "quiz-humo web/ctfl",
-    "build": "npm run generar-txt && npm run blueprint && npm run validar && npm run construir",
-    "test": "npm run build && npm run humo"
+    "build": "npm run generar-txt && npm run validar-txt && npm run blueprint && npm run validar-tecnicas && npm run validar && npm run construir",
+    "test": "npm run build && npm run humo",
+    "validar-tecnicas": "node --test scripts/tecnicas-caja-negra.test.js scripts/tecnicas-decision-estados.test.js scripts/gestion-pruebas.test.js",
+    "validar-txt": "node scripts/validar-txt.js"
   },
   "license": "MIT",
   "dependencies": {

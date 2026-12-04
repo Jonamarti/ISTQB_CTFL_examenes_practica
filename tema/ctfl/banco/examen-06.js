@@ -613,232 +613,234 @@
   },
   {
     "id": "ctfl-e06-q20",
-    "enunciado": "Un programa de fidelidad otorga puntos de 100 a 500 inclusive. Aplicando partición de equivalencia, ¿cuál es el conjunto MÍNIMO de valores de prueba?",
+    "enunciado": "Un campo de puntos de fidelidad recibe cualquier número entero como entrada, sin límites adicionales. El sistema distingue tres resultados: menor que 100, válido de 100 a 500 inclusive y mayor que 500. ¿Cuál es el conjunto mínimo que consigue el 100 % de cobertura con particiones de equivalencia?",
     "facetas": {
       "capitulo": "cap4",
       "nivel": "K3"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §4.2.1, p. 47; FL-4.2.1 (K3).",
     "origen": "autorada",
-    "nota": "Particiones: <100→99, 100-500→100 y 500, >500→501",
+    "nota": "PE: 99, 300, 501; un representante por cada una de las tres particiones.",
     "opciones": [
-      {
-        "texto": "100, 101, 499, 500",
-        "correcta": false,
-        "explicacion": "No. Faltan la inválida inferior (99) y la inválida superior (501)."
-      },
-      {
-        "texto": "99, 100, 500, 501",
-        "correcta": true,
-        "explicacion": "Correcto. Un valor por partición: inválida inferior (99), válida con sus límites (100 y 500) e inválida superior (501)."
-      },
       {
         "texto": "100, 500",
         "correcta": false,
-        "explicacion": "No. Sólo cubre la partición válida y omite las particiones inválidas."
+        "explicacion": "Incorrecto. Ambos valores pertenecen a la partición válida; faltan las dos particiones inválidas."
       },
       {
-        "texto": "99, 100, 101, 499, 500, 501",
+        "texto": "99, 300, 501",
+        "correcta": true,
+        "explicacion": "Correcto. Las tres particiones están representadas por 99, 300 y 501, respectivamente. Basta un representante por partición; tres valores son necesarios y suficientes."
+      },
+      {
+        "texto": "99, 100, 500, 501",
         "correcta": false,
-        "explicacion": "No. Ese es el AVF de 3 valores; para partición de equivalencia basta un representante por clase."
+        "explicacion": "Incorrecto. Cubre las tres particiones, pero usa 4 valores; no es mínimo. Este conjunto corresponde al AVF-2 para el dominio indicado."
+      },
+      {
+        "texto": "99, 300",
+        "correcta": false,
+        "explicacion": "Incorrecto. Cubre la partición inferior y la válida, pero no la partición superior."
       }
     ]
   },
   {
     "id": "ctfl-e06-q21",
-    "enunciado": "Para el mismo rango (100-500) aplicando análisis del valor frontera de 2 valores, ¿qué valores se deben probar?",
+    "enunciado": "Un campo de puntos de fidelidad recibe cualquier número entero como entrada, sin límites adicionales. El sistema distingue tres resultados: menor que 100, válido de 100 a 500 inclusive y mayor que 500. ¿Cuál es el conjunto mínimo que consigue el 100 % de cobertura con análisis del valor frontera de 2 valores (AVF-2)?",
     "facetas": {
       "capitulo": "cap4",
       "nivel": "K3"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §4.2.2, p. 48; FL-4.2.2 (K3). Contraste: modelo B, Answers v1.6, pregunta 21, p. 25.",
     "origen": "autorada",
-    "nota": "AVF 2 valores: 99,100 y 500,501",
+    "nota": "AVF-2: 99, 100, 500, 501; todos los valores frontera.",
     "opciones": [
       {
-        "texto": "99, 100, 101, 499, 500, 501",
+        "texto": "99, 300, 501",
         "correcta": false,
-        "explicacion": "No. Eso corresponde al AVF de 3 valores."
+        "explicacion": "Incorrecto. Un representante por partición basta para PE, pero no cubre los valores frontera 100, 500."
       },
       {
-        "texto": "99, 100, 500",
+        "texto": "99, 100, 300, 500, 501",
         "correcta": false,
-        "explicacion": "No. Falta el 501, el vecino exterior de la frontera superior."
+        "explicacion": "Incorrecto. Cubre todas las fronteras, pero 300 es un valor interior innecesario; no es un conjunto mínimo."
       },
       {
         "texto": "99, 100, 500, 501",
         "correcta": true,
-        "explicacion": "Correcto. AVF de 2 valores: justo fuera y límite de cada frontera: (99, 100) y (500, 501)."
+        "explicacion": "Correcto. Los valores frontera de las tres particiones son 99, 100, 500, 501. El AVF-2 cubre todos esos elementos sin repetirlos."
       },
       {
         "texto": "100, 101, 499, 500",
         "correcta": false,
-        "explicacion": "No. Son los valores interiores; faltan los inmediatamente exteriores 99 y 501."
+        "explicacion": "Incorrecto. Faltan valores frontera del dominio: 99, 501."
       }
     ]
   },
   {
     "id": "ctfl-e06-q22",
-    "enunciado": "Para el rango 100-500 y aplicando análisis del valor frontera de 3 valores, ¿cuál es el conjunto de valores?",
+    "enunciado": "Un campo de puntos de fidelidad recibe cualquier número entero como entrada, sin límites adicionales. El sistema distingue tres resultados: menor que 100, válido de 100 a 500 inclusive y mayor que 500. ¿Cuál es el conjunto mínimo que consigue el 100 % de cobertura con análisis del valor frontera de 3 valores (AVF-3)?",
     "facetas": {
       "capitulo": "cap4",
       "nivel": "K3"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §4.2.2, p. 48; FL-4.2.2 (K3). Contraste: modelo B, Answers v1.6, pregunta 21, p. 25.",
     "origen": "autorada",
-    "nota": "AVF 3 valores: 99,100,101 y 499,500,501",
+    "nota": "AVF-3: 98, 99, 100, 101, 499, 500, 501, 502; valores frontera y sus vecinos dentro del dominio.",
     "opciones": [
       {
-        "texto": "99, 101, 499, 501",
+        "texto": "99, 100, 101, 499, 500, 501",
         "correcta": false,
-        "explicacion": "No. Omite los límites 100 y 500, que son esenciales en la frontera."
+        "explicacion": "Incorrecto. Se han tomado vecinos de los dos límites válidos, pero faltan estos elementos de cobertura: 98, 502."
       },
       {
         "texto": "99, 100, 500, 501",
         "correcta": false,
-        "explicacion": "No. Ese es el AVF de 2 valores."
+        "explicacion": "Incorrecto. Sólo cubre el AVF-2; faltan los vecinos 98, 101, 499, 502."
       },
       {
-        "texto": "100, 499",
+        "texto": "100, 101, 499, 500",
         "correcta": false,
-        "explicacion": "No. Solo dos valores sin los vecinos de los límites."
+        "explicacion": "Incorrecto. Sólo usa valores de la partición válida; faltan 98, 99, 501, 502."
       },
       {
-        "texto": "99, 100, 101, 499, 500, 501",
+        "texto": "98, 99, 100, 101, 499, 500, 501, 502",
         "correcta": true,
-        "explicacion": "Correcto. AVF de 3 valores: límite-1, límite y límite+1 por frontera: (99,100,101) y (499,500,501)."
+        "explicacion": "Correcto. Los valores frontera son 99, 100, 500, 501. Para cada uno se incluyen también sus vecinos inmediatos que pertenezcan al dominio; la unión sin duplicados es 98, 99, 100, 101, 499, 500, 501, 502."
       }
     ]
   },
   {
     "id": "ctfl-e06-q23",
-    "enunciado": "El acceso VIP de un hotel depende de dos condiciones booleanas: \"tiene reserva\" y \"es huésped VIP\". ¿Cuántas reglas tiene la tabla de decisión completa?",
+    "enunciado": "Un hotel evalúa el acceso a sus instalaciones. Condiciones (en este orden): reserva, huésped VIP. V = verdadero, F = falso, - = condición irrelevante. Reglas factibles de la tabla: R1: VV → acceso VIP; R2: VF → acceso normal; R3: FV → verificar reserva; R4: FF → denegar. Las combinaciones no representadas son inviables. Para el vector FV, ¿cuál es la acción esperada del caso de prueba?",
     "facetas": {
       "capitulo": "cap4",
       "nivel": "K3"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §4.2.3, pp. 48–49; FL-4.2.3 (K3).",
     "origen": "autorada",
-    "nota": "2 × 2 = 4 reglas",
+    "nota": "Reglas factibles: 4. ",
     "opciones": [
       {
-        "texto": "4",
+        "texto": "denegar",
+        "correcta": false,
+        "explicacion": "Incorrecto. FV satisface R3, cuya acción es «verificar reserva»."
+      },
+      {
+        "texto": "acceso VIP",
+        "correcta": false,
+        "explicacion": "Incorrecto. FV satisface R3, cuya acción es «verificar reserva»."
+      },
+      {
+        "texto": "acceso normal",
+        "correcta": false,
+        "explicacion": "Incorrecto. FV satisface R3, cuya acción es «verificar reserva»."
+      },
+      {
+        "texto": "verificar reserva",
         "correcta": true,
-        "explicacion": "Correcto. Reglas = 2 × 2 = 4 combinaciones de las dos condiciones booleanas."
-      },
-      {
-        "texto": "6",
-        "correcta": false,
-        "explicacion": "No. 6 no resulta del producto de dos condiciones booleanas."
-      },
-      {
-        "texto": "8",
-        "correcta": false,
-        "explicacion": "No. 8 correspondería a tres condiciones (2^3)."
-      },
-      {
-        "texto": "2",
-        "correcta": false,
-        "explicacion": "No. 2 es el número de condiciones, no de reglas."
+        "explicacion": "Correcto. FV satisface R3, cuya acción es «verificar reserva»."
       }
     ]
   },
   {
     "id": "ctfl-e06-q24",
-    "enunciado": "Una cuenta de streaming puede estar [Activa], [Pausada] o [Cancelada]. Las acciones posibles son pausar, reanudar y cancelar (desde los estados activos). ¿Cuántas transiciones válidas hay?",
+    "enunciado": "Cuenta de streaming. Estados: Activa, Pausada, Cancelada. Estado inicial: Activa; cada caso nuevo comienza en él. Transiciones válidas (origen — evento → destino): Activa — pausar → Pausada; Pausada — reanudar → Activa; Activa — cancelar → Cancelada; Pausada — cancelar → Cancelada. No existen otras transiciones válidas. ¿Qué secuencia de eventos válida logra la mayor cobertura de transiciones válidas únicas?",
     "facetas": {
       "capitulo": "cap4",
       "nivel": "K3"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §4.2.4, pp. 49–50; FL-4.2.4 (K3).",
     "origen": "autorada",
-    "nota": "Activa→Pausada, Pausada→Activa, Activa→Cancelada, Pausada→Cancelada = 4",
+    "nota": "Contar transiciones válidas únicas, no eventos repetidos. Total en el modelo: 4.",
     "opciones": [
       {
-        "texto": "3",
+        "texto": "pausar, cancelar",
         "correcta": false,
-        "explicacion": "No. Tres transiciones dejarían fuera un estado o una acción."
+        "explicacion": "Incorrecto. La secuencia practica 2 de 4 transiciones válidas distintas. La mayor cobertura disponible es 3/4."
       },
       {
-        "texto": "4",
+        "texto": "pausar, reanudar, pausar",
+        "correcta": false,
+        "explicacion": "Incorrecto. La secuencia practica 2 de 4 transiciones válidas distintas. La mayor cobertura disponible es 3/4."
+      },
+      {
+        "texto": "cancelar",
+        "correcta": false,
+        "explicacion": "Incorrecto. La secuencia practica 1 de 4 transiciones válidas distintas. La mayor cobertura disponible es 3/4."
+      },
+      {
+        "texto": "pausar, reanudar, cancelar",
         "correcta": true,
-        "explicacion": "Correcto. Transiciones válidas: Activa→Pausada, Pausada→Activa, Activa→Cancelada y Pausada→Cancelada: 4."
-      },
-      {
-        "texto": "5",
-        "correcta": false,
-        "explicacion": "No. No hay una quinta transición: una cuenta cancelada no se puede reactivar ni pausar."
-      },
-      {
-        "texto": "6",
-        "correcta": false,
-        "explicacion": "No. Eso asumiría conexiones entre los tres estados en ambos sentidos, incluidas las de una cuenta cancelada."
+        "explicacion": "Correcto. La secuencia practica 3 de 4 transiciones válidas distintas. La mayor cobertura disponible es 3/4."
       }
     ]
   },
   {
     "id": "ctfl-e06-q25",
-    "enunciado": "¿Qué se necesita para alcanzar el 100 % de cobertura de sentencia en un conjunto de pruebas?",
+    "enunciado": "Una sentencia calcula a / b. Una prueba la ejecuta con b = 2. ¿Qué demuestra esa ejecución respecto a la cobertura de sentencia?",
     "facetas": {
       "capitulo": "cap4",
       "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §4.3.1, p. 51; FL-4.3.1 (K2).",
     "origen": "autorada",
     "opciones": [
       {
-        "texto": "Probar todos los valores de las particiones",
-        "correcta": false,
-        "explicacion": "No. Se refiere a datos de entrada, no a la estructura del código."
-      },
-      {
-        "texto": "Ejecutar únicamente las ramas de error",
-        "correcta": false,
-        "explicacion": "No. Deben ejecutarse también las sentencias de las ramas normales."
-      },
-      {
-        "texto": "Ejecutar cada sentencia ejecutable del código al menos una vez",
+        "texto": "Que la sentencia fue practicada, no que sea correcta para todo b",
         "correcta": true,
-        "explicacion": "Correcto. La cobertura de sentencia se alcanza cuando cada línea ejecutable se recorre al menos en una ejecución."
+        "explicacion": "Correcto. La sentencia cuenta como practicada; la cobertura no demuestra ausencia de defectos dependientes de datos."
       },
       {
-        "texto": "Probar todos los caminos posibles del programa",
+        "texto": "Que se han cubierto todos los valores de b",
         "correcta": false,
-        "explicacion": "No. Eso es más exigente que la cobertura de sentencia."
+        "explicacion": "Incorrecto. Sólo se ha usado un valor de b."
+      },
+      {
+        "texto": "Que el programa no tiene defectos",
+        "correcta": false,
+        "explicacion": "Incorrecto. Ejecutar una sentencia no garantiza detectar todos sus defectos."
+      },
+      {
+        "texto": "Que se ha practicado una división por cero",
+        "correcta": false,
+        "explicacion": "Incorrecto. El denominador es 2, no 0."
       }
-    ]
+    ],
+    "nota": "La sentencia cuenta como practicada; la cobertura no demuestra ausencia de defectos dependientes de datos."
   },
   {
     "id": "ctfl-e06-q26",
-    "enunciado": "Si un conjunto de pruebas alcanza el 100 % de cobertura de rama, ¿qué afirmación es correcta?",
+    "enunciado": "Un grafo contiene transferencias incondicionales además de las salidas de decisiones. ¿Cuáles son los elementos de cobertura de rama?",
     "facetas": {
       "capitulo": "cap4",
       "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §4.3.2, p. 51; FL-4.3.2 (K2).",
     "origen": "autorada",
     "opciones": [
       {
-        "texto": "Es posible que ninguna sentencia se haya ejecutado",
+        "texto": "Sólo las salidas verdaderas",
         "correcta": false,
-        "explicacion": "No. Ambas ramas de una decisión contienen sentencias; deben haberse ejecutado."
+        "explicacion": "Incorrecto. Se omiten otras ramas."
       },
       {
-        "texto": "Se habrá probado exactamente la mitad de las sentencias",
-        "correcta": false,
-        "explicacion": "No. No existe una proporción fija entre ambas métricas."
-      },
-      {
-        "texto": "Equivale a no haber probado el código",
-        "correcta": false,
-        "explicacion": "No. 100 % de rama es una cobertura estructural exigente."
-      },
-      {
-        "texto": "También se habrán ejecutado todas las sentencias",
+        "texto": "Todas las transferencias de control del grafo, condicionales e incondicionales",
         "correcta": true,
-        "explicacion": "Correcto. Recorrer el resultado verdadero y falso de cada decisión ejecuta toda sentencia: la cobertura de rama subsume a la de sentencia."
+        "explicacion": "Correcto. CTFL define rama como transferencia entre nodos del grafo de flujo de control."
+      },
+      {
+        "texto": "Sólo las salidas falsas",
+        "correcta": false,
+        "explicacion": "Incorrecto. Se omiten otras ramas."
+      },
+      {
+        "texto": "Sólo las sentencias de asignación",
+        "correcta": false,
+        "explicacion": "Incorrecto. Las asignaciones son sentencias, no la definición de rama."
       }
-    ]
+    ],
+    "nota": "CTFL define rama como transferencia entre nodos del grafo de flujo de control."
   },
   {
     "id": "ctfl-e06-q27",
@@ -1103,7 +1105,7 @@
       "capitulo": "cap5",
       "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §5.2.2, pp. 65–66; FL-5.2.2 (K2).",
     "origen": "autorada",
     "varianteDe": "cual-de-las-siguientes-es-una-amenaza-al-producto-riesgo-de-",
     "opciones": [
@@ -1131,101 +1133,102 @@
   },
   {
     "id": "ctfl-e06-q36",
-    "enunciado": "Se estima una tarea con O=2, M=5 y P=14. ¿Cuál es la estimación por el método de tres puntos?",
+    "enunciado": "Los datos de proyectos comparables indican una proporción de esfuerzo de desarrollo a prueba de 4:3. En el nuevo proyecto se estiman 240 horas-persona de desarrollo. Aplicando la estimación basada en proporciones, ¿cuántas horas-persona de prueba se estiman?",
     "facetas": {
       "capitulo": "cap5",
       "nivel": "K3"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §5.1.4, pp. 61–62; FL-5.1.4 (K3).",
     "origen": "autorada",
-    "nota": "E = (2 + 4×5 + 14)/6 = (2+20+14)/6 = 36/6 = 6",
+    "nota": "Esfuerzo de prueba = 240 × 3/4 = 180 horas-persona.",
     "opciones": [
       {
-        "texto": "5",
+        "texto": "60",
         "correcta": false,
-        "explicacion": "No. El 5 es el valor \"más probable\"; la fórmula pondera también lo optimista y lo pesimista."
+        "explicacion": "Incorrecto. El resultado 60 no corresponde al procedimiento indicado. Esfuerzo de prueba = 240 × 3/4 = 180 horas-persona."
       },
       {
-        "texto": "6",
+        "texto": "80",
+        "correcta": false,
+        "explicacion": "Incorrecto. El resultado 80 no corresponde al procedimiento indicado. Esfuerzo de prueba = 240 × 3/4 = 180 horas-persona."
+      },
+      {
+        "texto": "180",
         "correcta": true,
-        "explicacion": "Correcto. E = (O + 4M + P)/6 = (2 + 20 + 14)/6 = 36/6 = 6."
+        "explicacion": "Correcto. Esfuerzo de prueba = 240 × 3/4 = 180 horas-persona."
       },
       {
-        "texto": "7",
+        "texto": "320",
         "correcta": false,
-        "explicacion": "No. 7 no resulta de dividir 36 entre 6."
-      },
-      {
-        "texto": "8",
-        "correcta": false,
-        "explicacion": "No. Eso correspondería a otra combinación de pesos."
+        "explicacion": "Incorrecto. El resultado 320 no corresponde al procedimiento indicado. Esfuerzo de prueba = 240 × 3/4 = 180 horas-persona."
       }
     ]
   },
   {
     "id": "ctfl-e06-q37",
-    "enunciado": "Con los mismos datos (O=2, M=5, P=14), ¿cuál es la desviación estándar?",
+    "enunciado": "Se aplica priorización basada en cobertura adicional (mayor número de requisitos aún no cubiertos primero). Casos: A: cubre {1, 2, 3, 4}, sin dependencias; B: cubre {2, 3, 4, 5}, sin dependencias; C: cubre {5, 6}, sin dependencias; D: cubre {1, 7}, sin dependencias. Casos ya ejecutados: A. Todos los recursos están disponibles; sólo pueden ejecutarse casos pendientes cuyas dependencias ya se hayan ejecutado. ¿Qué caso debe ejecutarse a continuación?",
     "facetas": {
       "capitulo": "cap5",
       "nivel": "K3"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §5.1.5, pp. 62–63; FL-5.1.5 (K3).",
     "origen": "autorada",
-    "nota": "SD = (14-2)/6 = 12/6 = 2",
+    "nota": "C tiene 2 requisitos adicionales; el máximo entre los casos disponibles es 2 (C).",
     "opciones": [
       {
-        "texto": "4",
+        "texto": "A",
         "correcta": false,
-        "explicacion": "No. 4 no resulta de 12/6."
+        "explicacion": "Incorrecto. A ya se ejecutó y no está pendiente."
       },
       {
-        "texto": "6",
+        "texto": "B",
         "correcta": false,
-        "explicacion": "No. 6 es la estimación esperada E, no la desviación."
+        "explicacion": "Incorrecto. B tiene 1 requisitos adicionales; el máximo entre los casos disponibles es 2 (C)."
       },
       {
-        "texto": "2",
+        "texto": "C",
         "correcta": true,
-        "explicacion": "Correcto. Desviación estándar = (P - O)/6 = (14 - 2)/6 = 12/6 = 2."
+        "explicacion": "Correcto. C tiene 2 requisitos adicionales; el máximo entre los casos disponibles es 2 (C)."
       },
       {
-        "texto": "3",
+        "texto": "D",
         "correcta": false,
-        "explicacion": "No. Equivale a dividir 18 entre 6; la fórmula usa (P - O)."
+        "explicacion": "Incorrecto. D tiene 1 requisitos adicionales; el máximo entre los casos disponibles es 2 (C)."
       }
     ]
   },
   {
     "id": "ctfl-e06-q38",
-    "enunciado": "Según la pirámide de pruebas, ¿qué relación de cantidad y velocidad guardan las pruebas unitarias respecto a las pruebas E2E?",
+    "enunciado": "Un equipo automatiza pruebas de rendimiento para medir el producto frente a objetivos técnicos de respuesta. ¿Qué cuadrante del modelo del syllabus describe mejor estas pruebas?",
     "facetas": {
       "capitulo": "cap5",
       "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §5.1.7, pp. 63–64; FL-5.1.7 (K2).",
     "origen": "autorada",
     "opciones": [
       {
-        "texto": "Las E2E son más numerosas",
+        "texto": "Q2: negocio, apoya al equipo",
         "correcta": false,
-        "explicacion": "No. Es al contrario: las E2E son las menos numerosas."
+        "explicacion": "Incorrecto. Q2 guía el desarrollo con criterios y ejemplos de negocio."
       },
       {
-        "texto": "Hay la misma cantidad",
+        "texto": "Q1: tecnología, apoya al equipo",
         "correcta": false,
-        "explicacion": "No. La pirámide indica proporciones muy distintas."
+        "explicacion": "Incorrecto. Q1 se centra en componentes e integración de componentes."
       },
       {
-        "texto": "Las unitarias son más lentas",
-        "correcta": false,
-        "explicacion": "No. Las unitarias son las más rápidas de la base."
-      },
-      {
-        "texto": "Son mucho más numerosas y rápidas de ejecutar",
+        "texto": "Q4: tecnología, critica al producto",
         "correcta": true,
-        "explicacion": "Correcto. En la base de la pirámide hay muchas pruebas unitarias, baratas y rápidas; en la cúspide, pocas E2E lentas."
+        "explicacion": "Correcto. Q4 incluye pruebas no funcionales excepto usabilidad, orientadas a tecnología y evaluación del producto."
+      },
+      {
+        "texto": "Q3: negocio, critica al producto",
+        "correcta": false,
+        "explicacion": "Incorrecto. Q3 incluye usabilidad, exploración y aceptación de usuario."
       }
-    ]
+    ],
+    "nota": "Q4 incluye pruebas no funcionales excepto usabilidad, orientadas a tecnología y evaluación del producto."
   },
   {
     "id": "ctfl-e06-q39",
@@ -1234,7 +1237,7 @@
       "capitulo": "cap5",
       "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §5.3.2, p. 69; FL-5.3.2 (K2).",
     "origen": "autorada",
     "opciones": [
       {

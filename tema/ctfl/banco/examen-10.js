@@ -583,233 +583,235 @@
   },
   {
     "id": "ctfl-e10-q19",
-    "enunciado": "¿A qué categoría de técnicas pertenece la cobertura de rama?",
+    "enunciado": "¿A qué familia de técnicas pertenece la prueba de rama?",
     "facetas": {
       "capitulo": "cap4",
       "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §4.1, p. 46; FL-4.1.1 (K2).",
     "origen": "autorada",
     "opciones": [
       {
         "texto": "Caja negra",
         "correcta": false,
-        "explicacion": "No. La caja negra se basa en la especificación."
-      },
-      {
-        "texto": "Basada en la experiencia",
-        "correcta": false,
-        "explicacion": "No. Se apoya en la estructura interna del código."
+        "explicacion": "Incorrecto. La caja negra deriva pruebas de la especificación sin usar la estructura interna."
       },
       {
         "texto": "Caja blanca",
         "correcta": true,
-        "explicacion": "Correcto. La cobertura de rama es una técnica de caja blanca que se basa en la estructura interna del código (los resultados de las decisiones)."
+        "explicacion": "Correcto. La prueba de rama usa la estructura interna del código y su flujo de control."
       },
       {
-        "texto": "Colaborativa",
+        "texto": "Basada en la experiencia",
         "correcta": false,
-        "explicacion": "No. Las colaborativas (ATDD) acuerdan comportamiento, no miden estructura."
+        "explicacion": "Incorrecto. La experiencia no es su base definitoria."
+      },
+      {
+        "texto": "Basada en la colaboración",
+        "correcta": false,
+        "explicacion": "Incorrecto. La colaboración es otro enfoque de diseño de pruebas."
       }
-    ]
+    ],
+    "nota": "La prueba de rama usa la estructura interna del código y su flujo de control."
   },
   {
     "id": "ctfl-e10-q20",
-    "enunciado": "Un sistema de sensores acepta lecturas de -50 a 50 inclusive. Aplicando partición de equivalencia, ¿cuál es el conjunto MÍNIMO de valores de prueba?",
+    "enunciado": "Un campo de lecturas de un sensor recibe cualquier número entero como entrada, sin límites adicionales. El sistema distingue tres resultados: menor que -50, válido de -50 a 50 inclusive y mayor que 50. ¿Cuál es el conjunto mínimo que consigue el 100 % de cobertura con particiones de equivalencia?",
     "facetas": {
       "capitulo": "cap4",
       "nivel": "K3"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §4.2.1, p. 47; FL-4.2.1 (K3).",
     "origen": "autorada",
-    "nota": "Particiones: <-50→-51, -50 a 50→-50 y 50, >50→51",
+    "nota": "PE: -51, 0, 51; un representante por cada una de las tres particiones.",
     "opciones": [
-      {
-        "texto": "-50, 0, 50",
-        "correcta": false,
-        "explicacion": "No. El 0 es redundante si la partición válida se representa con sus límites."
-      },
-      {
-        "texto": "-51, -50, 0, 50, 51",
-        "correcta": false,
-        "explicacion": "No. El 0 es de más en el conjunto mínimo."
-      },
       {
         "texto": "-50, 50",
         "correcta": false,
-        "explicacion": "No. Cubre la válida pero omite las inválidas."
+        "explicacion": "Incorrecto. Ambos valores pertenecen a la partición válida; faltan las dos particiones inválidas."
+      },
+      {
+        "texto": "-51, 0, 51",
+        "correcta": true,
+        "explicacion": "Correcto. Las tres particiones están representadas por -51, 0 y 51, respectivamente. Basta un representante por partición; tres valores son necesarios y suficientes."
       },
       {
         "texto": "-51, -50, 50, 51",
-        "correcta": true,
-        "explicacion": "Correcto. Partición de equivalencia: inválida inferior (-51), válida con sus límites (-50 y 50) e inválida superior (51)."
+        "correcta": false,
+        "explicacion": "Incorrecto. Cubre las tres particiones, pero usa 4 valores; no es mínimo. Este conjunto corresponde al AVF-2 para el dominio indicado."
+      },
+      {
+        "texto": "-51, 0",
+        "correcta": false,
+        "explicacion": "Incorrecto. Cubre la partición inferior y la válida, pero no la partición superior."
       }
     ]
   },
   {
     "id": "ctfl-e10-q21",
-    "enunciado": "Para el rango de sensores (-50 a 50), aplicando AVF de 2 valores, ¿cuáles son los valores a probar?",
+    "enunciado": "Un campo de lecturas de un sensor recibe cualquier número entero como entrada, sin límites adicionales. El sistema distingue tres resultados: menor que -50, válido de -50 a 50 inclusive y mayor que 50. ¿Cuál es el conjunto mínimo que consigue el 100 % de cobertura con análisis del valor frontera de 2 valores (AVF-2)?",
     "facetas": {
       "capitulo": "cap4",
       "nivel": "K3"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §4.2.2, p. 48; FL-4.2.2 (K3). Contraste: modelo B, Answers v1.6, pregunta 21, p. 25.",
     "origen": "autorada",
-    "nota": "AVF 2 valores: -51,-50 y 50,51",
+    "nota": "AVF-2: -51, -50, 50, 51; todos los valores frontera.",
     "opciones": [
+      {
+        "texto": "-51, 0, 51",
+        "correcta": false,
+        "explicacion": "Incorrecto. Un representante por partición basta para PE, pero no cubre los valores frontera -50, 50."
+      },
+      {
+        "texto": "-51, -50, 0, 50, 51",
+        "correcta": false,
+        "explicacion": "Incorrecto. Cubre todas las fronteras, pero 0 es un valor interior innecesario; no es un conjunto mínimo."
+      },
       {
         "texto": "-51, -50, 50, 51",
         "correcta": true,
-        "explicacion": "Correcto. AVF de 2 valores: justo fuera y límite de cada frontera: (-51,-50) y (50,51)."
+        "explicacion": "Correcto. Los valores frontera de las tres particiones son -51, -50, 50, 51. El AVF-2 cubre todos esos elementos sin repetirlos."
       },
       {
         "texto": "-50, -49, 49, 50",
         "correcta": false,
-        "explicacion": "No. Son valores interiores; faltan los exteriores (-51 y 51)."
-      },
-      {
-        "texto": "-51, -50, -49, 49, 50, 51",
-        "correcta": false,
-        "explicacion": "No. Ese es el AVF de 3 valores."
-      },
-      {
-        "texto": "-50, 50, 51",
-        "correcta": false,
-        "explicacion": "No. Falta el -51, el vecino exterior de la frontera inferior."
+        "explicacion": "Incorrecto. Faltan valores frontera del dominio: -51, 51."
       }
     ]
   },
   {
     "id": "ctfl-e10-q22",
-    "enunciado": "Para el rango -50 a 50, aplicando AVF de 3 valores, ¿cuál es el conjunto MÍNIMO?",
+    "enunciado": "Un campo de lecturas de un sensor recibe cualquier número entero como entrada, sin límites adicionales. El sistema distingue tres resultados: menor que -50, válido de -50 a 50 inclusive y mayor que 50. ¿Cuál es el conjunto mínimo que consigue el 100 % de cobertura con análisis del valor frontera de 3 valores (AVF-3)?",
     "facetas": {
       "capitulo": "cap4",
       "nivel": "K3"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §4.2.2, p. 48; FL-4.2.2 (K3). Contraste: modelo B, Answers v1.6, pregunta 21, p. 25.",
     "origen": "autorada",
-    "nota": "AVF 3 valores: -51,-50,-49 y 49,50,51",
+    "nota": "AVF-3: -52, -51, -50, -49, 49, 50, 51, 52; valores frontera y sus vecinos dentro del dominio.",
     "opciones": [
+      {
+        "texto": "-51, -50, -49, 49, 50, 51",
+        "correcta": false,
+        "explicacion": "Incorrecto. Se han tomado vecinos de los dos límites válidos, pero faltan estos elementos de cobertura: -52, 52."
+      },
       {
         "texto": "-51, -50, 50, 51",
         "correcta": false,
-        "explicacion": "No. Ese es el AVF de 2 valores; le faltan -49 y 49."
+        "explicacion": "Incorrecto. Sólo cubre el AVF-2; faltan los vecinos -52, -49, 49, 52."
       },
       {
         "texto": "-50, -49, 49, 50",
         "correcta": false,
-        "explicacion": "No. Le faltan los exteriores (-51 y 51)."
+        "explicacion": "Incorrecto. Sólo usa valores de la partición válida; faltan -52, -51, 51, 52."
       },
       {
-        "texto": "-52, -51, -50, 50, 51, 52",
-        "correcta": false,
-        "explicacion": "No. Los extremos -52 y 52 están fuera del rango inmediato de las fronteras."
-      },
-      {
-        "texto": "-51, -50, -49, 49, 50, 51",
+        "texto": "-52, -51, -50, -49, 49, 50, 51, 52",
         "correcta": true,
-        "explicacion": "Correcto. AVF de 3 valores: límite-1, límite y límite+1 por frontera: (-51,-50,-49) y (49,50,51)."
+        "explicacion": "Correcto. Los valores frontera son -51, -50, 50, 51. Para cada uno se incluyen también sus vecinos inmediatos que pertenezcan al dominio; la unión sin duplicados es -52, -51, -50, -49, 49, 50, 51, 52."
       }
     ]
   },
   {
     "id": "ctfl-e10-q23",
-    "enunciado": "Un sistema de suscripciones tiene 3 condiciones: \"Tiene tarjeta\" (sí/no), \"Cobertura premium\" (sí/no) y \"Región soportada\" (sí/no). ¿Cuántas reglas produce la tabla de decisión 100% cubierta?",
+    "enunciado": "Un servicio de suscripciones aplica una tabla minimizada. Condiciones (en este orden): tarjeta válida, premium, región soportada. V = verdadero, F = falso, - = condición irrelevante. Reglas factibles de la tabla: R1: --F → rechazar región; R2: F-V → solicitar tarjeta; R3: VVV → activar premium; R4: VFV → activar básico. Las combinaciones no representadas son inviables. Casos ya ejecutados (vectores en ese mismo orden): VVF, FVV, VFV. ¿Cuál de los siguientes vectores añadiría la cobertura de una regla aún no practicada?",
     "facetas": {
       "capitulo": "cap4",
       "nivel": "K3"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §4.2.3, pp. 48–49; FL-4.2.3 (K3).",
     "origen": "autorada",
-    "nota": "3 condiciones × 2 = 8 reglas",
+    "nota": "Reglas factibles: 4. Reglas ya cubiertas: R1, R2, R4.",
     "opciones": [
       {
-        "texto": "6",
-        "correcta": false,
-        "explicacion": "No. El número de reglas es el producto de los valores (2^3 = 8)."
-      },
-      {
-        "texto": "8",
+        "texto": "VVV",
         "correcta": true,
-        "explicacion": "Correcto. Reglas = 2 × 2 × 2 = 8 combinaciones únicas de las tres condiciones."
+        "explicacion": "Correcto. VVV practica R3, aún no cubierta."
       },
       {
-        "texto": "12",
+        "texto": "FVF",
         "correcta": false,
-        "explicacion": "No. 12 no resulta de combinar tres condiciones booleanas."
+        "explicacion": "Incorrecto. FVF practica R1, ya cubierta por los casos ejecutados."
       },
       {
-        "texto": "3",
+        "texto": "FFV",
         "correcta": false,
-        "explicacion": "No. 3 es el número de condiciones, no de reglas."
+        "explicacion": "Incorrecto. FFV practica R2, ya cubierta por los casos ejecutados."
+      },
+      {
+        "texto": "VFV",
+        "correcta": false,
+        "explicacion": "Incorrecto. VFV practica R4, ya cubierta por los casos ejecutados."
       }
     ]
   },
   {
     "id": "ctfl-e10-q24",
-    "enunciado": "Un sistema de incidencias tiene estados [Abierto], [EnProceso], [Resuelto] y [Cerrado]. Un ticket se abre, se asigna a un técnico y se resuelve. El técnico puede reabrir si el problema persiste. ¿Cuántas transiciones válidas básicas existen como mínimo?",
+    "enunciado": "Sistema de incidencias. Estados: Abierto, EnProceso, Resuelto, Cerrado. Estado inicial: Abierto; cada caso nuevo comienza en él. Transiciones válidas (origen — evento → destino): Abierto — asignar → EnProceso; EnProceso — resolver → Resuelto; Resuelto — reabrir → Abierto; Resuelto — cerrar → Cerrado. No existen otras transiciones válidas. Caso ejecutado: asignar, resolver, reabrir, asignar, resolver, cerrar. ¿Qué fracción de las transiciones válidas únicas cubre el caso?",
     "facetas": {
       "capitulo": "cap4",
       "nivel": "K3"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §4.2.4, pp. 49–50; FL-4.2.4 (K3).",
     "origen": "autorada",
-    "nota": "Abierto→EnProceso, EnProceso→Resuelto, EnProceso→Abierto, Resuelto→Cerrado = 4",
+    "nota": "Contar transiciones válidas únicas, no eventos repetidos. Total en el modelo: 4.",
     "opciones": [
       {
-        "texto": "5",
+        "texto": "3/4",
         "correcta": false,
-        "explicacion": "No. Según el flujo descrito, hay 4 transiciones: no hay reapertura desde Cerrado."
+        "explicacion": "Incorrecto. Se practican 4 de 4 transiciones válidas distintas; las repeticiones no incrementan la cobertura."
       },
       {
-        "texto": "4",
+        "texto": "2/4",
+        "correcta": false,
+        "explicacion": "Incorrecto. Se practican 4 de 4 transiciones válidas distintas; las repeticiones no incrementan la cobertura."
+      },
+      {
+        "texto": "4/4",
         "correcta": true,
-        "explicacion": "Correcto. Transiciones: Abierto→EnProceso, EnProceso→Resuelto, EnProceso→Abierto (reabrir si persiste) y Resuelto→Cerrado: 4."
+        "explicacion": "Correcto. Se practican 4 de 4 transiciones válidas distintas; las repeticiones no incrementan la cobertura."
       },
       {
-        "texto": "3",
+        "texto": "1/4",
         "correcta": false,
-        "explicacion": "No. Con 3 transiciones faltaría la de reapertura o alguna otra."
-      },
-      {
-        "texto": "6",
-        "correcta": false,
-        "explicacion": "No. Un ticket cerrado no se reabre (según el enunciado), por lo que no hay sexta transición."
+        "explicacion": "Incorrecto. Se practican 4 de 4 transiciones válidas distintas; las repeticiones no incrementan la cobertura."
       }
     ]
   },
   {
     "id": "ctfl-e10-q25",
-    "enunciado": "¿Qué cobertura es MÁS fuerte (subsume a la otra)?",
+    "enunciado": "¿Cuál es una limitación de la cobertura de rama del 100 %?",
     "facetas": {
       "capitulo": "cap4",
       "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §4.3.2, p. 51; FL-4.3.2 (K2).",
     "origen": "autorada",
     "varianteDe": "que-cobertura-es-mas-fuerte-subsume-a-la-otra",
     "opciones": [
       {
-        "texto": "Cobertura de rama",
+        "texto": "No puede alcanzar cobertura de sentencia completa",
+        "correcta": false,
+        "explicacion": "Incorrecto. El 100 % de rama garantiza el 100 % de sentencia."
+      },
+      {
+        "texto": "Sólo practica las ramas falsas",
+        "correcta": false,
+        "explicacion": "Incorrecto. Se practican todas las ramas condicionales."
+      },
+      {
+        "texto": "No garantiza haber recorrido todos los caminos posibles del código",
         "correcta": true,
-        "explicacion": "Correcto. La cobertura de rama exige probar ambos resultados de cada decisión y, al hacerlo, ejecuta todas las sentencias: subsume a la cobertura de sentencia."
+        "explicacion": "Correcto. Las combinaciones y secuencias de ramas que forman caminos pueden no haberse recorrido todas."
       },
       {
-        "texto": "Cobertura de sentencia",
+        "texto": "No practica las transferencias incondicionales",
         "correcta": false,
-        "explicacion": "No. La de sentencia es la más débil: no garantiza probar ambas ramas de cada decisión."
-      },
-      {
-        "texto": "Ambas son equivalentes",
-        "correcta": false,
-        "explicacion": "No. La de rama impone más condiciones."
-      },
-      {
-        "texto": "Depende del tamaño del programa",
-        "correcta": false,
-        "explicacion": "No. La relación de subsumption es un concepto técnico independiente del tamaño."
+        "explicacion": "Incorrecto. El 100 % de rama incluye las transferencias incondicionales."
       }
-    ]
+    ],
+    "nota": "Las combinaciones y secuencias de ramas que forman caminos pueden no haberse recorrido todas."
   },
   {
     "id": "ctfl-e10-q26",
@@ -877,35 +879,36 @@
   },
   {
     "id": "ctfl-e10-q28",
-    "enunciado": "¿Qué evalúa la cobertura de sentencia en un conjunto de pruebas?",
+    "enunciado": "Una misma sentencia ejecutable se ejecuta diez veces. ¿Cómo se cuenta en la cobertura de sentencia?",
     "facetas": {
       "capitulo": "cap4",
       "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §4.3.1, p. 51; FL-4.3.1 (K2).",
     "origen": "autorada",
     "opciones": [
       {
-        "texto": "El porcentaje de sentencias ejecutables del código que se ejecutaron al menos una vez",
+        "texto": "Como diez sentencias diferentes",
+        "correcta": false,
+        "explicacion": "Incorrecto. Se cuentan sentencias distintas, no el número de ejecuciones."
+      },
+      {
+        "texto": "Como cero si no falla",
+        "correcta": false,
+        "explicacion": "Incorrecto. La detección de un fallo no es necesaria para cubrir una sentencia."
+      },
+      {
+        "texto": "Como diez defectos",
+        "correcta": false,
+        "explicacion": "Incorrecto. La métrica no cuenta defectos."
+      },
+      {
+        "texto": "Como una sentencia practicada",
         "correcta": true,
-        "explicacion": "Correcto. La cobertura de sentencia mide cuántas sentencias ejecutables se recorrieron al menos una vez durante las pruebas."
-      },
-      {
-        "texto": "El porcentaje de ramas de decisión probadas",
-        "correcta": false,
-        "explicacion": "No. Eso es la cobertura de rama."
-      },
-      {
-        "texto": "El número total de defectos encontrados",
-        "correcta": false,
-        "explicacion": "No. La cobertura no mide defectos; mide ejecución de código."
-      },
-      {
-        "texto": "El porcentaje de requisitos cumplidos",
-        "correcta": false,
-        "explicacion": "No. Eso es cobertura de requisitos, no de sentencia."
+        "explicacion": "Correcto. La sentencia ya fue practicada; repetir su ejecución no añade otra sentencia cubierta."
       }
-    ]
+    ],
+    "nota": "La sentencia ya fue practicada; repetir su ejecución no añade otra sentencia cubierta."
   },
   {
     "id": "ctfl-e10-q29",
@@ -914,7 +917,7 @@
       "capitulo": "cap5",
       "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §5.2.2, pp. 65–66; FL-5.2.2 (K2).",
     "origen": "autorada",
     "varianteDe": "cual-de-los-siguientes-es-un-riesgo-de-proyecto",
     "opciones": [
@@ -942,117 +945,118 @@
   },
   {
     "id": "ctfl-e10-q30",
-    "enunciado": "¿Cuál de las siguientes es una métrica de avance de la prueba?",
+    "enunciado": "Según las categorías de métricas del apartado 5.3.1 del syllabus, ¿cuál es una métrica de cobertura?",
     "facetas": {
       "capitulo": "cap5",
-      "nivel": "K2"
+      "nivel": "K1"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §5.3.1, p. 68; FL-5.3.1 (K1).",
     "origen": "autorada",
     "varianteDe": "cual-de-las-siguientes-es-una-metrica-de-avance-de-la-prueba",
     "opciones": [
       {
-        "texto": "Número de defectos pendientes",
+        "texto": "Número de defectos abiertos",
         "correcta": false,
-        "explicacion": "No. Es una métrica de defectos."
-      },
-      {
-        "texto": "Cobertura de rama alcanzada",
-        "correcta": true,
-        "explicacion": "Correcto. La cobertura alcanzada y el porcentaje de casos ejecutados son métricas de avance de las actividades de prueba."
+        "explicacion": "Incorrecto. Es una métrica de defectos."
       },
       {
         "texto": "Disponibilidad del sistema",
         "correcta": false,
-        "explicacion": "No. Es una métrica de calidad de producto."
+        "explicacion": "Incorrecto. Es una métrica de calidad de producto."
       },
       {
-        "texto": "Tiempo medio de resolución de defectos",
+        "texto": "Cobertura de rama alcanzada",
+        "correcta": true,
+        "explicacion": "Correcto. Es una medida de cobertura de código."
+      },
+      {
+        "texto": "Horas-persona de prueba",
         "correcta": false,
-        "explicacion": "No. Es una métrica de eficiencia de la gestión de defectos, no de avance de la prueba."
+        "explicacion": "Incorrecto. Es una medida de esfuerzo de prueba."
       }
-    ]
+    ],
+    "nota": "Es una medida de cobertura de código."
   },
   {
     "id": "ctfl-e10-q31",
-    "enunciado": "Se estima una tarea con O=2, M=7 y P=12. ¿Cuál es la estimación por el método de tres puntos?",
+    "enunciado": "Para una tarea de prueba, las estimaciones optimista (a), más probable (m) y pesimista (b) son 2, 7 y 12 horas-persona, respectivamente. Hay 6 tareas independientes, cada una con esas mismas estimaciones, que se ejecutarán íntegramente. ¿Cuál es el esfuerzo total estimado en horas-persona con la versión ponderada de tres puntos?",
     "facetas": {
       "capitulo": "cap5",
       "nivel": "K3"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §5.1.4, pp. 61–62; FL-5.1.4 (K3).",
     "origen": "autorada",
-    "nota": "E = (2 + 4×7 + 12)/6 = (2+28+12)/6 = 42/6 = 7",
+    "nota": "E por tarea = (2 + 4 × 7 + 12)/6 = 7; esfuerzo total = 7 × 6 = 42 horas-persona.",
     "opciones": [
       {
-        "texto": "6",
-        "correcta": false,
-        "explicacion": "No. 6 no resulta de dividir 42 entre 6."
-      },
-      {
         "texto": "7",
+        "correcta": false,
+        "explicacion": "Incorrecto. El resultado 7 no corresponde al procedimiento indicado. E por tarea = (2 + 4 × 7 + 12)/6 = 7; esfuerzo total = 7 × 6 = 42 horas-persona."
+      },
+      {
+        "texto": "42",
         "correcta": true,
-        "explicacion": "Correcto. E = (O + 4M + P)/6 = (2 + 28 + 12)/6 = 42/6 = 7."
+        "explicacion": "Correcto. E por tarea = (2 + 4 × 7 + 12)/6 = 7; esfuerzo total = 7 × 6 = 42 horas-persona."
       },
       {
-        "texto": "8",
+        "texto": "36",
         "correcta": false,
-        "explicacion": "No. 8 no es el resultado de la fórmula."
+        "explicacion": "Incorrecto. El resultado 36 no corresponde al procedimiento indicado. E por tarea = (2 + 4 × 7 + 12)/6 = 7; esfuerzo total = 7 × 6 = 42 horas-persona."
       },
       {
-        "texto": "9",
+        "texto": "48",
         "correcta": false,
-        "explicacion": "No. 9 no surge de la fórmula de tres puntos."
+        "explicacion": "Incorrecto. El resultado 48 no corresponde al procedimiento indicado. E por tarea = (2 + 4 × 7 + 12)/6 = 7; esfuerzo total = 7 × 6 = 42 horas-persona."
       }
     ]
   },
   {
     "id": "ctfl-e10-q32",
-    "enunciado": "Con los mismos datos (O=2, M=7, P=12), ¿cuál es la desviación estándar?",
+    "enunciado": "Se aplica priorización basada en cobertura total (mayor número de requisitos cubiertos primero). Casos: A: cubre {1, 2, 3, 4, 5}, depende de B; B: cubre {2}, sin dependencias; C: cubre {1, 3, 6, 7}, sin dependencias; D: cubre {4, 5, 6}, sin dependencias. Casos ya ejecutados: B. Todos los recursos están disponibles; sólo pueden ejecutarse casos pendientes cuyas dependencias ya se hayan ejecutado. ¿Qué caso debe ejecutarse a continuación?",
     "facetas": {
       "capitulo": "cap5",
       "nivel": "K3"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §5.1.5, pp. 62–63; FL-5.1.5 (K3).",
     "origen": "autorada",
-    "nota": "SD = (12-2)/6 = 10/6 = 1,67",
+    "nota": "A tiene 5 requisitos cubiertos; el máximo entre los casos disponibles es 5 (A).",
     "opciones": [
       {
-        "texto": "1",
-        "correcta": false,
-        "explicacion": "No. 1 no resulta de dividir 10 entre 6."
-      },
-      {
-        "texto": "2",
-        "correcta": false,
-        "explicacion": "No. 2 no resulta de dividir 10 entre 6."
-      },
-      {
-        "texto": "1,67",
+        "texto": "A",
         "correcta": true,
-        "explicacion": "Correcto. Desviación estándar = (P - O)/6 = (12 - 2)/6 = 10/6 = 1,67."
+        "explicacion": "Correcto. A tiene 5 requisitos cubiertos; el máximo entre los casos disponibles es 5 (A)."
       },
       {
-        "texto": "3,33",
+        "texto": "B",
         "correcta": false,
-        "explicacion": "No. 3,33 surgiría de dividir P entre 3, no es la fórmula correcta."
+        "explicacion": "Incorrecto. B ya se ejecutó y no está pendiente."
+      },
+      {
+        "texto": "C",
+        "correcta": false,
+        "explicacion": "Incorrecto. C tiene 4 requisitos cubiertos; el máximo entre los casos disponibles es 5 (A)."
+      },
+      {
+        "texto": "D",
+        "correcta": false,
+        "explicacion": "Incorrecto. D tiene 3 requisitos cubiertos; el máximo entre los casos disponibles es 5 (A)."
       }
     ]
   },
   {
     "id": "ctfl-e10-q33",
-    "enunciado": "Según la pirámide de prueba, ¿qué tipo de pruebas se ubican en la cúspide y en MENOR cantidad?",
+    "enunciado": "En el modelo de pirámide con componente, integración y E2E, ¿qué pruebas suelen situarse en la capa superior y en menor cantidad?",
     "facetas": {
       "capitulo": "cap5",
-      "nivel": "K2"
+      "nivel": "K1"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §5.1.6, p. 63; FL-5.1.6 (K1).",
     "origen": "autorada",
     "opciones": [
       {
         "texto": "Pruebas E2E",
         "correcta": true,
-        "explicacion": "Correcto. En la cúspide de la pirámide están las pruebas de extremo a extremo (E2E), en menor cantidad por ser lentas y costosas."
+        "explicacion": "Correcto. Las pruebas E2E suelen ser complejas y más lentas, pero abarcan gran parte de la funcionalidad; suelen necesitarse menos."
       },
       {
         "texto": "Pruebas unitarias",
@@ -1067,73 +1071,75 @@
       {
         "texto": "Pruebas de API",
         "correcta": false,
-        "explicacion": "No. Las de API están en una capa intermedia, no en la cúspide."
+        "explicacion": "No. En esta variante se pregunta por pruebas E2E, que pueden utilizar interfaces diferentes, incluida una API; API no identifica por sí sola el nivel."
       }
     ]
   },
   {
     "id": "ctfl-e10-q34",
-    "enunciado": "¿Qué documento detalla los pasos, datos y resultados esperados para probar una condición específica?",
+    "enunciado": "Un responsable quiere documentar alcance, restricciones, riesgos, recursos, enfoque y calendario de las pruebas, así como comunicarlo a los implicados. ¿Qué producto de trabajo responde mejor a este objetivo?",
     "facetas": {
       "capitulo": "cap5",
       "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §5.1.1, p. 60; FL-5.1.1 (K2).",
     "origen": "autorada",
     "opciones": [
-      {
-        "texto": "Plan de prueba",
-        "correcta": false,
-        "explicacion": "No. El plan es el documento de planificación global."
-      },
-      {
-        "texto": "Caso de prueba",
-        "correcta": true,
-        "explicacion": "Correcto. Un caso de prueba especifica los pasos, los datos de entrada, las condiciones y los resultados esperados para verificar una condición concreta."
-      },
-      {
-        "texto": "Informe de compleción",
-        "correcta": false,
-        "explicacion": "No. Ese informe resume el cierre de las pruebas."
-      },
       {
         "texto": "Informe de defecto",
         "correcta": false,
-        "explicacion": "No. El informe de defecto describe un fallo, no los pasos de prueba."
+        "explicacion": "Incorrecto. Describe una anomalía individual."
+      },
+      {
+        "texto": "Plan de prueba",
+        "correcta": true,
+        "explicacion": "Correcto. El plan de prueba documenta objetivos, medios, enfoque y calendario y facilita la comunicación."
+      },
+      {
+        "texto": "Un caso de prueba",
+        "correcta": false,
+        "explicacion": "Incorrecto. Describe una prueba específica, no la planificación global."
+      },
+      {
+        "texto": "Informe de compleción de la prueba",
+        "correcta": false,
+        "explicacion": "Incorrecto. Resume una etapa finalizada."
       }
-    ]
+    ],
+    "nota": "El plan de prueba documenta objetivos, medios, enfoque y calendario y facilita la comunicación."
   },
   {
     "id": "ctfl-e10-q35",
-    "enunciado": "¿Qué significa \"mitigar\" un riesgo de prueba?",
+    "enunciado": "En un análisis cuantitativo, el nivel de un riesgo de producto es de 450 euros y su probabilidad es del 10 %. ¿Cuál es el impacto económico estimado si se materializa, en euros?",
     "facetas": {
       "capitulo": "cap5",
-      "nivel": "K2"
+      "nivel": "K1"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §5.2.1, pp. 65–66; FL-5.2.1 (K1).",
     "origen": "autorada",
     "opciones": [
       {
-        "texto": "Ignorarlo hasta que ocurra",
+        "texto": "45",
         "correcta": false,
-        "explicacion": "No. Ignorar un riesgo no es una respuesta válida."
+        "explicacion": "Incorrecto. El resultado 45 no corresponde al procedimiento indicado. Impacto = nivel/probabilidad = 450/0,1 = 4500 euros."
       },
       {
-        "texto": "Implementar acciones que reduzcan la probabilidad o el impacto del riesgo",
+        "texto": "4500",
         "correcta": true,
-        "explicacion": "Correcto. Mitigar implica tomar medidas (pruebas adicionales, más personal, mejor entorno) para reducir la probabilidad o el impacto del riesgo."
+        "explicacion": "Correcto. Impacto = nivel/probabilidad = 450/0,1 = 4500 euros."
       },
       {
-        "texto": "Transferirlo a un tercero",
+        "texto": "450",
         "correcta": false,
-        "explicacion": "No. Transferir es otra respuesta al riesgo, distinta de mitigar."
+        "explicacion": "Incorrecto. El resultado 450 no corresponde al procedimiento indicado. Impacto = nivel/probabilidad = 450/0,1 = 4500 euros."
       },
       {
-        "texto": "Eliminar todas las consecuencias del riesgo",
+        "texto": "45000",
         "correcta": false,
-        "explicacion": "No. Mitigar no elimina por completo; reduce la probabilidad o el impacto."
+        "explicacion": "Incorrecto. El resultado 45000 no corresponde al procedimiento indicado. Impacto = nivel/probabilidad = 450/0,1 = 4500 euros."
       }
-    ]
+    ],
+    "nota": "Impacto = nivel/probabilidad = 450/0,1 = 4500 euros."
   },
   {
     "id": "ctfl-e10-q36",
@@ -1142,7 +1148,7 @@
       "capitulo": "cap5",
       "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §5.1.3, p. 61; FL-5.1.3 (K2).",
     "origen": "autorada",
     "opciones": [
       {
@@ -1169,35 +1175,36 @@
   },
   {
     "id": "ctfl-e10-q37",
-    "enunciado": "¿Qué técnica de estimación de tres puntos se usa para estimar el esfuerzo de una tarea de prueba?",
+    "enunciado": "¿Qué aportación del probador corresponde a la planificación de la entrega en un ciclo iterativo?",
     "facetas": {
       "capitulo": "cap5",
       "nivel": "K1"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §5.1.2, pp. 60–61; FL-5.1.2 (K1).",
     "origen": "autorada",
     "opciones": [
       {
-        "texto": "Calcular E = (O + 4M + P) / 6",
+        "texto": "Cerrar automáticamente todas las incidencias",
+        "correcta": false,
+        "explicacion": "Incorrecto. No es la contribución descrita para esta actividad."
+      },
+      {
+        "texto": "Eliminar los criterios de aceptación",
+        "correcta": false,
+        "explicacion": "Incorrecto. Se colabora para que los criterios sean comprobables."
+      },
+      {
+        "texto": "Ejecutar exclusivamente pruebas unitarias",
+        "correcta": false,
+        "explicacion": "Incorrecto. El alcance de planificación no se limita a ese nivel."
+      },
+      {
+        "texto": "Participar en riesgos, estimación de esfuerzo de las historias y definición del enfoque de prueba de la entrega",
         "correcta": true,
-        "explicacion": "Correcto. El método de tres puntos calcula E = (Optimista + 4×Más probable + Pesimista) / 6, dando una estimación ponderada."
-      },
-      {
-        "texto": "Calcular E = (O + M + P) / 3",
-        "correcta": false,
-        "explicacion": "No. Eso es la media simple; el método de tres puntos pondera el valor más probable con factor 4."
-      },
-      {
-        "texto": "Usar solo el valor más probable",
-        "correcta": false,
-        "explicacion": "No. El método pondera los tres valores, no solo el más probable."
-      },
-      {
-        "texto": "Usar solo el valor optimista",
-        "correcta": false,
-        "explicacion": "No. Ignorar lo pesimista y lo más probable da una estimación irreal."
+        "explicacion": "Correcto. La planificación de entrega anticipa el lanzamiento y establece la base del enfoque de prueba."
       }
-    ]
+    ],
+    "nota": "La planificación de entrega anticipa el lanzamiento y establece la base del enfoque de prueba."
   },
   {
     "id": "ctfl-e10-q38",

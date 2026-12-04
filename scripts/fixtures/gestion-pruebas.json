@@ -1,0 +1,1133 @@
+{
+  "modelos": [
+    {
+      "e": 1,
+      "n": 31,
+      "type": "sd",
+      "a": 2,
+      "m": 11,
+      "b": 14,
+      "wrong": [
+        1,
+        3,
+        4
+      ],
+      "formula": "estimation",
+      "id": "ctfl-e01-q31",
+      "stem": "Para una tarea de prueba, las estimaciones optimista (a), más probable (m) y pesimista (b) son 2, 11 y 14 horas-persona, respectivamente. Con la versión ponderada de la estimación de tres puntos del syllabus, ¿cuál es la desviación estándar en horas-persona? Redondea a dos decimales si es necesario.",
+      "kind": "numeric",
+      "lo": "5.1.4"
+    },
+    {
+      "e": 2,
+      "n": 30,
+      "type": "ratio",
+      "dev": 150,
+      "d": 5,
+      "t": 2,
+      "wrong": [
+        30,
+        75,
+        375
+      ],
+      "formula": "estimation",
+      "id": "ctfl-e02-q30",
+      "stem": "Los datos de proyectos comparables indican una proporción de esfuerzo de desarrollo a prueba de 5:2. En el nuevo proyecto se estiman 150 horas-persona de desarrollo. Aplicando la estimación basada en proporciones, ¿cuántas horas-persona de prueba se estiman?",
+      "kind": "numeric",
+      "lo": "5.1.4"
+    },
+    {
+      "e": 3,
+      "n": 30,
+      "type": "mean",
+      "values": [
+        9,
+        15,
+        12
+      ],
+      "wrong": [
+        9,
+        15,
+        36
+      ],
+      "formula": "estimation",
+      "id": "ctfl-e03-q30",
+      "stem": "El equipo ha registrado 9, 15, 12 horas-persona de prueba en las últimas 3 iteraciones, de alcance comparable. Usa extrapolación mediante la media aritmética. ¿Cuál es la estimación en horas-persona para la siguiente iteración?",
+      "kind": "numeric",
+      "lo": "5.1.4"
+    },
+    {
+      "e": 4,
+      "n": 36,
+      "type": "estimate",
+      "a": 4,
+      "m": 9,
+      "b": 20,
+      "wrong": [
+        9,
+        11,
+        12
+      ],
+      "formula": "estimation",
+      "id": "ctfl-e04-q36",
+      "stem": "Para una tarea de prueba, las estimaciones optimista (a), más probable (m) y pesimista (b) son 4, 9 y 20 horas-persona, respectivamente. ¿Cuál es la estimación ponderada de tres puntos en horas-persona?",
+      "kind": "numeric",
+      "lo": "5.1.4"
+    },
+    {
+      "e": 5,
+      "n": 36,
+      "type": "total",
+      "a": 3,
+      "m": 6,
+      "b": 15,
+      "count": 4,
+      "wrong": [
+        24,
+        32,
+        36
+      ],
+      "formula": "estimation",
+      "id": "ctfl-e05-q36",
+      "stem": "Para una tarea de prueba, las estimaciones optimista (a), más probable (m) y pesimista (b) son 3, 6 y 15 horas-persona, respectivamente. Hay 4 tareas independientes, cada una con esas mismas estimaciones, que se ejecutarán íntegramente. ¿Cuál es el esfuerzo total estimado en horas-persona con la versión ponderada de tres puntos?",
+      "kind": "numeric",
+      "lo": "5.1.4"
+    },
+    {
+      "e": 6,
+      "n": 36,
+      "type": "ratio",
+      "dev": 240,
+      "d": 4,
+      "t": 3,
+      "wrong": [
+        60,
+        80,
+        320
+      ],
+      "formula": "estimation",
+      "id": "ctfl-e06-q36",
+      "stem": "Los datos de proyectos comparables indican una proporción de esfuerzo de desarrollo a prueba de 4:3. En el nuevo proyecto se estiman 240 horas-persona de desarrollo. Aplicando la estimación basada en proporciones, ¿cuántas horas-persona de prueba se estiman?",
+      "kind": "numeric",
+      "lo": "5.1.4"
+    },
+    {
+      "e": 7,
+      "n": 31,
+      "type": "mean",
+      "values": [
+        6,
+        9,
+        15,
+        10
+      ],
+      "wrong": [
+        9,
+        11,
+        40
+      ],
+      "formula": "estimation",
+      "id": "ctfl-e07-q31",
+      "stem": "El equipo ha registrado 6, 9, 15, 10 horas-persona de prueba en las últimas 4 iteraciones, de alcance comparable. Usa extrapolación mediante la media aritmética. ¿Cuál es la estimación en horas-persona para la siguiente iteración?",
+      "kind": "numeric",
+      "lo": "5.1.4"
+    },
+    {
+      "e": 8,
+      "n": 31,
+      "type": "estimate",
+      "a": 6,
+      "m": 12,
+      "b": 18,
+      "wrong": [
+        10,
+        14,
+        18
+      ],
+      "formula": "estimation",
+      "id": "ctfl-e08-q31",
+      "stem": "Para una tarea de prueba, las estimaciones optimista (a), más probable (m) y pesimista (b) son 6, 12 y 18 horas-persona, respectivamente. ¿Cuál es la estimación ponderada de tres puntos en horas-persona?",
+      "kind": "numeric",
+      "lo": "5.1.4"
+    },
+    {
+      "e": 9,
+      "n": 31,
+      "type": "sd",
+      "a": 2,
+      "m": 10,
+      "b": 24,
+      "wrong": [
+        2.67,
+        3,
+        4
+      ],
+      "formula": "estimation",
+      "id": "ctfl-e09-q31",
+      "stem": "Para una tarea de prueba, las estimaciones optimista (a), más probable (m) y pesimista (b) son 2, 10 y 24 horas-persona, respectivamente. Con la versión ponderada de la estimación de tres puntos del syllabus, ¿cuál es la desviación estándar en horas-persona? Redondea a dos decimales si es necesario.",
+      "kind": "numeric",
+      "lo": "5.1.4"
+    },
+    {
+      "e": 10,
+      "n": 31,
+      "type": "total",
+      "a": 2,
+      "m": 7,
+      "b": 12,
+      "count": 6,
+      "wrong": [
+        7,
+        36,
+        48
+      ],
+      "formula": "estimation",
+      "id": "ctfl-e10-q31",
+      "stem": "Para una tarea de prueba, las estimaciones optimista (a), más probable (m) y pesimista (b) son 2, 7 y 12 horas-persona, respectivamente. Hay 6 tareas independientes, cada una con esas mismas estimaciones, que se ejecutarán íntegramente. ¿Cuál es el esfuerzo total estimado en horas-persona con la versión ponderada de tres puntos?",
+      "kind": "numeric",
+      "lo": "5.1.4"
+    },
+    {
+      "e": 1,
+      "n": 32,
+      "mode": "risk",
+      "tasks": [
+        [
+          "A",
+          9,
+          []
+        ],
+        [
+          "B",
+          6,
+          []
+        ],
+        [
+          "C",
+          3,
+          []
+        ],
+        [
+          "D",
+          1,
+          []
+        ]
+      ],
+      "done": [],
+      "id": "ctfl-e01-q32",
+      "stem": "Se aplica priorización basada en riesgo (mayor nivel de riesgo primero). Casos: A: riesgo 9, sin dependencias; B: riesgo 6, sin dependencias; C: riesgo 3, sin dependencias; D: riesgo 1, sin dependencias. Casos ya ejecutados: ninguno. Todos los recursos están disponibles; sólo pueden ejecutarse casos pendientes cuyas dependencias ya se hayan ejecutado. ¿Qué caso debe ejecutarse a continuación?",
+      "kind": "priority",
+      "lo": "5.1.5"
+    },
+    {
+      "e": 2,
+      "n": 31,
+      "mode": "additional",
+      "tasks": [
+        [
+          "A",
+          [
+            1,
+            2,
+            3,
+            4
+          ],
+          []
+        ],
+        [
+          "B",
+          [
+            1,
+            2,
+            3,
+            5
+          ],
+          []
+        ],
+        [
+          "C",
+          [
+            5,
+            6,
+            7
+          ],
+          []
+        ],
+        [
+          "D",
+          [
+            7
+          ],
+          []
+        ]
+      ],
+      "done": [
+        "A"
+      ],
+      "id": "ctfl-e02-q31",
+      "stem": "Se aplica priorización basada en cobertura adicional (mayor número de requisitos aún no cubiertos primero). Casos: A: cubre {1, 2, 3, 4}, sin dependencias; B: cubre {1, 2, 3, 5}, sin dependencias; C: cubre {5, 6, 7}, sin dependencias; D: cubre {7}, sin dependencias. Casos ya ejecutados: A. Todos los recursos están disponibles; sólo pueden ejecutarse casos pendientes cuyas dependencias ya se hayan ejecutado. ¿Qué caso debe ejecutarse a continuación?",
+      "kind": "priority",
+      "lo": "5.1.5"
+    },
+    {
+      "e": 3,
+      "n": 31,
+      "mode": "requirements",
+      "tasks": [
+        [
+          "A",
+          4,
+          []
+        ],
+        [
+          "B",
+          10,
+          [
+            "D"
+          ]
+        ],
+        [
+          "C",
+          7,
+          []
+        ],
+        [
+          "D",
+          8,
+          []
+        ]
+      ],
+      "done": [],
+      "id": "ctfl-e03-q31",
+      "stem": "Se aplica priorización basada en requisitos (mayor prioridad numérica primero). Casos: A: prioridad 4, sin dependencias; B: prioridad 10, depende de D; C: prioridad 7, sin dependencias; D: prioridad 8, sin dependencias. Casos ya ejecutados: ninguno. Todos los recursos están disponibles; sólo pueden ejecutarse casos pendientes cuyas dependencias ya se hayan ejecutado. ¿Qué caso debe ejecutarse a continuación?",
+      "kind": "priority",
+      "lo": "5.1.5"
+    },
+    {
+      "e": 4,
+      "n": 37,
+      "mode": "risk",
+      "tasks": [
+        [
+          "A",
+          10,
+          [
+            "C"
+          ]
+        ],
+        [
+          "B",
+          4,
+          []
+        ],
+        [
+          "C",
+          7,
+          []
+        ],
+        [
+          "D",
+          2,
+          []
+        ]
+      ],
+      "done": [],
+      "id": "ctfl-e04-q37",
+      "stem": "Se aplica priorización basada en riesgo (mayor nivel de riesgo primero). Casos: A: riesgo 10, depende de C; B: riesgo 4, sin dependencias; C: riesgo 7, sin dependencias; D: riesgo 2, sin dependencias. Casos ya ejecutados: ninguno. Todos los recursos están disponibles; sólo pueden ejecutarse casos pendientes cuyas dependencias ya se hayan ejecutado. ¿Qué caso debe ejecutarse a continuación?",
+      "kind": "priority",
+      "lo": "5.1.5"
+    },
+    {
+      "e": 5,
+      "n": 37,
+      "mode": "coverage",
+      "tasks": [
+        [
+          "A",
+          [
+            1,
+            2
+          ],
+          []
+        ],
+        [
+          "B",
+          [
+            1,
+            2,
+            3,
+            4
+          ],
+          []
+        ],
+        [
+          "C",
+          [
+            3,
+            5,
+            6
+          ],
+          []
+        ],
+        [
+          "D",
+          [
+            7
+          ],
+          []
+        ]
+      ],
+      "done": [],
+      "id": "ctfl-e05-q37",
+      "stem": "Se aplica priorización basada en cobertura total (mayor número de requisitos cubiertos primero). Casos: A: cubre {1, 2}, sin dependencias; B: cubre {1, 2, 3, 4}, sin dependencias; C: cubre {3, 5, 6}, sin dependencias; D: cubre {7}, sin dependencias. Casos ya ejecutados: ninguno. Todos los recursos están disponibles; sólo pueden ejecutarse casos pendientes cuyas dependencias ya se hayan ejecutado. ¿Qué caso debe ejecutarse a continuación?",
+      "kind": "priority",
+      "lo": "5.1.5"
+    },
+    {
+      "e": 6,
+      "n": 37,
+      "mode": "additional",
+      "tasks": [
+        [
+          "A",
+          [
+            1,
+            2,
+            3,
+            4
+          ],
+          []
+        ],
+        [
+          "B",
+          [
+            2,
+            3,
+            4,
+            5
+          ],
+          []
+        ],
+        [
+          "C",
+          [
+            5,
+            6
+          ],
+          []
+        ],
+        [
+          "D",
+          [
+            1,
+            7
+          ],
+          []
+        ]
+      ],
+      "done": [
+        "A"
+      ],
+      "id": "ctfl-e06-q37",
+      "stem": "Se aplica priorización basada en cobertura adicional (mayor número de requisitos aún no cubiertos primero). Casos: A: cubre {1, 2, 3, 4}, sin dependencias; B: cubre {2, 3, 4, 5}, sin dependencias; C: cubre {5, 6}, sin dependencias; D: cubre {1, 7}, sin dependencias. Casos ya ejecutados: A. Todos los recursos están disponibles; sólo pueden ejecutarse casos pendientes cuyas dependencias ya se hayan ejecutado. ¿Qué caso debe ejecutarse a continuación?",
+      "kind": "priority",
+      "lo": "5.1.5"
+    },
+    {
+      "e": 7,
+      "n": 32,
+      "mode": "risk",
+      "tasks": [
+        [
+          "A",
+          10,
+          [
+            "B"
+          ]
+        ],
+        [
+          "B",
+          2,
+          []
+        ],
+        [
+          "C",
+          5,
+          []
+        ],
+        [
+          "D",
+          7,
+          []
+        ]
+      ],
+      "done": [
+        "B"
+      ],
+      "id": "ctfl-e07-q32",
+      "stem": "Se aplica priorización basada en riesgo (mayor nivel de riesgo primero). Casos: A: riesgo 10, depende de B; B: riesgo 2, sin dependencias; C: riesgo 5, sin dependencias; D: riesgo 7, sin dependencias. Casos ya ejecutados: B. Todos los recursos están disponibles; sólo pueden ejecutarse casos pendientes cuyas dependencias ya se hayan ejecutado. ¿Qué caso debe ejecutarse a continuación?",
+      "kind": "priority",
+      "lo": "5.1.5"
+    },
+    {
+      "e": 8,
+      "n": 32,
+      "mode": "additional",
+      "tasks": [
+        [
+          "A",
+          [
+            1,
+            2,
+            3
+          ],
+          []
+        ],
+        [
+          "B",
+          [
+            1,
+            4,
+            5,
+            6
+          ],
+          []
+        ],
+        [
+          "C",
+          [
+            2,
+            3,
+            4
+          ],
+          []
+        ],
+        [
+          "D",
+          [
+            5,
+            7
+          ],
+          []
+        ]
+      ],
+      "done": [
+        "A"
+      ],
+      "id": "ctfl-e08-q32",
+      "stem": "Se aplica priorización basada en cobertura adicional (mayor número de requisitos aún no cubiertos primero). Casos: A: cubre {1, 2, 3}, sin dependencias; B: cubre {1, 4, 5, 6}, sin dependencias; C: cubre {2, 3, 4}, sin dependencias; D: cubre {5, 7}, sin dependencias. Casos ya ejecutados: A. Todos los recursos están disponibles; sólo pueden ejecutarse casos pendientes cuyas dependencias ya se hayan ejecutado. ¿Qué caso debe ejecutarse a continuación?",
+      "kind": "priority",
+      "lo": "5.1.5"
+    },
+    {
+      "e": 9,
+      "n": 32,
+      "mode": "requirements",
+      "tasks": [
+        [
+          "A",
+          6,
+          []
+        ],
+        [
+          "B",
+          9,
+          [
+            "D"
+          ]
+        ],
+        [
+          "C",
+          4,
+          []
+        ],
+        [
+          "D",
+          8,
+          []
+        ]
+      ],
+      "done": [
+        "D"
+      ],
+      "id": "ctfl-e09-q32",
+      "stem": "Se aplica priorización basada en requisitos (mayor prioridad numérica primero). Casos: A: prioridad 6, sin dependencias; B: prioridad 9, depende de D; C: prioridad 4, sin dependencias; D: prioridad 8, sin dependencias. Casos ya ejecutados: D. Todos los recursos están disponibles; sólo pueden ejecutarse casos pendientes cuyas dependencias ya se hayan ejecutado. ¿Qué caso debe ejecutarse a continuación?",
+      "kind": "priority",
+      "lo": "5.1.5"
+    },
+    {
+      "e": 10,
+      "n": 32,
+      "mode": "coverage",
+      "tasks": [
+        [
+          "A",
+          [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          [
+            "B"
+          ]
+        ],
+        [
+          "B",
+          [
+            2
+          ],
+          []
+        ],
+        [
+          "C",
+          [
+            1,
+            3,
+            6,
+            7
+          ],
+          []
+        ],
+        [
+          "D",
+          [
+            4,
+            5,
+            6
+          ],
+          []
+        ]
+      ],
+      "done": [
+        "B"
+      ],
+      "id": "ctfl-e10-q32",
+      "stem": "Se aplica priorización basada en cobertura total (mayor número de requisitos cubiertos primero). Casos: A: cubre {1, 2, 3, 4, 5}, depende de B; B: cubre {2}, sin dependencias; C: cubre {1, 3, 6, 7}, sin dependencias; D: cubre {4, 5, 6}, sin dependencias. Casos ya ejecutados: B. Todos los recursos están disponibles; sólo pueden ejecutarse casos pendientes cuyas dependencias ya se hayan ejecutado. ¿Qué caso debe ejecutarse a continuación?",
+      "kind": "priority",
+      "lo": "5.1.5"
+    },
+    {
+      "e": 1,
+      "n": 30,
+      "type": "level",
+      "prob": 25,
+      "impact": 8000,
+      "wrong": [
+        200,
+        32000,
+        8000
+      ],
+      "formula": "risk",
+      "id": "ctfl-e01-q30",
+      "stem": "Se estima que un riesgo de producto tiene una probabilidad del 25 % y un impacto económico de 8000 euros si se materializa. En un análisis cuantitativo, ¿cuál es su nivel de riesgo, expresado en euros?",
+      "kind": "numeric",
+      "lo": "5.2.1"
+    },
+    {
+      "e": 2,
+      "n": 29,
+      "type": "impact",
+      "prob": 20,
+      "level": 600,
+      "wrong": [
+        120,
+        600,
+        12000
+      ],
+      "formula": "risk",
+      "id": "ctfl-e02-q29",
+      "stem": "En un análisis cuantitativo, el nivel de un riesgo de producto es de 600 euros y su probabilidad es del 20 %. ¿Cuál es el impacto económico estimado si se materializa, en euros?",
+      "kind": "numeric",
+      "lo": "5.2.1"
+    },
+    {
+      "e": 3,
+      "n": 29,
+      "type": "level",
+      "prob": 40,
+      "impact": 2500,
+      "wrong": [
+        100,
+        6250,
+        2500
+      ],
+      "formula": "risk",
+      "id": "ctfl-e03-q29",
+      "stem": "Se estima que un riesgo de producto tiene una probabilidad del 40 % y un impacto económico de 2500 euros si se materializa. En un análisis cuantitativo, ¿cuál es su nivel de riesgo, expresado en euros?",
+      "kind": "numeric",
+      "lo": "5.2.1"
+    },
+    {
+      "e": 7,
+      "n": 36,
+      "type": "level",
+      "prob": 15,
+      "impact": 12000,
+      "wrong": [
+        180,
+        12000,
+        80000
+      ],
+      "formula": "risk",
+      "id": "ctfl-e07-q36",
+      "stem": "Se estima que un riesgo de producto tiene una probabilidad del 15 % y un impacto económico de 12000 euros si se materializa. En un análisis cuantitativo, ¿cuál es su nivel de riesgo, expresado en euros?",
+      "kind": "numeric",
+      "lo": "5.2.1"
+    },
+    {
+      "e": 8,
+      "n": 35,
+      "type": "impact",
+      "prob": 30,
+      "level": 900,
+      "wrong": [
+        270,
+        900,
+        30000
+      ],
+      "formula": "risk",
+      "id": "ctfl-e08-q35",
+      "stem": "En un análisis cuantitativo, el nivel de un riesgo de producto es de 900 euros y su probabilidad es del 30 %. ¿Cuál es el impacto económico estimado si se materializa, en euros?",
+      "kind": "numeric",
+      "lo": "5.2.1"
+    },
+    {
+      "e": 9,
+      "n": 36,
+      "type": "level",
+      "prob": 60,
+      "impact": 500,
+      "wrong": [
+        50,
+        500,
+        800
+      ],
+      "formula": "risk",
+      "id": "ctfl-e09-q36",
+      "stem": "Se estima que un riesgo de producto tiene una probabilidad del 60 % y un impacto económico de 500 euros si se materializa. En un análisis cuantitativo, ¿cuál es su nivel de riesgo, expresado en euros?",
+      "kind": "numeric",
+      "lo": "5.2.1"
+    },
+    {
+      "e": 10,
+      "n": 35,
+      "type": "impact",
+      "prob": 10,
+      "level": 450,
+      "wrong": [
+        45,
+        450,
+        45000
+      ],
+      "formula": "risk",
+      "id": "ctfl-e10-q35",
+      "stem": "En un análisis cuantitativo, el nivel de un riesgo de producto es de 450 euros y su probabilidad es del 10 %. ¿Cuál es el impacto económico estimado si se materializa, en euros?",
+      "kind": "numeric",
+      "lo": "5.2.1"
+    }
+  ],
+  "trazabilidad": [
+    {
+      "id": "ctfl-e01-q29",
+      "lo": "5.2.2",
+      "k": "K2"
+    },
+    {
+      "id": "ctfl-e01-q30",
+      "lo": "5.2.1",
+      "k": "K1"
+    },
+    {
+      "id": "ctfl-e01-q31",
+      "lo": "5.1.4",
+      "k": "K3"
+    },
+    {
+      "id": "ctfl-e01-q32",
+      "lo": "5.1.5",
+      "k": "K3"
+    },
+    {
+      "id": "ctfl-e01-q33",
+      "lo": "5.1.6",
+      "k": "K1"
+    },
+    {
+      "id": "ctfl-e01-q34",
+      "lo": "5.3.1",
+      "k": "K1"
+    },
+    {
+      "id": "ctfl-e01-q35",
+      "lo": "5.3.2",
+      "k": "K2"
+    },
+    {
+      "id": "ctfl-e01-q36",
+      "lo": "5.4.1",
+      "k": "K2"
+    },
+    {
+      "id": "ctfl-e01-q37",
+      "lo": "5.5.1",
+      "k": "K3"
+    },
+    {
+      "id": "ctfl-e02-q28",
+      "lo": "5.2.4",
+      "k": "K2"
+    },
+    {
+      "id": "ctfl-e02-q29",
+      "lo": "5.2.1",
+      "k": "K1"
+    },
+    {
+      "id": "ctfl-e02-q30",
+      "lo": "5.1.4",
+      "k": "K3"
+    },
+    {
+      "id": "ctfl-e02-q31",
+      "lo": "5.1.5",
+      "k": "K3"
+    },
+    {
+      "id": "ctfl-e02-q32",
+      "lo": "5.1.6",
+      "k": "K1"
+    },
+    {
+      "id": "ctfl-e02-q33",
+      "lo": "5.3.1",
+      "k": "K1"
+    },
+    {
+      "id": "ctfl-e02-q34",
+      "lo": "5.3.2",
+      "k": "K2"
+    },
+    {
+      "id": "ctfl-e02-q35",
+      "lo": "5.1.3",
+      "k": "K2"
+    },
+    {
+      "id": "ctfl-e02-q36",
+      "lo": "5.4.1",
+      "k": "K2"
+    },
+    {
+      "id": "ctfl-e02-q37",
+      "lo": "5.5.1",
+      "k": "K3"
+    },
+    {
+      "id": "ctfl-e03-q28",
+      "lo": "5.2.2",
+      "k": "K2"
+    },
+    {
+      "id": "ctfl-e03-q29",
+      "lo": "5.2.1",
+      "k": "K1"
+    },
+    {
+      "id": "ctfl-e03-q30",
+      "lo": "5.1.4",
+      "k": "K3"
+    },
+    {
+      "id": "ctfl-e03-q31",
+      "lo": "5.1.5",
+      "k": "K3"
+    },
+    {
+      "id": "ctfl-e03-q32",
+      "lo": "5.1.7",
+      "k": "K2"
+    },
+    {
+      "id": "ctfl-e03-q33",
+      "lo": "5.3.1",
+      "k": "K1"
+    },
+    {
+      "id": "ctfl-e03-q34",
+      "lo": "5.3.2",
+      "k": "K2"
+    },
+    {
+      "id": "ctfl-e03-q35",
+      "lo": "5.1.1",
+      "k": "K2"
+    },
+    {
+      "id": "ctfl-e03-q36",
+      "lo": "5.4.1",
+      "k": "K2"
+    },
+    {
+      "id": "ctfl-e03-q37",
+      "lo": "5.5.1",
+      "k": "K3"
+    },
+    {
+      "id": "ctfl-e04-q35",
+      "lo": "5.2.2",
+      "k": "K2"
+    },
+    {
+      "id": "ctfl-e04-q36",
+      "lo": "5.1.4",
+      "k": "K3"
+    },
+    {
+      "id": "ctfl-e04-q37",
+      "lo": "5.1.5",
+      "k": "K3"
+    },
+    {
+      "id": "ctfl-e04-q38",
+      "lo": "5.1.7",
+      "k": "K2"
+    },
+    {
+      "id": "ctfl-e04-q39",
+      "lo": "5.3.2",
+      "k": "K2"
+    },
+    {
+      "id": "ctfl-e05-q35",
+      "lo": "5.2.2",
+      "k": "K2"
+    },
+    {
+      "id": "ctfl-e05-q36",
+      "lo": "5.1.4",
+      "k": "K3"
+    },
+    {
+      "id": "ctfl-e05-q37",
+      "lo": "5.1.5",
+      "k": "K3"
+    },
+    {
+      "id": "ctfl-e05-q38",
+      "lo": "5.1.6",
+      "k": "K1"
+    },
+    {
+      "id": "ctfl-e05-q39",
+      "lo": "5.3.2",
+      "k": "K2"
+    },
+    {
+      "id": "ctfl-e06-q35",
+      "lo": "5.2.2",
+      "k": "K2"
+    },
+    {
+      "id": "ctfl-e06-q36",
+      "lo": "5.1.4",
+      "k": "K3"
+    },
+    {
+      "id": "ctfl-e06-q37",
+      "lo": "5.1.5",
+      "k": "K3"
+    },
+    {
+      "id": "ctfl-e06-q38",
+      "lo": "5.1.7",
+      "k": "K2"
+    },
+    {
+      "id": "ctfl-e06-q39",
+      "lo": "5.3.2",
+      "k": "K2"
+    },
+    {
+      "id": "ctfl-e07-q29",
+      "lo": "5.2.2",
+      "k": "K2"
+    },
+    {
+      "id": "ctfl-e07-q30",
+      "lo": "5.3.1",
+      "k": "K1"
+    },
+    {
+      "id": "ctfl-e07-q31",
+      "lo": "5.1.4",
+      "k": "K3"
+    },
+    {
+      "id": "ctfl-e07-q32",
+      "lo": "5.1.5",
+      "k": "K3"
+    },
+    {
+      "id": "ctfl-e07-q33",
+      "lo": "5.1.1",
+      "k": "K2"
+    },
+    {
+      "id": "ctfl-e07-q34",
+      "lo": "5.5.1",
+      "k": "K3"
+    },
+    {
+      "id": "ctfl-e07-q35",
+      "lo": "5.2.3",
+      "k": "K2"
+    },
+    {
+      "id": "ctfl-e07-q36",
+      "lo": "5.2.1",
+      "k": "K1"
+    },
+    {
+      "id": "ctfl-e07-q37",
+      "lo": "5.4.1",
+      "k": "K2"
+    },
+    {
+      "id": "ctfl-e08-q29",
+      "lo": "5.2.4",
+      "k": "K2"
+    },
+    {
+      "id": "ctfl-e08-q30",
+      "lo": "5.3.1",
+      "k": "K1"
+    },
+    {
+      "id": "ctfl-e08-q31",
+      "lo": "5.1.4",
+      "k": "K3"
+    },
+    {
+      "id": "ctfl-e08-q32",
+      "lo": "5.1.5",
+      "k": "K3"
+    },
+    {
+      "id": "ctfl-e08-q33",
+      "lo": "5.3.2",
+      "k": "K2"
+    },
+    {
+      "id": "ctfl-e08-q34",
+      "lo": "5.5.1",
+      "k": "K3"
+    },
+    {
+      "id": "ctfl-e08-q35",
+      "lo": "5.2.1",
+      "k": "K1"
+    },
+    {
+      "id": "ctfl-e08-q36",
+      "lo": "5.3.1",
+      "k": "K1"
+    },
+    {
+      "id": "ctfl-e08-q37",
+      "lo": "5.1.2",
+      "k": "K1"
+    },
+    {
+      "id": "ctfl-e09-q29",
+      "lo": "5.2.2",
+      "k": "K2"
+    },
+    {
+      "id": "ctfl-e09-q30",
+      "lo": "5.3.1",
+      "k": "K1"
+    },
+    {
+      "id": "ctfl-e09-q31",
+      "lo": "5.1.4",
+      "k": "K3"
+    },
+    {
+      "id": "ctfl-e09-q32",
+      "lo": "5.1.5",
+      "k": "K3"
+    },
+    {
+      "id": "ctfl-e09-q33",
+      "lo": "5.1.6",
+      "k": "K1"
+    },
+    {
+      "id": "ctfl-e09-q34",
+      "lo": "5.1.3",
+      "k": "K2"
+    },
+    {
+      "id": "ctfl-e09-q35",
+      "lo": "5.5.1",
+      "k": "K3"
+    },
+    {
+      "id": "ctfl-e09-q36",
+      "lo": "5.2.1",
+      "k": "K1"
+    },
+    {
+      "id": "ctfl-e09-q37",
+      "lo": "5.3.3",
+      "k": "K2"
+    },
+    {
+      "id": "ctfl-e10-q29",
+      "lo": "5.2.2",
+      "k": "K2"
+    },
+    {
+      "id": "ctfl-e10-q30",
+      "lo": "5.3.1",
+      "k": "K1"
+    },
+    {
+      "id": "ctfl-e10-q31",
+      "lo": "5.1.4",
+      "k": "K3"
+    },
+    {
+      "id": "ctfl-e10-q32",
+      "lo": "5.1.5",
+      "k": "K3"
+    },
+    {
+      "id": "ctfl-e10-q33",
+      "lo": "5.1.6",
+      "k": "K1"
+    },
+    {
+      "id": "ctfl-e10-q34",
+      "lo": "5.1.1",
+      "k": "K2"
+    },
+    {
+      "id": "ctfl-e10-q35",
+      "lo": "5.2.1",
+      "k": "K1"
+    },
+    {
+      "id": "ctfl-e10-q36",
+      "lo": "5.1.3",
+      "k": "K2"
+    },
+    {
+      "id": "ctfl-e10-q37",
+      "lo": "5.1.2",
+      "k": "K1"
+    }
+  ]
+}
