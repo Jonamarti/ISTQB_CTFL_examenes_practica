@@ -614,200 +614,201 @@
   },
   {
     "id": "ctfl-e09-q20",
-    "enunciado": "Un sistema de envío acepta pesos de 30 a 90 kg inclusive. Aplicando partición de equivalencia, ¿cuál es el conjunto MÍNIMO de valores de prueba?",
+    "enunciado": "Un formulario que valida pesos enteros recibe cualquier número entero como entrada, sin límites adicionales. El sistema distingue tres resultados: menor que 30, válido de 30 a 90 inclusive y mayor que 90. ¿Cuál es el conjunto mínimo que consigue el 100 % de cobertura con particiones de equivalencia?",
     "facetas": {
       "capitulo": "cap4",
       "nivel": "K3"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §4.2.1, p. 47; FL-4.2.1 (K3).",
     "origen": "autorada",
-    "nota": "Particiones: <30→29, 30-90→30 y 90, >90→91",
+    "nota": "PE: 29, 60, 91; un representante por cada una de las tres particiones.",
     "opciones": [
       {
-        "texto": "29, 30, 60, 90, 91",
-        "correcta": false,
-        "explicacion": "No. El 60 es redundante: la partición válida se representa con sus límites."
+        "texto": "29, 60, 91",
+        "correcta": true,
+        "explicacion": "Correcto. Las tres particiones están representadas por 29, 60 y 91, respectivamente. Basta un representante por partición; tres valores son necesarios y suficientes."
       },
       {
         "texto": "30, 90",
         "correcta": false,
-        "explicacion": "No. Cubre la partición válida pero omite las particiones inválidas."
+        "explicacion": "Incorrecto. Ambos valores pertenecen a la partición válida; faltan las dos particiones inválidas."
       },
       {
         "texto": "29, 30, 90, 91",
-        "correcta": true,
-        "explicacion": "Correcto. Partición de equivalencia: inválida inferior (29), válida con sus límites (30 y 90) e inválida superior (91)."
+        "correcta": false,
+        "explicacion": "Incorrecto. Cubre las tres particiones, pero usa 4 valores; no es mínimo. Este conjunto corresponde al AVF-2 para el dominio indicado."
       },
       {
-        "texto": "0, 50, 100",
+        "texto": "29, 60",
         "correcta": false,
-        "explicacion": "No. Los valores no representan las fronteras de las particiones de forma directa."
+        "explicacion": "Incorrecto. Cubre la partición inferior y la válida, pero no la partición superior."
       }
     ]
   },
   {
     "id": "ctfl-e09-q21",
-    "enunciado": "Para el mismo rango de peso (30-90 kg), aplicando AVF de 2 valores, ¿cuáles son los valores a probar?",
+    "enunciado": "Un formulario que valida pesos enteros recibe cualquier número entero como entrada, sin límites adicionales. El sistema distingue tres resultados: menor que 30, válido de 30 a 90 inclusive y mayor que 90. ¿Cuál es el conjunto mínimo que consigue el 100 % de cobertura con análisis del valor frontera de 2 valores (AVF-2)?",
     "facetas": {
       "capitulo": "cap4",
       "nivel": "K3"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §4.2.2, p. 48; FL-4.2.2 (K3). Contraste: modelo B, Answers v1.6, pregunta 21, p. 25.",
     "origen": "autorada",
-    "nota": "AVF 2 valores: 29,30 y 90,91",
+    "nota": "AVF-2: 29, 30, 90, 91; todos los valores frontera.",
     "opciones": [
       {
-        "texto": "30, 31, 89, 90",
+        "texto": "29, 60, 91",
         "correcta": false,
-        "explicacion": "No. Son valores interiores; faltan los inmediatamente exteriores (29 y 91)."
+        "explicacion": "Incorrecto. Un representante por partición basta para PE, pero no cubre los valores frontera 30, 90."
       },
       {
         "texto": "29, 30, 90, 91",
         "correcta": true,
-        "explicacion": "Correcto. AVF de 2 valores: justo fuera y límite de cada frontera: (29,30) y (90,91)."
+        "explicacion": "Correcto. Los valores frontera de las tres particiones son 29, 30, 90, 91. El AVF-2 cubre todos esos elementos sin repetirlos."
       },
       {
-        "texto": "29, 30, 31, 89, 90, 91",
+        "texto": "29, 30, 60, 90, 91",
         "correcta": false,
-        "explicacion": "No. Ese es el AVF de 3 valores."
+        "explicacion": "Incorrecto. Cubre todas las fronteras, pero 60 es un valor interior innecesario; no es un conjunto mínimo."
       },
       {
-        "texto": "30, 90, 91",
+        "texto": "30, 31, 89, 90",
         "correcta": false,
-        "explicacion": "No. Falta el 29, el vecino exterior de la frontera inferior."
+        "explicacion": "Incorrecto. Faltan valores frontera del dominio: 29, 91."
       }
     ]
   },
   {
     "id": "ctfl-e09-q22",
-    "enunciado": "Para el rango 30-90, aplicando AVF de 3 valores, ¿cuál es el conjunto MÍNIMO?",
+    "enunciado": "Un formulario que valida pesos enteros recibe cualquier número entero como entrada, sin límites adicionales. El sistema distingue tres resultados: menor que 30, válido de 30 a 90 inclusive y mayor que 90. ¿Cuál es el conjunto mínimo que consigue el 100 % de cobertura con análisis del valor frontera de 3 valores (AVF-3)?",
     "facetas": {
       "capitulo": "cap4",
       "nivel": "K3"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §4.2.2, p. 48; FL-4.2.2 (K3). Contraste: modelo B, Answers v1.6, pregunta 21, p. 25.",
     "origen": "autorada",
-    "nota": "AVF 3 valores: 29,30,31 y 89,90,91",
+    "nota": "AVF-3: 28, 29, 30, 31, 89, 90, 91, 92; valores frontera y sus vecinos dentro del dominio.",
     "opciones": [
+      {
+        "texto": "29, 30, 31, 89, 90, 91",
+        "correcta": false,
+        "explicacion": "Incorrecto. Se han tomado vecinos de los dos límites válidos, pero faltan estos elementos de cobertura: 28, 92."
+      },
       {
         "texto": "29, 30, 90, 91",
         "correcta": false,
-        "explicacion": "No. Ese es el AVF de 2 valores; le faltan 31 y 89."
+        "explicacion": "Incorrecto. Sólo cubre el AVF-2; faltan los vecinos 28, 31, 89, 92."
+      },
+      {
+        "texto": "28, 29, 30, 31, 89, 90, 91, 92",
+        "correcta": true,
+        "explicacion": "Correcto. Los valores frontera son 29, 30, 90, 91. Para cada uno se incluyen también sus vecinos inmediatos que pertenezcan al dominio; la unión sin duplicados es 28, 29, 30, 31, 89, 90, 91, 92."
       },
       {
         "texto": "30, 31, 89, 90",
         "correcta": false,
-        "explicacion": "No. Le faltan los valores exteriores (29 y 91)."
-      },
-      {
-        "texto": "29, 30, 31, 89, 90, 91",
-        "correcta": true,
-        "explicacion": "Correcto. AVF de 3 valores: límite-1, límite y límite+1 por frontera: (29,30,31) y (89,90,91)."
-      },
-      {
-        "texto": "28, 29, 30, 90, 91, 92",
-        "correcta": false,
-        "explicacion": "No. Los extremos 28 y 92 están fuera del rango inmediato de las fronteras."
+        "explicacion": "Incorrecto. Sólo usa valores de la partición válida; faltan 28, 29, 91, 92."
       }
     ]
   },
   {
     "id": "ctfl-e09-q23",
-    "enunciado": "Un sistema de crédito usa 4 condiciones booleanas: \"ingresos altos\", \"buen historial\", \"empleo estable\" y \"edad > 21\". ¿Cuántas reglas tiene la tabla de decisión completa?",
+    "enunciado": "Un sistema de crédito utiliza una tabla minimizada. Condiciones (en este orden): ingresos altos, buen historial, empleo estable, edad superior a 21. V = verdadero, F = falso, - = condición irrelevante. Reglas factibles de la tabla: R1: F--- → rechazar; R2: VF-- → revisar; R3: VVF- → revisar; R4: VVVF → revisar; R5: VVVV → aceptar. Las combinaciones no representadas son inviables. Casos ya ejecutados (vectores en ese mismo orden): FVVV, VFFF, VVVV, VFFV. ¿Qué fracción de las reglas factibles está cubierta por los casos ejecutados?",
     "facetas": {
       "capitulo": "cap4",
       "nivel": "K3"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §4.2.3, pp. 48–49; FL-4.2.3 (K3).",
     "origen": "autorada",
-    "nota": "4 condiciones × 2 = 16 reglas",
+    "nota": "Cobertura: 3/5 = 60 %.",
     "opciones": [
       {
-        "texto": "8",
+        "texto": "4/5",
         "correcta": false,
-        "explicacion": "No. 8 sería para tres condiciones (2^3)."
+        "explicacion": "Incorrecto. Las reglas distintas practicadas son R1, R2, R5 (3); la tabla tiene 5 reglas factibles. La cobertura es 3/5."
       },
       {
-        "texto": "12",
+        "texto": "2/5",
         "correcta": false,
-        "explicacion": "No. 12 no resulta de combinar cuatro condiciones booleanas."
+        "explicacion": "Incorrecto. Las reglas distintas practicadas son R1, R2, R5 (3); la tabla tiene 5 reglas factibles. La cobertura es 3/5."
       },
       {
-        "texto": "16",
+        "texto": "5/5",
+        "correcta": false,
+        "explicacion": "Incorrecto. Las reglas distintas practicadas son R1, R2, R5 (3); la tabla tiene 5 reglas factibles. La cobertura es 3/5."
+      },
+      {
+        "texto": "3/5",
         "correcta": true,
-        "explicacion": "Correcto. Reglas = 2 × 2 × 2 × 2 = 16 combinaciones únicas de las cuatro condiciones."
-      },
-      {
-        "texto": "4",
-        "correcta": false,
-        "explicacion": "No. 4 es el número de condiciones, no de reglas."
+        "explicacion": "Correcto. Las reglas distintas practicadas son R1, R2, R5 (3); la tabla tiene 5 reglas factibles. La cobertura es 3/5."
       }
     ]
   },
   {
     "id": "ctfl-e09-q24",
-    "enunciado": "Un parking tiene dos condiciones: \"Es residente\" (sí/no) y \"Día festivo\" (sí/no). El descuento se aplica si es residente Y NO es día festivo. ¿Cuántas reglas tiene la tabla de decisión completa?",
+    "enunciado": "Un aparcamiento usa una tabla de decisión completa, con cuatro combinaciones factibles. Condiciones (en este orden): residente, festivo. V = verdadero, F = falso, - = condición irrelevante. Reglas factibles de la tabla: R1: VV → sin descuento; R2: VF → descuento; R3: FV → sin descuento; R4: FF → sin descuento. Las combinaciones no representadas son inviables. Para el vector VF, ¿cuál es la acción esperada del caso de prueba?",
     "facetas": {
       "capitulo": "cap4",
       "nivel": "K3"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §4.2.3, pp. 48–49; FL-4.2.3 (K3).",
     "origen": "autorada",
-    "nota": "2 condiciones × 2 = 4 reglas",
+    "nota": "Reglas factibles: 4. ",
     "opciones": [
       {
-        "texto": "2",
+        "texto": "sin descuento",
         "correcta": false,
-        "explicacion": "No. 2 es el número de condiciones, no de reglas."
+        "explicacion": "Incorrecto. VF satisface R2, cuya acción es «descuento»."
       },
       {
-        "texto": "8",
-        "correcta": false,
-        "explicacion": "No. 8 correspondería a tres condiciones (2^3)."
-      },
-      {
-        "texto": "4",
+        "texto": "descuento",
         "correcta": true,
-        "explicacion": "Correcto. Reglas = 2 × 2 = 4 combinaciones únicas de las dos condiciones booleanas."
+        "explicacion": "Correcto. VF satisface R2, cuya acción es «descuento»."
       },
       {
-        "texto": "6",
+        "texto": "rechazar entrada",
         "correcta": false,
-        "explicacion": "No. 6 no resulta de combinar dos condiciones booleanas."
+        "explicacion": "Incorrecto. VF satisface R2, cuya acción es «descuento»."
+      },
+      {
+        "texto": "pedir autorización",
+        "correcta": false,
+        "explicacion": "Incorrecto. VF satisface R2, cuya acción es «descuento»."
       }
     ]
   },
   {
     "id": "ctfl-e09-q25",
-    "enunciado": "¿Cuál de las siguientes técnicas de caja blanca mide el porcentaje de decisiones (resultados verdadero/falso) ejecutadas?",
+    "enunciado": "¿Qué mide el porcentaje de cobertura de rama definido en CTFL v4.0?",
     "facetas": {
       "capitulo": "cap4",
       "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §4.3.2, p. 51; FL-4.3.2 (K2).",
     "origen": "autorada",
     "opciones": [
       {
-        "texto": "Cobertura de sentencia",
-        "correcta": false,
-        "explicacion": "No. Mide sentencias ejecutadas, no decisiones."
-      },
-      {
-        "texto": "Cobertura de rama",
+        "texto": "Ramas distintas practicadas divididas por el total de ramas del grafo de flujo de control",
         "correcta": true,
-        "explicacion": "Correcto. La cobertura de rama (o de decisión) mide el porcentaje de resultados de las decisiones (true/false) que han sido ejecutados."
+        "explicacion": "Correcto. El denominador incluye ramas condicionales e incondicionales; se cuentan las ramas distintas practicadas."
       },
       {
-        "texto": "Partición de equivalencia",
+        "texto": "Resultados verdaderos divididos por los casos ejecutados",
         "correcta": false,
-        "explicacion": "No. La partición de equivalencia es una técnica de caja negra."
+        "explicacion": "Incorrecto. No mide solamente resultados verdaderos ni usa el número de casos como denominador."
       },
       {
-        "texto": "Tabla de decisión",
+        "texto": "Sentencias ejecutadas divididas por el total de líneas del fichero",
         "correcta": false,
-        "explicacion": "No. La tabla de decisión es una técnica de caja negra basada en la especificación."
+        "explicacion": "Incorrecto. Esta fórmula no corresponde a la cobertura de rama ni a la de sentencia correctamente definida."
+      },
+      {
+        "texto": "Defectos detectados divididos por los requisitos",
+        "correcta": false,
+        "explicacion": "Incorrecto. No es una métrica de cobertura estructural."
       }
-    ]
+    ],
+    "nota": "El denominador incluye ramas condicionales e incondicionales; se cuentan las ramas distintas practicadas."
   },
   {
     "id": "ctfl-e09-q26",

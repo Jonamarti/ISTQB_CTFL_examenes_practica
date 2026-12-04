@@ -582,199 +582,201 @@
   },
   {
     "id": "ctfl-e03-q19",
-    "enunciado": "¿Qué tipo de técnica de prueba es la prueba de rama?",
+    "enunciado": "¿Por qué la prueba de rama se clasifica como una técnica de caja blanca?",
     "facetas": {
       "capitulo": "cap4",
       "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §4.1, p. 46; FL-4.1.1 (K2).",
     "origen": "autorada",
     "opciones": [
       {
-        "texto": "Caja negra",
+        "texto": "Porque se basa en los criterios de aceptación",
         "correcta": false,
-        "explicacion": "No. La caja negra se basa en la especificación, no en los resultados de las decisiones del código."
+        "explicacion": "Incorrecto. Los criterios de aceptación pueden ser base de prueba de caja negra."
       },
       {
-        "texto": "Caja blanca",
+        "texto": "Porque sólo la ejecutan desarrolladores",
+        "correcta": false,
+        "explicacion": "Incorrecto. La clasificación depende de la base de prueba, no del rol."
+      },
+      {
+        "texto": "Porque utiliza la estructura interna del objeto de prueba",
         "correcta": true,
-        "explicacion": "Correcto. La prueba de rama (cobertura de decisión) es una técnica de caja blanca: se basa en la estructura interna del código (los resultados de cada decisión)."
+        "explicacion": "Correcto. La prueba de rama utiliza el grafo del flujo de control del código."
       },
       {
-        "texto": "Basada en experiencia",
+        "texto": "Porque se basa exclusivamente en la experiencia",
         "correcta": false,
-        "explicacion": "No. Las técnicas basadas en experiencia usan conocimiento del tester, no la estructura del código."
-      },
-      {
-        "texto": "Basada en colaboración",
-        "correcta": false,
-        "explicacion": "No. Las técnicas basadas en colaboración (ATDD, historias) no tienen que ver con la estructura del código."
+        "explicacion": "Incorrecto. La predicción de errores es una técnica basada en la experiencia."
       }
-    ]
+    ],
+    "nota": "La prueba de rama utiliza el grafo del flujo de control del código."
   },
   {
     "id": "ctfl-e03-q20",
-    "enunciado": "Un campo de temperatura acepta valores de -10°C a 40°C inclusive. Aplicando partición de equivalencia, ¿cuál es el conjunto MÍNIMO de valores?",
+    "enunciado": "Un sensor que valida temperaturas recibe cualquier número entero como entrada, sin límites adicionales. El sistema distingue tres resultados: menor que -10, válido de -10 a 40 inclusive y mayor que 40. ¿Cuál es el conjunto mínimo que consigue el 100 % de cobertura con particiones de equivalencia?",
     "facetas": {
       "capitulo": "cap4",
       "nivel": "K3"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §4.2.1, p. 47; FL-4.2.1 (K3).",
     "origen": "autorada",
-    "nota": "Particiones: <-10→-11, -10 a 40→-10 y 40, >40→41",
+    "nota": "PE: -11, 15, 41; un representante por cada una de las tres particiones.",
     "opciones": [
-      {
-        "texto": "-11, -10, 0, 40, 41",
-        "correcta": false,
-        "explicacion": "No. Incluye el 0 de más: la partición válida se representa con sus límites (-10 y 40)."
-      },
       {
         "texto": "-10, 40",
         "correcta": false,
-        "explicacion": "No. Cubre la partición válida pero omite las particiones inválidas (menor de -10 y mayor de 40)."
+        "explicacion": "Incorrecto. Ambos valores pertenecen a la partición válida; faltan las dos particiones inválidas."
       },
       {
         "texto": "-11, -10, 40, 41",
-        "correcta": true,
-        "explicacion": "Correcto. Partición de equivalencia: inválida inferior (-11), válida representada por sus límites (-10 y 40) e inválida superior (41)."
+        "correcta": false,
+        "explicacion": "Incorrecto. Cubre las tres particiones, pero usa 4 valores; no es mínimo. Este conjunto corresponde al AVF-2 para el dominio indicado."
       },
       {
-        "texto": "-20, 0, 50",
+        "texto": "-11, 15, 41",
+        "correcta": true,
+        "explicacion": "Correcto. Las tres particiones están representadas por -11, 15 y 41, respectivamente. Basta un representante por partición; tres valores son necesarios y suficientes."
+      },
+      {
+        "texto": "-11, 15",
         "correcta": false,
-        "explicacion": "No. No respeta los límites de la partición válida ni sus adyacentes inmediatos."
+        "explicacion": "Incorrecto. Cubre la partición inferior y la válida, pero no la partición superior."
       }
     ]
   },
   {
     "id": "ctfl-e03-q21",
-    "enunciado": "Para el rango -10 a 40, aplicando AVF de 2 valores, ¿cuál es el conjunto MÍNIMO?",
+    "enunciado": "Un sensor que valida temperaturas recibe cualquier número entero como entrada, sin límites adicionales. El sistema distingue tres resultados: menor que -10, válido de -10 a 40 inclusive y mayor que 40. ¿Cuál es el conjunto mínimo que consigue el 100 % de cobertura con análisis del valor frontera de 2 valores (AVF-2)?",
     "facetas": {
       "capitulo": "cap4",
       "nivel": "K3"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §4.2.2, p. 48; FL-4.2.2 (K3). Contraste: modelo B, Answers v1.6, pregunta 21, p. 25.",
     "origen": "autorada",
-    "nota": "AVF 2 valores: -11,-10 y 40,41",
+    "nota": "AVF-2: -11, -10, 40, 41; todos los valores frontera.",
     "opciones": [
       {
-        "texto": "-10, 40",
+        "texto": "-11, 15, 41",
         "correcta": false,
-        "explicacion": "No. Son los límites válidos, pero con AVF de 2 valores se incluye también el valor inmediatamente exterior de cada frontera."
+        "explicacion": "Incorrecto. Un representante por partición basta para PE, pero no cubre los valores frontera -10, 40."
       },
       {
-        "texto": "-11, -10, 40, 41",
-        "correcta": true,
-        "explicacion": "Correcto. AVF de 2 valores: justo fuera y límite de cada frontera: -11,-10 (inferior) y 40,41 (superior)."
-      },
-      {
-        "texto": "-11, -10, -9, 39, 40, 41",
+        "texto": "-11, -10, 15, 40, 41",
         "correcta": false,
-        "explicacion": "No. Ese es el AVF de 3 valores (límite-1, límite, límite+1)."
+        "explicacion": "Incorrecto. Cubre todas las fronteras, pero 15 es un valor interior innecesario; no es un conjunto mínimo."
       },
       {
         "texto": "-10, -9, 39, 40",
         "correcta": false,
-        "explicacion": "No. Son valores interiores mixtos; le faltan los exteriores (-11 y 41) y le sobran internos."
+        "explicacion": "Incorrecto. Faltan valores frontera del dominio: -11, 41."
+      },
+      {
+        "texto": "-11, -10, 40, 41",
+        "correcta": true,
+        "explicacion": "Correcto. Los valores frontera de las tres particiones son -11, -10, 40, 41. El AVF-2 cubre todos esos elementos sin repetirlos."
       }
     ]
   },
   {
     "id": "ctfl-e03-q22",
-    "enunciado": "Para el rango -10 a 40, aplicando AVF de 3 valores, ¿cuál es el conjunto MÍNIMO?",
+    "enunciado": "Un sensor que valida temperaturas recibe cualquier número entero como entrada, sin límites adicionales. El sistema distingue tres resultados: menor que -10, válido de -10 a 40 inclusive y mayor que 40. ¿Cuál es el conjunto mínimo que consigue el 100 % de cobertura con análisis del valor frontera de 3 valores (AVF-3)?",
     "facetas": {
       "capitulo": "cap4",
       "nivel": "K3"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §4.2.2, p. 48; FL-4.2.2 (K3). Contraste: modelo B, Answers v1.6, pregunta 21, p. 25.",
     "origen": "autorada",
-    "nota": "AVF 3 valores: -11,-10,-9 y 39,40,41",
+    "nota": "AVF-3: -12, -11, -10, -9, 39, 40, 41, 42; valores frontera y sus vecinos dentro del dominio.",
     "opciones": [
       {
-        "texto": "-11, -10, -9, 39, 40, 41",
+        "texto": "-12, -11, -10, -9, 39, 40, 41, 42",
         "correcta": true,
-        "explicacion": "Correcto. AVF de 3 valores: -11,-10,-9 (frontera inferior) y 39,40,41 (frontera superior)."
+        "explicacion": "Correcto. Los valores frontera son -11, -10, 40, 41. Para cada uno se incluyen también sus vecinos inmediatos que pertenezcan al dominio; la unión sin duplicados es -12, -11, -10, -9, 39, 40, 41, 42."
       },
       {
-        "texto": "-10, -9, 39, 40",
+        "texto": "-11, -10, -9, 39, 40, 41",
         "correcta": false,
-        "explicacion": "No. Le faltan los valores exteriores a los límites (-11 y 41)."
+        "explicacion": "Incorrecto. Se han tomado vecinos de los dos límites válidos, pero faltan estos elementos de cobertura: -12, 42."
       },
       {
         "texto": "-11, -10, 40, 41",
         "correcta": false,
-        "explicacion": "No. Ese es el AVF de 2 valores."
+        "explicacion": "Incorrecto. Sólo cubre el AVF-2; faltan los vecinos -12, -9, 39, 42."
       },
       {
-        "texto": "-10, 0, 40",
+        "texto": "-10, -9, 39, 40",
         "correcta": false,
-        "explicacion": "No. Mezcla partición de equivalencia con un valor intermedio; no cubre las fronteras con sus adyacentes."
+        "explicacion": "Incorrecto. Sólo usa valores de la partición válida; faltan -12, -11, 41, 42."
       }
     ]
   },
   {
     "id": "ctfl-e03-q23",
-    "enunciado": "Una tabla de decisión tiene 3 condiciones: \"Es usuario registrado\" (Sí/No), \"Tiene conexión VIP\" (Sí/No), \"Compra > 50€\" (Sí/No). El resultado es \"Envío gratis\" si es VIP O (registrado Y compra > 50€). ¿Cuántas reglas produce el 100% de cobertura de la tabla de decisión?",
+    "enunciado": "Una tienda utiliza una tabla de decisión minimizada para el envío. Condiciones (en este orden): registrado, VIP, compra superior a 50 €. V = verdadero, F = falso, - = condición irrelevante. Reglas factibles de la tabla: R1: -V- → gratis; R2: VFV → gratis; R3: FF- → con cargo; R4: VFF → con cargo. Las combinaciones no representadas son inviables. Casos ya ejecutados (vectores en ese mismo orden): VVV, FVF, VFV, FFF. ¿Qué fracción de las reglas factibles está cubierta por los casos ejecutados?",
     "facetas": {
       "capitulo": "cap4",
       "nivel": "K3"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §4.2.3, pp. 48–49; FL-4.2.3 (K3).",
     "origen": "autorada",
-    "nota": "3 condiciones × 2 = 8 reglas",
+    "nota": "Cobertura: 3/4 = 75 %.",
     "opciones": [
       {
-        "texto": "4",
+        "texto": "4/4",
         "correcta": false,
-        "explicacion": "No. Con tres condiciones booleanas, la cobertura completa requiere más de 4 reglas."
+        "explicacion": "Incorrecto. Las reglas distintas practicadas son R1, R2, R3 (3); la tabla tiene 4 reglas factibles. La cobertura es 3/4."
       },
       {
-        "texto": "6",
+        "texto": "2/4",
         "correcta": false,
-        "explicacion": "No. El número de reglas es el producto de los valores (2^3 = 8), no un valor intermedio."
+        "explicacion": "Incorrecto. Las reglas distintas practicadas son R1, R2, R3 (3); la tabla tiene 4 reglas factibles. La cobertura es 3/4."
       },
       {
-        "texto": "8",
+        "texto": "3/4",
         "correcta": true,
-        "explicacion": "Correcto. Cada condición tiene 2 valores: reglas = 2 × 2 × 2 = 8. El 100% de cobertura prueba las 8 combinaciones."
+        "explicacion": "Correcto. Las reglas distintas practicadas son R1, R2, R3 (3); la tabla tiene 4 reglas factibles. La cobertura es 3/4."
       },
       {
-        "texto": "3",
+        "texto": "1/4",
         "correcta": false,
-        "explicacion": "No. 3 sería el número de condiciones, no el de reglas."
+        "explicacion": "Incorrecto. Las reglas distintas practicadas son R1, R2, R3 (3); la tabla tiene 4 reglas factibles. La cobertura es 3/4."
       }
     ]
   },
   {
     "id": "ctfl-e03-q24",
-    "enunciado": "¿Qué afirmación sobre cobertura de sentencia y cobertura de rama es CORRECTA?",
+    "enunciado": "Una suite practica todas las sentencias pero omite una rama de una decisión. ¿Qué afirmación es correcta?",
     "facetas": {
       "capitulo": "cap4",
       "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §4.3.2, p. 51; FL-4.3.2 (K2).",
     "origen": "autorada",
     "opciones": [
       {
-        "texto": "100% de sentencia implica 100% de rama",
+        "texto": "Esto es imposible",
         "correcta": false,
-        "explicacion": "No. Es al revés: ejecutar todas las sentencias no garantiza ejecutar ambos resultados de cada decisión."
+        "explicacion": "Incorrecto. Practicar todas las sentencias no exige practicar todas las ramas."
       },
       {
-        "texto": "100% de rama implica 100% de sentencia",
+        "texto": "Tiene 100 % de rama",
+        "correcta": false,
+        "explicacion": "Incorrecto. Una rama omitida impide el 100 % de rama."
+      },
+      {
+        "texto": "No alcanza 100 % de sentencia",
+        "correcta": false,
+        "explicacion": "Incorrecto. El supuesto indica que todas las sentencias fueron practicadas."
+      },
+      {
+        "texto": "Puede tener 100 % de sentencia y menos de 100 % de rama",
         "correcta": true,
-        "explicacion": "Correcto. La cobertura de rama es más fuerte y subsume a la de sentencia: al ejecutar todas las ramas se ejecutan todas las sentencias."
-      },
-      {
-        "texto": "Ambas son independientes",
-        "correcta": false,
-        "explicacion": "No. Hay una relación de subsumption: rama subsumee a sentencia."
-      },
-      {
-        "texto": "La cobertura de sentencia siempre es mayor que la de rama",
-        "correcta": false,
-        "explicacion": "No. A igual esfuerzo, la de rama es más exigente; la de sentencia suele ser mayor o igual numéricamente, pero la afirmación general es incorrecta."
+        "explicacion": "Correcto. La cobertura de sentencia no subsume a la de rama."
       }
-    ]
+    ],
+    "nota": "La cobertura de sentencia no subsume a la de rama."
   },
   {
     "id": "ctfl-e03-q25",

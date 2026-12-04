@@ -614,200 +614,201 @@
   },
   {
     "id": "ctfl-e08-q20",
-    "enunciado": "Un sistema de reservas aceptaGroups de 20 a 80 personas inclusive. Aplicando partición de equivalencia, ¿cuál es el conjunto MÍNIMO de valores de prueba?",
+    "enunciado": "Un formulario que valida el tamaño de un grupo recibe cualquier número entero como entrada, sin límites adicionales. El sistema distingue tres resultados: menor que 20, válido de 20 a 80 inclusive y mayor que 80. ¿Cuál es el conjunto mínimo que consigue el 100 % de cobertura con particiones de equivalencia?",
     "facetas": {
       "capitulo": "cap4",
       "nivel": "K3"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §4.2.1, p. 47; FL-4.2.1 (K3).",
     "origen": "autorada",
-    "nota": "Particiones: <20→19, 20-80→20 y 80, >80→81",
+    "nota": "PE: 19, 50, 81; un representante por cada una de las tres particiones.",
     "opciones": [
-      {
-        "texto": "19, 20, 50, 80, 81",
-        "correcta": false,
-        "explicacion": "No. El 50 es redundante en el conjunto mínimo; basta representar la partición válida con sus límites."
-      },
       {
         "texto": "20, 80",
         "correcta": false,
-        "explicacion": "No. Cubre la partición válida pero omite las particiones inválidas."
+        "explicacion": "Incorrecto. Ambos valores pertenecen a la partición válida; faltan las dos particiones inválidas."
       },
       {
         "texto": "19, 20, 80, 81",
-        "correcta": true,
-        "explicacion": "Correcto. Partición de equivalencia: inválida inferior (19), válida representada por sus límites (20 y 80) e inválida superior (81)."
+        "correcta": false,
+        "explicacion": "Incorrecto. Cubre las tres particiones, pero usa 4 valores; no es mínimo. Este conjunto corresponde al AVF-2 para el dominio indicado."
       },
       {
-        "texto": "0, 50, 100",
+        "texto": "19, 50",
         "correcta": false,
-        "explicacion": "No. Los valores son arbitrarios y no representan las fronteras de las particiones de forma directa."
+        "explicacion": "Incorrecto. Cubre la partición inferior y la válida, pero no la partición superior."
+      },
+      {
+        "texto": "19, 50, 81",
+        "correcta": true,
+        "explicacion": "Correcto. Las tres particiones están representadas por 19, 50 y 81, respectivamente. Basta un representante por partición; tres valores son necesarios y suficientes."
       }
     ]
   },
   {
     "id": "ctfl-e08-q21",
-    "enunciado": "Para el mismo rango (20-80 personas), aplicando AVF de 2 valores, ¿cuáles son los valores a probar?",
+    "enunciado": "Un formulario que valida el tamaño de un grupo recibe cualquier número entero como entrada, sin límites adicionales. El sistema distingue tres resultados: menor que 20, válido de 20 a 80 inclusive y mayor que 80. ¿Cuál es el conjunto mínimo que consigue el 100 % de cobertura con análisis del valor frontera de 2 valores (AVF-2)?",
     "facetas": {
       "capitulo": "cap4",
       "nivel": "K3"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §4.2.2, p. 48; FL-4.2.2 (K3). Contraste: modelo B, Answers v1.6, pregunta 21, p. 25.",
     "origen": "autorada",
-    "nota": "AVF 2 valores: 19,20 y 80,81",
+    "nota": "AVF-2: 19, 20, 80, 81; todos los valores frontera.",
     "opciones": [
-      {
-        "texto": "20, 21, 79, 80",
-        "correcta": false,
-        "explicacion": "No. Son valores interiores; faltan los inmediatamente exteriores (19 y 81)."
-      },
-      {
-        "texto": "19, 20, 21, 79, 80, 81",
-        "correcta": false,
-        "explicacion": "No. Ese es el AVF de 3 valores (límite-1, límite, límite+1)."
-      },
       {
         "texto": "19, 20, 80, 81",
         "correcta": true,
-        "explicacion": "Correcto. AVF de 2 valores: justo fuera y límite de cada frontera: (19,20) y (80,81)."
+        "explicacion": "Correcto. Los valores frontera de las tres particiones son 19, 20, 80, 81. El AVF-2 cubre todos esos elementos sin repetirlos."
       },
       {
-        "texto": "20, 80, 81",
+        "texto": "19, 50, 81",
         "correcta": false,
-        "explicacion": "No. Falta el 19, el vecino exterior de la frontera inferior."
+        "explicacion": "Incorrecto. Un representante por partición basta para PE, pero no cubre los valores frontera 20, 80."
+      },
+      {
+        "texto": "19, 20, 50, 80, 81",
+        "correcta": false,
+        "explicacion": "Incorrecto. Cubre todas las fronteras, pero 50 es un valor interior innecesario; no es un conjunto mínimo."
+      },
+      {
+        "texto": "20, 21, 79, 80",
+        "correcta": false,
+        "explicacion": "Incorrecto. Faltan valores frontera del dominio: 19, 81."
       }
     ]
   },
   {
     "id": "ctfl-e08-q22",
-    "enunciado": "Para el rango 20-80, aplicando AVF de 3 valores, ¿cuál es el conjunto MÍNIMO?",
+    "enunciado": "Un formulario que valida el tamaño de un grupo recibe cualquier número entero como entrada, sin límites adicionales. El sistema distingue tres resultados: menor que 20, válido de 20 a 80 inclusive y mayor que 80. ¿Cuál es el conjunto mínimo que consigue el 100 % de cobertura con análisis del valor frontera de 3 valores (AVF-3)?",
     "facetas": {
       "capitulo": "cap4",
       "nivel": "K3"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §4.2.2, p. 48; FL-4.2.2 (K3). Contraste: modelo B, Answers v1.6, pregunta 21, p. 25.",
     "origen": "autorada",
-    "nota": "AVF 3 valores: 19,20,21 y 79,80,81",
+    "nota": "AVF-3: 18, 19, 20, 21, 79, 80, 81, 82; valores frontera y sus vecinos dentro del dominio.",
     "opciones": [
+      {
+        "texto": "19, 20, 21, 79, 80, 81",
+        "correcta": false,
+        "explicacion": "Incorrecto. Se han tomado vecinos de los dos límites válidos, pero faltan estos elementos de cobertura: 18, 82."
+      },
+      {
+        "texto": "18, 19, 20, 21, 79, 80, 81, 82",
+        "correcta": true,
+        "explicacion": "Correcto. Los valores frontera son 19, 20, 80, 81. Para cada uno se incluyen también sus vecinos inmediatos que pertenezcan al dominio; la unión sin duplicados es 18, 19, 20, 21, 79, 80, 81, 82."
+      },
       {
         "texto": "19, 20, 80, 81",
         "correcta": false,
-        "explicacion": "No. Ese es el AVF de 2 valores; le faltan 21 y 79."
+        "explicacion": "Incorrecto. Sólo cubre el AVF-2; faltan los vecinos 18, 21, 79, 82."
       },
       {
         "texto": "20, 21, 79, 80",
         "correcta": false,
-        "explicacion": "No. Le faltan los valores exteriores (19 y 81)."
-      },
-      {
-        "texto": "19, 20, 21, 79, 80, 81",
-        "correcta": true,
-        "explicacion": "Correcto. AVF de 3 valores: límite-1, límite y límite+1 por frontera: (19,20,21) y (79,80,81)."
-      },
-      {
-        "texto": "18, 19, 20, 80, 81, 82",
-        "correcta": false,
-        "explicacion": "No. Los extremos 18 y 82 están fuera del rango inmediato de las fronteras."
+        "explicacion": "Incorrecto. Sólo usa valores de la partición válida; faltan 18, 19, 81, 82."
       }
     ]
   },
   {
     "id": "ctfl-e08-q23",
-    "enunciado": "Un sistema de envío tiene 3 condiciones: \"Pedido urgente\" (sí/no), \"Zona nacional\" (sí/no) y \"Peso > 5kg\" (sí/no). ¿Cuántas reglas tiene la tabla de decisión completa?",
+    "enunciado": "Un servicio de envío aplica una tabla de decisión minimizada. Condiciones (en este orden): urgente, nacional, peso superior a 5 kg. V = verdadero, F = falso, - = condición irrelevante. Reglas factibles de la tabla: R1: VV- → urgente nacional; R2: VF- → urgente internacional; R3: FVV → nacional pesado; R4: FVF → nacional normal; R5: FF- → internacional. Las combinaciones no representadas son inviables. Casos ya ejecutados (vectores en ese mismo orden): VVV, VFF, FVV, FFF. ¿Cuál de los siguientes vectores añadiría la cobertura de una regla aún no practicada?",
     "facetas": {
       "capitulo": "cap4",
       "nivel": "K3"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §4.2.3, pp. 48–49; FL-4.2.3 (K3).",
     "origen": "autorada",
-    "nota": "3 condiciones × 2 = 8 reglas",
+    "nota": "Reglas factibles: 5. Reglas ya cubiertas: R1, R2, R3, R5.",
     "opciones": [
       {
-        "texto": "4",
+        "texto": "VVF",
         "correcta": false,
-        "explicacion": "No. 4 sería con dos condiciones (2^2)."
+        "explicacion": "Incorrecto. VVF practica R1, ya cubierta por los casos ejecutados."
       },
       {
-        "texto": "6",
+        "texto": "VFV",
         "correcta": false,
-        "explicacion": "No. El número de reglas es el producto de los valores (2^3 = 8)."
+        "explicacion": "Incorrecto. VFV practica R2, ya cubierta por los casos ejecutados."
       },
       {
-        "texto": "9",
-        "correcta": false,
-        "explicacion": "No. 9 no resulta de combinar tres condiciones booleanas."
-      },
-      {
-        "texto": "8",
+        "texto": "FVF",
         "correcta": true,
-        "explicacion": "Correcto. Reglas = 2 × 2 × 2 = 8 combinaciones únicas de las tres condiciones."
+        "explicacion": "Correcto. FVF practica R4, aún no cubierta."
+      },
+      {
+        "texto": "FFV",
+        "correcta": false,
+        "explicacion": "Incorrecto. FFV practica R5, ya cubierta por los casos ejecutados."
       }
     ]
   },
   {
     "id": "ctfl-e08-q24",
-    "enunciado": "Un sistema de tickets tiene estados [Abierta], [EnCurso] y [Cerrada]. Un ticket puede abrirse, asignarse y cerrarse. ¿Cuántas transiciones válidas básicas existen como mínimo?",
+    "enunciado": "Sistema de tickets. Estados: Abierta, EnCurso, Cerrada. Estado inicial: Abierta; cada caso nuevo comienza en él. Transiciones válidas (origen — evento → destino): Abierta — asignar → EnCurso; EnCurso — cerrar → Cerrada; Abierta — cerrar → Cerrada. No existen otras transiciones válidas. Caso ejecutado: asignar, cerrar. ¿Qué nuevo caso de prueba válido aumenta la cobertura de transiciones válidas?",
     "facetas": {
       "capitulo": "cap4",
       "nivel": "K3"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §4.2.4, pp. 49–50; FL-4.2.4 (K3).",
     "origen": "autorada",
-    "nota": "Inicio→Abierta, Abierta→EnCurso, EnCurso→Cerrada, Abierta→Cerrada = 4",
+    "nota": "Contar transiciones válidas únicas, no eventos repetidos. Total en el modelo: 3.",
     "opciones": [
       {
-        "texto": "3",
+        "texto": "asignar, cerrar",
         "correcta": false,
-        "explicacion": "No. Con 3 transiciones faltaría una de las acciones disponibles."
+        "explicacion": "Incorrecto. La secuencia practica 2 transiciones válidas distintas y añade 0 no cubiertas antes."
       },
       {
-        "texto": "5",
-        "correcta": false,
-        "explicacion": "No. Un ticket cerrado no se puede reabrir según el enunciado, por lo que no hay quinta transición."
-      },
-      {
-        "texto": "6",
-        "correcta": false,
-        "explicacion": "No. Sería si cada estado se conectara con todos los demás, pero un ticket cerrado no tiene transiciones de salida."
-      },
-      {
-        "texto": "4",
+        "texto": "cerrar",
         "correcta": true,
-        "explicacion": "Correcto. Transiciones: Abierta→EnCurso, EnCurso→Cerrada, Abierta→Cerrada (cierre directo) = 4. Se incluye la creación inicial implícita."
+        "explicacion": "Correcto. La secuencia practica 1 transiciones válidas distintas y añade 1 no cubiertas antes."
+      },
+      {
+        "texto": "asignar",
+        "correcta": false,
+        "explicacion": "Incorrecto. La secuencia practica 1 transiciones válidas distintas y añade 0 no cubiertas antes."
+      },
+      {
+        "texto": "cerrar, asignar",
+        "correcta": false,
+        "explicacion": "Incorrecto. El evento asignar no está permitido desde Cerrada. La secuencia no es válida."
       }
     ]
   },
   {
     "id": "ctfl-e08-q25",
-    "enunciado": "Si se alcanza un 100% de cobertura de sentencia, ¿qué se puede afirmar de la cobertura de rama?",
+    "enunciado": "Si se elimina un caso de una suite que tenía 100 % de cobertura de sentencia, ¿qué puede afirmarse?",
     "facetas": {
       "capitulo": "cap4",
       "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §4.3.1, p. 51; FL-4.3.1 (K2).",
     "origen": "autorada",
     "opciones": [
       {
-        "texto": "También será del 100%",
+        "texto": "La cobertura restante siempre sigue al 100 %",
         "correcta": false,
-        "explicacion": "No. Ejecutar todas las sentencias no garantiza probar ambos resultados de cada decisión."
+        "explicacion": "Incorrecto. Es posible perder cobertura exclusiva del caso eliminado."
       },
       {
-        "texto": "Será del 0%",
+        "texto": "La cobertura restante será exactamente 50 %",
         "correcta": false,
-        "explicacion": "No. Al ejecutar sentencias, al menos algunas ramas se recorren."
+        "explicacion": "Incorrecto. No hay datos para calcular esa cifra."
       },
       {
-        "texto": "Puede ser inferior al 100%",
+        "texto": "La cobertura restante será siempre cero",
+        "correcta": false,
+        "explicacion": "Incorrecto. Otros casos pueden seguir cubriendo sentencias."
+      },
+      {
+        "texto": "La cobertura restante puede disminuir si el caso eliminado era el único que practicaba alguna sentencia",
         "correcta": true,
-        "explicacion": "Correcto. La cobertura de sentencia es menos exigente; puede que se ejecuten todas las sentencias sin probar ambos resultados de alguna decisión."
-      },
-      {
-        "texto": "No tiene relación con la cobertura de sentencia",
-        "correcta": false,
-        "explicacion": "No. Hay una relación de subsumption: rama subsumee a sentencia."
+        "explicacion": "Correcto. La cobertura se calcula sobre las sentencias distintas practicadas por los casos restantes."
       }
-    ]
+    ],
+    "nota": "La cobertura se calcula sobre las sentencias distintas practicadas por los casos restantes."
   },
   {
     "id": "ctfl-e08-q26",

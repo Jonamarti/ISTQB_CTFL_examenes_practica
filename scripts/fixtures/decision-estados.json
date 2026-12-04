@@ -1,0 +1,854 @@
+[
+  {
+    "e": 1,
+    "n": 23,
+    "context": "Una tienda decide si cobra el envío.",
+    "conds": [
+      "cliente premium",
+      "compra superior a 100 €"
+    ],
+    "rows": [
+      [
+        "VV",
+        "gratis"
+      ],
+      [
+        "VF",
+        "gratis"
+      ],
+      [
+        "FV",
+        "gratis"
+      ],
+      [
+        "FF",
+        "con cargo"
+      ]
+    ],
+    "mode": "new",
+    "tests": [
+      "VV",
+      "VF",
+      "FF"
+    ],
+    "choices": [
+      "FF",
+      "FV",
+      "VF",
+      "VV"
+    ],
+    "id": "ctfl-e01-q23",
+    "stem": "Una tienda decide si cobra el envío. Condiciones (en este orden): cliente premium, compra superior a 100 €. V = verdadero, F = falso, - = condición irrelevante. Reglas factibles de la tabla: R1: VV → gratis; R2: VF → gratis; R3: FV → gratis; R4: FF → con cargo. Las combinaciones no representadas son inviables. Casos ya ejecutados (vectores en ese mismo orden): VV, VF, FF. ¿Cuál de los siguientes vectores añadiría la cobertura de una regla aún no practicada?",
+    "kind": "decision"
+  },
+  {
+    "e": 2,
+    "n": 23,
+    "context": "Un servicio tiene tres condiciones booleanas. A y B no pueden ser verdaderas simultáneamente; C es independiente.",
+    "conds": [
+      "A",
+      "B",
+      "C"
+    ],
+    "rows": [
+      [
+        "FFF",
+        "denegar"
+      ],
+      [
+        "FFV",
+        "denegar"
+      ],
+      [
+        "FVF",
+        "revisar"
+      ],
+      [
+        "FVV",
+        "aceptar"
+      ],
+      [
+        "VFF",
+        "revisar"
+      ],
+      [
+        "VFV",
+        "aceptar"
+      ]
+    ],
+    "mode": "min",
+    "choices": [
+      "4",
+      "8",
+      "3",
+      "6"
+    ],
+    "id": "ctfl-e02-q23",
+    "stem": "Un servicio tiene tres condiciones booleanas. A y B no pueden ser verdaderas simultáneamente; C es independiente. Condiciones (en este orden): A, B, C. V = verdadero, F = falso, - = condición irrelevante. Reglas factibles de la tabla: R1: FFF → denegar; R2: FFV → denegar; R3: FVF → revisar; R4: FVV → aceptar; R5: VFF → revisar; R6: VFV → aceptar. Las combinaciones no representadas son inviables. ¿Cuál es el número mínimo de casos de prueba para alcanzar el 100 % de cobertura de esta tabla?",
+    "kind": "decision"
+  },
+  {
+    "e": 3,
+    "n": 23,
+    "context": "Una tienda utiliza una tabla de decisión minimizada para el envío.",
+    "conds": [
+      "registrado",
+      "VIP",
+      "compra superior a 50 €"
+    ],
+    "rows": [
+      [
+        "-V-",
+        "gratis"
+      ],
+      [
+        "VFV",
+        "gratis"
+      ],
+      [
+        "FF-",
+        "con cargo"
+      ],
+      [
+        "VFF",
+        "con cargo"
+      ]
+    ],
+    "mode": "coverage",
+    "tests": [
+      "VVV",
+      "FVF",
+      "VFV",
+      "FFF"
+    ],
+    "choices": [
+      "4/4",
+      "2/4",
+      "3/4",
+      "1/4"
+    ],
+    "id": "ctfl-e03-q23",
+    "stem": "Una tienda utiliza una tabla de decisión minimizada para el envío. Condiciones (en este orden): registrado, VIP, compra superior a 50 €. V = verdadero, F = falso, - = condición irrelevante. Reglas factibles de la tabla: R1: -V- → gratis; R2: VFV → gratis; R3: FF- → con cargo; R4: VFF → con cargo. Las combinaciones no representadas son inviables. Casos ya ejecutados (vectores en ese mismo orden): VVV, FVF, VFV, FFF. ¿Qué fracción de las reglas factibles está cubierta por los casos ejecutados?",
+    "kind": "decision"
+  },
+  {
+    "e": 4,
+    "n": 23,
+    "context": "Un club utiliza una tabla de decisión minimizada para la entrada.",
+    "conds": [
+      "socio activo",
+      "invitado"
+    ],
+    "rows": [
+      [
+        "V-",
+        "libre"
+      ],
+      [
+        "FV",
+        "libre"
+      ],
+      [
+        "FF",
+        "de pago"
+      ]
+    ],
+    "mode": "new",
+    "tests": [
+      "VV",
+      "FF"
+    ],
+    "choices": [
+      "FV",
+      "VF",
+      "FF",
+      "VV"
+    ],
+    "id": "ctfl-e04-q23",
+    "stem": "Un club utiliza una tabla de decisión minimizada para la entrada. Condiciones (en este orden): socio activo, invitado. V = verdadero, F = falso, - = condición irrelevante. Reglas factibles de la tabla: R1: V- → libre; R2: FV → libre; R3: FF → de pago. Las combinaciones no representadas son inviables. Casos ya ejecutados (vectores en ese mismo orden): VV, FF. ¿Cuál de los siguientes vectores añadiría la cobertura de una regla aún no practicada?",
+    "kind": "decision"
+  },
+  {
+    "e": 4,
+    "n": 33,
+    "context": "Una aseguradora aplica las siguientes reglas mutuamente excluyentes de cálculo de prima.",
+    "conds": [
+      "edad superior a 65",
+      "conductor novel",
+      "siniestros previos"
+    ],
+    "rows": [
+      [
+        "V--",
+        "prima alta"
+      ],
+      [
+        "FV-",
+        "prima media"
+      ],
+      [
+        "FFV",
+        "recargo"
+      ],
+      [
+        "FFF",
+        "prima base"
+      ]
+    ],
+    "mode": "action",
+    "input": "FFV",
+    "choices": [
+      "prima base",
+      "prima alta",
+      "recargo",
+      "prima media"
+    ],
+    "id": "ctfl-e04-q33",
+    "stem": "Una aseguradora aplica las siguientes reglas mutuamente excluyentes de cálculo de prima. Condiciones (en este orden): edad superior a 65, conductor novel, siniestros previos. V = verdadero, F = falso, - = condición irrelevante. Reglas factibles de la tabla: R1: V-- → prima alta; R2: FV- → prima media; R3: FFV → recargo; R4: FFF → prima base. Las combinaciones no representadas son inviables. Para el vector FFV, ¿cuál es la acción esperada del caso de prueba?",
+    "kind": "decision"
+  },
+  {
+    "e": 5,
+    "n": 23,
+    "context": "Una tienda usa una tabla de decisión completa, sin combinaciones inviables.",
+    "conds": [
+      "premium",
+      "pedido superior a 100 €",
+      "cupón"
+    ],
+    "rows": [
+      [
+        "FFF",
+        "sin descuento"
+      ],
+      [
+        "FFV",
+        "5 %"
+      ],
+      [
+        "FVF",
+        "5 %"
+      ],
+      [
+        "FVV",
+        "10 %"
+      ],
+      [
+        "VFF",
+        "10 %"
+      ],
+      [
+        "VFV",
+        "15 %"
+      ],
+      [
+        "VVF",
+        "15 %"
+      ],
+      [
+        "VVV",
+        "20 %"
+      ]
+    ],
+    "mode": "coverage",
+    "tests": [
+      "FFF",
+      "FFV",
+      "FFF",
+      "VVV"
+    ],
+    "choices": [
+      "4/8",
+      "3/8",
+      "2/8",
+      "8/8"
+    ],
+    "id": "ctfl-e05-q23",
+    "stem": "Una tienda usa una tabla de decisión completa, sin combinaciones inviables. Condiciones (en este orden): premium, pedido superior a 100 €, cupón. V = verdadero, F = falso, - = condición irrelevante. Reglas factibles de la tabla: R1: FFF → sin descuento; R2: FFV → 5 %; R3: FVF → 5 %; R4: FVV → 10 %; R5: VFF → 10 %; R6: VFV → 15 %; R7: VVF → 15 %; R8: VVV → 20 %. Las combinaciones no representadas son inviables. Casos ya ejecutados (vectores en ese mismo orden): FFF, FFV, FFF, VVV. ¿Qué fracción de las reglas factibles está cubierta por los casos ejecutados?",
+    "kind": "decision"
+  },
+  {
+    "e": 6,
+    "n": 23,
+    "context": "Un hotel evalúa el acceso a sus instalaciones.",
+    "conds": [
+      "reserva",
+      "huésped VIP"
+    ],
+    "rows": [
+      [
+        "VV",
+        "acceso VIP"
+      ],
+      [
+        "VF",
+        "acceso normal"
+      ],
+      [
+        "FV",
+        "verificar reserva"
+      ],
+      [
+        "FF",
+        "denegar"
+      ]
+    ],
+    "mode": "action",
+    "input": "FV",
+    "choices": [
+      "denegar",
+      "acceso VIP",
+      "acceso normal",
+      "verificar reserva"
+    ],
+    "id": "ctfl-e06-q23",
+    "stem": "Un hotel evalúa el acceso a sus instalaciones. Condiciones (en este orden): reserva, huésped VIP. V = verdadero, F = falso, - = condición irrelevante. Reglas factibles de la tabla: R1: VV → acceso VIP; R2: VF → acceso normal; R3: FV → verificar reserva; R4: FF → denegar. Las combinaciones no representadas son inviables. Para el vector FV, ¿cuál es la acción esperada del caso de prueba?",
+    "kind": "decision"
+  },
+  {
+    "e": 7,
+    "n": 23,
+    "context": "Un servicio de streaming usa una tabla minimizada para decidir el bloqueo.",
+    "conds": [
+      "suscriptor activo",
+      "menor de edad"
+    ],
+    "rows": [
+      [
+        "V-",
+        "permitir"
+      ],
+      [
+        "FV",
+        "bloquear"
+      ],
+      [
+        "FF",
+        "permitir"
+      ]
+    ],
+    "mode": "min",
+    "choices": [
+      "3",
+      "4",
+      "2",
+      "1"
+    ],
+    "id": "ctfl-e07-q23",
+    "stem": "Un servicio de streaming usa una tabla minimizada para decidir el bloqueo. Condiciones (en este orden): suscriptor activo, menor de edad. V = verdadero, F = falso, - = condición irrelevante. Reglas factibles de la tabla: R1: V- → permitir; R2: FV → bloquear; R3: FF → permitir. Las combinaciones no representadas son inviables. ¿Cuál es el número mínimo de casos de prueba para alcanzar el 100 % de cobertura de esta tabla?",
+    "kind": "decision"
+  },
+  {
+    "e": 8,
+    "n": 23,
+    "context": "Un servicio de envío aplica una tabla de decisión minimizada.",
+    "conds": [
+      "urgente",
+      "nacional",
+      "peso superior a 5 kg"
+    ],
+    "rows": [
+      [
+        "VV-",
+        "urgente nacional"
+      ],
+      [
+        "VF-",
+        "urgente internacional"
+      ],
+      [
+        "FVV",
+        "nacional pesado"
+      ],
+      [
+        "FVF",
+        "nacional normal"
+      ],
+      [
+        "FF-",
+        "internacional"
+      ]
+    ],
+    "mode": "new",
+    "tests": [
+      "VVV",
+      "VFF",
+      "FVV",
+      "FFF"
+    ],
+    "choices": [
+      "VVF",
+      "VFV",
+      "FVF",
+      "FFV"
+    ],
+    "id": "ctfl-e08-q23",
+    "stem": "Un servicio de envío aplica una tabla de decisión minimizada. Condiciones (en este orden): urgente, nacional, peso superior a 5 kg. V = verdadero, F = falso, - = condición irrelevante. Reglas factibles de la tabla: R1: VV- → urgente nacional; R2: VF- → urgente internacional; R3: FVV → nacional pesado; R4: FVF → nacional normal; R5: FF- → internacional. Las combinaciones no representadas son inviables. Casos ya ejecutados (vectores en ese mismo orden): VVV, VFF, FVV, FFF. ¿Cuál de los siguientes vectores añadiría la cobertura de una regla aún no practicada?",
+    "kind": "decision"
+  },
+  {
+    "e": 9,
+    "n": 23,
+    "context": "Un sistema de crédito utiliza una tabla minimizada.",
+    "conds": [
+      "ingresos altos",
+      "buen historial",
+      "empleo estable",
+      "edad superior a 21"
+    ],
+    "rows": [
+      [
+        "F---",
+        "rechazar"
+      ],
+      [
+        "VF--",
+        "revisar"
+      ],
+      [
+        "VVF-",
+        "revisar"
+      ],
+      [
+        "VVVF",
+        "revisar"
+      ],
+      [
+        "VVVV",
+        "aceptar"
+      ]
+    ],
+    "mode": "coverage",
+    "tests": [
+      "FVVV",
+      "VFFF",
+      "VVVV",
+      "VFFV"
+    ],
+    "choices": [
+      "4/5",
+      "2/5",
+      "5/5",
+      "3/5"
+    ],
+    "id": "ctfl-e09-q23",
+    "stem": "Un sistema de crédito utiliza una tabla minimizada. Condiciones (en este orden): ingresos altos, buen historial, empleo estable, edad superior a 21. V = verdadero, F = falso, - = condición irrelevante. Reglas factibles de la tabla: R1: F--- → rechazar; R2: VF-- → revisar; R3: VVF- → revisar; R4: VVVF → revisar; R5: VVVV → aceptar. Las combinaciones no representadas son inviables. Casos ya ejecutados (vectores en ese mismo orden): FVVV, VFFF, VVVV, VFFV. ¿Qué fracción de las reglas factibles está cubierta por los casos ejecutados?",
+    "kind": "decision"
+  },
+  {
+    "e": 9,
+    "n": 24,
+    "context": "Un aparcamiento usa una tabla de decisión completa, con cuatro combinaciones factibles.",
+    "conds": [
+      "residente",
+      "festivo"
+    ],
+    "rows": [
+      [
+        "VV",
+        "sin descuento"
+      ],
+      [
+        "VF",
+        "descuento"
+      ],
+      [
+        "FV",
+        "sin descuento"
+      ],
+      [
+        "FF",
+        "sin descuento"
+      ]
+    ],
+    "mode": "action",
+    "input": "VF",
+    "choices": [
+      "sin descuento",
+      "descuento",
+      "rechazar entrada",
+      "pedir autorización"
+    ],
+    "id": "ctfl-e09-q24",
+    "stem": "Un aparcamiento usa una tabla de decisión completa, con cuatro combinaciones factibles. Condiciones (en este orden): residente, festivo. V = verdadero, F = falso, - = condición irrelevante. Reglas factibles de la tabla: R1: VV → sin descuento; R2: VF → descuento; R3: FV → sin descuento; R4: FF → sin descuento. Las combinaciones no representadas son inviables. Para el vector VF, ¿cuál es la acción esperada del caso de prueba?",
+    "kind": "decision"
+  },
+  {
+    "e": 10,
+    "n": 23,
+    "context": "Un servicio de suscripciones aplica una tabla minimizada.",
+    "conds": [
+      "tarjeta válida",
+      "premium",
+      "región soportada"
+    ],
+    "rows": [
+      [
+        "--F",
+        "rechazar región"
+      ],
+      [
+        "F-V",
+        "solicitar tarjeta"
+      ],
+      [
+        "VVV",
+        "activar premium"
+      ],
+      [
+        "VFV",
+        "activar básico"
+      ]
+    ],
+    "mode": "new",
+    "tests": [
+      "VVF",
+      "FVV",
+      "VFV"
+    ],
+    "choices": [
+      "VVV",
+      "FVF",
+      "FFV",
+      "VFV"
+    ],
+    "id": "ctfl-e10-q23",
+    "stem": "Un servicio de suscripciones aplica una tabla minimizada. Condiciones (en este orden): tarjeta válida, premium, región soportada. V = verdadero, F = falso, - = condición irrelevante. Reglas factibles de la tabla: R1: --F → rechazar región; R2: F-V → solicitar tarjeta; R3: VVV → activar premium; R4: VFV → activar básico. Las combinaciones no representadas son inviables. Casos ya ejecutados (vectores en ese mismo orden): VVF, FVV, VFV. ¿Cuál de los siguientes vectores añadiría la cobertura de una regla aún no practicada?",
+    "kind": "decision"
+  },
+  {
+    "e": 1,
+    "n": 28,
+    "context": "Máquina expendedora",
+    "initial": "Esperando",
+    "states": [
+      "Esperando",
+      "MonedaInsertada",
+      "ProductoSeleccionado",
+      "Entregado"
+    ],
+    "edges": [
+      [
+        "Esperando",
+        "insertar",
+        "MonedaInsertada"
+      ],
+      [
+        "MonedaInsertada",
+        "seleccionar",
+        "ProductoSeleccionado"
+      ],
+      [
+        "ProductoSeleccionado",
+        "entregar",
+        "Entregado"
+      ],
+      [
+        "MonedaInsertada",
+        "cancelar",
+        "Esperando"
+      ],
+      [
+        "ProductoSeleccionado",
+        "cancelar",
+        "Esperando"
+      ]
+    ],
+    "mode": "coverage",
+    "events": [
+      "insertar",
+      "seleccionar",
+      "cancelar",
+      "insertar",
+      "seleccionar",
+      "entregar"
+    ],
+    "choices": [
+      "3/5",
+      "5/5",
+      "4/5",
+      "2/5"
+    ],
+    "id": "ctfl-e01-q28",
+    "stem": "Máquina expendedora. Estados: Esperando, MonedaInsertada, ProductoSeleccionado, Entregado. Estado inicial: Esperando; cada caso nuevo comienza en él. Transiciones válidas (origen — evento → destino): Esperando — insertar → MonedaInsertada; MonedaInsertada — seleccionar → ProductoSeleccionado; ProductoSeleccionado — entregar → Entregado; MonedaInsertada — cancelar → Esperando; ProductoSeleccionado — cancelar → Esperando. No existen otras transiciones válidas. Caso ejecutado: insertar, seleccionar, cancelar, insertar, seleccionar, entregar. ¿Qué fracción de las transiciones válidas únicas cubre el caso?",
+    "kind": "state"
+  },
+  {
+    "e": 4,
+    "n": 24,
+    "context": "Aplicación de juego",
+    "initial": "Inicio",
+    "states": [
+      "Inicio",
+      "Jugando",
+      "EnPausa",
+      "Fin"
+    ],
+    "edges": [
+      [
+        "Inicio",
+        "iniciar",
+        "Jugando"
+      ],
+      [
+        "Jugando",
+        "pausar",
+        "EnPausa"
+      ],
+      [
+        "EnPausa",
+        "reanudar",
+        "Jugando"
+      ],
+      [
+        "Jugando",
+        "finalizar",
+        "Fin"
+      ],
+      [
+        "EnPausa",
+        "finalizar",
+        "Fin"
+      ]
+    ],
+    "mode": "best",
+    "choices": [
+      "iniciar, finalizar",
+      "iniciar, pausar, finalizar",
+      "iniciar, pausar, reanudar, finalizar",
+      "iniciar, pausar, reanudar, pausar"
+    ],
+    "id": "ctfl-e04-q24",
+    "stem": "Aplicación de juego. Estados: Inicio, Jugando, EnPausa, Fin. Estado inicial: Inicio; cada caso nuevo comienza en él. Transiciones válidas (origen — evento → destino): Inicio — iniciar → Jugando; Jugando — pausar → EnPausa; EnPausa — reanudar → Jugando; Jugando — finalizar → Fin; EnPausa — finalizar → Fin. No existen otras transiciones válidas. ¿Qué secuencia de eventos válida logra la mayor cobertura de transiciones válidas únicas?",
+    "kind": "state"
+  },
+  {
+    "e": 5,
+    "n": 24,
+    "context": "Semáforo",
+    "initial": "Rojo",
+    "states": [
+      "Rojo",
+      "Verde",
+      "Ámbar"
+    ],
+    "edges": [
+      [
+        "Rojo",
+        "tick",
+        "Verde"
+      ],
+      [
+        "Verde",
+        "tick",
+        "Ámbar"
+      ],
+      [
+        "Ámbar",
+        "tick",
+        "Rojo"
+      ]
+    ],
+    "mode": "both",
+    "events": [
+      "tick",
+      "tick"
+    ],
+    "choices": [
+      "3/3 estados; 2/3 transiciones",
+      "2/3 estados; 2/3 transiciones",
+      "3/3 estados; 3/3 transiciones",
+      "2/3 estados; 3/3 transiciones"
+    ],
+    "id": "ctfl-e05-q24",
+    "stem": "Semáforo. Estados: Rojo, Verde, Ámbar. Estado inicial: Rojo; cada caso nuevo comienza en él. Transiciones válidas (origen — evento → destino): Rojo — tick → Verde; Verde — tick → Ámbar; Ámbar — tick → Rojo. No existen otras transiciones válidas. Caso ejecutado: tick, tick. ¿Qué cobertura de estados y de transiciones válidas, respectivamente, consigue el caso?",
+    "kind": "state"
+  },
+  {
+    "e": 6,
+    "n": 24,
+    "context": "Cuenta de streaming",
+    "initial": "Activa",
+    "states": [
+      "Activa",
+      "Pausada",
+      "Cancelada"
+    ],
+    "edges": [
+      [
+        "Activa",
+        "pausar",
+        "Pausada"
+      ],
+      [
+        "Pausada",
+        "reanudar",
+        "Activa"
+      ],
+      [
+        "Activa",
+        "cancelar",
+        "Cancelada"
+      ],
+      [
+        "Pausada",
+        "cancelar",
+        "Cancelada"
+      ]
+    ],
+    "mode": "best",
+    "choices": [
+      "pausar, cancelar",
+      "pausar, reanudar, pausar",
+      "cancelar",
+      "pausar, reanudar, cancelar"
+    ],
+    "id": "ctfl-e06-q24",
+    "stem": "Cuenta de streaming. Estados: Activa, Pausada, Cancelada. Estado inicial: Activa; cada caso nuevo comienza en él. Transiciones válidas (origen — evento → destino): Activa — pausar → Pausada; Pausada — reanudar → Activa; Activa — cancelar → Cancelada; Pausada — cancelar → Cancelada. No existen otras transiciones válidas. ¿Qué secuencia de eventos válida logra la mayor cobertura de transiciones válidas únicas?",
+    "kind": "state"
+  },
+  {
+    "e": 7,
+    "n": 24,
+    "context": "Reproductor de música",
+    "initial": "Inicio",
+    "states": [
+      "Inicio",
+      "Reproduciendo",
+      "Pausado",
+      "Detenido"
+    ],
+    "edges": [
+      [
+        "Inicio",
+        "reproducir",
+        "Reproduciendo"
+      ],
+      [
+        "Reproduciendo",
+        "pausar",
+        "Pausado"
+      ],
+      [
+        "Pausado",
+        "reanudar",
+        "Reproduciendo"
+      ],
+      [
+        "Reproduciendo",
+        "detener",
+        "Detenido"
+      ],
+      [
+        "Pausado",
+        "detener",
+        "Detenido"
+      ]
+    ],
+    "mode": "validEnd",
+    "target": "Detenido",
+    "choices": [
+      "pausar, detener",
+      "reproducir, reanudar, detener",
+      "reproducir, pausar, reanudar, detener",
+      "reproducir, detener, pausar"
+    ],
+    "id": "ctfl-e07-q24",
+    "stem": "Reproductor de música. Estados: Inicio, Reproduciendo, Pausado, Detenido. Estado inicial: Inicio; cada caso nuevo comienza en él. Transiciones válidas (origen — evento → destino): Inicio — reproducir → Reproduciendo; Reproduciendo — pausar → Pausado; Pausado — reanudar → Reproduciendo; Reproduciendo — detener → Detenido; Pausado — detener → Detenido. No existen otras transiciones válidas. ¿Qué secuencia válida termina en Detenido?",
+    "kind": "state"
+  },
+  {
+    "e": 8,
+    "n": 24,
+    "context": "Sistema de tickets",
+    "initial": "Abierta",
+    "states": [
+      "Abierta",
+      "EnCurso",
+      "Cerrada"
+    ],
+    "edges": [
+      [
+        "Abierta",
+        "asignar",
+        "EnCurso"
+      ],
+      [
+        "EnCurso",
+        "cerrar",
+        "Cerrada"
+      ],
+      [
+        "Abierta",
+        "cerrar",
+        "Cerrada"
+      ]
+    ],
+    "mode": "new",
+    "events": [
+      "asignar",
+      "cerrar"
+    ],
+    "choices": [
+      "asignar, cerrar",
+      "cerrar",
+      "asignar",
+      "cerrar, asignar"
+    ],
+    "id": "ctfl-e08-q24",
+    "stem": "Sistema de tickets. Estados: Abierta, EnCurso, Cerrada. Estado inicial: Abierta; cada caso nuevo comienza en él. Transiciones válidas (origen — evento → destino): Abierta — asignar → EnCurso; EnCurso — cerrar → Cerrada; Abierta — cerrar → Cerrada. No existen otras transiciones válidas. Caso ejecutado: asignar, cerrar. ¿Qué nuevo caso de prueba válido aumenta la cobertura de transiciones válidas?",
+    "kind": "state"
+  },
+  {
+    "e": 10,
+    "n": 24,
+    "context": "Sistema de incidencias",
+    "initial": "Abierto",
+    "states": [
+      "Abierto",
+      "EnProceso",
+      "Resuelto",
+      "Cerrado"
+    ],
+    "edges": [
+      [
+        "Abierto",
+        "asignar",
+        "EnProceso"
+      ],
+      [
+        "EnProceso",
+        "resolver",
+        "Resuelto"
+      ],
+      [
+        "Resuelto",
+        "reabrir",
+        "Abierto"
+      ],
+      [
+        "Resuelto",
+        "cerrar",
+        "Cerrado"
+      ]
+    ],
+    "mode": "coverage",
+    "events": [
+      "asignar",
+      "resolver",
+      "reabrir",
+      "asignar",
+      "resolver",
+      "cerrar"
+    ],
+    "choices": [
+      "3/4",
+      "2/4",
+      "4/4",
+      "1/4"
+    ],
+    "id": "ctfl-e10-q24",
+    "stem": "Sistema de incidencias. Estados: Abierto, EnProceso, Resuelto, Cerrado. Estado inicial: Abierto; cada caso nuevo comienza en él. Transiciones válidas (origen — evento → destino): Abierto — asignar → EnProceso; EnProceso — resolver → Resuelto; Resuelto — reabrir → Abierto; Resuelto — cerrar → Cerrado. No existen otras transiciones válidas. Caso ejecutado: asignar, resolver, reabrir, asignar, resolver, cerrar. ¿Qué fracción de las transiciones válidas únicas cubre el caso?",
+    "kind": "state"
+  }
+]

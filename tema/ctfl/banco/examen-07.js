@@ -614,200 +614,201 @@
   },
   {
     "id": "ctfl-e07-q20",
-    "enunciado": "Un sistema de control de acceso acepta temperaturas de -5°C a 25°C inclusive. Aplicando partición de equivalencia, ¿cuál es el conjunto MÍNIMO de valores de prueba?",
+    "enunciado": "Un controlador que valida temperaturas recibe cualquier número entero como entrada, sin límites adicionales. El sistema distingue tres resultados: menor que -5, válido de -5 a 25 inclusive y mayor que 25. ¿Cuál es el conjunto mínimo que consigue el 100 % de cobertura con particiones de equivalencia?",
     "facetas": {
       "capitulo": "cap4",
       "nivel": "K3"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §4.2.1, p. 47; FL-4.2.1 (K3).",
     "origen": "autorada",
-    "nota": "Particiones: <-5→-6, -5 a 25→-5 y 25, >25→26",
+    "nota": "PE: -6, 10, 26; un representante por cada una de las tres particiones.",
     "opciones": [
-      {
-        "texto": "-6, -5, 10, 25, 26",
-        "correcta": false,
-        "explicacion": "No. El 10 es redundante en el conjunto mínimo; basta con representar la partición válida con sus límites."
-      },
       {
         "texto": "-5, 25",
         "correcta": false,
-        "explicacion": "No. Cubre la partición válida pero omite las particiones inválidas (menor de -5 y mayor de 25)."
+        "explicacion": "Incorrecto. Ambos valores pertenecen a la partición válida; faltan las dos particiones inválidas."
       },
       {
         "texto": "-6, -5, 25, 26",
-        "correcta": true,
-        "explicacion": "Correcto. Partición de equivalencia: inválida inferior (-6), válida representada por sus límites (-5 y 25) e inválida superior (26)."
+        "correcta": false,
+        "explicacion": "Incorrecto. Cubre las tres particiones, pero usa 4 valores; no es mínimo. Este conjunto corresponde al AVF-2 para el dominio indicado."
       },
       {
-        "texto": "-10, 0, 30",
+        "texto": "-6, 10, 26",
+        "correcta": true,
+        "explicacion": "Correcto. Las tres particiones están representadas por -6, 10 y 26, respectivamente. Basta un representante por partición; tres valores son necesarios y suficientes."
+      },
+      {
+        "texto": "-6, 10",
         "correcta": false,
-        "explicacion": "No. Los valores son inválidos pero no representan las fronteras de la partición válida de forma directa."
+        "explicacion": "Incorrecto. Cubre la partición inferior y la válida, pero no la partición superior."
       }
     ]
   },
   {
     "id": "ctfl-e07-q21",
-    "enunciado": "Para el mismo rango de temperatura (-5 a 25), aplicando AVF de 2 valores, ¿cuáles son los valores a probar?",
+    "enunciado": "Un controlador que valida temperaturas recibe cualquier número entero como entrada, sin límites adicionales. El sistema distingue tres resultados: menor que -5, válido de -5 a 25 inclusive y mayor que 25. ¿Cuál es el conjunto mínimo que consigue el 100 % de cobertura con análisis del valor frontera de 2 valores (AVF-2)?",
     "facetas": {
       "capitulo": "cap4",
       "nivel": "K3"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §4.2.2, p. 48; FL-4.2.2 (K3). Contraste: modelo B, Answers v1.6, pregunta 21, p. 25.",
     "origen": "autorada",
-    "nota": "AVF 2 valores: -6,-5 y 25,26",
+    "nota": "AVF-2: -6, -5, 25, 26; todos los valores frontera.",
     "opciones": [
       {
-        "texto": "-5, 0, 25",
+        "texto": "-6, 10, 26",
         "correcta": false,
-        "explicacion": "No. No incluye los valores inmediatamente exteriores a las fronteras (-6 y 26)."
+        "explicacion": "Incorrecto. Un representante por partición basta para PE, pero no cubre los valores frontera -5, 25."
       },
       {
-        "texto": "-6, -5, -4, 24, 25, 26",
+        "texto": "-6, -5, 10, 25, 26",
         "correcta": false,
-        "explicacion": "No. Ese es el AVF de 3 valores (límite-1, límite, límite+1)."
-      },
-      {
-        "texto": "-6, -5, 25, 26",
-        "correcta": true,
-        "explicacion": "Correcto. AVF de 2 valores: justo fuera y límite de cada frontera: (-6,-5) y (25,26)."
+        "explicacion": "Incorrecto. Cubre todas las fronteras, pero 10 es un valor interior innecesario; no es un conjunto mínimo."
       },
       {
         "texto": "-5, -4, 24, 25",
         "correcta": false,
-        "explicacion": "No. Son valores interiores; faltan los inmediatamente exteriores (-6 y 26)."
+        "explicacion": "Incorrecto. Faltan valores frontera del dominio: -6, 26."
+      },
+      {
+        "texto": "-6, -5, 25, 26",
+        "correcta": true,
+        "explicacion": "Correcto. Los valores frontera de las tres particiones son -6, -5, 25, 26. El AVF-2 cubre todos esos elementos sin repetirlos."
       }
     ]
   },
   {
     "id": "ctfl-e07-q22",
-    "enunciado": "Para el rango -5 a 25, aplicando AVF de 3 valores, ¿cuál es el conjunto MÍNIMO?",
+    "enunciado": "Un controlador que valida temperaturas recibe cualquier número entero como entrada, sin límites adicionales. El sistema distingue tres resultados: menor que -5, válido de -5 a 25 inclusive y mayor que 25. ¿Cuál es el conjunto mínimo que consigue el 100 % de cobertura con análisis del valor frontera de 3 valores (AVF-3)?",
     "facetas": {
       "capitulo": "cap4",
       "nivel": "K3"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §4.2.2, p. 48; FL-4.2.2 (K3). Contraste: modelo B, Answers v1.6, pregunta 21, p. 25.",
     "origen": "autorada",
-    "nota": "AVF 3 valores: -6,-5,-4 y 24,25,26",
+    "nota": "AVF-3: -7, -6, -5, -4, 24, 25, 26, 27; valores frontera y sus vecinos dentro del dominio.",
     "opciones": [
+      {
+        "texto": "-7, -6, -5, -4, 24, 25, 26, 27",
+        "correcta": true,
+        "explicacion": "Correcto. Los valores frontera son -6, -5, 25, 26. Para cada uno se incluyen también sus vecinos inmediatos que pertenezcan al dominio; la unión sin duplicados es -7, -6, -5, -4, 24, 25, 26, 27."
+      },
+      {
+        "texto": "-6, -5, -4, 24, 25, 26",
+        "correcta": false,
+        "explicacion": "Incorrecto. Se han tomado vecinos de los dos límites válidos, pero faltan estos elementos de cobertura: -7, 27."
+      },
       {
         "texto": "-6, -5, 25, 26",
         "correcta": false,
-        "explicacion": "No. Ese es el AVF de 2 valores; le faltan -4 y 24."
+        "explicacion": "Incorrecto. Sólo cubre el AVF-2; faltan los vecinos -7, -4, 24, 27."
       },
       {
         "texto": "-5, -4, 24, 25",
         "correcta": false,
-        "explicacion": "No. Le faltan los valores exteriores (-6 y 26)."
-      },
-      {
-        "texto": "-6, -5, -4, 24, 25, 26",
-        "correcta": true,
-        "explicacion": "Correcto. AVF de 3 valores: límite-1, límite y límite+1 por frontera: (-6,-5,-4) y (24,25,26)."
-      },
-      {
-        "texto": "-7, -6, -5, 25, 26, 27",
-        "correcta": false,
-        "explicacion": "No. Los extremos -7 y 27 están fuera del rango inmediato de las fronteras."
+        "explicacion": "Incorrecto. Sólo usa valores de la partición válida; faltan -7, -6, 26, 27."
       }
     ]
   },
   {
     "id": "ctfl-e07-q23",
-    "enunciado": "Un sistema deStreaming tiene dos condiciones: \"Suscriptor activo\" (sí/no) y \"Menor de edad\" (sí/no). El contenido se bloquea si es menor de edad Y no es suscriptor. ¿Cuántas reglas tiene la tabla de decisión completa?",
+    "enunciado": "Un servicio de streaming usa una tabla minimizada para decidir el bloqueo. Condiciones (en este orden): suscriptor activo, menor de edad. V = verdadero, F = falso, - = condición irrelevante. Reglas factibles de la tabla: R1: V- → permitir; R2: FV → bloquear; R3: FF → permitir. Las combinaciones no representadas son inviables. ¿Cuál es el número mínimo de casos de prueba para alcanzar el 100 % de cobertura de esta tabla?",
     "facetas": {
       "capitulo": "cap4",
       "nivel": "K3"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §4.2.3, pp. 48–49; FL-4.2.3 (K3).",
     "origen": "autorada",
-    "nota": "2 × 2 = 4 reglas",
+    "nota": "Reglas factibles: 3. ",
     "opciones": [
       {
-        "texto": "8",
-        "correcta": false,
-        "explicacion": "No. 8 correspondería a tres condiciones (2^3)."
-      },
-      {
-        "texto": "6",
-        "correcta": false,
-        "explicacion": "No. 6 no resulta de combinar dos condiciones booleanas."
+        "texto": "3",
+        "correcta": true,
+        "explicacion": "Correcto. La tabla contiene 3 reglas factibles distintas; cada caso cubre una regla y no se requieren las combinaciones inviables ni volver a expandir las condiciones irrelevantes."
       },
       {
         "texto": "4",
-        "correcta": true,
-        "explicacion": "Correcto. Reglas = 2 × 2 = 4 combinaciones únicas de las dos condiciones booleanas."
+        "correcta": false,
+        "explicacion": "Incorrecto. La tabla contiene 3 reglas factibles distintas; cada caso cubre una regla y no se requieren las combinaciones inviables ni volver a expandir las condiciones irrelevantes."
       },
       {
         "texto": "2",
         "correcta": false,
-        "explicacion": "No. 2 es el número de condiciones, no de reglas."
+        "explicacion": "Incorrecto. La tabla contiene 3 reglas factibles distintas; cada caso cubre una regla y no se requieren las combinaciones inviables ni volver a expandir las condiciones irrelevantes."
+      },
+      {
+        "texto": "1",
+        "correcta": false,
+        "explicacion": "Incorrecto. La tabla contiene 3 reglas factibles distintas; cada caso cubre una regla y no se requieren las combinaciones inviables ni volver a expandir las condiciones irrelevantes."
       }
     ]
   },
   {
     "id": "ctfl-e07-q24",
-    "enunciado": "Un reproductor de música tiene estados [Inicio], [Reproduciendo], [Pausado] y [Detenido]. Las acciones son: reproducir, pausar, reanudar y detener. ¿Cuántas transiciones válidas básicas existen como mínimo?",
+    "enunciado": "Reproductor de música. Estados: Inicio, Reproduciendo, Pausado, Detenido. Estado inicial: Inicio; cada caso nuevo comienza en él. Transiciones válidas (origen — evento → destino): Inicio — reproducir → Reproduciendo; Reproduciendo — pausar → Pausado; Pausado — reanudar → Reproduciendo; Reproduciendo — detener → Detenido; Pausado — detener → Detenido. No existen otras transiciones válidas. ¿Qué secuencia válida termina en Detenido?",
     "facetas": {
       "capitulo": "cap4",
       "nivel": "K3"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §4.2.4, pp. 49–50; FL-4.2.4 (K3).",
     "origen": "autorada",
-    "nota": "Inicio→Reproduciendo, Reproduciendo→Pausado, Pausado→Reproduciendo, Reproduciendo→Detenido, Pausado→Detenido = 5",
+    "nota": "Contar transiciones válidas únicas, no eventos repetidos. Total en el modelo: 5.",
     "opciones": [
       {
-        "texto": "6",
+        "texto": "pausar, detener",
         "correcta": false,
-        "explicacion": "No. No hay una sexta transición válida (Inicio no se conecta con Pausado ni Detenido directamente)."
+        "explicacion": "Incorrecto. El evento pausar no está permitido desde Inicio. La secuencia no es válida."
       },
       {
-        "texto": "4",
+        "texto": "reproducir, reanudar, detener",
         "correcta": false,
-        "explicacion": "No. Con 4 transiciones faltaría una de las acciones disponibles."
+        "explicacion": "Incorrecto. El evento reanudar no está permitido desde Reproduciendo. La secuencia no es válida."
       },
       {
-        "texto": "3",
-        "correcta": false,
-        "explicacion": "No. Con 3 transiciones no se cubren todas las acciones posibles."
-      },
-      {
-        "texto": "5",
+        "texto": "reproducir, pausar, reanudar, detener",
         "correcta": true,
-        "explicacion": "Correcto. Transiciones: Inicio→Reproduciendo, Reproduciendo→Pausado, Pausado→Reproduciendo, Reproduciendo→Detenido, Pausado→Detenido: 5 en total."
+        "explicacion": "Correcto. La secuencia termina en Detenido."
+      },
+      {
+        "texto": "reproducir, detener, pausar",
+        "correcta": false,
+        "explicacion": "Incorrecto. El evento pausar no está permitido desde Detenido. La secuencia no es válida."
       }
     ]
   },
   {
     "id": "ctfl-e07-q25",
-    "enunciado": "¿Qué afirmación es CORRECTA sobre la cobertura de rama y la cobertura de sentencia?",
+    "enunciado": "Una suite alcanza el 100 % de cobertura de sentencia y el 80 % de cobertura de rama. ¿Cómo debe interpretarse?",
     "facetas": {
       "capitulo": "cap4",
       "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §4.3.2, p. 51; FL-4.3.2 (K2).",
     "origen": "autorada",
     "opciones": [
       {
-        "texto": "La cobertura de sentencia subsume a la de rama",
+        "texto": "Es imposible porque ambas coberturas siempre coinciden",
         "correcta": false,
-        "explicacion": "No. Es al revés: la de rama es más exigente."
+        "explicacion": "Incorrecto. La cobertura de sentencia no subsume a la de rama."
       },
       {
-        "texto": "100% de cobertura de rama implica 100% de cobertura de sentencia",
+        "texto": "No se practicó ninguna sentencia",
+        "correcta": false,
+        "explicacion": "Incorrecto. Se practicaron todas las sentencias ejecutables."
+      },
+      {
+        "texto": "Es posible: algunas transferencias de control no se practicaron",
         "correcta": true,
-        "explicacion": "Correcto. Al ejecutar ambos resultados de cada decisión (rama), se ejecutan todas las sentencias; por tanto, 100% de rama implica 100% de sentencia."
+        "explicacion": "Correcto. La cobertura de rama puede ser inferior aunque estén cubiertas todas las sentencias."
       },
       {
-        "texto": "La cobertura de rama solo es aplicable a lenguajes procedimentales",
+        "texto": "La suite garantiza ausencia de defectos",
         "correcta": false,
-        "explicacion": "No. La cobertura de rama se aplica a cualquier lenguaje con decisiones (if, switch, bucles)."
-      },
-      {
-        "texto": "Ambas coberturas siempre tienen el mismo valor",
-        "correcta": false,
-        "explicacion": "No. La de rama puede ser menor que la de sentencia si no se ejecutan ambas ramas de alguna decisión."
+        "explicacion": "Incorrecto. Ninguna de estas coberturas garantiza ausencia de defectos."
       }
-    ]
+    ],
+    "nota": "La cobertura de rama puede ser inferior aunque estén cubiertas todas las sentencias."
   },
   {
     "id": "ctfl-e07-q26",

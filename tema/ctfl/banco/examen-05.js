@@ -614,231 +614,234 @@
   },
   {
     "id": "ctfl-e05-q20",
-    "enunciado": "Un sistema acepta edades de 18 a 65 inclusive. Aplicando partición de equivalencia, ¿cuál es el conjunto MÍNIMO de valores que cubre las tres particiones?",
+    "enunciado": "Un campo de puntuación recibe entradas enteras de 0 a 100 inclusive. El sistema distingue tres resultados: menor que 18, válido de 18 a 65 inclusive y mayor que 65. No recibe entradas fuera de 0 a 100. ¿Cuál es el conjunto mínimo que consigue el 100 % de cobertura con particiones de equivalencia?",
     "facetas": {
       "capitulo": "cap4",
       "nivel": "K3"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §4.2.1, p. 47; FL-4.2.1 (K3).",
     "origen": "autorada",
-    "nota": "Particiones: <18→17, 18-65→18 y 65, >65→66 ⇒ 17, 18, 65, 66",
+    "nota": "PE: 17, 41, 66; un representante por cada una de las tres particiones.",
     "opciones": [
       {
-        "texto": "17, 18, 19, 64, 65, 66",
-        "correcta": false,
-        "explicacion": "No. Son los valores del AVF de 3 valores; para partición de equivalencia basta con un representante por partición."
+        "texto": "17, 41, 66",
+        "correcta": true,
+        "explicacion": "Correcto. Las tres particiones están representadas por 17, 41 y 66, respectivamente. Basta un representante por partición; tres valores son necesarios y suficientes."
       },
       {
         "texto": "18, 65",
         "correcta": false,
-        "explicacion": "No. Solo cubre la partición válida y omitiría las particiones inválidas <18 y >65."
+        "explicacion": "Incorrecto. Ambos valores pertenecen a la partición válida; faltan las dos particiones inválidas."
       },
       {
-        "texto": "17, 18, 65, 66",
-        "correcta": true,
-        "explicacion": "Correcto. Un valor por partición: inválida inferior (17), válida con sus límites (18 y 65) e inválida superior (66)."
-      },
-      {
-        "texto": "17, 18",
+        "texto": "0, 17, 18, 65, 66, 100",
         "correcta": false,
-        "explicacion": "No. Cubre la inválida inferior y el límite inferior, pero omite la partición inválida superior (>65)."
+        "explicacion": "Incorrecto. Cubre las tres particiones, pero usa 6 valores; no es mínimo. Este conjunto corresponde al AVF-2 para el dominio indicado."
+      },
+      {
+        "texto": "17, 41",
+        "correcta": false,
+        "explicacion": "Incorrecto. Cubre la partición inferior y la válida, pero no la partición superior."
       }
     ]
   },
   {
     "id": "ctfl-e05-q21",
-    "enunciado": "Para el mismo rango de edades (18-65) y aplicando análisis del valor frontera de 2 valores, ¿qué valores se deben probar?",
+    "enunciado": "Un campo de puntuación recibe entradas enteras de 0 a 100 inclusive. El sistema distingue tres resultados: menor que 18, válido de 18 a 65 inclusive y mayor que 65. No recibe entradas fuera de 0 a 100. ¿Cuál es el conjunto mínimo que consigue el 100 % de cobertura con análisis del valor frontera de 2 valores (AVF-2)?",
     "facetas": {
       "capitulo": "cap4",
       "nivel": "K3"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §4.2.2, p. 48; FL-4.2.2 (K3). Contraste: modelo B, Answers v1.6, pregunta 21, p. 25.",
     "origen": "autorada",
-    "nota": "AVF 2 valores: 17,18 y 65,66",
+    "nota": "AVF-2: 0, 17, 18, 65, 66, 100; todos los valores frontera.",
     "opciones": [
       {
-        "texto": "18, 19, 64, 65",
+        "texto": "17, 41, 66",
         "correcta": false,
-        "explicacion": "No. Son valores interiores y exteriores mal combinados; faltan los inmediatamente exteriores 17 y 66."
+        "explicacion": "Incorrecto. Un representante por partición basta para PE, pero no cubre los valores frontera 0, 18, 65, 100."
       },
       {
-        "texto": "17, 18, 19, 64, 65, 66",
-        "correcta": false,
-        "explicacion": "No. Eso corresponde al AVF de 3 valores."
+        "texto": "0, 17, 18, 65, 66, 100",
+        "correcta": true,
+        "explicacion": "Correcto. Los valores frontera de las tres particiones son 0, 17, 18, 65, 66, 100. El AVF-2 cubre todos esos elementos sin repetirlos."
       },
       {
-        "texto": "17, 18, 65",
+        "texto": "0, 17, 18, 41, 65, 66, 100",
         "correcta": false,
-        "explicacion": "No. Falta el 66, el vecino exterior de la frontera superior."
+        "explicacion": "Incorrecto. Cubre todas las fronteras, pero 41 es un valor interior innecesario; no es un conjunto mínimo."
       },
       {
         "texto": "17, 18, 65, 66",
-        "correcta": true,
-        "explicacion": "Correcto. AVF de 2 valores combina justo fuera y límite de cada frontera: (17,18) y (65,66)."
+        "correcta": false,
+        "explicacion": "Incorrecto. Faltan valores frontera del dominio: 0, 100."
       }
     ]
   },
   {
     "id": "ctfl-e05-q22",
-    "enunciado": "¿En qué se diferencia el AVF de 3 valores, respecto al de 2 valores, para una misma frontera?",
+    "enunciado": "Un campo de puntuación recibe entradas enteras de 0 a 100 inclusive. El sistema distingue tres resultados: menor que 18, válido de 18 a 65 inclusive y mayor que 65. No recibe entradas fuera de 0 a 100. ¿Cuál es el conjunto mínimo que consigue el 100 % de cobertura con análisis del valor frontera de 3 valores (AVF-3)?",
     "facetas": {
       "capitulo": "cap4",
       "nivel": "K3"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §4.2.2, p. 48; FL-4.2.2 (K3). Contraste: modelo B, Answers v1.6, pregunta 21, p. 25.",
     "origen": "autorada",
     "opciones": [
       {
-        "texto": "Añade el primer valor interior a cada lado del límite",
+        "texto": "17, 18, 19, 64, 65, 66",
+        "correcta": false,
+        "explicacion": "Incorrecto. Se han tomado vecinos de los dos límites válidos, pero faltan estos elementos de cobertura: 0, 1, 16, 67, 99, 100."
+      },
+      {
+        "texto": "0, 17, 18, 65, 66, 100",
+        "correcta": false,
+        "explicacion": "Incorrecto. Sólo cubre el AVF-2; faltan los vecinos 1, 16, 19, 64, 67, 99."
+      },
+      {
+        "texto": "0, 1, 16, 17, 18, 19, 64, 65, 66, 67, 99, 100",
         "correcta": true,
-        "explicacion": "Correcto. El AVF de 3 valores prueba límite-1, límite y límite+1; el de 2 valores solo límite y límite+1 (o límite-1)."
+        "explicacion": "Correcto. Los valores frontera son 0, 17, 18, 65, 66, 100. Para cada uno se incluyen también sus vecinos inmediatos que pertenezcan al dominio; la unión sin duplicados es 0, 1, 16, 17, 18, 19, 64, 65, 66, 67, 99, 100."
       },
       {
-        "texto": "Usa únicamente valores válidos",
+        "texto": "18, 19, 64, 65",
         "correcta": false,
-        "explicacion": "No. En ambos se incluyen valores de las particiones inválidas adyacentes."
-      },
-      {
-        "texto": "Elimina los valores exteriores a los límites",
-        "correcta": false,
-        "explicacion": "No. Los valores exteriores siguen presentes; se añade el vecino interior."
-      },
-      {
-        "texto": "Triplica el número de particiones",
-        "correcta": false,
-        "explicacion": "No. No cambia las particiones; solo añade un valor a cada frontera."
+        "explicacion": "Incorrecto. Sólo usa valores de la partición válida; faltan 0, 1, 16, 17, 66, 67, 99, 100."
       }
-    ]
+    ],
+    "nota": "AVF-3: 0, 1, 16, 17, 18, 19, 64, 65, 66, 67, 99, 100; valores frontera y sus vecinos dentro del dominio."
   },
   {
     "id": "ctfl-e05-q23",
-    "enunciado": "El descuento de una tienda depende de tres condiciones booleanas: \"cliente premium\", \"pedido mayor de 100 €\" y \"tiene cupón\". ¿Cuántas reglas tiene la tabla de decisión completa?",
+    "enunciado": "Una tienda usa una tabla de decisión completa, sin combinaciones inviables. Condiciones (en este orden): premium, pedido superior a 100 €, cupón. V = verdadero, F = falso, - = condición irrelevante. Reglas factibles de la tabla: R1: FFF → sin descuento; R2: FFV → 5 %; R3: FVF → 5 %; R4: FVV → 10 %; R5: VFF → 10 %; R6: VFV → 15 %; R7: VVF → 15 %; R8: VVV → 20 %. Las combinaciones no representadas son inviables. Casos ya ejecutados (vectores en ese mismo orden): FFF, FFV, FFF, VVV. ¿Qué fracción de las reglas factibles está cubierta por los casos ejecutados?",
     "facetas": {
       "capitulo": "cap4",
       "nivel": "K3"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §4.2.3, pp. 48–49; FL-4.2.3 (K3).",
     "origen": "autorada",
-    "nota": "2 × 2 × 2 = 8 reglas",
+    "nota": "Cobertura: 3/8 = 37,5 %.",
     "opciones": [
       {
-        "texto": "6",
+        "texto": "4/8",
         "correcta": false,
-        "explicacion": "No. El número de reglas es el producto de los valores posibles de cada condición (2^3 = 8)."
+        "explicacion": "Incorrecto. Las reglas distintas practicadas son R1, R2, R8 (3); la tabla tiene 8 reglas factibles. La cobertura es 3/8."
       },
       {
-        "texto": "8",
+        "texto": "3/8",
         "correcta": true,
-        "explicacion": "Correcto. Reglas = 2 × 2 × 2 = 8 combinaciones únicas de las tres condiciones."
+        "explicacion": "Correcto. Las reglas distintas practicadas son R1, R2, R8 (3); la tabla tiene 8 reglas factibles. La cobertura es 3/8."
       },
       {
-        "texto": "16",
+        "texto": "2/8",
         "correcta": false,
-        "explicacion": "No. 16 resultaría de combinar cuatro condiciones booleanas (2^4)."
+        "explicacion": "Incorrecto. Las reglas distintas practicadas son R1, R2, R8 (3); la tabla tiene 8 reglas factibles. La cobertura es 3/8."
       },
       {
-        "texto": "3",
+        "texto": "8/8",
         "correcta": false,
-        "explicacion": "No. 3 es el número de condiciones, no de reglas."
+        "explicacion": "Incorrecto. Las reglas distintas practicadas son R1, R2, R8 (3); la tabla tiene 8 reglas factibles. La cobertura es 3/8."
       }
     ]
   },
   {
     "id": "ctfl-e05-q24",
-    "enunciado": "Un semáforo tiene los estados [Rojo], [Ámbar] y [Verde]. La secuencia automática es Rojo→Verde→Ámbar→Rojo. ¿Cuántas transiciones forman este ciclo básico?",
+    "enunciado": "Semáforo. Estados: Rojo, Verde, Ámbar. Estado inicial: Rojo; cada caso nuevo comienza en él. Transiciones válidas (origen — evento → destino): Rojo — tick → Verde; Verde — tick → Ámbar; Ámbar — tick → Rojo. No existen otras transiciones válidas. Caso ejecutado: tick, tick. ¿Qué cobertura de estados y de transiciones válidas, respectivamente, consigue el caso?",
     "facetas": {
       "capitulo": "cap4",
       "nivel": "K3"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §4.2.4, pp. 49–50; FL-4.2.4 (K3).",
     "origen": "autorada",
-    "nota": "3 transiciones",
+    "nota": "Contar transiciones válidas únicas, no eventos repetidos. Total en el modelo: 3.",
     "opciones": [
       {
-        "texto": "6",
-        "correcta": false,
-        "explicacion": "No. Serían 6 si cada estado se conectara con los otros dos en ambos sentidos."
-      },
-      {
-        "texto": "2",
-        "correcta": false,
-        "explicacion": "No. Dos transiciones no bastan para recorrer los tres estados del ciclo."
-      },
-      {
-        "texto": "3",
+        "texto": "3/3 estados; 2/3 transiciones",
         "correcta": true,
-        "explicacion": "Correcto. Las transiciones son Rojo→Verde, Verde→Ámbar y Ámbar→Rojo: 3 en total."
+        "explicacion": "Correcto. Se visitan 3 de 3 estados (incluido el inicial) y se practican 2 de 3 transiciones válidas distintas."
       },
       {
-        "texto": "4",
+        "texto": "2/3 estados; 2/3 transiciones",
         "correcta": false,
-        "explicacion": "No. Habría una cuarta si el ciclo repitiera algún estado intermedio."
+        "explicacion": "Incorrecto. Se visitan 3 de 3 estados (incluido el inicial) y se practican 2 de 3 transiciones válidas distintas."
+      },
+      {
+        "texto": "3/3 estados; 3/3 transiciones",
+        "correcta": false,
+        "explicacion": "Incorrecto. Se visitan 3 de 3 estados (incluido el inicial) y se practican 2 de 3 transiciones válidas distintas."
+      },
+      {
+        "texto": "2/3 estados; 3/3 transiciones",
+        "correcta": false,
+        "explicacion": "Incorrecto. Se visitan 3 de 3 estados (incluido el inicial) y se practican 2 de 3 transiciones válidas distintas."
       }
     ]
   },
   {
     "id": "ctfl-e05-q25",
-    "enunciado": "¿Qué exige la cobertura de sentencia (cobertura de enunciado)?",
+    "enunciado": "¿Qué elementos se cuentan para medir la cobertura de sentencia?",
     "facetas": {
       "capitulo": "cap4",
       "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §4.3.1, p. 51; FL-4.3.1 (K2).",
     "origen": "autorada",
     "opciones": [
       {
-        "texto": "Que se hayan probado ambos resultados de cada decisión",
+        "texto": "Todas las líneas, incluso comentarios",
         "correcta": false,
-        "explicacion": "No. Eso lo exige la cobertura de rama, que es más fuerte."
+        "explicacion": "Incorrecto. Los comentarios no son sentencias ejecutables."
       },
       {
-        "texto": "Que se prueben todos los valores posibles de un rango",
+        "texto": "Todas las combinaciones de condiciones",
         "correcta": false,
-        "explicacion": "No. Eso sería una prueba exhaustiva por partición, no una medida estructural."
+        "explicacion": "Incorrecto. No se trata de la cobertura de combinaciones de condiciones."
       },
       {
-        "texto": "Que el código carezca por completo de defectos",
-        "correcta": false,
-        "explicacion": "No. Ninguna técnica de cobertura demuestra ausencia de defectos."
-      },
-      {
-        "texto": "Que toda sentencia ejecutable se haya ejecutado al menos una vez",
+        "texto": "Las sentencias ejecutables practicadas respecto al total de sentencias ejecutables",
         "correcta": true,
-        "explicacion": "Correcto. La cobertura de sentencia mide el porcentaje de sentencias ejecutables recorridas al menos una vez por las pruebas."
+        "explicacion": "Correcto. La cobertura de sentencia utiliza las sentencias ejecutables como elementos de cobertura."
+      },
+      {
+        "texto": "Los defectos detectados respecto a los existentes",
+        "correcta": false,
+        "explicacion": "Incorrecto. El número de defectos no es el denominador de esta métrica."
       }
-    ]
+    ],
+    "nota": "La cobertura de sentencia utiliza las sentencias ejecutables como elementos de cobertura."
   },
   {
     "id": "ctfl-e05-q26",
-    "enunciado": "Si un conjunto de pruebas alcanza el 100 % de cobertura de rama, ¿qué puede afirmarse de la cobertura de sentencia?",
+    "enunciado": "Una prueba logra el 100 % de cobertura de rama. ¿Qué NO puede concluirse únicamente con esa información?",
     "facetas": {
       "capitulo": "cap4",
       "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §4.3.2, p. 51; FL-4.3.2 (K2).",
     "origen": "autorada",
     "opciones": [
       {
-        "texto": "Será también del 100 %",
+        "texto": "Que se practicaron las ramas condicionales",
+        "correcta": false,
+        "explicacion": "Incorrecto. El 100 % de rama incluye las ramas condicionales."
+      },
+      {
+        "texto": "Que se practicaron las ramas incondicionales",
+        "correcta": false,
+        "explicacion": "Incorrecto. También incluye las transferencias incondicionales."
+      },
+      {
+        "texto": "Que se alcanzó el 100 % de sentencia",
+        "correcta": false,
+        "explicacion": "Incorrecto. La cobertura de rama subsume la de sentencia."
+      },
+      {
+        "texto": "Que se detectaron todos los defectos del código",
         "correcta": true,
-        "explicacion": "Correcto. Probar el resultado verdadero y falso de cada decisión obliga a ejecutar todas las sentencias: la cobertura de rama subsume a la de sentencia."
-      },
-      {
-        "texto": "Puede ser del 0 %",
-        "correcta": false,
-        "explicacion": "No. Es imposible: recorrer ambas ramas ejecuta necesariamente sentencias."
-      },
-      {
-        "texto": "No existe relación entre ambas",
-        "correcta": false,
-        "explicacion": "No. Una subsume a la otra: 100 % de rama implica 100 % de sentencia."
-      },
-      {
-        "texto": "Será exactamente la mitad",
-        "correcta": false,
-        "explicacion": "No. No hay una proporción fija entre ambas métricas."
+        "explicacion": "Correcto. Un defecto dependiente de ciertos datos o caminos podría pasar desapercibido."
       }
-    ]
+    ],
+    "nota": "Un defecto dependiente de ciertos datos o caminos podría pasar desapercibido."
   },
   {
     "id": "ctfl-e05-q27",
