@@ -239,7 +239,7 @@
       "capitulo": "cap2",
       "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §2.2.1, pp. 33–34; FL-2.2.1 (K2).",
     "origen": "autorada",
     "opciones": [
       {
@@ -255,78 +255,80 @@
       {
         "texto": "Prueba de base de datos",
         "correcta": false,
-        "explicacion": "No. Probar la base de datos es un tipo de prueba sobre una tecnología concreta; no es un nivel de prueba ISTQB."
+        "explicacion": "No. Una base de datos puede formar parte del objeto de prueba; no identifica por sí misma uno de los cinco niveles."
       },
       {
         "texto": "Prueba de interfaz de usuario",
         "correcta": false,
-        "explicacion": "No. La interacción por UI es un tema de prueba o tipo, no un nivel de prueba dentro de la clasificación ISTQB."
+        "explicacion": "No. La interfaz de usuario puede utilizarse para pruebas en diferentes niveles."
       }
     ]
   },
   {
     "id": "ctfl-e01-q09",
-    "enunciado": "¿Qué tipo de prueba se centra en probar las interfaces entre componentes del sistema?",
-    "facetas": {
-      "capitulo": "cap2",
-      "nivel": "K1"
-    },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
-    "origen": "autorada",
-    "opciones": [
-      {
-        "texto": "Prueba de componente",
-        "correcta": false,
-        "explicacion": "No. La prueba de componente prueba componentes aislados, no sus interfaces con otros componentes."
-      },
-      {
-        "texto": "Prueba de sistema",
-        "correcta": false,
-        "explicacion": "No. La prueba de sistema prueba el sistema completo, incluyendo el comportamiento global, no solo las interfaces entre componentes."
-      },
-      {
-        "texto": "Prueba de integración de componentes",
-        "correcta": true,
-        "explicacion": "Correcto. La prueba de integración de componentes (o de ensamblaje) se centra en las interacciones e interfaces entre componentes del sistema."
-      },
-      {
-        "texto": "Prueba de aceptación",
-        "correcta": false,
-        "explicacion": "No. La prueba de aceptación valida que el sistema satisface las necesidades del usuario/negocio, no las interfaces internas entre componentes."
-      }
-    ]
-  },
-  {
-    "id": "ctfl-e01-q10",
-    "enunciado": "La prueba de confirmación se realiza para:",
+    "enunciado": "Un equipo comprueba la comunicación entre el componente de cálculo de precios y el de descuentos dentro de una misma aplicación. ¿Qué nivel de prueba describe principalmente esta actividad?",
     "facetas": {
       "capitulo": "cap2",
       "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §2.2.1, pp. 33–34; FL-2.2.1 (K2).",
     "origen": "autorada",
     "opciones": [
       {
-        "texto": "Verificar que un cambio no ha introducido defectos en otras partes del sistema",
+        "texto": "Componente",
         "correcta": false,
-        "explicacion": "No. Eso es la prueba de regresión, no la de confirmación."
+        "explicacion": "Incorrecto. Componente se centra en elementos aislados."
       },
       {
-        "texto": "Confirmar que un defecto original ha sido corregido con éxito",
+        "texto": "Sistema",
+        "correcta": false,
+        "explicacion": "Incorrecto. Sistema se centra en el comportamiento y capacidades del sistema completo."
+      },
+      {
+        "texto": "Integración de componentes",
         "correcta": true,
-        "explicacion": "Correcto. La prueba de confirmación (o re-prueba) vuelve a ejecutar las pruebas que fallaban para verificar que el defecto corregido ya no se manifiesta."
+        "explicacion": "Correcto. La integración de componentes se centra en interfaces e interacciones entre componentes."
       },
       {
-        "texto": "Probar el sistema completo antes de la entrega",
+        "texto": "Integración de sistemas",
         "correcta": false,
-        "explicacion": "No. Eso es propio de la prueba de sistema o de aceptación, no de la prueba de confirmación."
-      },
-      {
-        "texto": "Evaluar el rendimiento del sistema bajo carga",
-        "correcta": false,
-        "explicacion": "No. Eso corresponde a una prueba no funcional de rendimiento."
+        "explicacion": "Incorrecto. La integración de sistemas trata interfaces con otros sistemas o servicios externos."
       }
-    ]
+    ],
+    "nota": "La integración de componentes se centra en interfaces e interacciones entre componentes."
+  },
+  {
+    "id": "ctfl-e01-q10",
+    "enunciado": "Un defecto en la validación de una factura se corrige modificando dos condiciones del código. Se ejecutan los casos que fallaban y se añaden otros para cubrir los cambios necesarios para corregirlo. ¿Qué describe mejor la finalidad de esas pruebas?",
+    "facetas": {
+      "capitulo": "cap2",
+      "nivel": "K2"
+    },
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §2.2.3, p. 35; FL-2.2.3 (K2).",
+    "origen": "autorada",
+    "opciones": [
+      {
+        "texto": "Confirmar que el defecto original se ha corregido",
+        "correcta": true,
+        "explicacion": "Correcto. La confirmación puede incluir casos previamente fallidos y pruebas nuevas relacionadas con la corrección."
+      },
+      {
+        "texto": "Demostrar que no queda ningún defecto en todo el producto",
+        "correcta": false,
+        "explicacion": "Incorrecto. La prueba no puede demostrar ausencia total de defectos."
+      },
+      {
+        "texto": "Evaluar exclusivamente la preparación para el despliegue",
+        "correcta": false,
+        "explicacion": "Incorrecto. La preparación para el despliegue es objetivo de aceptación."
+      },
+      {
+        "texto": "Medir la productividad del equipo",
+        "correcta": false,
+        "explicacion": "Incorrecto. No mide productividad."
+      }
+    ],
+    "nota": "La confirmación puede incluir casos previamente fallidos y pruebas nuevas relacionadas con la corrección."
   },
   {
     "id": "ctfl-e01-q11",
@@ -335,7 +337,7 @@
       "capitulo": "cap2",
       "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §2.1.4, pp. 30–31; FL-2.1.4 (K2).",
     "origen": "autorada",
     "opciones": [
       {
@@ -346,12 +348,12 @@
       {
         "texto": "Proporciona retroalimentación rápida sobre la calidad del código",
         "correcta": true,
-        "explicacion": "Correcto. Al integrar pruebas y despliegue en tuberías CI/CD, DevOps aporta retroalimentación rápida y continua sobre la calidad, mayor visibilidad y automatización de pruebas repetitivas."
+        "explicacion": "Correcto. DevOps promueve colaboración entre desarrollo, prueba y operaciones, integración y entrega continuas y retroalimentación rápida sobre el código y los efectos de los cambios."
       },
       {
         "texto": "Reduce la necesidad de integración continua",
         "correcta": false,
-        "explicacion": "No. DevOps se basa precisamente en integración continua y entrega continua; no la reduce."
+        "explicacion": "No. DevOps promueve prácticas como integración y entrega continuas."
       },
       {
         "texto": "Aumenta la necesidad de pruebas repetitivas manuales",
@@ -362,35 +364,36 @@
   },
   {
     "id": "ctfl-e01-q12",
-    "enunciado": "El enfoque de \"desplazamiento a la izquierda\" (shift-left) en la prueba significa:",
+    "enunciado": "Se revisan especificaciones, se preparan casos antes de implementar y se ejecutan pruebas de componente al integrar código. ¿Qué afirmación sobre el desplazamiento a la izquierda es correcta?",
     "facetas": {
       "capitulo": "cap2",
       "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §2.1.5, pp. 31–32; FL-2.1.5 (K2).",
     "origen": "autorada",
     "opciones": [
       {
-        "texto": "Retrasar las pruebas hasta que todo el código esté escrito",
+        "texto": "Obliga a eliminar las pruebas de sistema y aceptación",
         "correcta": false,
-        "explicacion": "No. Retrasar las pruebas es lo contrario del desplazamiento a la izquierda."
+        "explicacion": "Incorrecto. Las pruebas posteriores siguen siendo necesarias según el contexto."
       },
       {
-        "texto": "Realizar las pruebas de forma temprana en el ciclo de vida de desarrollo",
+        "texto": "Sólo consiste en adelantar la ejecución de pruebas dinámicas",
+        "correcta": false,
+        "explicacion": "Incorrecto. También incluye revisiones, diseño y análisis estático."
+      },
+      {
+        "texto": "No requiere esfuerzo adicional al principio del proyecto",
+        "correcta": false,
+        "explicacion": "Incorrecto. Puede implicar formación, costes y esfuerzo iniciales adicionales."
+      },
+      {
+        "texto": "Adelanta actividades de prueba sin descuidar las que correspondan a etapas posteriores",
         "correcta": true,
-        "explicacion": "Correcto. El shift-left busca probar y revisar lo antes posible (revisiones de especificaciones, pruebas estáticas, CI temprano) para ahorrar tiempo y dinero al reducir el coste de corregir."
-      },
-      {
-        "texto": "Probar solo el lado izquierdo de la interfaz de usuario",
-        "correcta": false,
-        "explicacion": "No. Es una interpretación literal errónea; \"izquierda\" se refiere a moverse hacia el inicio del ciclo de vida, no a la UI."
-      },
-      {
-        "texto": "Reducir el número de pruebas en los niveles inferiores",
-        "correcta": false,
-        "explicacion": "No. Al contrario, desplazar a la izquierda implica más actividades de verificación tempranas (niveles inferiores y análisis estático)."
+        "explicacion": "Correcto. Adelantar las actividades permite detectar problemas antes, sin suprimir otros niveles."
       }
-    ]
+    ],
+    "nota": "Adelantar las actividades permite detectar problemas antes, sin suprimir otros niveles."
   },
   {
     "id": "ctfl-e01-q13",
@@ -399,7 +402,7 @@
       "capitulo": "cap2",
       "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §2.2.2, pp. 34–35; FL-2.2.2 (K2).",
     "origen": "autorada",
     "opciones": [
       {
@@ -410,17 +413,17 @@
       {
         "texto": "Prueba no funcional",
         "correcta": true,
-        "explicacion": "Correcto. La prueba no funcional evalúa atributos de calidad como eficiencia de desempeño, usabilidad, fiabilidad, seguridad, compatibilidad y mantenibilidad."
+        "explicacion": "Correcto. Eficiencia de desempeño, usabilidad y seguridad figuran entre las características de calidad no funcionales."
       },
       {
-        "texto": "Prueba estructural",
+        "texto": "Prueba de sistema",
         "correcta": false,
-        "explicacion": "No. La prueba estructural (caja blanca) valora la estructura interna del código (cobertura de sentencias/ramas), no estos atributos de comportamiento."
+        "explicacion": "No. Sistema es un nivel de prueba; también pueden evaluarse características no funcionales en otros niveles."
       },
       {
         "texto": "Prueba de caja blanca",
         "correcta": false,
-        "explicacion": "No. La caja blanca se basa en la estructura interna del código; los atributos mencionados son no funcionales."
+        "explicacion": "No. Caja blanca describe una base estructural, no la característica de calidad que se evalúa; puede combinarse con objetivos no funcionales."
       }
     ]
   },

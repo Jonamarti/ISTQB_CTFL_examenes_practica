@@ -235,12 +235,12 @@
   },
   {
     "id": "ctfl-e02-q08",
-    "enunciado": "¿Qué nivel de prueba comprueba que el sistema cumple lo que la organización y el usuario esperan?",
+    "enunciado": "¿Qué nivel tiene como objetivo principal validar necesidades de negocio y demostrar preparación para el despliegue?",
     "facetas": {
       "capitulo": "cap2",
       "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §2.2.1, pp. 33–34; FL-2.2.1 (K2).",
     "origen": "autorada",
     "opciones": [
       {
@@ -249,14 +249,14 @@
         "explicacion": "No. La prueba de sistema verifica el comportamiento global del sistema frente a sus especificaciones técnicas/funcionales."
       },
       {
-        "texto": "Prueba de integración",
+        "texto": "Prueba de integración de sistemas",
         "correcta": false,
-        "explicacion": "No. La integración verifica las interfaces entre componentes o sistemas, no las necesidades de negocio finales."
+        "explicacion": "No. Este nivel se centra en interfaces con sistemas y servicios externos."
       },
       {
         "texto": "Prueba de aceptación",
         "correcta": true,
-        "explicacion": "Correcto. La prueba de aceptación valida que el sistema satisface las necesidades del negocio/usuario y está listo para su uso (UAT, alfa, beta, contractual, regulatoria)."
+        "explicacion": "Correcto. La aceptación se concentra en validación y preparación para despliegue. Incluye aceptación de usuario, operativa, contractual y de regulación, alfa y beta."
       },
       {
         "texto": "Prueba de componente",
@@ -267,35 +267,36 @@
   },
   {
     "id": "ctfl-e02-q09",
-    "enunciado": "En el modelo V de desarrollo, ¿cuándo se debe comenzar a planificar las pruebas?",
+    "enunciado": "¿Cuál es una buena práctica de prueba aplicable independientemente del modelo de ciclo de vida elegido?",
     "facetas": {
       "capitulo": "cap2",
       "nivel": "K1"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §2.1.2, pp. 29–30; FL-2.1.2 (K1).",
     "origen": "autorada",
     "opciones": [
       {
-        "texto": "Después de escribir el código",
+        "texto": "Todos los niveles de prueba tienen objetivos idénticos",
         "correcta": false,
-        "explicacion": "No. Planificar después de escribir el código es reactivo y más caro; contradice el modelo V."
+        "explicacion": "Incorrecto. Los niveles tienen objetivos específicos distintos para evitar redundancia."
       },
       {
-        "texto": "Al mismo tiempo que las actividades de desarrollo correspondientes",
+        "texto": "El análisis y diseño de prueba de un nivel empiezan durante la actividad de desarrollo correspondiente",
         "correcta": true,
-        "explicacion": "Correcto. En el modelo V, cada nivel de prueba se planifica en paralelo con su nivel de desarrollo correspondiente, desde el inicio del proyecto."
+        "explicacion": "Correcto. La prueba temprana incluye análisis y diseño durante la fase correspondiente."
       },
       {
-        "texto": "Solo después de completar todas las actividades de desarrollo",
+        "texto": "Los probadores revisan borradores únicamente tras terminar la codificación",
         "correcta": false,
-        "explicacion": "No. Eso retrasaría las pruebas y aumentaría el coste; la planificación de prueba empieza desde el principio."
+        "explicacion": "Incorrecto. Se participa en las revisiones tan pronto están disponibles los borradores."
       },
       {
-        "texto": "Durante la fase de mantenimiento",
+        "texto": "Sólo los modelos secuenciales necesitan control de calidad de las actividades de desarrollo",
         "correcta": false,
-        "explicacion": "No. La planificación de pruebas comienza al inicio del desarrollo, no en mantenimiento."
+        "explicacion": "Incorrecto. Cada actividad de desarrollo debe tener una actividad de prueba correspondiente."
       }
-    ]
+    ],
+    "nota": "La prueba temprana incluye análisis y diseño durante la fase correspondiente."
   },
   {
     "id": "ctfl-e02-q10",
@@ -304,7 +305,7 @@
       "capitulo": "cap2",
       "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §2.1.4, pp. 30–31; FL-2.1.4 (K2).",
     "origen": "autorada",
     "varianteDe": "cual-de-las-siguientes-es-una-desventaja-o-riesgo-de-devops",
     "opciones": [
@@ -314,14 +315,14 @@
         "explicacion": "No es un riesgo, es una ventaja clave de DevOps."
       },
       {
-        "texto": "Requiere instalar y mantener a flote la infraestructura de CI/CD",
+        "texto": "Introducir y mantener herramientas de CI/CD y dedicar recursos a automatización",
         "correcta": true,
-        "explicacion": "Correcto. DevOps requiere instalar, configurar y mantener la infraestructura de CI/CD y la automatización, lo que supone un esfuerzo y riesgo reales."
+        "explicacion": "Correcto. El syllabus menciona definir el canal de entrega, introducir y mantener herramientas y dedicar recursos al establecimiento y mantenimiento de la automatización."
       },
       {
         "texto": "Automatización de pruebas repetitivas",
         "correcta": false,
-        "explicacion": "No es un riesgo, es una ventaja de DevOps."
+        "explicacion": "No. Reducir las pruebas manuales repetitivas es una ventaja; mantener la automatización sí puede ser un desafío."
       },
       {
         "texto": "Mayor visibilidad de características de calidad no funcionales",
@@ -332,35 +333,36 @@
   },
   {
     "id": "ctfl-e02-q11",
-    "enunciado": "¿Qué diferencia hay entre prueba de confirmación y prueba de regresión?",
+    "enunciado": "Se corrige un fallo del buscador. El equipo quiere comprobar la búsqueda que fallaba y también que las búsquedas que ya funcionaban en el mismo módulo siguen funcionando. ¿Qué actividades corresponden respectivamente?",
     "facetas": {
       "capitulo": "cap2",
       "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §2.2.3, p. 35; FL-2.2.3 (K2).",
     "origen": "autorada",
     "opciones": [
       {
-        "texto": "Son el mismo concepto con diferente nombre",
+        "texto": "Regresión y confirmación",
         "correcta": false,
-        "explicacion": "No. Son conceptos distintos con propósitos diferentes."
+        "explicacion": "Incorrecto. La confirmación comprueba el defecto original; la regresión los efectos adversos del cambio."
       },
       {
-        "texto": "La confirmación verifica que un defecto fue corregido; la regresión verifica que no se introdujeron nuevos defectos",
+        "texto": "Aceptación y prueba de carga",
+        "correcta": false,
+        "explicacion": "Incorrecto. No describe esas finalidades."
+      },
+      {
+        "texto": "Confirmación y regresión",
         "correcta": true,
-        "explicacion": "Correcto. La prueba de confirmación re-ejecuta las pruebas que fallaban para verificar la corrección; la regresión verifica que los cambios no rompieron otras partes del sistema."
+        "explicacion": "Correcto. Los efectos adversos pueden aparecer incluso en el componente modificado."
       },
       {
-        "texto": "La confirmación se hace al inicio; la regresión al final del proyecto",
+        "texto": "Dos niveles de prueba obligatoriamente distintos",
         "correcta": false,
-        "explicacion": "No. Ambas se hacen tras un cambio/corrección a lo largo de todo el proyecto."
-      },
-      {
-        "texto": "La confirmación es automática; la regresión es manual",
-        "correcta": false,
-        "explicacion": "No. Ninguna de las dos está ligada a una modalidad automática o manual; ambas pueden automatizarse."
+        "explicacion": "Incorrecto. Ambas pueden realizarse en el mismo nivel."
       }
-    ]
+    ],
+    "nota": "Los efectos adversos pueden aparecer incluso en el componente modificado."
   },
   {
     "id": "ctfl-e02-q12",
@@ -369,7 +371,7 @@
       "capitulo": "cap2",
       "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §2.2.2, pp. 34–35; FL-2.2.2 (K2).",
     "origen": "autorada",
     "opciones": [
       {
@@ -385,47 +387,47 @@
       {
         "texto": "Prueba de caja blanca",
         "correcta": false,
-        "explicacion": "No. La caja blanca se basa en la estructura interna del código, no en el comportamiento percibido."
+        "explicacion": "No. Caja blanca describe la base estructural de las pruebas, no la característica no funcional evaluada."
       },
       {
         "texto": "Prueba de aceptación",
         "correcta": false,
-        "explicacion": "No. La aceptación valida las necesidades del usuario, no específicamente \"lo bien que se comporta\" en atributos no funcionales."
+        "explicacion": "No. La aceptación es un nivel de prueba que también puede incluir objetivos no funcionales."
       }
     ]
   },
   {
     "id": "ctfl-e02-q13",
-    "enunciado": "¿En qué consiste la prueba de mantenimiento?",
+    "enunciado": "Se migra una aplicación en operación a una nueva plataforma y se convierten sus datos. ¿Qué alcance es apropiado considerar para la prueba de mantenimiento?",
     "facetas": {
       "capitulo": "cap2",
       "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §2.3.1, p. 36; FL-2.3.1 (K2).",
     "origen": "autorada",
-    "varianteDe": "en-que-consiste-la-prueba-de-mantenimiento",
     "opciones": [
       {
-        "texto": "Probar el sistema durante su desarrollo inicial",
+        "texto": "Sólo el código que se reescribió",
         "correcta": false,
-        "explicacion": "No. Esa es la prueba de los niveles de desarrollo, no de mantenimiento."
+        "explicacion": "Incorrecto. Pueden verse afectados datos, entorno y partes inalteradas."
       },
       {
-        "texto": "Probar los cambios realizados en un sistema ya en producción, incluyendo migraciones",
+        "texto": "Pruebas del nuevo entorno, del software modificado, de conversión de datos y de regresiones según impacto",
         "correcta": true,
-        "explicacion": "Correcto. La prueba de mantenimiento se aplica a sistemas en producción cuando se hacen actualizaciones, correcciones, migraciones de datos o retiro, evaluando su impacto."
+        "explicacion": "Correcto. La migración del entorno y los datos desencadena pruebas de mantenimiento; el alcance depende del riesgo, tamaño y magnitud del cambio."
       },
       {
-        "texto": "Solo probar la documentación del sistema",
+        "texto": "Sólo los casos de aceptación originales, sin cambios",
         "correcta": false,
-        "explicacion": "No. El mantenimiento implica probar el sistema y sus cambios, no solo la documentación."
+        "explicacion": "Incorrecto. La selección debe considerar el impacto de la migración."
       },
       {
-        "texto": "Probar el rendimiento del sistema",
+        "texto": "Ninguna prueba si no se añadieron funciones",
         "correcta": false,
-        "explicacion": "No. Probar el rendimiento es un tipo de prueba no funcional, no la definición de prueba de mantenimiento."
+        "explicacion": "Incorrecto. Una migración puede provocar fallos sin añadir prestaciones."
       }
-    ]
+    ],
+    "nota": "La migración del entorno y los datos desencadena pruebas de mantenimiento; el alcance depende del riesgo, tamaño y magnitud del cambio."
   },
   {
     "id": "ctfl-e02-q14",

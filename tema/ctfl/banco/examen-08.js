@@ -239,7 +239,7 @@
       "capitulo": "cap2",
       "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §2.2.1, pp. 33–34; FL-2.2.1 (K2).",
     "origen": "autorada",
     "opciones": [
       {
@@ -258,171 +258,176 @@
         "explicacion": "No. La aceptación valida las necesidades del usuario/negocio, no las interfaces entre sistemas."
       },
       {
-        "texto": "Prueba de regresión",
+        "texto": "Prueba de sistema",
         "correcta": false,
-        "explicacion": "No. La regresión verifica que los cambios no rompen funcionalidad existente, sin centrarse en interfaces entre sistemas."
+        "explicacion": "No. Sistema se centra en comportamiento y capacidades del sistema completo; el objetivo descrito es la interacción entre sistemas."
       }
     ]
   },
   {
     "id": "ctfl-e08-q09",
-    "enunciado": "¿Cuándo comienza la planificación de la prueba en el modelo V de desarrollo?",
+    "enunciado": "Un proyecto usa incrementos frecuentes del producto. ¿Qué diferencia frente a una ejecución dinámica tardía en un modelo secuencial puede aparecer?",
     "facetas": {
       "capitulo": "cap2",
       "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §2.1.1, p. 29; FL-2.1.1 (K2).",
     "origen": "autorada",
     "opciones": [
       {
-        "texto": "Después de completar toda la codificación",
+        "texto": "Las actividades de prueba dejan de necesitar planificación",
         "correcta": false,
-        "explicacion": "No. Planificar al final es reactivo y caro; contradice el modelo V."
+        "explicacion": "Incorrecto. La planificación sigue siendo necesaria y se adapta al contexto."
       },
       {
-        "texto": "Desde el inicio del proyecto, en paralelo con las fases de desarrollo correspondientes",
+        "texto": "Sólo existe prueba estática durante todas las iteraciones",
+        "correcta": false,
+        "explicacion": "Incorrecto. Los incrementos ejecutables permiten pruebas dinámicas."
+      },
+      {
+        "texto": "Se pueden solapar niveles y probar incrementos en diferentes niveles, con necesidad de retroalimentación y regresión frecuentes",
         "correcta": true,
-        "explicacion": "Correcto. En el modelo V, la planificación de la prueba comienza con los requisitos y se desarrolla en paralelo con cada fase de diseño."
+        "explicacion": "Correcto. El modelo iterativo puede permitir varios niveles en una iteración y exige retroalimentación rápida."
       },
       {
-        "texto": "Solo durante la fase de ejecución de pruebas",
+        "texto": "Los criterios de salida de un nivel son siempre condición de entrada del siguiente en todos los modelos",
         "correcta": false,
-        "explicacion": "No. La planificación es anterior a la ejecución."
-      },
-      {
-        "texto": "Después de la entrega del software al cliente",
-        "correcta": false,
-        "explicacion": "No. La planificación de pruebas es una actividad temprana del proyecto."
+        "explicacion": "Incorrecto. Esa relación suele darse en modelos secuenciales, pero puede no aplicarse en iterativos."
       }
-    ]
+    ],
+    "nota": "El modelo iterativo puede permitir varios niveles en una iteración y exige retroalimentación rápida."
   },
   {
     "id": "ctfl-e08-q10",
-    "enunciado": "¿Qué caracteriza a la prueba de aceptación contractual?",
+    "enunciado": "La validación de preparación para despliegue se realiza frente a criterios de aceptación definidos en el contrato con el cliente. ¿Qué forma de aceptación describe mejor ese objetivo?",
     "facetas": {
       "capitulo": "cap2",
       "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §2.2.1, pp. 33–34; FL-2.2.1 (K2).",
     "origen": "autorada",
     "opciones": [
       {
-        "texto": "Se realiza en el entorno del desarrollador con usuarios simulados",
+        "texto": "Prueba alfa necesariamente",
         "correcta": false,
-        "explicacion": "No. Esa descripción se parece más a la aceptación alfa."
+        "explicacion": "No. No hay información sobre esa modalidad; el criterio descrito es contractual."
       },
       {
-        "texto": "Valida que el sistema cumple los requisitos especificados en el contrato",
+        "texto": "Prueba de aceptación contractual",
         "correcta": true,
-        "explicacion": "Correcto. La aceptación contractual verifica que el sistema satisface los criterios de aceptación definidos en el contrato con el cliente."
+        "explicacion": "Correcto. El criterio explicitado es el cumplimiento de lo acordado contractualmente; el syllabus enumera la aceptación contractual entre las formas de aceptación."
       },
       {
-        "texto": "Solo prueba aspectos de rendimiento",
+        "texto": "Prueba de componente",
         "correcta": false,
-        "explicacion": "No. La aceptación contractual puede cubrir tanto requisitos funcionales como no funcionales."
+        "explicacion": "No. Componente se centra en elementos aislados."
       },
       {
-        "texto": "La realiza únicamente el equipo de desarrollo",
+        "texto": "Prueba de integración de sistemas",
         "correcta": false,
-        "explicacion": "No. La aceptación contractual involucra al cliente o sus representantes."
+        "explicacion": "No. Este nivel se centra en interfaces con sistemas externos."
       }
-    ]
+    ],
+    "nota": "La aceptación contractual es una de las formas de aceptación enumeradas por §2.2.1."
   },
   {
     "id": "ctfl-e08-q11",
-    "enunciado": "¿Qué tipo de prueba evalúa si el sistema funciona correctamente en diferentes navegadores, sistemas operativos y dispositivos?",
+    "enunciado": "Una prueba se deriva de las especificaciones de un servicio sin consultar su código; otra se diseña a partir de los flujos de datos internos. ¿Qué tipos se describen respectivamente?",
     "facetas": {
       "capitulo": "cap2",
       "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §2.2.2, pp. 34–35; FL-2.2.2 (K2).",
     "origen": "autorada",
     "opciones": [
       {
-        "texto": "Prueba funcional",
+        "texto": "Funcional y no funcional, necesariamente",
         "correcta": false,
-        "explicacion": "No. La funcional evalúa QUÉ hace el sistema, no su comportamiento en diferentes entornos."
+        "explicacion": "Incorrecto. La base utilizada no determina si se evalúan características funcionales o no funcionales."
       },
       {
-        "texto": "Prueba de compatibilidad",
+        "texto": "Caja blanca y caja negra",
+        "correcta": false,
+        "explicacion": "Incorrecto. El orden está invertido."
+      },
+      {
+        "texto": "Aceptación e integración de componentes",
+        "correcta": false,
+        "explicacion": "Incorrecto. Son niveles y no se deducen de la información dada."
+      },
+      {
+        "texto": "Caja negra y caja blanca",
         "correcta": true,
-        "explicacion": "Correcto. La prueba de compatibilidad verifica que el sistema funciona correctamente en distintos navegadores, SO, dispositivos y configuraciones."
-      },
-      {
-        "texto": "Prueba de regresión",
-        "correcta": false,
-        "explicacion": "No. La regresión verifica que los cambios no rompen funcionalidad existente."
-      },
-      {
-        "texto": "Prueba de usabilidad",
-        "correcta": false,
-        "explicacion": "No. La usabilidad evalúa la facilidad de uso, no la compatibilidad con entornos."
+        "explicacion": "Correcto. Caja negra se basa en especificaciones externas al objeto; caja blanca en su implementación o estructura interna."
       }
-    ]
+    ],
+    "nota": "Caja negra se basa en especificaciones externas al objeto; caja blanca en su implementación o estructura interna."
   },
   {
     "id": "ctfl-e08-q12",
-    "enunciado": "¿Qué diferencia hay entre la prueba de confirmación y la de regresión?",
+    "enunciado": "Un servicio actualizado sigue superando la confirmación del defecto original, pero un componente que antes funcionaba empieza a fallar. ¿Qué finalidad de prueba aborda ese segundo problema?",
     "facetas": {
       "capitulo": "cap2",
       "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §2.2.3, p. 35; FL-2.2.3 (K2).",
     "origen": "autorada",
     "opciones": [
       {
-        "texto": "La confirmación se hace al inicio; la regresión al final",
-        "correcta": false,
-        "explicacion": "No. Ambas se ejecutan tras un cambio, pero con objetivos distintos."
-      },
-      {
-        "texto": "La confirmación verifica que un defecto fue corregido; la regresión verifica que no se introdujeron defectos en otras áreas",
+        "texto": "Regresión: comprobar consecuencias adversas del cambio",
         "correcta": true,
-        "explicacion": "Correcto. La confirmación re-ejecuta las pruebas que fallaban para verificar la corrección; la regresión comprueba que el cambio no afectó negativamente a otras partes del sistema."
+        "explicacion": "Correcto. Una corrección confirmada puede producir regresiones en el mismo componente u otros."
       },
       {
-        "texto": "Son exactamente lo mismo",
+        "texto": "Confirmación: comprobar sólo que desapareció el fallo original",
         "correcta": false,
-        "explicacion": "No. Tienen objetivos diferentes: confirmar una corrección vs verificar ausencia de efectos colaterales."
+        "explicacion": "Incorrecto. El defecto original ya pasó confirmación; ahora interesa el efecto adverso."
       },
       {
-        "texto": "La regresión es manual; la confirmación es automática",
+        "texto": "Determinar automáticamente la causa raíz sin investigación",
         "correcta": false,
-        "explicacion": "No. Ambas pueden ser automáticas o manuales."
+        "explicacion": "Incorrecto. El resultado de prueba no diagnostica necesariamente la causa."
+      },
+      {
+        "texto": "Certificar ausencia de cualquier defecto",
+        "correcta": false,
+        "explicacion": "Incorrecto. La prueba no garantiza ausencia de defectos."
       }
-    ]
+    ],
+    "nota": "Una corrección confirmada puede producir regresiones en el mismo componente u otros."
   },
   {
     "id": "ctfl-e08-q13",
-    "enunciado": "¿En qué consiste la prueba de mantenimiento de software?",
+    "enunciado": "Dos cambios de mantenimiento tienen tamaño parecido, pero uno afecta a un sistema crítico de gran tamaño y con riesgo elevado. ¿Qué factores determinan normalmente el alcance de la prueba de mantenimiento?",
     "facetas": {
       "capitulo": "cap2",
       "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §2.3.1, p. 36; FL-2.3.1 (K2).",
     "origen": "autorada",
     "opciones": [
       {
-        "texto": "En mantener los servidores del sistema en producción",
+        "texto": "Sólo el número de programadores",
         "correcta": false,
-        "explicacion": "No. Mantener servidores es una actividad de operaciones, no de prueba de mantenimiento."
+        "explicacion": "Incorrecto. El personal disponible es un factor contextual, pero no sustituye los tres factores del apartado."
       },
       {
-        "texto": "En probar los cambios realizados en un sistema ya en producción, incluyendo migraciones y retiro",
+        "texto": "Grado de riesgo del cambio, tamaño del sistema existente y magnitud del cambio",
         "correcta": true,
-        "explicacion": "Correcto. La prueba de mantenimiento se aplica a sistemas en producción cuando se hacen correcciones, actualizaciones, migraciones de datos o retiros."
+        "explicacion": "Correcto. El syllabus enumera estos tres factores para definir el alcance."
       },
       {
-        "texto": "En corregir defectos sin probar",
+        "texto": "Únicamente la edad del software",
         "correcta": false,
-        "explicacion": "No. Corregir sin probar no es una práctica aceptable; toda corrección debe validarse."
+        "explicacion": "Incorrecto. La edad no basta para decidir cobertura."
       },
       {
-        "texto": "En probar solo el código nuevo, ignorando el existente",
+        "texto": "Sólo el número de archivos editados",
         "correcta": false,
-        "explicacion": "No. Debe evaluarse el impacto del cambio sobre el sistema existente, no solo lo nuevo."
+        "explicacion": "Incorrecto. La magnitud de cambio no se reduce al número de archivos."
       }
-    ]
+    ],
+    "nota": "El syllabus enumera estos tres factores para definir el alcance."
   },
   {
     "id": "ctfl-e08-q14",

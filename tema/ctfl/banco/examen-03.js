@@ -234,12 +234,12 @@
   },
   {
     "id": "ctfl-e03-q08",
-    "enunciado": "¿Qué nivel de prueba se centra en probar el comportamiento de todo el sistema incluyendo pruebas funcionales de extremo a extremo?",
+    "enunciado": "¿Qué nivel se centra en el comportamiento y capacidades del sistema completo frente a sus especificaciones, incluyendo a menudo tareas funcionales de extremo a extremo?",
     "facetas": {
       "capitulo": "cap2",
       "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §2.2.1, pp. 33–34; FL-2.2.1 (K2).",
     "origen": "autorada",
     "opciones": [
       {
@@ -260,170 +260,174 @@
       {
         "texto": "Prueba de aceptación",
         "correcta": false,
-        "explicacion": "No. La aceptación valida las necesidades del usuario/negocio y la preparación para el despliegue, no se centra en el comportamiento E2E técnico."
+        "explicacion": "No. La aceptación tiene como objetivo principal la validación de necesidades de negocio y preparación para despliegue."
       }
     ]
   },
   {
     "id": "ctfl-e03-q09",
-    "enunciado": "¿Qué son las retrospectivas en el contexto del desarrollo de software?",
+    "enunciado": "En una retrospectiva de iteración se identifica que los requisitos ambiguos provocan retrabajo. El equipo acuerda revisar sus borradores antes de implementar. ¿Qué acción favorece que la retrospectiva contribuya a la mejora continua?",
     "facetas": {
       "capitulo": "cap2",
       "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §2.1.6, p. 32; FL-2.1.6 (K2).",
     "origen": "autorada",
     "opciones": [
       {
-        "texto": "Revisiones del código fuente",
+        "texto": "No registrar los acuerdos porque la reunión ya terminó",
         "correcta": false,
-        "explicacion": "No. La revisión de código es una prueba estática técnica, no una retrospectiva."
+        "explicacion": "Incorrecto. El syllabus recomienda registrar resultados."
       },
       {
-        "texto": "Reuniones para discutir qué salió bien y qué puede mejorarse al final de una iteración o proyecto",
+        "texto": "Asignar toda responsabilidad a los probadores",
+        "correcta": false,
+        "explicacion": "Incorrecto. Participan distintos roles y se revisa el proceso, no se busca culpables."
+      },
+      {
+        "texto": "Limitar la reunión a la cantidad de defectos encontrados",
+        "correcta": false,
+        "explicacion": "Incorrecto. Se discuten éxitos, problemas y cómo mejorar."
+      },
+      {
+        "texto": "Registrar la mejora acordada y realizar seguimiento de su aplicación",
         "correcta": true,
-        "explicacion": "Correcto. La retrospectiva es una reunión al final de una iteración o proyecto para analizar qué salió bien, qué puede mejorar y cómo implementarlo."
-      },
-      {
-        "texto": "Pruebas de regresión automatizadas",
-        "correcta": false,
-        "explicacion": "No. Las pruebas de regresión son diferentes de las retrospectivas."
-      },
-      {
-        "texto": "Planificación de la siguiente iteración",
-        "correcta": false,
-        "explicacion": "No. La planificación define el trabajo de la siguiente iteración; la retrospectiva revisa la anterior."
+        "explicacion": "Correcto. El seguimiento de las mejoras recomendadas es importante para la mejora continua."
       }
-    ]
+    ],
+    "nota": "El seguimiento de las mejoras recomendadas es importante para la mejora continua."
   },
   {
     "id": "ctfl-e03-q10",
-    "enunciado": "¿Qué buena práctica de prueba se asocia con el enfoque de \"desplazamiento a la izquierda\"?",
+    "enunciado": "Un equipo inicia pruebas de rendimiento en un componente aislado antes de disponer del sistema completo, cuando es técnicamente posible. ¿Por qué es una práctica de desplazamiento a la izquierda?",
+    "facetas": {
+      "capitulo": "cap2",
+      "nivel": "K2"
+    },
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §2.1.5, pp. 31–32; FL-2.1.5 (K2).",
+    "origen": "autorada",
+    "opciones": [
+      {
+        "texto": "Adelanta una prueba no funcional que podría dejarse para niveles posteriores",
+        "correcta": true,
+        "explicacion": "Correcto. El temario recomienda iniciar pruebas no funcionales en componente cuando sea posible."
+      },
+      {
+        "texto": "Hace innecesario comprobar rendimiento en un entorno representativo",
+        "correcta": false,
+        "explicacion": "Incorrecto. Las pruebas posteriores pueden seguir siendo necesarias."
+      },
+      {
+        "texto": "Convierte el rendimiento en prueba funcional",
+        "correcta": false,
+        "explicacion": "Incorrecto. El objetivo sigue siendo una característica no funcional."
+      },
+      {
+        "texto": "Impide realizar pruebas estáticas",
+        "correcta": false,
+        "explicacion": "Incorrecto. La estrategia admite también análisis estático."
+      }
+    ],
+    "nota": "El temario recomienda iniciar pruebas no funcionales en componente cuando sea posible."
+  },
+  {
+    "id": "ctfl-e03-q11",
+    "enunciado": "¿Qué secuencia caracteriza el desarrollo guiado por prueba (DGP/TDD)?",
     "facetas": {
       "capitulo": "cap2",
       "nivel": "K1"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §2.1.3, p. 30; FL-2.1.3 (K1).",
     "origen": "autorada",
     "opciones": [
       {
-        "texto": "Realizar pruebas solo al final del desarrollo",
+        "texto": "Implementar toda la prestación, redactar criterios y después borrar las pruebas",
         "correcta": false,
-        "explicacion": "No. Probar solo al final es lo contrario del shift-left."
+        "explicacion": "Incorrecto. TDD define pruebas antes de la implementación."
       },
       {
-        "texto": "Analizar los documentos de requisitos con mirada de probador antes de programar",
+        "texto": "Redactar las pruebas, elaborar el código que las satisface y refactorizar pruebas y código",
         "correcta": true,
-        "explicacion": "Correcto. El desplazamiento a la izquierda adelanta las actividades de prueba: revisar requisitos y diseños ANTES de programar, usar análisis estático y CI temprano."
+        "explicacion": "Correcto. Los casos guían la codificación; se refactorizan código y pruebas posteriormente."
       },
       {
-        "texto": "Esperar a tener el sistema completo para probar",
+        "texto": "Ejecutar pruebas de aceptación sólo después del despliegue",
         "correcta": false,
-        "explicacion": "No. Esperar al sistema completo es el enfoque \"a la derecha\", tardío y caro."
+        "explicacion": "Incorrecto. No es el enfoque de prueba primero."
       },
       {
-        "texto": "Probar solo en producción",
+        "texto": "Escribir únicamente pruebas de carga sin guiar la implementación",
         "correcta": false,
-        "explicacion": "No. Probar solo en producción contradice el shift-left y aumenta el riesgo."
+        "explicacion": "Incorrecto. TDD usa pruebas para dirigir la codificación, no se limita a carga."
       }
-    ]
-  },
-  {
-    "id": "ctfl-e03-q11",
-    "enunciado": "¿Cuál de las siguientes es una característica de la prueba de aceptación alfa?",
-    "facetas": {
-      "capitulo": "cap2",
-      "nivel": "K2"
-    },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
-    "origen": "autorada",
-    "opciones": [
-      {
-        "texto": "La realizan usuarios finales en su propio entorno",
-        "correcta": false,
-        "explicacion": "No. Eso es la prueba de aceptación beta, realizada por usuarios finales en su entorno real."
-      },
-      {
-        "texto": "La realiza un equipo interno en las instalaciones del desarrollador con usuarios simulados",
-        "correcta": true,
-        "explicacion": "Correcto. La aceptación alfa la lleva a cabo un equipo interno del desarrollador, en sus instalaciones y con papeles/usuarios simulados."
-      },
-      {
-        "texto": "La realiza el equipo de desarrollo",
-        "correcta": false,
-        "explicacion": "No. Aunque el equipo sea interno, en la alfa participan usuarios simulados que representan roles de negocio; no es una prueba del equipo de desarrollo para sí mismo."
-      },
-      {
-        "texto": "Solo prueba aspectos de rendimiento",
-        "correcta": false,
-        "explicacion": "No. La aceptación (incluso alfa) valida la preparación para el despliegue, no solo el rendimiento."
-      }
-    ]
+    ],
+    "nota": "Los casos guían la codificación; se refactorizan código y pruebas posteriormente."
   },
   {
     "id": "ctfl-e03-q12",
-    "enunciado": "¿Qué tipos de prueba se practican en cualquiera de los niveles de prueba?",
+    "enunciado": "¿Cuál es la relación entre los cuatro tipos de prueba descritos en §2.2.2 y los niveles de prueba?",
     "facetas": {
       "capitulo": "cap2",
       "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §2.2.2, pp. 34–35; FL-2.2.2 (K2).",
     "origen": "autorada",
     "opciones": [
       {
-        "texto": "Solo prueba funcional",
+        "texto": "Caja negra sólo es válida en aceptación",
         "correcta": false,
-        "explicacion": "No. La funcional es un tipo, pero no el único aplicable a todos los niveles."
+        "explicacion": "Incorrecto. Caja negra no se limita a aceptación."
       },
       {
-        "texto": "Solo prueba no funcional",
+        "texto": "Caja blanca sólo puede aplicarse en componente",
         "correcta": false,
-        "explicacion": "No. La no funcional también se aplica en todos los niveles, pero no es la única."
+        "explicacion": "Incorrecto. Caja blanca puede aplicarse en otros niveles según la estructura."
       },
       {
-        "texto": "Funcional, no funcional, caja blanca y caja negra",
+        "texto": "Funcional sólo en sistema y no funcional sólo después de integrar",
+        "correcta": false,
+        "explicacion": "Incorrecto. Ambos tipos pueden aplicarse en todos los niveles."
+      },
+      {
+        "texto": "Funcional, no funcional, caja negra y caja blanca pueden aplicarse a todos los niveles, con enfoques diferentes",
         "correcta": true,
-        "explicacion": "Correcto. Los tipos de prueba (funcional, no funcional, estructural/caja blanca, caja negra y relacionados con cambios) pueden aplicarse en cualquier nivel de prueba."
-      },
-      {
-        "texto": "Solo prueba de caja blanca",
-        "correcta": false,
-        "explicacion": "No. La caja blanca es un tipo, pero se combina con otros en todos los niveles."
+        "explicacion": "Correcto. El syllabus distingue tipos de niveles y permite aplicar los cuatro a todos los niveles."
       }
-    ]
+    ],
+    "nota": "El syllabus distingue tipos de niveles y permite aplicar los cuatro a todos los niveles."
   },
   {
     "id": "ctfl-e03-q13",
-    "enunciado": "¿Cuándo se realiza la prueba de regresión?",
+    "enunciado": "Un proveedor actualiza el sistema operativo del entorno de prueba sin modificar el código de la aplicación. Se seleccionan casos para comprobar si el cambio provoca consecuencias adversas. ¿Qué prueba responde a ese objetivo?",
     "facetas": {
       "capitulo": "cap2",
       "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §2.2.3, p. 35; FL-2.2.3 (K2).",
     "origen": "autorada",
-    "varianteDe": "cuando-se-realiza-la-prueba-de-regresion",
     "opciones": [
       {
-        "texto": "Solo al final del proyecto",
-        "correcta": false,
-        "explicacion": "No. La regresión se ejecuta tras cada cambio relevante, no solo al cierre."
-      },
-      {
-        "texto": "Después de cada cambio, para verificar que no se han introducido defectos",
+        "texto": "Regresión",
         "correcta": true,
-        "explicacion": "Correcto. La prueba de regresión se hace tras cada cambio (corrección, nueva funcionalidad, refactor) para comprobar que no se introdujeron defectos en lo ya probado."
+        "explicacion": "Correcto. La regresión también puede estar relacionada con el entorno."
       },
       {
-        "texto": "Solo cuando se añaden nuevas funcionalidades",
+        "texto": "Confirmación de un defecto original corregido",
         "correcta": false,
-        "explicacion": "No solo al añadir funciones: también tras correcciones, integraciones y cambios de entorno/configuración."
+        "explicacion": "Incorrecto. No se describe una corrección concreta que confirmar."
       },
       {
-        "texto": "Nunca, si las pruebas de confirmación pasan",
+        "texto": "Sólo prueba de componente, necesariamente",
         "correcta": false,
-        "explicacion": "No. La confirmación verifica el defecto corregido, pero la regresión cubre todo el sistema; una no sustituye a la otra."
+        "explicacion": "Incorrecto. El alcance se determina según impacto, no por un único nivel obligatorio."
+      },
+      {
+        "texto": "Ninguna, porque no cambió el código",
+        "correcta": false,
+        "explicacion": "Incorrecto. Un cambio ambiental puede afectar al comportamiento."
       }
-    ]
+    ],
+    "nota": "La regresión también puede estar relacionada con el entorno."
   },
   {
     "id": "ctfl-e03-q14",

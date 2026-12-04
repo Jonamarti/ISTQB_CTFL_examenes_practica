@@ -232,36 +232,36 @@
   },
   {
     "id": "ctfl-e05-q08",
-    "enunciado": "¿Cuál de las siguientes es una actividad del proceso de prueba?",
+    "enunciado": "¿Cuál de los siguientes enfoques de prueba primero obtiene casos a partir de criterios de aceptación y los redacta antes de implementar la prestación?",
     "facetas": {
       "capitulo": "cap2",
       "nivel": "K1"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §2.1.3, p. 30; FL-2.1.3 (K1).",
     "origen": "autorada",
-    "varianteDe": "cual-de-las-siguientes-es-una-actividad-del-proceso-de-prueb",
     "opciones": [
       {
-        "texto": "Definir la arquitectura del sistema",
-        "correcta": false,
-        "explicacion": "No. La arquitectura es un artefacto de diseño del producto, no una actividad de prueba."
-      },
-      {
-        "texto": "Negociar el presupuesto de marketing",
-        "correcta": false,
-        "explicacion": "No. Eso pertenece a la gestión comercial del proyecto, no al proceso de prueba."
-      },
-      {
-        "texto": "Análisis y diseño de las pruebas",
+        "texto": "Desarrollo guiado por prueba de aceptación (DGPA/ATDD)",
         "correcta": true,
-        "explicacion": "Correcto. El proceso de prueba incluye planificación, monitorización y control, análisis, diseño, implementación, ejecución y compleción."
+        "explicacion": "Correcto. En DGPA los criterios acordados originan pruebas de aceptación que guían la implementación."
       },
       {
-        "texto": "Escribir el código de producción",
+        "texto": "Depuración de fallos en producción",
         "correcta": false,
-        "explicacion": "No. Codificar es una actividad de desarrollo, no del proceso de prueba."
+        "explicacion": "Incorrecto. La depuración no es un enfoque de prueba primero."
+      },
+      {
+        "texto": "Análisis de impacto exclusivamente después de entregar",
+        "correcta": false,
+        "explicacion": "Incorrecto. El análisis de impacto no define este enfoque."
+      },
+      {
+        "texto": "Prueba de regresión manual sin criterios de aceptación",
+        "correcta": false,
+        "explicacion": "Incorrecto. La regresión puede conservar pruebas anteriores, pero no define DGPA."
       }
-    ]
+    ],
+    "nota": "En DGPA los criterios acordados originan pruebas de aceptación que guían la implementación."
   },
   {
     "id": "ctfl-e05-q09",
@@ -270,7 +270,7 @@
       "capitulo": "cap2",
       "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §2.2.1, pp. 33–34; FL-2.2.1 (K2).",
     "origen": "autorada",
     "opciones": [
       {
@@ -291,41 +291,42 @@
       {
         "texto": "Verifica que el sistema es adecuado para el uso del negocio en condiciones reales",
         "correcta": true,
-        "explicacion": "Correcto. La UAT valida las necesidades y procesos de negocio del usuario, usando datos y escenarios reales."
+        "explicacion": "Correcto. La prueba de aceptación de usuario se centra en validar necesidades de negocio y demostrar preparación para el despliegue; idealmente participan usuarios a los que se dirige el producto."
       }
     ]
   },
   {
     "id": "ctfl-e05-q10",
-    "enunciado": "Tras corregir un defecto en el módulo de pagos, el equipo desea comprobar que el carrito de la compra sigue funcionando. ¿Qué tipo de prueba es el más adecuado?",
+    "enunciado": "Tras corregir el cálculo de impuestos, se comprueba que el mismo componente aún calcula correctamente los descuentos y que el servicio de facturación conectado no recibe importes erróneos. ¿Qué finalidad comparten esas pruebas?",
     "facetas": {
       "capitulo": "cap2",
       "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §2.2.3, p. 35; FL-2.2.3 (K2).",
     "origen": "autorada",
     "opciones": [
       {
-        "texto": "Prueba de regresión",
+        "texto": "Validar sólo que la corrección eliminó el fallo original",
+        "correcta": false,
+        "explicacion": "Incorrecto. Eso corresponde a confirmar el defecto original; aquí se comprueban otros efectos."
+      },
+      {
+        "texto": "Confirmar que se ha refactorizado todo el código",
+        "correcta": false,
+        "explicacion": "Incorrecto. La refactorización no es el objetivo de esas comprobaciones."
+      },
+      {
+        "texto": "Evaluar consecuencias adversas del cambio mediante regresión",
         "correcta": true,
-        "explicacion": "Correcto. La prueba de regresión re-ejecuta pruebas existentes para verificar que los cambios no han introducido efectos colaterales."
+        "explicacion": "Correcto. La regresión puede abarcar el componente cambiado, otros componentes y sistemas externos."
       },
       {
-        "texto": "Prueba de humo",
+        "texto": "Comprobar únicamente preparación contractual para despliegue",
         "correcta": false,
-        "explicacion": "No. La prueba de humo valida las funciones principales para decidir si continuar, pero no se enfoca en el impacto del cambio."
-      },
-      {
-        "texto": "Prueba de aceptación del usuario",
-        "correcta": false,
-        "explicacion": "No. La UAT valida la adecuación al negocio, no el impacto de una corrección concreta."
-      },
-      {
-        "texto": "Prueba de componente aislado",
-        "correcta": false,
-        "explicacion": "No. Se requiere probar también la integración con el resto del sistema, no solo el módulo aislado."
+        "explicacion": "Incorrecto. No se describe una aceptación contractual."
       }
-    ]
+    ],
+    "nota": "La regresión puede abarcar el componente cambiado, otros componentes y sistemas externos."
   },
   {
     "id": "ctfl-e05-q11",
@@ -334,7 +335,7 @@
       "capitulo": "cap2",
       "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §2.2.2, pp. 34–35; FL-2.2.2 (K2).",
     "origen": "autorada",
     "opciones": [
       {
@@ -345,17 +346,17 @@
       {
         "texto": "Prueba de rendimiento",
         "correcta": true,
-        "explicacion": "Correcto. La prueba de rendimiento evalúa tiempos de respuesta, rendimiento, utilización de recursos y capacidad de la API."
+        "explicacion": "Correcto. La eficiencia de desempeño incluye evaluar tiempos de respuesta y utilización de recursos; puede probarse desde niveles tempranos cuando sea posible."
       },
       {
         "texto": "Prueba de usabilidad",
         "correcta": false,
-        "explicacion": "No. La usabilidad requiere interactuar con la interfaz de usuario y no mide memoria ni tiempos de la API."
+        "explicacion": "No. El objetivo descrito son tiempos y consumo de recursos; usabilidad se refiere a otra característica de calidad."
       },
       {
         "texto": "Prueba de accesibilidad",
         "correcta": false,
-        "explicacion": "No. La accesibilidad evalúa el uso para personas con discapacidad, no el rendimiento."
+        "explicacion": "No. La comprobación de accesibilidad aborda necesidades de uso, no los tiempos de respuesta y consumo descritos."
       }
     ]
   },
@@ -366,7 +367,7 @@
       "capitulo": "cap2",
       "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §2.2.1, pp. 33–34; FL-2.2.1 (K2).",
     "origen": "autorada",
     "opciones": [
       {
@@ -382,7 +383,7 @@
       {
         "texto": "Verifica las interfaces entre componentes del mismo sistema, probándolos juntos",
         "correcta": true,
-        "explicacion": "Correcto. La integración de componentes comprueba que los componentes interactúan adecuadamente, tras probarlos por separado."
+        "explicacion": "Correcto. La integración de componentes comprueba interfaces e interacciones dentro del sistema. El orden depende de la estrategia de integración y el ciclo de vida."
       },
       {
         "texto": "Valida los requisitos del cliente final",
@@ -393,35 +394,36 @@
   },
   {
     "id": "ctfl-e05-q13",
-    "enunciado": "¿Qué significa \"cambio a la izquierda\" (shift-left) en el contexto de la verificación?",
+    "enunciado": "Un equipo decide redactar pruebas antes de programar y revisar el código de forma estática antes de ejecutarlo. ¿Qué explica mejor el propósito de estas prácticas?",
     "facetas": {
       "capitulo": "cap2",
       "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §2.1.5, pp. 31–32; FL-2.1.5 (K2).",
     "origen": "autorada",
     "opciones": [
       {
-        "texto": "Aplazar las pruebas hasta el final del desarrollo",
+        "texto": "Eliminar la necesidad de validar con usuarios",
         "correcta": false,
-        "explicacion": "No. Es lo contrario: el shift-left adelanta, no retrasa."
+        "explicacion": "Incorrecto. El desplazamiento no elimina las pruebas posteriores."
       },
       {
-        "texto": "Eliminar las pruebas manuales del proyecto",
-        "correcta": false,
-        "explicacion": "No. No tiene relación con la automatización ni la eliminación de pruebas."
-      },
-      {
-        "texto": "Probar únicamente en el entorno de producción",
-        "correcta": false,
-        "explicacion": "No. Probar tarde y en producción es lo opuesto al enfoque temprano."
-      },
-      {
-        "texto": "Realizar las actividades de prueba lo antes posible en el ciclo de vida",
+        "texto": "Desplazar actividades de prueba a etapas tempranas para obtener retroalimentación antes",
         "correcta": true,
-        "explicacion": "Correcto. El shift-left adelanta la verificación y validación a etapas tempranas para reducir costes y detectar defectos cuanto antes."
+        "explicacion": "Correcto. El análisis previo y las pruebas antes de implementar ilustran shift-left."
+      },
+      {
+        "texto": "Posponer toda prueba hasta disponer de un sistema completo",
+        "correcta": false,
+        "explicacion": "Incorrecto. Se pretende justamente adelantar actividades."
+      },
+      {
+        "texto": "Exigir que todas las pruebas sean estáticas",
+        "correcta": false,
+        "explicacion": "Incorrecto. También pueden adelantarse pruebas dinámicas cuando sea posible."
       }
-    ]
+    ],
+    "nota": "El análisis previo y las pruebas antes de implementar ilustran shift-left."
   },
   {
     "id": "ctfl-e05-q14",

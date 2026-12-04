@@ -241,13 +241,13 @@
       "capitulo": "cap2",
       "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §2.2.1, pp. 33–34; FL-2.2.1 (K2).",
     "origen": "autorada",
     "opciones": [
       {
         "texto": "Prueba de componente",
         "correcta": true,
-        "explicacion": "Correcto. La prueba de componente (unitaria) verifica componentes o módulos individuales de forma aislada, usando stubs y drivers si es necesario."
+        "explicacion": "Correcto. La prueba de componente se concentra en componentes aislados y suele utilizar soporte específico, como arneses o marcos de prueba."
       },
       {
         "texto": "Prueba de integración de componentes",
@@ -268,132 +268,135 @@
   },
   {
     "id": "ctfl-e10-q09",
-    "enunciado": "En el modelo V de desarrollo, ¿qué prueba se planifica en paralelo con la definición de requisitos del usuario?",
+    "enunciado": "¿Cuál es una de las buenas prácticas de prueba independientes del ciclo de vida?",
     "facetas": {
       "capitulo": "cap2",
       "nivel": "K1"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §2.1.2, pp. 29–30; FL-2.1.2 (K1).",
     "origen": "autorada",
     "opciones": [
       {
-        "texto": "Prueba de componente",
-        "correcta": false,
-        "explicacion": "No. La prueba de componente se planifica con el diseño detallado."
-      },
-      {
-        "texto": "Prueba de integración de componentes",
-        "correcta": false,
-        "explicacion": "No. Se planifica con el diseño del componente."
-      },
-      {
-        "texto": "Prueba de aceptación",
+        "texto": "Asignar a cada nivel de prueba objetivos específicos y diferentes",
         "correcta": true,
-        "explicacion": "Correcto. La prueba de aceptación se planifica con los requisitos del usuario, verificando que el sistema satisface esas necesidades."
+        "explicacion": "Correcto. Los objetivos diferenciados favorecen una prueba suficientemente amplia sin redundancia."
       },
       {
-        "texto": "Prueba de integración de sistemas",
+        "texto": "Hacer que todos los niveles tengan idéntico alcance y criterios",
         "correcta": false,
-        "explicacion": "No. Se planifica con el diseño del sistema."
+        "explicacion": "Incorrecto. Repetir exactamente los objetivos puede generar redundancia innecesaria."
+      },
+      {
+        "texto": "Impedir que los probadores participen antes de ejecutar",
+        "correcta": false,
+        "explicacion": "Incorrecto. Se recomienda participar en revisiones de borradores."
+      },
+      {
+        "texto": "Iniciar el análisis y diseño sólo al final del desarrollo",
+        "correcta": false,
+        "explicacion": "Incorrecto. Se comienza análisis y diseño durante la actividad de desarrollo correspondiente."
       }
-    ]
+    ],
+    "nota": "Los objetivos diferenciados favorecen una prueba suficientemente amplia sin redundancia."
   },
   {
     "id": "ctfl-e10-q10",
-    "enunciado": "¿Cuál de las siguientes es una desventaja o riesgo de DevOps?",
+    "enunciado": "Una organización adopta DevOps y establece integración y entrega continuas con pruebas automáticas. ¿Qué dificultad relacionada con la prueba debe gestionar?",
     "facetas": {
       "capitulo": "cap2",
       "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §2.1.4, pp. 30–31; FL-2.1.4 (K2).",
     "origen": "autorada",
-    "varianteDe": "cual-de-las-siguientes-es-una-desventaja-o-riesgo-de-devops",
     "opciones": [
       {
-        "texto": "Retroalimentación rápida de calidad",
+        "texto": "La eliminación inevitable de cualquier prueba manual",
         "correcta": false,
-        "explicacion": "No es un riesgo, es una ventaja de DevOps."
+        "explicacion": "Incorrecto. La prueba manual, especialmente desde perspectiva de usuario, sigue siendo necesaria."
       },
       {
-        "texto": "Las tuberías CI/CD y la automatización requieren mantenimiento constante",
+        "texto": "La prohibición de utilizar pruebas de componente",
+        "correcta": false,
+        "explicacion": "Incorrecto. IC fomenta pruebas de componente y análisis estático."
+      },
+      {
+        "texto": "Definir y mantener el canal de entrega y aportar recursos a la automatización de prueba",
         "correcta": true,
-        "explicacion": "Correcto. Mantener las herramientas, los scripts y las tuberías de CI/CD exige esfuerzo y conocimientos; es un riesgo real de DevOps."
+        "explicacion": "Correcto. Establecer el canal y mantener herramientas y automatización exige esfuerzo y recursos."
       },
       {
-        "texto": "Mayor visibilidad de características no funcionales",
+        "texto": "La desaparición de la necesidad de retroalimentación",
         "correcta": false,
-        "explicacion": "No es un riesgo, es una ventaja."
-      },
-      {
-        "texto": "Automatización de pruebas repetitivas",
-        "correcta": false,
-        "explicacion": "No es un riesgo, es una ventaja."
+        "explicacion": "Incorrecto. La retroalimentación rápida es una ventaja."
       }
-    ]
+    ],
+    "nota": "Establecer el canal y mantener herramientas y automatización exige esfuerzo y recursos."
   },
   {
     "id": "ctfl-e10-q11",
-    "enunciado": "¿Qué es la prueba de humo (smoke test)?",
+    "enunciado": "En una retrospectiva participan desarrollo, prueba y representantes de producto. ¿Qué beneficio puede obtenerse al examinar las deficiencias de los requisitos y hacer seguimiento de las mejoras?",
     "facetas": {
       "capitulo": "cap2",
       "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §2.1.6, p. 32; FL-2.1.6 (K2).",
     "origen": "autorada",
     "opciones": [
       {
-        "texto": "Una prueba exhaustiva de todas las funciones",
+        "texto": "Eliminar toda necesidad de revisar requisitos futuros",
         "correcta": false,
-        "explicacion": "No. La prueba de humo es limitada y rápida, no exhaustiva."
+        "explicacion": "Incorrecto. Las mejoras no eliminan la necesidad de seguir revisando."
       },
       {
-        "texto": "Un conjunto limitado de pruebas de las funciones principales para decidir si continuar probando",
+        "texto": "Garantizar que no habrá defectos en la siguiente entrega",
+        "correcta": false,
+        "explicacion": "Incorrecto. No garantizan ausencia de defectos."
+      },
+      {
+        "texto": "Reemplazar la prueba de confirmación",
+        "correcta": false,
+        "explicacion": "Incorrecto. La confirmación verifica correcciones; la retrospectiva mejora procesos."
+      },
+      {
+        "texto": "Mejorar la base de prueba y la cooperación entre desarrollo y prueba",
         "correcta": true,
-        "explicacion": "Correcto. La prueba de humo verifica rápidamente las funciones clave para determinar si el build es estable y merece continuar con pruebas más detalladas."
-      },
-      {
-        "texto": "Una prueba de rendimiento bajo carga",
-        "correcta": false,
-        "explicacion": "No. La carga es una prueba no funcional de rendimiento."
-      },
-      {
-        "texto": "Una prueba de seguridad del sistema",
-        "correcta": false,
-        "explicacion": "No. La seguridad es una prueba no funcional específica."
+        "explicacion": "Correcto. El syllabus identifica ambos beneficios y destaca el aprendizaje de equipo."
       }
-    ]
+    ],
+    "nota": "El syllabus identifica ambos beneficios y destaca el aprendizaje de equipo."
   },
   {
     "id": "ctfl-e10-q12",
-    "enunciado": "¿Qué nivel de prueba verifica el comportamiento del sistema completo, incluyendo la colaboración con sistemas externos?",
+    "enunciado": "Una aplicación de pedidos intercambia datos con una pasarela externa de pago y un servicio externo de inventario. El objetivo principal es comprobar las interfaces y el intercambio entre esos sistemas. ¿Qué nivel de prueba corresponde?",
     "facetas": {
       "capitulo": "cap2",
       "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §2.2.1, pp. 33–34; FL-2.2.1 (K2).",
     "origen": "autorada",
     "opciones": [
       {
+        "texto": "Prueba de integración de sistemas",
+        "correcta": true,
+        "explicacion": "Correcto. La integración de sistemas se centra en las interfaces del sistema sujeto a prueba con otros sistemas y servicios externos."
+      },
+      {
         "texto": "Prueba de componente",
         "correcta": false,
-        "explicacion": "No. La de componente prueba módulos aislados."
+        "explicacion": "Incorrecto. Componente prueba elementos aislados."
       },
       {
-        "texto": "Prueba de integración de sistemas",
+        "texto": "Prueba de integración de componentes de una única aplicación",
         "correcta": false,
-        "explicacion": "No. La integración de sistemas se centra en las interfaces con sistemas externos, no en el comportamiento global."
+        "explicacion": "Incorrecto. El supuesto destaca sistemas externos, no componentes internos."
       },
       {
-        "texto": "Prueba de sistema",
-        "correcta": true,
-        "explicacion": "Correcto. La prueba de sistema verifica el comportamiento funcional y no funcional del sistema completo como un todo integrado."
-      },
-      {
-        "texto": "Prueba de aceptación alfa",
+        "texto": "Prueba de aceptación",
         "correcta": false,
-        "explicacion": "No. La aceptación valida la preparación para el despliegue, no el comportamiento del sistema completo."
+        "explicacion": "Incorrecto. La aceptación se centra en necesidades de negocio y preparación para el despliegue."
       }
-    ]
+    ],
+    "nota": "La integración de sistemas se centra en las interfaces del sistema sujeto a prueba con otros sistemas y servicios externos."
   },
   {
     "id": "ctfl-e10-q13",
@@ -402,7 +405,7 @@
       "capitulo": "cap2",
       "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §2.2.2, pp. 34–35; FL-2.2.2 (K2).",
     "origen": "autorada",
     "opciones": [
       {
@@ -421,9 +424,9 @@
         "explicacion": "No. Es una prueba funcional de reglas de negocio."
       },
       {
-        "texto": "Validar que una historia de usuario cumple los criterios de aceptación",
+        "texto": "Comprobar únicamente que los totales de un pedido coinciden con la regla funcional acordada",
         "correcta": false,
-        "explicacion": "No. Esa es una prueba de aceptación de comportamiento funcional."
+        "explicacion": "No. Se está verificando la corrección funcional de los totales; un criterio de aceptación también podría describir restricciones no funcionales."
       }
     ]
   },

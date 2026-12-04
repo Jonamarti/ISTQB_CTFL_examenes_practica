@@ -233,44 +233,45 @@
   },
   {
     "id": "ctfl-e06-q08",
-    "enunciado": "¿Qué actividad del proceso de prueba produce las condiciones de prueba y los casos de prueba de alto nivel?",
+    "enunciado": "¿Qué caracteriza el desarrollo guiado por comportamiento (DGC/BDD) según el syllabus?",
     "facetas": {
       "capitulo": "cap2",
-      "nivel": "K2"
+      "nivel": "K1"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §2.1.3, p. 30; FL-2.1.3 (K1).",
     "origen": "autorada",
     "opciones": [
       {
-        "texto": "Planificación de la prueba",
+        "texto": "Escribir únicamente informes de defectos",
         "correcta": false,
-        "explicacion": "No. La planificación define alcance, recursos y calendario, no las condiciones de prueba."
+        "explicacion": "Incorrecto. Los informes de defectos no definen DGC."
       },
       {
-        "texto": "Análisis y diseño de la prueba",
+        "texto": "Medir exclusivamente cobertura de sentencias",
+        "correcta": false,
+        "explicacion": "Incorrecto. DGC se centra en comportamiento comprensible para los implicados."
+      },
+      {
+        "texto": "Documentar la arquitectura sin ejemplos de comportamiento",
+        "correcta": false,
+        "explicacion": "Incorrecto. No se limita a diseño arquitectónico."
+      },
+      {
+        "texto": "Expresar el comportamiento deseado con casos en lenguaje natural comprensible, normalmente Dado/Cuando/Entonces, y traducirlos a pruebas ejecutables",
         "correcta": true,
-        "explicacion": "Correcto. En el análisis y diseño se estudia la base de prueba, se definen condiciones de prueba y se diseñan casos y procedimientos."
-      },
-      {
-        "texto": "Ejecución de la prueba",
-        "correcta": false,
-        "explicacion": "No. La ejecución pone en marcha los casos ya diseñados y registra resultados."
-      },
-      {
-        "texto": "Compleción de la prueba",
-        "correcta": false,
-        "explicacion": "No. La compleción cierra el proceso y resume lo realizado."
+        "explicacion": "Correcto. Los ejemplos de comportamiento se traducen automáticamente en pruebas ejecutables."
       }
-    ]
+    ],
+    "nota": "Los ejemplos de comportamiento se traducen automáticamente en pruebas ejecutables."
   },
   {
     "id": "ctfl-e06-q09",
-    "enunciado": "¿En qué nivel de prueba se verifica que los componentes, ya probados por separado, funcionan correctamente al combinarse dentro del sistema?",
+    "enunciado": "¿En qué nivel se comprueban principalmente interfaces e interacciones de componentes que se combinan dentro de un sistema?",
     "facetas": {
       "capitulo": "cap2",
       "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §2.2.1, pp. 33–34; FL-2.2.1 (K2).",
     "origen": "autorada",
     "opciones": [
       {
@@ -281,7 +282,7 @@
       {
         "texto": "Prueba de componente",
         "correcta": false,
-        "explicacion": "No. La de componente prueba cada módulo de forma aislada, antes de la integración."
+        "explicacion": "No. Componente se centra en probar elementos de forma aislada."
       },
       {
         "texto": "Prueba de integración de componentes",
@@ -302,7 +303,7 @@
       "capitulo": "cap2",
       "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §2.2.1, pp. 33–34; FL-2.2.1 (K2).",
     "origen": "autorada",
     "opciones": [
       {
@@ -316,9 +317,9 @@
         "explicacion": "No. Se centra en las interfaces entre módulos, no en el todo."
       },
       {
-        "texto": "Prueba de humo",
+        "texto": "Prueba de integración de sistemas",
         "correcta": false,
-        "explicacion": "No. La prueba de humo es un chequeo rápido de funciones principales, no una evaluación completa."
+        "explicacion": "No. La integración de sistemas se centra en interfaces con otros sistemas o servicios externos."
       },
       {
         "texto": "Prueba de sistema",
@@ -329,99 +330,102 @@
   },
   {
     "id": "ctfl-e06-q11",
-    "enunciado": "¿Qué es una prueba de humo (smoke test)?",
+    "enunciado": "En una retrospectiva se observa que las pruebas no funcionales empezaron tarde y que la colaboración entre desarrollo y prueba fue útil. ¿Qué resultado se ajusta al propósito de la reunión?",
     "facetas": {
       "capitulo": "cap2",
       "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §2.1.6, p. 32; FL-2.1.6 (K2).",
     "origen": "autorada",
     "opciones": [
       {
-        "texto": "Un conjunto limitado de pruebas sobre las funciones principales para decidir si se continúa probando",
+        "texto": "Registrar la mejora propuesta para adelantar las pruebas y conservar las prácticas de colaboración que funcionaron",
         "correcta": true,
-        "explicacion": "Correcto. La prueba de humo verifica rápidamente que el build o nueva versión es lo bastante estable como para seguir con la prueba detallada."
+        "explicacion": "Correcto. Se analizan éxitos que conservar, problemas y cómo incorporar mejoras, con seguimiento."
       },
       {
-        "texto": "Una prueba que simula miles de usuarios concurrentes",
+        "texto": "Eliminar toda práctica previa sin analizarla",
         "correcta": false,
-        "explicacion": "No. Eso describe una prueba de carga o estrés."
+        "explicacion": "Incorrecto. Las prácticas exitosas deben conservarse cuando aporten valor."
       },
       {
-        "texto": "Una revisión del código fuente por pares",
+        "texto": "Registrar exclusivamente culpables individuales",
         "correcta": false,
-        "explicacion": "No. Es una actividad estática, no una prueba de humo."
+        "explicacion": "Incorrecto. La reunión busca mejorar el proceso y aprender conjuntamente."
       },
       {
-        "texto": "La prueba de aceptación final del usuario",
+        "texto": "Convertir la retrospectiva en una prueba de aceptación",
         "correcta": false,
-        "explicacion": "No. La prueba de humo se realiza al inicio, antes de una validación formal."
+        "explicacion": "Incorrecto. Una retrospectiva no es un nivel de prueba."
       }
-    ]
+    ],
+    "nota": "Se analizan éxitos que conservar, problemas y cómo incorporar mejoras, con seguimiento."
   },
   {
     "id": "ctfl-e06-q12",
-    "enunciado": "¿Cuándo resulta más barato corregir un defecto, en general?",
+    "enunciado": "Un proyecto ágil recibe cambios frecuentes de requisitos. ¿Qué adaptación del proceso de prueba concuerda con el syllabus?",
     "facetas": {
       "capitulo": "cap2",
       "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §2.1.1, p. 29; FL-2.1.1 (K2).",
     "origen": "autorada",
     "opciones": [
       {
-        "texto": "Solo se reduce si la prueba es automatizada",
+        "texto": "Eliminar toda documentación y toda prueba manual",
         "correcta": false,
-        "explicacion": "No. La automatización ayuda, pero el principio de detección temprana aplica siempre."
+        "explicacion": "Incorrecto. Se favorece documentación ligera, no ausencia obligatoria; siguen existiendo pruebas manuales."
       },
       {
-        "texto": "Cuanto antes se detecte en el ciclo de vida",
+        "texto": "Mantener documentación ligera, facilitar regresiones con automatización y obtener retroalimentación rápida",
         "correcta": true,
-        "explicacion": "Correcto. El coste de corrección crece cuanto más tarde se detecta: pasa de ser mínimo en requisitos a máximo en producción."
+        "explicacion": "Correcto. El contexto ágil favorece regresión, automatización y técnicas basadas en experiencia para muchas pruebas manuales."
       },
       {
-        "texto": "Cuanto más tarde se detecte",
+        "texto": "Aplazar sistemáticamente las pruebas hasta el fin del proyecto",
         "correcta": false,
-        "explicacion": "No. Retrasar la detección encarece la corrección (reclamos, entornos, re-trabajo)."
+        "explicacion": "Incorrecto. Los incrementos frecuentes requieren retroalimentación rápida."
       },
       {
-        "texto": "El coste es idéntico en cualquier fase",
+        "texto": "No ajustar la prueba cuando cambian los requisitos",
         "correcta": false,
-        "explicacion": "No. El coste varía notablemente según la fase."
+        "explicacion": "Incorrecto. La prueba debe adaptarse al ciclo de vida y cambios."
       }
-    ]
+    ],
+    "nota": "El contexto ágil favorece regresión, automatización y técnicas basadas en experiencia para muchas pruebas manuales."
   },
   {
     "id": "ctfl-e06-q13",
-    "enunciado": "¿Qué tipo de prueba no funcional evalúa la facilidad con la que los usuarios aprenden y utilizan el sistema?",
+    "enunciado": "Una función de búsqueda devuelve los resultados correctos, pero tarda mucho más que el límite especificado. ¿Qué dos aspectos de prueba se distinguen en este caso?",
     "facetas": {
       "capitulo": "cap2",
-      "nivel": "K1"
+      "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §2.2.2, pp. 34–35; FL-2.2.2 (K2).",
     "origen": "autorada",
     "opciones": [
       {
-        "texto": "Prueba de rendimiento",
+        "texto": "Ambos son exclusivamente pruebas funcionales",
         "correcta": false,
-        "explicacion": "No. El rendimiento mide tiempos de respuesta y recursos."
+        "explicacion": "Incorrecto. La restricción de tiempo es una característica no funcional."
       },
       {
-        "texto": "Prueba de capacidad de recuperación",
+        "texto": "El tiempo de respuesta determina por sí solo el nivel de prueba",
         "correcta": false,
-        "explicacion": "No. Se ocupa de la reanudación del servicio ante interrupciones o desastres."
+        "explicacion": "Incorrecto. El nivel depende del objeto y objetivo, no del tiempo."
       },
       {
-        "texto": "Prueba de usabilidad",
+        "texto": "La corrección de resultados es funcional; el cumplimiento del tiempo es no funcional",
         "correcta": true,
-        "explicacion": "Correcto. La usabilidad mide qué tan fácil resulta entender, aprender y operar el sistema."
+        "explicacion": "Correcto. Una misma función puede comprobarse funcionalmente y bajo una restricción no funcional."
       },
       {
-        "texto": "Prueba de seguridad",
+        "texto": "La prueba no funcional sólo puede comprobar fiabilidad",
         "correcta": false,
-        "explicacion": "No. La seguridad evalúa la protección ante accesos o ataques no deseados."
+        "explicacion": "Incorrecto. El catálogo incluye eficiencia de desempeño, usabilidad, seguridad y otras características."
       }
-    ]
+    ],
+    "nota": "Una misma función puede comprobarse funcionalmente y bajo una restricción no funcional."
   },
   {
     "id": "ctfl-e06-q14",

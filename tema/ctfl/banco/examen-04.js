@@ -239,7 +239,7 @@
       "capitulo": "cap2",
       "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §2.2.1, pp. 33–34; FL-2.2.1 (K2).",
     "origen": "autorada",
     "opciones": [
       {
@@ -260,41 +260,42 @@
       {
         "texto": "Prueba de sistema",
         "correcta": false,
-        "explicacion": "No. La de sistema prueba el sistema completo funcional y no funcionalmente; las interfaces externas corresponden a la integración de sistemas."
+        "explicacion": "No. La prueba de sistema se centra en el comportamiento general del sistema; el objetivo principal descrito es la interfaz con otros sistemas."
       }
     ]
   },
   {
     "id": "ctfl-e04-q09",
-    "enunciado": "En el modelo V de desarrollo, ¿qué actividad de prueba se realiza en paralelo con la definición de los requisitos?",
+    "enunciado": "En un modelo secuencial, todavía no existe código ejecutable. En otro proyecto, cada iteración produce un incremento funcional. ¿Cómo puede afectar esto a la prueba?",
     "facetas": {
       "capitulo": "cap2",
-      "nivel": "K1"
+      "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §2.1.1, p. 29; FL-2.1.1 (K2).",
     "origen": "autorada",
     "opciones": [
       {
-        "texto": "El análisis estático del código",
+        "texto": "En ambos se ejecutan necesariamente todos los niveles desde el primer día",
         "correcta": false,
-        "explicacion": "No. El análisis estático del código requiere código; con requisitos aún no lo hay."
+        "explicacion": "Incorrecto. La disponibilidad de código ejecutable y productos de trabajo condiciona la ejecución."
       },
       {
-        "texto": "La planificación de la prueba de los niveles correspondientes",
+        "texto": "En modelos secuenciales no se puede revisar ningún requisito",
+        "correcta": false,
+        "explicacion": "Incorrecto. Los borradores de requisitos permiten pruebas estáticas tempranas."
+      },
+      {
+        "texto": "El secuencial puede iniciar revisión, análisis y diseño antes de ejecutar; el iterativo puede probar estática y dinámicamente los incrementos de cada iteración",
         "correcta": true,
-        "explicacion": "Correcto. En el modelo V cada nivel de prueba se planifica de forma paralela a su nivel de desarrollo: la planificación de la prueba de aceptación/sistema comienza con los requisitos."
+        "explicacion": "Correcto. El modelo afecta a cronología, alcance y necesidad de retroalimentación y regresión."
       },
       {
-        "texto": "La ejecución de la prueba de sistema",
+        "texto": "El iterativo excluye regresión",
         "correcta": false,
-        "explicacion": "No. La ejecución se realiza al final, cuando el sistema está construido."
-      },
-      {
-        "texto": "La prueba de aceptación con usuarios finales",
-        "correcta": false,
-        "explicacion": "No. La aceptación se ejecuta al final del ciclo, aunque se planifique al inicio."
+        "explicacion": "Incorrecto. Entregar incrementos frecuentemente favorece regresión extensiva."
       }
-    ]
+    ],
+    "nota": "El modelo afecta a cronología, alcance y necesidad de retroalimentación y regresión."
   },
   {
     "id": "ctfl-e04-q10",
@@ -303,7 +304,7 @@
       "capitulo": "cap2",
       "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §2.1.4, pp. 30–31; FL-2.1.4 (K2).",
     "origen": "autorada",
     "opciones": [
       {
@@ -324,106 +325,108 @@
       {
         "texto": "La automatización de pruebas repetitivas",
         "correcta": false,
-        "explicacion": "No es un riesgo, es una ventaja de DevOps."
+        "explicacion": "No. Automatizar pruebas repetitivas reduce su ejecución manual; establecer y mantener esa automatización puede ser un reto."
       }
     ]
   },
   {
     "id": "ctfl-e04-q11",
-    "enunciado": "¿Qué práctica pertenece al enfoque de desplazamiento a la izquierda (shift-left) en la prueba?",
+    "enunciado": "Se propone incorporar análisis estático y pruebas de componente en la integración continua. ¿Qué consideración sobre el desplazamiento a la izquierda es correcta?",
     "facetas": {
       "capitulo": "cap2",
       "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §2.1.5, pp. 31–32; FL-2.1.5 (K2).",
     "origen": "autorada",
     "opciones": [
       {
-        "texto": "Probar únicamente en el entorno de producción",
+        "texto": "Siempre reduce el esfuerzo inicial a cero",
         "correcta": false,
-        "explicacion": "No. Probar solo en producción es tardío y arriesgado; es lo contrario del shift-left."
+        "explicacion": "Incorrecto. El inicio puede requerir inversión adicional."
       },
       {
-        "texto": "Programar todas las funcionalidades antes de revisar ninguna",
-        "correcta": false,
-        "explicacion": "No. Retrasar la revisión hasta tener todo el código es un enfoque tardío."
-      },
-      {
-        "texto": "Detectar la mayoría de defectos en las pruebas tardías",
-        "correcta": false,
-        "explicacion": "No. El objetivo es detectar defectos TEMPRANO, no tarde."
-      },
-      {
-        "texto": "Examinar los requisitos con una mirada de probador antes de programar",
+        "texto": "Puede requerir formación y esfuerzo iniciales adicionales, con ahorro esperado posterior",
         "correcta": true,
-        "explicacion": "Correcto. El shift-left adelanta actividades: revisar requisitos y diseño con visión de prueba, usar análisis estático e integrar temprano, para abaratar la corrección."
+        "explicacion": "Correcto. El syllabus contempla costes iniciales y ahorro posterior esperado, no garantizado."
+      },
+      {
+        "texto": "Obliga a dejar de ejecutar pruebas de sistema",
+        "correcta": false,
+        "explicacion": "Incorrecto. No implica descuidar pruebas posteriores."
+      },
+      {
+        "texto": "Impide obtener retroalimentación rápida",
+        "correcta": false,
+        "explicacion": "Incorrecto. La integración continua favorece retroalimentación rápida."
       }
-    ]
+    ],
+    "nota": "El syllabus contempla costes iniciales y ahorro posterior esperado, no garantizado."
   },
   {
     "id": "ctfl-e04-q12",
-    "enunciado": "La prueba de confirmación se utiliza para verificar:",
+    "enunciado": "Se modifica el código para solucionar un fallo. Por restricciones de tiempo, el equipo repite únicamente los pasos que reproducían el fallo y comprueba que ya no ocurre. ¿Cómo se clasifica esa comprobación?",
     "facetas": {
       "capitulo": "cap2",
       "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §2.2.3, p. 35; FL-2.2.3 (K2).",
     "origen": "autorada",
     "opciones": [
       {
-        "texto": "Que el defecto reportado se ha corregido con éxito",
+        "texto": "Prueba de confirmación limitada al fallo original",
         "correcta": true,
-        "explicacion": "Correcto. La prueba de confirmación (o re-prueba) vuelve a ejecutar las pruebas que fallaban para comprobar que el defecto fue corregido."
+        "explicacion": "Correcto. El temario permite limitar la confirmación a esos pasos cuando hay poco tiempo o dinero; no sustituye evaluar regresión según riesgo."
       },
       {
-        "texto": "Que ningún otro módulo se ha visto afectado por el cambio",
+        "texto": "Prueba exhaustiva de regresión",
         "correcta": false,
-        "explicacion": "No. Eso es la prueba de regresión, no la de confirmación."
+        "explicacion": "Incorrecto. No se verifican otros posibles efectos adversos."
       },
       {
-        "texto": "Que el presupuesto de la prueba no se ha desviado",
+        "texto": "Prueba de aceptación obligatoria",
         "correcta": false,
-        "explicacion": "No. Eso es monitorización de la gestión, no una prueba de corregido."
+        "explicacion": "Incorrecto. El supuesto no valida necesidades de negocio ni preparación para despliegue."
       },
       {
-        "texto": "Que el sistema cumple requisitos no funcionales",
+        "texto": "Una revisión estática",
         "correcta": false,
-        "explicacion": "No. Eso corresponde a pruebas no funcionales."
+        "explicacion": "Incorrecto. Se ejecuta el software."
       }
-    ]
+    ],
+    "nota": "El temario permite limitar la confirmación a esos pasos cuando hay poco tiempo o dinero; no sustituye evaluar regresión según riesgo."
   },
   {
     "id": "ctfl-e04-q13",
-    "enunciado": "¿En qué consiste la prueba de mantenimiento?",
+    "enunciado": "Una aplicación llega al final de su vida útil y la organización debe conservar sus datos durante un periodo prolongado. ¿Qué actividad puede ser necesaria como prueba de mantenimiento?",
     "facetas": {
       "capitulo": "cap2",
       "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §2.3.1, p. 36; FL-2.3.1 (K2).",
     "origen": "autorada",
-    "varianteDe": "en-que-consiste-la-prueba-de-mantenimiento",
     "opciones": [
       {
-        "texto": "En corregir defectos sin realizar pruebas",
+        "texto": "Dejar de probar todo en cuanto se retire el servicio",
         "correcta": false,
-        "explicacion": "No. Corregir sin probar no es prueba de mantenimiento; toda corrección debe probarse."
+        "explicacion": "Incorrecto. La retirada también puede desencadenar pruebas."
       },
       {
-        "texto": "En probar modificaciones, migraciones de datos y retiro del sistema en producción",
+        "texto": "Sólo comprobar la nueva interfaz gráfica",
+        "correcta": false,
+        "explicacion": "Incorrecto. La retirada no exige por sí misma una nueva interfaz."
+      },
+      {
+        "texto": "Probar que no hay usuarios conectados y descartar los datos",
+        "correcta": false,
+        "explicacion": "Incorrecto. Debe considerarse el requisito de retención de datos."
+      },
+      {
+        "texto": "Probar el archivo de datos y, cuando se requiera, los procedimientos de recuperación y restauración",
         "correcta": true,
-        "explicacion": "Correcto. La prueba de mantenimiento se aplica a sistemas en producción ante actualizaciones, migraciones y retiro, evaluando el impacto de los cambios."
-      },
-      {
-        "texto": "En probar solo el código nuevo añadido",
-        "correcta": false,
-        "explicacion": "No. Debe probarse la interacción del cambio con el sistema existente, no solo lo nuevo."
-      },
-      {
-        "texto": "En la prueba de aceptación al final del proyecto",
-        "correcta": false,
-        "explicacion": "No. La aceptación se hace antes del despliegue inicial, no es prueba de mantenimiento."
+        "explicacion": "Correcto. Los procedimientos de archivo, recuperación y restauración pueden necesitar pruebas en la retirada."
       }
-    ]
+    ],
+    "nota": "Los procedimientos de archivo, recuperación y restauración pueden necesitar pruebas en la retirada."
   },
   {
     "id": "ctfl-e04-q14",

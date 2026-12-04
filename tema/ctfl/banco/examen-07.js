@@ -233,12 +233,12 @@
   },
   {
     "id": "ctfl-e07-q08",
-    "enunciado": "¿Qué nivel de prueba verifica que los componentes individuales funcionan correctamente antes de integrarlos?",
+    "enunciado": "¿Qué nivel de prueba se concentra en probar componentes individuales de forma aislada?",
     "facetas": {
       "capitulo": "cap2",
       "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §2.2.1, pp. 33–34; FL-2.2.1 (K2).",
     "origen": "autorada",
     "opciones": [
       {
@@ -249,7 +249,7 @@
       {
         "texto": "Prueba de componente",
         "correcta": true,
-        "explicacion": "Correcto. La prueba de componente (o unitaria) valida cada componente de forma aislada, antes de integrarlos con otros."
+        "explicacion": "Correcto. La prueba de componente, también llamada unitaria, se centra en componentes aislados; suele utilizar arneses o marcos de prueba."
       },
       {
         "texto": "Prueba de sistema",
@@ -265,67 +265,69 @@
   },
   {
     "id": "ctfl-e07-q09",
-    "enunciado": "En el modelo V de desarrollo, ¿qué relación existe entre los niveles de desarrollo y los niveles de prueba?",
+    "enunciado": "¿Cuál es una buena práctica común a los diferentes modelos de desarrollo según §2.1.2?",
     "facetas": {
       "capitulo": "cap2",
-      "nivel": "K2"
+      "nivel": "K1"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §2.1.2, pp. 29–30; FL-2.1.2 (K1).",
     "origen": "autorada",
     "opciones": [
       {
-        "texto": "Los niveles de prueba no se relacionan con los de desarrollo",
+        "texto": "Realizar todas las revisiones cuando exista código ejecutable",
         "correcta": false,
-        "explicacion": "No. En el modelo V cada nivel de prueba se alinea con su nivel de desarrollo correspondiente."
+        "explicacion": "Incorrecto. Los probadores pueden revisar borradores desde que estén disponibles."
       },
       {
-        "texto": "Cada nivel de desarrollo se prueba en un nivel de prueba superior",
+        "texto": "Dar a todos los niveles el mismo objetivo para repetir exactamente los casos",
         "correcta": false,
-        "explicacion": "No. Cada nivel de desarrollo se verifica en su nivel de prueba correspondiente, no en uno superior."
+        "explicacion": "Incorrecto. Los objetivos distintos reducen redundancia."
       },
       {
-        "texto": "Cada nivel de desarrollo tiene su nivel de prueba correspondiente en el lado derecho del V",
+        "texto": "Definir una actividad de prueba únicamente para la última actividad de desarrollo",
+        "correcta": false,
+        "explicacion": "Incorrecto. Todas las actividades de desarrollo deben tener el control de calidad correspondiente."
+      },
+      {
+        "texto": "Vincular las actividades de desarrollo con actividades de prueba correspondientes y definir objetivos específicos por nivel",
         "correcta": true,
-        "explicacion": "Correcto. El modelo V asocia cada fase de desarrollo con su fase de prueba correspondiente: requisitos→aceptación, diseño→sistema, etc."
-      },
-      {
-        "texto": "Solo existe un nivel de prueba al final del modelo V",
-        "correcta": false,
-        "explicacion": "No. El modelo V contempla múltiples niveles de prueba en paralelo con las fases de desarrollo."
+        "explicacion": "Correcto. Son buenas prácticas aplicables independientemente del modelo CVDS."
       }
-    ]
+    ],
+    "nota": "Son buenas prácticas aplicables independientemente del modelo CVDS."
   },
   {
     "id": "ctfl-e07-q10",
-    "enunciado": "¿Cuál de las siguientes es una característica de la prueba de aceptación beta?",
+    "enunciado": "¿Qué afirmación describe una característica común de DGP/TDD, DGPA/ATDD y DGC/BDD en el syllabus?",
     "facetas": {
       "capitulo": "cap2",
-      "nivel": "K2"
+      "nivel": "K1"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §2.1.3, p. 30; FL-2.1.3 (K1).",
     "origen": "autorada",
     "opciones": [
       {
-        "texto": "Se realiza en las instalaciones del desarrollador con usuarios simulados",
-        "correcta": false,
-        "explicacion": "No. Esa descripción corresponde a la aceptación alfa."
-      },
-      {
-        "texto": "La realizan usuarios finales en su propio entorno real",
+        "texto": "Definen pruebas antes de escribir el código de la funcionalidad correspondiente y pueden conservarlas como pruebas automatizadas",
         "correcta": true,
-        "explicacion": "Correcto. La aceptación beta se ejecuta en el entorno real del usuario final, con datos y escenarios reales, para validar la preparación del sistema."
+        "explicacion": "Correcto. Los tres son enfoques de prueba primero que apoyan desarrollo iterativo y shift-left."
       },
       {
-        "texto": "Solo valida requisitos no funcionales de rendimiento",
+        "texto": "Se aplican exclusivamente después de entregar el producto",
         "correcta": false,
-        "explicacion": "No. La beta valida tanto requisitos funcionales como no funcionales."
+        "explicacion": "Incorrecto. La definición anticipada guía la implementación."
       },
       {
-        "texto": "Es una prueba del equipo de desarrollo",
+        "texto": "Requieren que las pruebas sólo se ejecuten manualmente",
         "correcta": false,
-        "explicacion": "No. La beta la ejecutan los usuarios finales, no el equipo de desarrollo."
+        "explicacion": "Incorrecto. Las pruebas pueden persistir automatizadas."
+      },
+      {
+        "texto": "Eliminan la necesidad de mantener las pruebas al refactorizar",
+        "correcta": false,
+        "explicacion": "Incorrecto. Mantener pruebas útiles ayuda a asegurar calidad en cambios futuros."
       }
-    ]
+    ],
+    "nota": "Los tres son enfoques de prueba primero que apoyan desarrollo iterativo y shift-left."
   },
   {
     "id": "ctfl-e07-q11",
@@ -334,18 +336,18 @@
       "capitulo": "cap2",
       "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §2.2.2, pp. 34–35; FL-2.2.2 (K2).",
     "origen": "autorada",
     "opciones": [
       {
         "texto": "La funcional se aplica solo en producción; la no funcional solo en desarrollo",
         "correcta": false,
-        "explicacion": "No. Ambas pueden aplicarse en cualquier fase del ciclo de vida."
+        "explicacion": "No. Ambas pueden aplicarse en todos los niveles de prueba con enfoques diferentes."
       },
       {
-        "texto": "La funcional evalúa QUÉ hace el sistema; la no funcional evalúa CÓMO se comporta",
+        "texto": "La funcional evalúa qué hace el sistema; la no funcional evalúa lo bien que se comporta",
         "correcta": true,
-        "explicacion": "Correcto. La funcional valida el comportamiento funcional (requisitos, reglas de negocio); la no funcional evalúa atributos como rendimiento, seguridad y usabilidad."
+        "explicacion": "Correcto. La funcional comprueba completitud, corrección y pertinencia funcional; la no funcional evalúa características como eficiencia de desempeño, seguridad y usabilidad."
       },
       {
         "texto": "Son exactamente lo mismo con diferentes nombres",
@@ -361,36 +363,36 @@
   },
   {
     "id": "ctfl-e07-q12",
-    "enunciado": "¿Cuándo se realiza la prueba de regresión?",
+    "enunciado": "Tras una modificación, el equipo tiene poco tiempo para realizar regresión. ¿Qué práctica recomienda el syllabus para optimizar su alcance?",
     "facetas": {
       "capitulo": "cap2",
       "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §2.2.3, p. 35; FL-2.2.3 (K2).",
     "origen": "autorada",
-    "varianteDe": "cuando-se-realiza-la-prueba-de-regresion",
     "opciones": [
       {
-        "texto": "Solo cuando se detecta un defecto crítico",
+        "texto": "Probar exclusivamente el primer caso que falló",
         "correcta": false,
-        "explicacion": "No. La regresión se ejecuta tras cualquier cambio relevante, no solo ante defectos críticos."
+        "explicacion": "Incorrecto. Esa selección puede confirmar el defecto, pero no basta para decidir qué regresiones ejecutar."
       },
       {
-        "texto": "Después de cada cambio, para verificar que no se han introducido defectos en áreas previamente funcionales",
+        "texto": "Realizar primero análisis de impacto para identificar qué partes podrían verse afectadas",
         "correcta": true,
-        "explicacion": "Correcto. La prueba de regresión se ejecuta tras cada cambio (corrección, funcionalidad nueva, refactor) para comprobar que no se rompieron partes existentes del sistema."
+        "explicacion": "Correcto. El análisis de impacto orienta el alcance en función de las partes potencialmente afectadas."
       },
       {
-        "texto": "Solo antes de la entrega final del proyecto",
+        "texto": "Excluir todos los sistemas conectados",
         "correcta": false,
-        "explicacion": "No. La regresión debe hacerse de forma continua, no solo al final."
+        "explicacion": "Incorrecto. Las consecuencias adversas pueden llegar a sistemas externos."
       },
       {
-        "texto": "Nunca, si las pruebas de confirmación son exitosas",
+        "texto": "No hacer regresión si pasó la confirmación",
         "correcta": false,
-        "explicacion": "No. La confirmación verifica el defecto corregido; la regresión cubre el resto del sistema. Una no sustituye a la otra."
+        "explicacion": "Incorrecto. Una confirmación exitosa no descarta consecuencias adversas."
       }
-    ]
+    ],
+    "nota": "El análisis de impacto orienta el alcance en función de las partes potencialmente afectadas."
   },
   {
     "id": "ctfl-e07-q13",
@@ -399,7 +401,7 @@
       "capitulo": "cap2",
       "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §2.2.2, pp. 34–35; FL-2.2.2 (K2).",
     "origen": "autorada",
     "opciones": [
       {
@@ -420,7 +422,7 @@
       {
         "texto": "Prueba de compatibilidad",
         "correcta": false,
-        "explicacion": "No. La compatibilidad verifica que el sistema funciona en distintos entornos, no su seguridad."
+        "explicacion": "No. Compatibilidad es otra característica no funcional; el objetivo explícito de protección ante accesos no autorizados corresponde a seguridad."
       }
     ]
   },

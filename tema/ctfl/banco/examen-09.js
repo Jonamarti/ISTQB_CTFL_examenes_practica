@@ -234,12 +234,12 @@
   },
   {
     "id": "ctfl-e09-q08",
-    "enunciado": "¿Qué nivel de prueba confirma que el sistema responde a lo que el negocio espera y está listo para usarse en producción?",
+    "enunciado": "¿Qué nivel se centra en validar necesidades del usuario y demostrar preparación del sistema para su despliegue?",
     "facetas": {
       "capitulo": "cap2",
       "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §2.2.1, pp. 33–34; FL-2.2.1 (K2).",
     "origen": "autorada",
     "opciones": [
       {
@@ -250,7 +250,7 @@
       {
         "texto": "Prueba de sistema",
         "correcta": false,
-        "explicacion": "No. La de sistema verifica el comportamiento global frente a la especificación, no las necesidades de negocio finales."
+        "explicacion": "No. Sistema se centra principalmente en el comportamiento y capacidades del sistema frente a su especificación."
       },
       {
         "texto": "Prueba de aceptación",
@@ -266,163 +266,168 @@
   },
   {
     "id": "ctfl-e09-q09",
-    "enunciado": "En el modelo V, ¿en qué fase se planifica la prueba de sistema?",
+    "enunciado": "¿Qué buena práctica de prueba menciona el syllabus respecto a los productos de trabajo de desarrollo?",
     "facetas": {
       "capitulo": "cap2",
       "nivel": "K1"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §2.1.2, pp. 29–30; FL-2.1.2 (K1).",
     "origen": "autorada",
     "opciones": [
       {
-        "texto": "En paralelo con el diseño del sistema",
+        "texto": "Esperar a la aprobación final para que los probadores los vean",
+        "correcta": false,
+        "explicacion": "Incorrecto. Revisar borradores facilita detección temprana."
+      },
+      {
+        "texto": "Revisar únicamente productos que puedan ejecutarse",
+        "correcta": false,
+        "explicacion": "Incorrecto. Las revisiones pueden examinar requisitos y diseños."
+      },
+      {
+        "texto": "Involucrar a los probadores en las revisiones tan pronto estén disponibles los borradores",
         "correcta": true,
-        "explicacion": "Correcto. En el modelo V, la prueba de sistema se planifica en paralelo con el diseño del sistema; la prueba de aceptación con los requisitos."
+        "explicacion": "Correcto. El syllabus recomienda participar desde los borradores para apoyar la prueba temprana."
       },
       {
-        "texto": "Después de la implementación",
+        "texto": "Sustituir todo diseño de prueba por revisiones",
         "correcta": false,
-        "explicacion": "No. En el modelo V la planificación es temprana y paralela al desarrollo."
-      },
-      {
-        "texto": "Solo durante el mantenimiento",
-        "correcta": false,
-        "explicacion": "No. La planificación de pruebas ocurre al inicio del ciclo de desarrollo."
-      },
-      {
-        "texto": "En paralelo con la codificación",
-        "correcta": false,
-        "explicacion": "No. La prueba de sistema se planifica a nivel de diseño del sistema, no de codificación."
+        "explicacion": "Incorrecto. Revisar no elimina el análisis y diseño de pruebas."
       }
-    ]
+    ],
+    "nota": "El syllabus recomienda participar desde los borradores para apoyar la prueba temprana."
   },
   {
     "id": "ctfl-e09-q10",
-    "enunciado": "¿Qué beneficio aporta el enfoque de desplazamiento a la izquierda (shift-left) en la prueba?",
+    "enunciado": "Un responsable propone adelantar análisis de requisitos y pruebas de componente, pero suprimir pruebas de sistema porque ya se ha aplicado shift-left. ¿Qué respuesta se ajusta al enfoque?",
     "facetas": {
       "capitulo": "cap2",
       "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §2.1.5, pp. 31–32; FL-2.1.5 (K2).",
     "origen": "autorada",
     "opciones": [
       {
-        "texto": "Detectar defectos tarde para ahorrar tiempo de desarrollo",
+        "texto": "Es correcto: adelantar siempre permite eliminar todos los niveles posteriores",
         "correcta": false,
-        "explicacion": "No. El shift-left busca detectar defectos temprano, no tarde."
+        "explicacion": "Incorrecto. Los objetivos de niveles posteriores pueden seguir siendo necesarios."
       },
       {
-        "texto": "Reducir el coste de corrección detectando defectos en etapas tempranas",
+        "texto": "Shift-left obliga a usar únicamente herramientas automáticas",
+        "correcta": false,
+        "explicacion": "Incorrecto. Pueden realizarse revisiones y otras actividades manuales."
+      },
+      {
+        "texto": "Shift-left sólo se aplica a la documentación",
+        "correcta": false,
+        "explicacion": "Incorrecto. También incluye actividades dinámicas y no funcionales tempranas cuando es posible."
+      },
+      {
+        "texto": "Es incorrecto: adelantar pruebas no significa descuidar las pruebas posteriores necesarias",
         "correcta": true,
-        "explicacion": "Correcto. Al adelantar las pruebas (revisar requisitos, análisis estático, CI temprano), los defectos se detectan antes y su corrección es más barata."
-      },
-      {
-        "texto": "Aumentar el número de pruebas al final del ciclo",
-        "correcta": false,
-        "explicacion": "No. El shift-left mueve las actividades de prueba hacia el inicio del ciclo de vida."
-      },
-      {
-        "texto": "Eliminar las pruebas dinámicas",
-        "correcta": false,
-        "explicacion": "No. El shift-left complementa las pruebas; no elimina la dinámica."
+        "explicacion": "Correcto. El enfoque combina detección temprana con las pruebas posteriores pertinentes."
       }
-    ]
+    ],
+    "nota": "El enfoque combina detección temprana con las pruebas posteriores pertinentes."
   },
   {
     "id": "ctfl-e09-q11",
-    "enunciado": "¿Cuál de los siguientes es un tipo de prueba de cambio (change-related testing)?",
+    "enunciado": "Una suite automatizada de regresión aumenta con cada incremento. ¿Qué recomendación de CTFL favorece su uso en integración continua?",
     "facetas": {
       "capitulo": "cap2",
       "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §2.2.3, p. 35; FL-2.2.3 (K2).",
     "origen": "autorada",
     "opciones": [
       {
-        "texto": "Prueba de humo",
-        "correcta": false,
-        "explicacion": "No. La prueba de humo es un chequeo rápido inicial, no necesariamente relacionada con un cambio."
-      },
-      {
-        "texto": "Prueba de regresión",
+        "texto": "Comenzar la automatización de regresión en fases tempranas e incluirla en IC cuando sea apropiado",
         "correcta": true,
-        "explicacion": "Correcto. La regresión es un tipo de prueba relacionado con el cambio: verifica que los cambios no introdujeron defectos en áreas previamente funcionales."
+        "explicacion": "Correcto. Se ejecuta muchas veces y es una buena candidata a automatización; puede abarcar distintos niveles."
       },
       {
-        "texto": "Prueba de carga",
+        "texto": "Automatizar sólo después de la retirada del sistema",
         "correcta": false,
-        "explicacion": "No. La carga es una prueba no funcional, no un tipo de prueba por cambio."
+        "explicacion": "Incorrecto. El syllabus recomienda comenzar temprano."
       },
       {
-        "texto": "Prueba de seguridad",
+        "texto": "Ejecutar regresiones una sola vez",
         "correcta": false,
-        "explicacion": "No. La seguridad es una prueba no funcional, no un tipo de prueba por cambio."
+        "explicacion": "Incorrecto. Las suites se ejecutan repetidamente."
+      },
+      {
+        "texto": "No automatizar jamás pruebas en niveles diferentes",
+        "correcta": false,
+        "explicacion": "Incorrecto. El nivel se elige según el contexto."
       }
-    ]
+    ],
+    "nota": "Se ejecuta muchas veces y es una buena candidata a automatización; puede abarcar distintos niveles."
   },
   {
     "id": "ctfl-e09-q12",
-    "enunciado": "¿Qué tipo de prueba evalúa la facilidad con la que los usuarios con discapacidades pueden utilizar el sistema?",
+    "enunciado": "¿Qué enfoque de prueba primero se describe mediante casos comprensibles para negocio escritos normalmente como Dado/Cuando/Entonces, que luego se traducen a pruebas ejecutables?",
     "facetas": {
       "capitulo": "cap2",
-      "nivel": "K2"
+      "nivel": "K1"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §2.1.3, p. 30; FL-2.1.3 (K1).",
     "origen": "autorada",
     "opciones": [
       {
-        "texto": "Prueba de compatibilidad",
+        "texto": "Prueba de integración de sistemas como nivel",
         "correcta": false,
-        "explicacion": "No. La compatibilidad verifica el funcionamiento en distintos entornos, no la accesibilidad."
+        "explicacion": "Incorrecto. Un nivel de prueba no define ese método de desarrollo."
       },
       {
-        "texto": "Prueba de accesibilidad",
+        "texto": "Desarrollo guiado por comportamiento (DGC/BDD)",
         "correcta": true,
-        "explicacion": "Correcto. La prueba de accesibilidad evalúa que el sistema sea utilizable por personas con discapacidades (visual, auditiva, motora, cognitiva)."
+        "explicacion": "Correcto. La descripción del comportamiento en lenguaje natural y su traducción a pruebas ejecutables caracterizan DGC."
       },
       {
-        "texto": "Prueba de seguridad",
+        "texto": "Prueba de mantenimiento",
         "correcta": false,
-        "explicacion": "No. La seguridad evalúa la protección ante accesos no autorizados."
+        "explicacion": "Incorrecto. El mantenimiento se desencadena por cambios o retirada de sistemas."
       },
       {
-        "texto": "Prueba de regresión",
+        "texto": "Monitorización de la prueba",
         "correcta": false,
-        "explicacion": "No. La regresión verifica que los cambios no rompen funcionalidad existente."
+        "explicacion": "Incorrecto. Monitorizar consiste en comprobar el avance respecto al plan."
       }
-    ]
+    ],
+    "nota": "La descripción del comportamiento en lenguaje natural y su traducción a pruebas ejecutables caracterizan DGC."
   },
   {
     "id": "ctfl-e09-q13",
-    "enunciado": "¿Cuál de las siguientes es una característica de DevOps que beneficia a la prueba?",
+    "enunciado": "En un canal de entrega DevOps con regresión automatizada, ¿qué afirmación explica un beneficio y una limitación para la prueba?",
     "facetas": {
       "capitulo": "cap2",
       "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §2.1.4, pp. 30–31; FL-2.1.4 (K2).",
     "origen": "autorada",
     "opciones": [
       {
-        "texto": "Reduce la necesidad de integrar el código",
+        "texto": "Elimina cualquier necesidad de prueba manual",
         "correcta": false,
-        "explicacion": "No. DevOps se basa en integración continua; no la reduce."
+        "explicacion": "No. La prueba manual, en particular desde la perspectiva del usuario, sigue siendo necesaria."
       },
       {
-        "texto": "Proporciona retroalimentación rápida de calidad gracias a la integración y entrega continuas",
+        "texto": "Proporciona retroalimentación rápida y reduce pruebas manuales repetitivas, pero no sustituye toda prueba manual",
         "correcta": true,
-        "explicacion": "Correcto. DevOps integra pruebas y despliegue en tuberías CI/CD, dando retroalimentación rápida y continua sobre la calidad."
+        "explicacion": "Correcto. La automatización de regresiones favorece retroalimentación rápida y reduce trabajo repetitivo; el enfoque requiere recursos y mantiene necesidades de prueba manual."
       },
       {
-        "texto": "Elimina las pruebas manuales por completo",
+        "texto": "Reduce necesariamente el alcance de las pruebas de regresión",
         "correcta": false,
-        "explicacion": "No. DevOps automatiza muchas pruebas, pero no elimina el criterio manual."
+        "explicacion": "No. El syllabus señala que la escala y el alcance de regresiones automatizadas pueden reducir el riesgo."
       },
       {
-        "texto": "Reduce la visibilidad de las características de calidad",
+        "texto": "La colaboración con operaciones es irrelevante",
         "correcta": false,
-        "explicacion": "No. Al contrario, DevOps suele aumentar la visibilidad de la calidad."
+        "explicacion": "No. DevOps busca colaboración cultural y objetivos comunes de desarrollo, prueba y operaciones."
       }
-    ]
+    ],
+    "nota": "Automatización, retroalimentación rápida y colaboración no eliminan toda prueba manual."
   },
   {
     "id": "ctfl-e09-q14",
