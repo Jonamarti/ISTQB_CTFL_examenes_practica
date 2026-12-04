@@ -431,164 +431,168 @@
   },
   {
     "id": "ctfl-e08-q14",
-    "enunciado": "¿Cuál de las siguientes es una característica de la prueba estática?",
+    "enunciado": "Se encuentran especificaciones de interfaz incoherentes antes de desarrollar dos componentes. ¿Qué valor aporta descubrirlo estáticamente?",
     "facetas": {
       "capitulo": "cap3",
       "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §3.1.2, pp. 38–39; FL-3.1.2 (K2).",
     "origen": "autorada",
     "opciones": [
       {
-        "texto": "Requiere siempre ejecutar el software para detectar defectos",
+        "texto": "Sólo permite medir rendimiento real.",
         "correcta": false,
-        "explicacion": "No. La prueba estática NO ejecuta el software; es su característica principal."
+        "explicacion": "Incorrecto. No requiere ejecución."
       },
       {
-        "texto": "Solo se aplica al código fuente compilado",
+        "texto": "Sustituye toda integración posterior.",
         "correcta": false,
-        "explicacion": "No. Se aplica a cualquier producto de trabajo: requisitos, diseño, documentación y código."
+        "explicacion": "Incorrecto. La dinámica sigue siendo complementaria."
       },
       {
-        "texto": "Puede detectar defectos en requisitos y diseño antes de codificar",
+        "texto": "Evitar que inconsistencias se propaguen y mejorar la confianza en los productos.",
         "correcta": true,
-        "explicacion": "Correcto. La prueba estática (revisiones, análisis estático) examina productos de trabajo sin ejecutar el software, pudiendo encontrar defectos en etapas tempranas."
+        "explicacion": "Correcto. La detección temprana reduce correcciones posteriores y facilita comprensión."
       },
       {
-        "texto": "Es menos eficaz que la prueba dinámica en todos los casos",
+        "texto": "Garantiza interfaces implementadas correctas.",
         "correcta": false,
-        "explicacion": "No. La estática es muy eficaz para defectos tempranos, de mantenibilidad y de estándares; la dinámica es más eficaz para defectos de ejecución."
+        "explicacion": "Incorrecto. Seguirán siendo necesarias pruebas de implementación."
       }
-    ]
+    ],
+    "nota": "La detección temprana reduce correcciones posteriores y facilita comprensión."
   },
   {
     "id": "ctfl-e08-q15",
-    "enunciado": "Según ISO/IEC 20246, ¿cuál es el orden CORRECTO de las actividades del proceso de revisión?",
+    "enunciado": "Un revisor examina el producto usando una lista de comprobación y registra preguntas, recomendaciones y anomalías. ¿Qué actividad realiza?",
     "facetas": {
       "capitulo": "cap3",
       "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §3.2.2, pp. 41–42; FL-3.2.2 (K2).",
     "origen": "autorada",
     "opciones": [
       {
-        "texto": "Inicio, Planificación, Revisión individual, Comunicación y análisis, Corrección",
+        "texto": "Corrección y suministro de información.",
         "correcta": false,
-        "explicacion": "No. La planificación debe ir antes del inicio (kick-off)."
+        "explicacion": "Incorrecto. Sigue correcciones e informa."
       },
       {
-        "texto": "Planificación, Inicio, Revisión individual, Comunicación y análisis, Corrección",
+        "texto": "Revisión individual.",
         "correcta": true,
-        "explicacion": "Correcto. El proceso es: Planificación, Inicio (kick-off), Revisión individual, Comunicación y análisis, y Corrección y cierre."
+        "explicacion": "Correcto. Cada revisor evalúa y registra hallazgos utilizando una o más técnicas."
       },
       {
-        "texto": "Revisión individual, Planificación, Inicio, Comunicación, Corrección",
+        "texto": "Inicio.",
         "correcta": false,
-        "explicacion": "No. No se puede revisar antes de planificar."
+        "explicacion": "Incorrecto. Asegura acceso y comprensión del rol."
       },
       {
-        "texto": "Planificación, Revisión individual, Inicio, Corrección, Comunicación",
+        "texto": "Planificación.",
         "correcta": false,
-        "explicacion": "No. El inicio debe preceder a la revisión individual."
+        "explicacion": "Incorrecto. Establece alcance, objetivos y recursos."
       }
-    ]
+    ],
+    "nota": "Cada revisor evalúa y registra hallazgos utilizando una o más técnicas."
   },
   {
     "id": "ctfl-e08-q16",
-    "enunciado": "¿Qué rol en una inspección es responsable de dirigir la reunión y asegurar que se siga el proceso?",
-    "facetas": {
-      "capitulo": "cap3",
-      "nivel": "K2"
-    },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
-    "origen": "autorada",
-    "opciones": [
-      {
-        "texto": "El autor",
-        "correcta": false,
-        "explicacion": "No. El autor presenta el producto y aclara dudas; no dirige la reunión."
-      },
-      {
-        "texto": "El moderador",
-        "correcta": true,
-        "explicacion": "Correcto. El moderador (líder de revisión) gestiona la reunión, facilita la discusión y garantiza que se siga el proceso de revisión."
-      },
-      {
-        "texto": "El gestor",
-        "correcta": false,
-        "explicacion": "No. El gestor decide el alcance y asigna recursos, pero no modera la reunión."
-      },
-      {
-        "texto": "El escriba",
-        "correcta": false,
-        "explicacion": "No. El escriba registra hallazgos y decisiones; no modera."
-      }
-    ]
-  },
-  {
-    "id": "ctfl-e08-q17",
-    "enunciado": "¿Cuál de los siguientes es un factor de ÉXITO para las revisiones?",
+    "enunciado": "¿Qué rol recopila anomalías antes de la reunión y documenta nuevas anomalías y decisiones durante ella?",
     "facetas": {
       "capitulo": "cap3",
       "nivel": "K1"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §3.2.3, p. 42; FL-3.2.3 (K1).",
     "origen": "autorada",
-    "varianteDe": "cual-de-los-siguientes-es-un-factor-de-exito-para-las-revisi",
     "opciones": [
       {
-        "texto": "Evaluar el desempeño de los participantes",
-        "correcta": false,
-        "explicacion": "No. Evaluar a las personas genera un clima negativo y reduce la eficacia."
-      },
-      {
-        "texto": "Revisar todo el documento de una sola vez",
-        "correcta": false,
-        "explicacion": "No. Es ineficaz; conviene dividir en fragmentos pequeños y manejables."
-      },
-      {
-        "texto": "Definir objetivos claros y dar tiempo de preparación a los participantes",
+        "texto": "Escriba.",
         "correcta": true,
-        "explicacion": "Correcto. Objetivos claros, fragmentos pequeños, tiempo de preparación, formación y apoyo de la dirección son factores de éxito."
+        "explicacion": "Correcto. Recopila y registra la información de revisión."
       },
       {
-        "texto": "No proporcionar formación a los participantes",
+        "texto": "Líder de la revisión.",
         "correcta": false,
-        "explicacion": "No. La formación es un factor de éxito, no de fracaso."
+        "explicacion": "Incorrecto. Organiza la revisión."
+      },
+      {
+        "texto": "Moderador.",
+        "correcta": false,
+        "explicacion": "Incorrecto. Facilita reunión y gestiona tiempo."
+      },
+      {
+        "texto": "Gestor.",
+        "correcta": false,
+        "explicacion": "Incorrecto. Aporta recursos y decide qué se revisa."
       }
-    ]
+    ],
+    "nota": "Recopila y registra la información de revisión."
+  },
+  {
+    "id": "ctfl-e08-q17",
+    "enunciado": "¿Qué condiciones recomienda el syllabus para una revisión eficaz?",
+    "facetas": {
+      "capitulo": "cap3",
+      "nivel": "K1"
+    },
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §3.2.5, p. 43; FL-3.2.5 (K1).",
+    "origen": "autorada",
+    "opciones": [
+      {
+        "texto": "No formar a participantes.",
+        "correcta": false,
+        "explicacion": "Incorrecto. La formación contribuye al éxito."
+      },
+      {
+        "texto": "Evaluar participantes como objetivo.",
+        "correcta": false,
+        "explicacion": "Incorrecto. Nunca debe ser objetivo de revisión."
+      },
+      {
+        "texto": "Eliminar retroalimentación al autor.",
+        "correcta": false,
+        "explicacion": "Incorrecto. Permite mejorar producto y actividades."
+      },
+      {
+        "texto": "Objetivos claros, criterios de salida medibles y tiempo suficiente de preparación.",
+        "correcta": true,
+        "explicacion": "Correcto. Son factores explícitos de éxito."
+      }
+    ],
+    "nota": "Son factores explícitos de éxito."
   },
   {
     "id": "ctfl-e08-q18",
-    "enunciado": "¿Qué tipo de revisión se centra en encontrar defectos y sigue el proceso más riguroso con métricas y datos del proceso?",
+    "enunciado": "Un producto pasa primero por una revisión informal y luego por una inspección. ¿Qué afirma el syllabus?",
     "facetas": {
       "capitulo": "cap3",
       "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §3.2.4, pp. 42–43; FL-3.2.4 (K2).",
     "origen": "autorada",
     "opciones": [
       {
-        "texto": "Revisión informal",
+        "texto": "Sólo puede elegirse un tipo por proyecto.",
         "correcta": false,
-        "explicacion": "No. La informal es la menos formal, sin proceso estructurado."
+        "explicacion": "Incorrecto. La elección depende de objetivos y contexto."
       },
       {
-        "texto": "Revisión guiada (walkthrough)",
+        "texto": "La segunda revisión debe ser menos formal.",
         "correcta": false,
-        "explicacion": "No. El walkthrough es de formalidad media, dirigido por el autor."
+        "explicacion": "Incorrecto. No existe esa obligación."
       },
       {
-        "texto": "Revisión técnica",
-        "correcta": false,
-        "explicacion": "No. La técnica es formal pero menos rigurosa que la inspección."
-      },
-      {
-        "texto": "Inspección",
+        "texto": "Un mismo producto puede examinarse con distintos tipos de revisión según objetivos y contexto.",
         "correcta": true,
-        "explicacion": "Correcto. La inspección es la más formal: roles definidos, listas de verificación, métricas, datos del proceso y reunión de decisión."
+        "explicacion": "Correcto. Se admite explícitamente esa combinación."
+      },
+      {
+        "texto": "La informal impide inspección posterior.",
+        "correcta": false,
+        "explicacion": "Incorrecto. No existe esa exclusión."
       }
-    ]
+    ],
+    "nota": "Se admite explícitamente esa combinación."
   },
   {
     "id": "ctfl-e08-q19",

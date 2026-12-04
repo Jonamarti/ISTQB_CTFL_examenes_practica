@@ -429,163 +429,168 @@
   },
   {
     "id": "ctfl-e06-q14",
-    "enunciado": "¿Qué analiza una prueba estática?",
+    "enunciado": "¿Qué condición distingue productos adecuados para revisión de productos adecuados para análisis estático con herramientas?",
     "facetas": {
       "capitulo": "cap3",
       "nivel": "K1"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §3.1.1, p. 38; FL-3.1.1 (K1).",
     "origen": "autorada",
     "opciones": [
       {
-        "texto": "El comportamiento del código en ejecución",
-        "correcta": false,
-        "explicacion": "No. Eso es prueba dinámica."
-      },
-      {
-        "texto": "Únicamente el código fuente",
-        "correcta": false,
-        "explicacion": "No. También se aplica a requisitos, documentación, especificaciones de diseño, etc."
-      },
-      {
-        "texto": "El desempeño del sistema en producción",
-        "correcta": false,
-        "explicacion": "No. Medir producción requiere ejecutar el sistema."
-      },
-      {
-        "texto": "Los productos de trabajo (requisitos, diseño, código) sin ejecutarlos",
+        "texto": "Para revisión deben poder leerse y comprenderse; para análisis estático necesitan estructura comprobable.",
         "correcta": true,
-        "explicacion": "Correcto. La prueba estática analiza y revisa productos de trabajo sin ejecutar el software."
+        "explicacion": "Correcto. Ejemplos son modelos, código o texto con sintaxis formal."
+      },
+      {
+        "texto": "Ambos requieren código ejecutable.",
+        "correcta": false,
+        "explicacion": "Incorrecto. La prueba estática no necesita ejecución."
+      },
+      {
+        "texto": "Sólo se pueden revisar productos que una herramienta pueda analizar.",
+        "correcta": false,
+        "explicacion": "Incorrecto. La revisión puede ser manual."
+      },
+      {
+        "texto": "Un producto ilegible y cuyo análisis está prohibido siempre es adecuado.",
+        "correcta": false,
+        "explicacion": "Incorrecto. Es una excepción indicada en el syllabus."
       }
-    ]
+    ],
+    "nota": "Ejemplos son modelos, código o texto con sintaxis formal."
   },
   {
     "id": "ctfl-e06-q15",
-    "enunciado": "En una revisión formal, ¿quién convoca y dirige la reunión, asegurando que el debate se mantenga ordenado y en el tema?",
+    "enunciado": "Se necesita una persona que medie durante una reunión y gestione el tiempo. ¿Qué rol tiene esa responsabilidad?",
     "facetas": {
       "capitulo": "cap3",
-      "nivel": "K2"
+      "nivel": "K1"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §3.2.3, p. 42; FL-3.2.3 (K1).",
     "origen": "autorada",
     "opciones": [
       {
-        "texto": "El moderador",
+        "texto": "Líder de la revisión.",
+        "correcta": false,
+        "explicacion": "Incorrecto. Organiza quién, cuándo y dónde."
+      },
+      {
+        "texto": "Gestor.",
+        "correcta": false,
+        "explicacion": "Incorrecto. Aporta recursos y decide qué revisar."
+      },
+      {
+        "texto": "Autor.",
+        "correcta": false,
+        "explicacion": "Incorrecto. Crea y corrige el producto."
+      },
+      {
+        "texto": "Moderador.",
         "correcta": true,
-        "explicacion": "Correcto. El moderador planifica y dirige la reunión de la revisión, gestiona la participación y garantiza el cumplimiento del proceso."
-      },
-      {
-        "texto": "El autor",
-        "correcta": false,
-        "explicacion": "No. El autor escribe el producto de trabajo y corrige los defectos; no modera."
-      },
-      {
-        "texto": "El escribano",
-        "correcta": false,
-        "explicacion": "No. El escribano registra los hallazgos y acciones, no modera."
-      },
-      {
-        "texto": "El gestor del proyecto",
-        "correcta": false,
-        "explicacion": "No. El gestor decide sobre la ejecución de la revisión, pero no la modera."
+        "explicacion": "Correcto. Asegura funcionamiento eficaz y entorno seguro."
       }
-    ]
+    ],
+    "nota": "Asegura funcionamiento eficaz y entorno seguro."
   },
   {
     "id": "ctfl-e06-q16",
-    "enunciado": "¿Cuál es la diferencia clave entre una inspección y una revisión técnica?",
+    "enunciado": "¿Cuál es una diferencia entre revisión técnica e inspección?",
     "facetas": {
       "capitulo": "cap3",
       "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §3.2.4, pp. 42–43; FL-3.2.4 (K2).",
     "origen": "autorada",
     "opciones": [
       {
-        "texto": "Son idénticas en formalidad",
+        "texto": "La inspección busca evaluar a las personas.",
         "correcta": false,
-        "explicacion": "No. La inspección supera en formalidad y rigor documental a la revisión técnica."
+        "explicacion": "Incorrecto. No es objetivo de las revisiones."
       },
       {
-        "texto": "La inspección es más formal, con roles, listas de verificación, métricas y un proceso riguroso",
+        "texto": "Sólo la revisión técnica detecta anomalías.",
+        "correcta": false,
+        "explicacion": "Incorrecto. Ambas pueden detectarlas."
+      },
+      {
+        "texto": "La técnica busca consenso y decisiones técnicas con revisores cualificados y moderador; la inspección sigue el proceso completo y recoge métricas.",
         "correcta": true,
-        "explicacion": "Correcto. La inspección es la revisión más formal; la técnica es formal en menor grado, centrada en el contenido técnico."
+        "explicacion": "Correcto. La inspección es la modalidad más formal."
       },
       {
-        "texto": "La revisión técnica no utiliza expertos",
+        "texto": "La técnica se realiza siempre sin especialistas.",
         "correcta": false,
-        "explicacion": "No. La revisión técnica reúne precisamente a expertos, aunque con menos formalismo que la inspección."
-      },
-      {
-        "texto": "La inspección siempre detecta defectos de rendimiento",
-        "correcta": false,
-        "explicacion": "No. La inspección es estática y no ejecuta; no mide rendimiento."
+        "explicacion": "Incorrecto. Los revisores técnicamente cualificados la caracterizan."
       }
-    ]
+    ],
+    "nota": "La inspección es la modalidad más formal."
   },
   {
     "id": "ctfl-e06-q17",
-    "enunciado": "¿Cuál es un beneficio del testing estático?",
+    "enunciado": "Negocio, desarrollo y prueba examinan juntos criterios de aceptación ambiguos antes de programar. ¿Qué valor aporta esa actividad estática?",
     "facetas": {
       "capitulo": "cap3",
       "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §3.1.2, pp. 38–39; FL-3.1.2 (K2).",
     "origen": "autorada",
     "opciones": [
       {
-        "texto": "Medir los tiempos de respuesta de la aplicación",
+        "texto": "No aporta valor hasta ejecutar software.",
         "correcta": false,
-        "explicacion": "No. Requiere ejecución."
+        "explicacion": "Incorrecto. Puede aplicarse tempranamente."
       },
       {
-        "texto": "Generar casos de prueba automáticamente desde la ejecución",
-        "correcta": false,
-        "explicacion": "No. El testing estático no ejecuta código ni genera casos por sí mismo."
-      },
-      {
-        "texto": "Detectar defectos en los requisitos antes de empezar a codificar",
+        "texto": "Mejora comprensión compartida, comunicación y calidad antes de implementar.",
         "correcta": true,
-        "explicacion": "Correcto. Revisar los requisitos evita propagar defectos de especificación al diseño y al código."
+        "explicacion": "Correcto. La estática apoya también validación de necesidades."
       },
       {
-        "texto": "Ejecutar pruebas de carga contra el servicio web",
+        "texto": "Sólo verifica sintaxis del código ejecutable.",
         "correcta": false,
-        "explicacion": "No. La carga es una prueba dinámica."
+        "explicacion": "Incorrecto. Se examinan historias y criterios aún no implementados."
+      },
+      {
+        "texto": "Impide cambios posteriores de requisitos.",
+        "correcta": false,
+        "explicacion": "Incorrecto. Puede aclarar necesidades, no impedir cambios."
       }
-    ]
+    ],
+    "nota": "La estática apoya también validación de necesidades."
   },
   {
     "id": "ctfl-e06-q18",
-    "enunciado": "¿Qué defecto se descubre típicamente mediante una prueba estática y NO en una prueba dinámica?",
+    "enunciado": "¿Cuál es un defecto típico que puede detectarse más fácilmente por prueba estática, incluso sin poder alcanzar el código mediante ejecución?",
     "facetas": {
       "capitulo": "cap3",
       "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §3.1.3, pp. 39–40; FL-3.1.3 (K2).",
     "origen": "autorada",
     "opciones": [
       {
-        "texto": "Un error de lógica que se manifiesta solo al ejecutar",
-        "correcta": false,
-        "explicacion": "No. Ese tipo de defecto se observa típicamente durante la ejecución de la prueba."
-      },
-      {
-        "texto": "Una respuesta lenta bajo mucha carga",
-        "correcta": false,
-        "explicacion": "No. El rendimiento requiere prueba dinámica de carga."
-      },
-      {
-        "texto": "Una fuga de memoria tras muchas peticiones",
-        "correcta": false,
-        "explicacion": "No. La fuga de memoria solo se evidencia tras ejecutar el sistema."
-      },
-      {
-        "texto": "La omisión de un requisito de negocio en la especificación",
+        "texto": "Código inalcanzable.",
         "correcta": true,
-        "explicacion": "Correcto. La omisión de un requisito se detecta revisando la especificación antes de codificar; una prueba dinámica difícilmente la descubriría."
+        "explicacion": "Correcto. La estática permite encontrar defectos en caminos difícilmente alcanzables."
+      },
+      {
+        "texto": "Tiempo de respuesta real excesivo de una petición.",
+        "correcta": false,
+        "explicacion": "Incorrecto. Se mide durante ejecución."
+      },
+      {
+        "texto": "Consumo real de recursos excesivo bajo carga concreta.",
+        "correcta": false,
+        "explicacion": "Incorrecto. Depende de la ejecución."
+      },
+      {
+        "texto": "Latencia observada superior al límite en un flujo real de red.",
+        "correcta": false,
+        "explicacion": "Incorrecto. Es una medición de ejecución."
       }
-    ]
+    ],
+    "nota": "La estática permite encontrar defectos en caminos difícilmente alcanzables."
   },
   {
     "id": "ctfl-e06-q19",

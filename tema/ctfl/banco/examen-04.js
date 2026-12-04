@@ -430,163 +430,168 @@
   },
   {
     "id": "ctfl-e04-q14",
-    "enunciado": "¿Cuál de estas afirmaciones sobre la prueba estática es CORRECTA?",
-    "facetas": {
-      "capitulo": "cap3",
-      "nivel": "K2"
-    },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
-    "origen": "autorada",
-    "opciones": [
-      {
-        "texto": "Solo se puede aplicar al código fuente",
-        "correcta": false,
-        "explicacion": "No. Se aplica a cualquier producto de trabajo: requisitos, diseño, documentación, código, etc."
-      },
-      {
-        "texto": "Sustituye por completo a la prueba dinámica",
-        "correcta": false,
-        "explicacion": "No. Son complementarias: la estática no detecta defectos de ejecución como rendimiento o tiempo de respuesta."
-      },
-      {
-        "texto": "No requiere ejecutar el software y puede examinar productos como requisitos o diseño",
-        "correcta": true,
-        "explicacion": "Correcto. La prueba estática no ejecuta el software; mediante revisiones y análisis estático examina requisitos, diseño, documentación y código."
-      },
-      {
-        "texto": "Requiere siempre ejecutar el software",
-        "correcta": false,
-        "explicacion": "No. Por definición, la prueba estática NO ejecuta el software; eso es la dinámica."
-      }
-    ]
-  },
-  {
-    "id": "ctfl-e04-q15",
-    "enunciado": "Según ISO/IEC 20246, ¿cuál es la PRIMERA actividad del proceso de revisión?",
-    "facetas": {
-      "capitulo": "cap3",
-      "nivel": "K2"
-    },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
-    "origen": "autorada",
-    "opciones": [
-      {
-        "texto": "Inicio",
-        "correcta": false,
-        "explicacion": "No. El inicio (kick-off) es la segunda actividad, tras la planificación."
-      },
-      {
-        "texto": "Revisión individual",
-        "correcta": false,
-        "explicacion": "No. La revisión individual es la tercera actividad."
-      },
-      {
-        "texto": "Corrección",
-        "correcta": false,
-        "explicacion": "No. La corrección y cierre es la última actividad."
-      },
-      {
-        "texto": "Planificación",
-        "correcta": true,
-        "explicacion": "Correcto. El proceso de revisión comienza con la planificación: definir objetivos, alcance, criterios de entrada/salida y roles."
-      }
-    ]
-  },
-  {
-    "id": "ctfl-e04-q16",
-    "enunciado": "¿Qué rol en una revisión asegura el buen funcionamiento de la reunión de revisión?",
-    "facetas": {
-      "capitulo": "cap3",
-      "nivel": "K2"
-    },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
-    "origen": "autorada",
-    "opciones": [
-      {
-        "texto": "El moderador",
-        "correcta": true,
-        "explicacion": "Correcto. El moderador gestiona la reunión y garantiza que sea eficaz y ordenada, sin juzgar a las personas."
-      },
-      {
-        "texto": "El autor",
-        "correcta": false,
-        "explicacion": "No. El autor presenta el producto de trabajo y aclara dudas; no modera."
-      },
-      {
-        "texto": "El escriba",
-        "correcta": false,
-        "explicacion": "No. El escriba registra anomalías y decisiones; no modera."
-      },
-      {
-        "texto": "El gestor",
-        "correcta": false,
-        "explicacion": "No. El gestor decide qué se revisa y aporta recursos; no dirige la reunión."
-      }
-    ]
-  },
-  {
-    "id": "ctfl-e04-q17",
-    "enunciado": "¿Cuál es el tipo de revisión MÁS formal?",
+    "enunciado": "¿Qué conjunto contiene únicamente ejemplos de productos de trabajo revisables según el syllabus?",
     "facetas": {
       "capitulo": "cap3",
       "nivel": "K1"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §3.1.1, p. 38; FL-3.1.1 (K1).",
     "origen": "autorada",
     "opciones": [
       {
-        "texto": "Revisión informal",
+        "texto": "Únicamente código compilado.",
         "correcta": false,
-        "explicacion": "No. La informal es la menos formal."
+        "explicacion": "Incorrecto. También son revisables productos no ejecutables."
       },
       {
-        "texto": "Inspección",
+        "texto": "Resultados de una ejecución todavía no realizada.",
+        "correcta": false,
+        "explicacion": "Incorrecto. Todavía no existen como productos de trabajo."
+      },
+      {
+        "texto": "Requisitos, planes de prueba, casos de prueba y modelos.",
         "correcta": true,
-        "explicacion": "Correcto. La inspección es la revisión más formal: proceso completo, roles definidos (el autor no es revisor), métricas y datos de proceso."
+        "explicacion": "Correcto. Todos pueden leerse y comprenderse."
       },
       {
-        "texto": "Revisión técnica",
+        "texto": "Sólo binarios de terceros cuyo análisis no está permitido.",
         "correcta": false,
-        "explicacion": "No. La técnica es formal y con moderador, pero menos que la inspección."
-      },
-      {
-        "texto": "Walkthrough",
-        "correcta": false,
-        "explicacion": "No. La guiada es de formalidad media, dirigida por el autor."
+        "explicacion": "Incorrecto. Ese supuesto puede excluir prueba estática."
       }
-    ]
+    ],
+    "nota": "Todos pueden leerse y comprenderse."
   },
   {
-    "id": "ctfl-e04-q18",
-    "enunciado": "¿Cuál de los siguientes es un factor de ÉXITO de las revisiones?",
+    "id": "ctfl-e04-q15",
+    "enunciado": "Se establece qué documento revisar, qué características de calidad evaluar, los criterios de salida y el esfuerzo previsto. ¿Qué actividad es?",
     "facetas": {
       "capitulo": "cap3",
       "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §3.2.2, pp. 41–42; FL-3.2.2 (K2).",
     "origen": "autorada",
     "opciones": [
       {
-        "texto": "Revisar todo el documento de una sola vez",
+        "texto": "Corrección y suministro de información.",
         "correcta": false,
-        "explicacion": "No. Revisar todo a la vez es ineficaz; conviene dividir en fragmentos."
+        "explicacion": "Incorrecto. Sigue correcciones e informa."
       },
       {
-        "texto": "No definir criterios de salida",
-        "correcta": false,
-        "explicacion": "No. Definir criterios de salida claros es esencial en revisiones formales."
-      },
-      {
-        "texto": "Revisar fragmentos pequeños y dar tiempo de preparación a los participantes",
+        "texto": "Planificación.",
         "correcta": true,
-        "explicacion": "Correcto. Fragmentos pequeños, tiempo de preparación, objetivos y criterios claros, formación y cultura de revisión favorecen el éxito."
+        "explicacion": "Correcto. Define alcance, propósito, criterios de salida, esfuerzo y plazos."
       },
       {
-        "texto": "Juzgar a los participantes por los defectos que encuentren",
+        "texto": "Inicio.",
         "correcta": false,
-        "explicacion": "No. La revisión debe centrarse en el producto, no en evaluar personas; culpar reduce su eficacia."
+        "explicacion": "Incorrecto. Prepara a participantes y proporciona acceso."
+      },
+      {
+        "texto": "Revisión individual.",
+        "correcta": false,
+        "explicacion": "Incorrecto. Identifica anomalías en el producto."
       }
-    ]
+    ],
+    "nota": "Define alcance, propósito, criterios de salida, esfuerzo y plazos."
+  },
+  {
+    "id": "ctfl-e04-q16",
+    "enunciado": "¿Qué rol asume responsabilidad general de una revisión y decide quién participará y cuándo y dónde tendrá lugar?",
+    "facetas": {
+      "capitulo": "cap3",
+      "nivel": "K1"
+    },
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §3.2.3, p. 42; FL-3.2.3 (K1).",
+    "origen": "autorada",
+    "opciones": [
+      {
+        "texto": "Líder de la revisión.",
+        "correcta": true,
+        "explicacion": "Correcto. Organiza la revisión y tiene responsabilidad general."
+      },
+      {
+        "texto": "Moderador.",
+        "correcta": false,
+        "explicacion": "Incorrecto. Asegura funcionamiento eficaz de reuniones."
+      },
+      {
+        "texto": "Escriba.",
+        "correcta": false,
+        "explicacion": "Incorrecto. Registra anomalías y decisiones."
+      },
+      {
+        "texto": "Autor.",
+        "correcta": false,
+        "explicacion": "Incorrecto. Crea y corrige el producto."
+      }
+    ],
+    "nota": "Organiza la revisión y tiene responsabilidad general."
+  },
+  {
+    "id": "ctfl-e04-q17",
+    "enunciado": "Un compañero examina un borrador sin seguir un proceso definido ni exigir salida formal documentada. ¿Qué tipo describe?",
+    "facetas": {
+      "capitulo": "cap3",
+      "nivel": "K2"
+    },
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §3.2.4, pp. 42–43; FL-3.2.4 (K2).",
+    "origen": "autorada",
+    "opciones": [
+      {
+        "texto": "Inspección.",
+        "correcta": false,
+        "explicacion": "Incorrecto. Requiere proceso genérico completo."
+      },
+      {
+        "texto": "Revisión técnica necesariamente.",
+        "correcta": false,
+        "explicacion": "Incorrecto. Requiere revisores cualificados y moderador."
+      },
+      {
+        "texto": "Revisión guiada necesariamente.",
+        "correcta": false,
+        "explicacion": "Incorrecto. No se indica dirección por el autor."
+      },
+      {
+        "texto": "Revisión informal.",
+        "correcta": true,
+        "explicacion": "Correcto. Su objetivo principal es detectar anomalías sin exigir proceso definido ni salida formal."
+      }
+    ],
+    "nota": "Su objetivo principal es detectar anomalías sin exigir proceso definido ni salida formal."
+  },
+  {
+    "id": "ctfl-e04-q18",
+    "enunciado": "¿Qué práctica contribuye al éxito de una revisión de un documento extenso?",
+    "facetas": {
+      "capitulo": "cap3",
+      "nivel": "K1"
+    },
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §3.2.5, p. 43; FL-3.2.5 (K1).",
+    "origen": "autorada",
+    "opciones": [
+      {
+        "texto": "Prohibir retroalimentación al autor.",
+        "correcta": false,
+        "explicacion": "Incorrecto. La retroalimentación favorece mejora."
+      },
+      {
+        "texto": "Evitar apoyo de dirección.",
+        "correcta": false,
+        "explicacion": "Incorrecto. Ese apoyo contribuye al éxito."
+      },
+      {
+        "texto": "Dividirlo en fragmentos pequeños y dar tiempo de preparación.",
+        "correcta": true,
+        "explicacion": "Correcto. Ayuda a mantener concentración de revisores."
+      },
+      {
+        "texto": "Medir desempeño individual como objetivo.",
+        "correcta": false,
+        "explicacion": "Incorrecto. Evaluar personas no debe ser objetivo."
+      }
+    ],
+    "nota": "Ayuda a mantener concentración de revisores."
   },
   {
     "id": "ctfl-e04-q19",

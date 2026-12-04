@@ -431,163 +431,168 @@
   },
   {
     "id": "ctfl-e09-q14",
-    "enunciado": "¿Qué tipo de prueba estática se caracteriza por el análisis automático del código fuente sin ejecutarlo?",
+    "enunciado": "¿Qué relación existe entre evaluar mantenibilidad sin ejecutar código y medir tiempo de respuesta real?",
     "facetas": {
       "capitulo": "cap3",
       "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §3.1.3, pp. 39–40; FL-3.1.3 (K2).",
     "origen": "autorada",
     "opciones": [
       {
-        "texto": "Revisión informal",
+        "texto": "La dinámica nunca evalúa calidad.",
         "correcta": false,
-        "explicacion": "No. La revisión informal es realizada por personas, no automáticamente."
+        "explicacion": "Incorrecto. Permite evaluar características dependientes de ejecución."
       },
       {
-        "texto": "Análisis estático",
+        "texto": "La primera puede apoyarse en prueba estática; la segunda requiere dinámica.",
         "correcta": true,
-        "explicacion": "Correcto. El análisis estático usa herramientas que examinan automáticamente el código en busca de violaciones de estándares, código muerto y otros defectos."
+        "explicacion": "Correcto. La estática evalúa características independientes de ejecución; el rendimiento real depende de ejecutar."
       },
       {
-        "texto": "Inspección",
+        "texto": "Ambas exigen ejecutar todo el sistema.",
         "correcta": false,
-        "explicacion": "No. La inspección es una revisión humana formal, no un análisis automático."
+        "explicacion": "Incorrecto. La estática no necesita ejecución."
       },
       {
-        "texto": "Revisión técnica",
+        "texto": "Ambas se miden exclusivamente revisando documentación.",
         "correcta": false,
-        "explicacion": "No. La revisión técnica la realizan expertos, no herramientas automáticas."
+        "explicacion": "Incorrecto. El tiempo real requiere ejecución."
       }
-    ]
+    ],
+    "nota": "La estática evalúa características independientes de ejecución; el rendimiento real depende de ejecutar."
   },
   {
     "id": "ctfl-e09-q15",
-    "enunciado": "Según ISO/IEC 20246, ¿cuál es la ÚLTIMA actividad del proceso de revisión?",
+    "enunciado": "Tras analizar anomalías se crean informes de defecto, se siguen correcciones y al alcanzar criterios de salida se informa del resultado. ¿Qué actividad es?",
     "facetas": {
       "capitulo": "cap3",
       "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §3.2.2, pp. 41–42; FL-3.2.2 (K2).",
     "origen": "autorada",
     "opciones": [
       {
-        "texto": "Planificación",
-        "correcta": false,
-        "explicacion": "No. La planificación es la primera actividad."
-      },
-      {
-        "texto": "Corrección y cierre",
+        "texto": "Corrección y suministro de información.",
         "correcta": true,
-        "explicacion": "Correcto. Las actividades son: Planificación, Inicio, Revisión individual, Comunicación y análisis, y Corrección y cierre (la última)."
+        "explicacion": "Correcto. Incluye seguimiento, aceptación al alcanzar criterios e información de resultados."
       },
       {
-        "texto": "Inicio",
+        "texto": "Inicio.",
         "correcta": false,
-        "explicacion": "No. El inicio es la segunda actividad."
+        "explicacion": "Incorrecto. Prepara participantes."
       },
       {
-        "texto": "Revisión individual",
+        "texto": "Revisión individual.",
         "correcta": false,
-        "explicacion": "No. La revisión individual es la tercera actividad."
+        "explicacion": "Incorrecto. Registra hallazgos."
+      },
+      {
+        "texto": "Planificación.",
+        "correcta": false,
+        "explicacion": "Incorrecto. Define objetivos y criterios de salida."
       }
-    ]
+    ],
+    "nota": "Incluye seguimiento, aceptación al alcanzar criterios e información de resultados."
   },
   {
     "id": "ctfl-e09-q16",
-    "enunciado": "¿Qué rol en una inspección registra las anomalías y los puntos de acción de forma imparcial?",
+    "enunciado": "¿Qué rol realiza la revisión del producto y puede corresponder a una persona experta en la materia u otro implicado?",
     "facetas": {
       "capitulo": "cap3",
-      "nivel": "K2"
+      "nivel": "K1"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §3.2.3, p. 42; FL-3.2.3 (K1).",
     "origen": "autorada",
     "opciones": [
       {
-        "texto": "El escribano",
+        "texto": "Gestor.",
+        "correcta": false,
+        "explicacion": "Incorrecto. Decide qué revisar y aporta recursos."
+      },
+      {
+        "texto": "Escriba.",
+        "correcta": false,
+        "explicacion": "Incorrecto. Registra anomalías y decisiones."
+      },
+      {
+        "texto": "Moderador.",
+        "correcta": false,
+        "explicacion": "Incorrecto. Facilita reuniones."
+      },
+      {
+        "texto": "Revisor.",
         "correcta": true,
-        "explicacion": "Correcto. El escribano registra de manera imparcial los defectos encontrados, las decisiones y los puntos de acción durante la revisión."
-      },
-      {
-        "texto": "El autor",
-        "correcta": false,
-        "explicacion": "No. El autor explica el producto y corrige defectos; no registra de forma imparcial."
-      },
-      {
-        "texto": "El moderador",
-        "correcta": false,
-        "explicacion": "No. El moderador facilita y dirige la reunión, pero no registra los hallazgos."
-      },
-      {
-        "texto": "El gestor",
-        "correcta": false,
-        "explicacion": "No. El gestor decide sobre la ejecución de la revisión, no registra las anomalías."
+        "explicacion": "Correcto. Realiza la revisión y puede ser cualquier implicado adecuado."
       }
-    ]
+    ],
+    "nota": "Realiza la revisión y puede ser cualquier implicado adecuado."
   },
   {
     "id": "ctfl-e09-q17",
-    "enunciado": "¿Cuál de los siguientes es un factor de ÉXITO en las revisiones?",
+    "enunciado": "¿Qué medida favorece que las revisiones contribuyan al aprendizaje y mejora continua de una organización?",
     "facetas": {
       "capitulo": "cap3",
-      "nivel": "K2"
+      "nivel": "K1"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §3.2.5, p. 43; FL-3.2.5 (K1).",
     "origen": "autorada",
     "opciones": [
       {
-        "texto": "Revisar el documento completo de una sola vez",
+        "texto": "Evitar formación sobre roles.",
         "correcta": false,
-        "explicacion": "No. Revisar todo de una vez es ineficaz; conviene dividir en fragmentos."
+        "explicacion": "Incorrecto. Se recomienda formación adecuada."
       },
       {
-        "texto": "Dar a los participantes margen para repasar el material con antelación",
+        "texto": "No ofrecer apoyo de dirección.",
+        "correcta": false,
+        "explicacion": "Incorrecto. Es factor de éxito."
+      },
+      {
+        "texto": "Integrarlas en la cultura y proporcionar retroalimentación a implicados y autores.",
         "correcta": true,
-        "explicacion": "Correcto. Dar tiempo de preparación, objetivos claros, fragmentos pequeños y formación son factores de éxito."
+        "explicacion": "Correcto. Ambas medidas figuran entre los factores de éxito."
       },
       {
-        "texto": "Culpar a los participantes por los defectos que no encontraron",
+        "texto": "Reservarlas para evaluar individualmente a participantes.",
         "correcta": false,
-        "explicacion": "No. La revisión debe centrarse en el producto, no en juzgar personas."
-      },
-      {
-        "texto": "No definir criterios de salida",
-        "correcta": false,
-        "explicacion": "No. Definir criterios de salida es esencial en las revisiones formales."
+        "explicacion": "Incorrecto. No debe ser objetivo."
       }
-    ]
+    ],
+    "nota": "Ambas medidas figuran entre los factores de éxito."
   },
   {
     "id": "ctfl-e09-q18",
-    "enunciado": "¿Qué indica la \"formalidad\" de una revisión?",
+    "enunciado": "¿Qué beneficio puede aportar recibir retroalimentación de los implicados durante todo el ciclo de vida?",
     "facetas": {
       "capitulo": "cap3",
-      "nivel": "K2"
+      "nivel": "K1"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §3.2.1, p. 41; FL-3.2.1 (K1).",
     "origen": "autorada",
     "opciones": [
       {
-        "texto": "El grado de estructura, uso de roles y requisitos de documentación",
+        "texto": "Aumentar necesariamente malentendidos.",
+        "correcta": false,
+        "explicacion": "Incorrecto. Ayuda a evitarlos."
+      },
+      {
+        "texto": "Concentrar el desarrollo en prestaciones que aportan más valor y afectan positivamente a riesgos identificados.",
         "correcta": true,
-        "explicacion": "Correcto. La formalidad se refiere a cuán estructurado es el proceso: roles definidos, reuniones, métricas, criterios de entrada/salida y documentación."
+        "explicacion": "Correcto. Ayuda a entender qué se construye y los cambios de requisitos."
       },
       {
-        "texto": "El tamaño del equipo que participa",
+        "texto": "Evitar toda conversación sobre requisitos.",
         "correcta": false,
-        "explicacion": "No. El tamaño del equipo no determina la formalidad."
+        "explicacion": "Incorrecto. Facilita esa conversación."
       },
       {
-        "texto": "La antigüedad de la empresa",
+        "texto": "Hacer innecesarias actividades de desarrollo.",
         "correcta": false,
-        "explicacion": "No. La formalidad es técnica y de proceso, no de antigüedad."
-      },
-      {
-        "texto": "El lenguaje de programación utilizado",
-        "correcta": false,
-        "explicacion": "No. La formalidad de una revisión no depende del lenguaje de programación."
+        "explicacion": "Incorrecto. No las sustituye."
       }
-    ]
+    ],
+    "nota": "Ayuda a entender qué se construye y los cambios de requisitos."
   },
   {
     "id": "ctfl-e09-q19",

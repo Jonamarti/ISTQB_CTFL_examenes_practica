@@ -427,163 +427,168 @@
   },
   {
     "id": "ctfl-e05-q14",
-    "enunciado": "¿Cuál de los siguientes es un beneficio de las pruebas estáticas?",
+    "enunciado": "Se detecta un defecto de requisitos mediante una revisión antes de crear diseño y código derivados. ¿Por qué aporta valor?",
+    "facetas": {
+      "capitulo": "cap3",
+      "nivel": "K2"
+    },
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §3.1.2, pp. 38–39; FL-3.1.2 (K2).",
+    "origen": "autorada",
+    "opciones": [
+      {
+        "texto": "Sólo sirve cuando existe código ejecutable.",
+        "correcta": false,
+        "explicacion": "Incorrecto. Puede examinar productos no ejecutables."
+      },
+      {
+        "texto": "Puede evitar propagación y reducir retrabajo y coste total.",
+        "correcta": true,
+        "explicacion": "Correcto. Aunque revisar tiene coste, detectar y corregir temprano suele ahorrar esfuerzo posterior."
+      },
+      {
+        "texto": "Garantiza cero fallos en producción.",
+        "correcta": false,
+        "explicacion": "Incorrecto. No demuestra ausencia de defectos."
+      },
+      {
+        "texto": "Hace innecesaria toda prueba dinámica.",
+        "correcta": false,
+        "explicacion": "Incorrecto. Ambas prácticas son complementarias."
+      }
+    ],
+    "nota": "Aunque revisar tiene coste, detectar y corregir temprano suele ahorrar esfuerzo posterior."
+  },
+  {
+    "id": "ctfl-e05-q15",
+    "enunciado": "¿Cuál es una diferencia relevante entre revisión guiada e inspección?",
+    "facetas": {
+      "capitulo": "cap3",
+      "nivel": "K2"
+    },
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §3.2.4, pp. 42–43; FL-3.2.4 (K2).",
+    "origen": "autorada",
+    "opciones": [
+      {
+        "texto": "En la guiada la revisión individual previa no es requisito; la inspección sigue el proceso genérico completo.",
+        "correcta": true,
+        "explicacion": "Correcto. La guiada es dirigida por el autor; la inspección es la más formal."
+      },
+      {
+        "texto": "La inspección no recopila métricas.",
+        "correcta": false,
+        "explicacion": "Incorrecto. Las recoge para mejorar el proceso."
+      },
+      {
+        "texto": "La guiada nunca detecta anomalías.",
+        "correcta": false,
+        "explicacion": "Incorrecto. Detectarlas es uno de sus objetivos posibles."
+      },
+      {
+        "texto": "Ambas exigen que el autor sea revisor y escriba.",
+        "correcta": false,
+        "explicacion": "Incorrecto. En inspección el autor tiene prohibidos ambos roles."
+      }
+    ],
+    "nota": "La guiada es dirigida por el autor; la inspección es la más formal."
+  },
+  {
+    "id": "ctfl-e05-q16",
+    "enunciado": "¿Qué rol crea y corrige el producto de trabajo objeto de revisión?",
     "facetas": {
       "capitulo": "cap3",
       "nivel": "K1"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §3.2.3, p. 42; FL-3.2.3 (K1).",
     "origen": "autorada",
     "opciones": [
       {
-        "texto": "Detectar defectos en etapas tempranas, cuando corregirlos cuesta menos",
+        "texto": "Moderador.",
+        "correcta": false,
+        "explicacion": "Incorrecto. Facilita reuniones."
+      },
+      {
+        "texto": "Líder de la revisión.",
+        "correcta": false,
+        "explicacion": "Incorrecto. Organiza y asume responsabilidad general."
+      },
+      {
+        "texto": "Escriba.",
+        "correcta": false,
+        "explicacion": "Incorrecto. Recopila anomalías y registra decisiones."
+      },
+      {
+        "texto": "Autor.",
         "correcta": true,
-        "explicacion": "Correcto. La revisión y el análisis estático encuentran defectos en requisitos, diseño o código antes de ejecutarlos, con menor coste de corrección."
-      },
-      {
-        "texto": "Ejecutar el código para medir su rendimiento",
-        "correcta": false,
-        "explicacion": "No. El rendimiento se mide con pruebas dinámicas."
-      },
-      {
-        "texto": "Sustituir por completo a las pruebas dinámicas",
-        "correcta": false,
-        "explicacion": "No. Ambas se complementan; cada una encuentra defectos que la otra no."
-      },
-      {
-        "texto": "Calcular la cobertura de rama alcanzada",
-        "correcta": false,
-        "explicacion": "No. La cobertura de rama se mide durante la ejecución de pruebas dinámicas."
+        "explicacion": "Correcto. La creación y corrección corresponden al autor."
       }
-    ]
-  },
-  {
-    "id": "ctfl-e05-q15",
-    "enunciado": "¿Qué tipo de revisión es la más formal, con roles definidos, procesos rigurosos y uso de listas de verificación?",
-    "facetas": {
-      "capitulo": "cap3",
-      "nivel": "K2"
-    },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
-    "origen": "autorada",
-    "opciones": [
-      {
-        "texto": "Revisión informal",
-        "correcta": false,
-        "explicacion": "No. La informal es la de menor formalidad, sin proceso estructurado."
-      },
-      {
-        "texto": "Inspección",
-        "correcta": true,
-        "explicacion": "Correcto. La inspección es la revisión más formal: roles definidos, listas de verificación, métricas y un proceso riguroso con reunión de decisión."
-      },
-      {
-        "texto": "Revisión técnica",
-        "correcta": false,
-        "explicacion": "No. La revisión técnica es formal pero menos rigurosa que la inspección."
-      },
-      {
-        "texto": "Walkthrough",
-        "correcta": false,
-        "explicacion": "No. El walkthrough es de formalidad media y está centrado en la exposición del autor."
-      }
-    ]
-  },
-  {
-    "id": "ctfl-e05-q16",
-    "enunciado": "En una revisión formal, ¿a quién corresponde registrar los defectos, las acciones y los criterios de salida de forma imparcial?",
-    "facetas": {
-      "capitulo": "cap3",
-      "nivel": "K2"
-    },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
-    "origen": "autorada",
-    "opciones": [
-      {
-        "texto": "Al moderador",
-        "correcta": false,
-        "explicacion": "No. El moderador dirige y agenda la reunión; no es quien toma las notas."
-      },
-      {
-        "texto": "Al gestor del proyecto",
-        "correcta": false,
-        "explicacion": "No. El gestor suele asumir la responsabilidad de que la revisión se complete, sin registrar los hallazgos."
-      },
-      {
-        "texto": "Al escribano (scribe)",
-        "correcta": true,
-        "explicacion": "Correcto. El escribano registra de manera imparcial los defectos encontrados, los puntos de acción y el estado del proceso."
-      },
-      {
-        "texto": "Al autor",
-        "correcta": false,
-        "explicacion": "No. El autor escribió el producto de trabajo y corrige los defectos; registrarlos imparcialmente no es su función."
-      }
-    ]
+    ],
+    "nota": "La creación y corrección corresponden al autor."
   },
   {
     "id": "ctfl-e05-q17",
-    "enunciado": "¿Cuál es la característica principal del walkthrough?",
+    "enunciado": "Un autor dirige una revisión para educar a sus compañeros sobre el diseño, generar ideas y detectar anomalías. ¿Qué tipo es?",
     "facetas": {
       "capitulo": "cap3",
       "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §3.2.4, pp. 42–43; FL-3.2.4 (K2).",
     "origen": "autorada",
     "opciones": [
       {
-        "texto": "Es el tipo de revisión más formal que existe",
+        "texto": "Revisión técnica dirigida por un moderador.",
         "correcta": false,
-        "explicacion": "No. La más formal es la inspección."
+        "explicacion": "Incorrecto. No es la revisión dirigida por autor descrita."
       },
       {
-        "texto": "Descubre defectos de rendimiento ejecutando el sistema",
+        "texto": "Prueba de integración de componentes.",
         "correcta": false,
-        "explicacion": "No. El walkthrough no ejecuta el sistema; es una revisión estática."
+        "explicacion": "Incorrecto. Es un nivel, no un tipo de revisión."
       },
       {
-        "texto": "Requiere siempre herramientas de medición del código",
-        "correcta": false,
-        "explicacion": "No. No necesita instrumentos de medida porque no ejecuta código."
-      },
-      {
-        "texto": "El autor presenta el producto de trabajo y los participantes lo recorren y comentan de forma flexible",
+        "texto": "Revisión guiada (walkthrough).",
         "correcta": true,
-        "explicacion": "Correcto. El walkthrough es una revisión guiada por el autor, informal en estructura, que favorece el aprendizaje y la detección de defectos."
+        "explicacion": "Correcto. Puede buscar educación, consenso, ideas y confianza, además de detectar anomalías."
+      },
+      {
+        "texto": "Inspección.",
+        "correcta": false,
+        "explicacion": "Incorrecto. Su objetivo principal es encontrar el máximo de anomalías."
       }
-    ]
+    ],
+    "nota": "Puede buscar educación, consenso, ideas y confianza, además de detectar anomalías."
   },
   {
     "id": "ctfl-e05-q18",
-    "enunciado": "¿Cuál de las siguientes NO es habitual en el proceso de una revisión formal?",
+    "enunciado": "Se registra una inconsistencia potencial y aún no se sabe si es defecto. ¿Qué sucede en comunicación y análisis?",
     "facetas": {
       "capitulo": "cap3",
       "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §3.2.2, pp. 41–42; FL-3.2.2 (K2).",
     "origen": "autorada",
     "opciones": [
       {
-        "texto": "Corregir el código durante la reunión de revisión",
+        "texto": "Asignar siempre al gestor la decisión de cada corrección.",
+        "correcta": false,
+        "explicacion": "Incorrecto. El proceso decide estado y acciones sin esa atribución universal."
+      },
+      {
+        "texto": "Analizar la anomalía, decidir su estado, propiedad y acciones necesarias.",
         "correcta": true,
-        "explicacion": "Correcto. En la reunión se identifican y registran los defectos; las correcciones las realiza el autor con posterioridad, fuera de la reunión."
+        "explicacion": "Correcto. Las anomalías no son necesariamente defectos y deben analizarse."
       },
       {
-        "texto": "Reunión de revisión y análisis de la causa raíz",
+        "texto": "Registrarla automáticamente como defecto confirmado.",
         "correcta": false,
-        "explicacion": "No. El análisis de causa raíz forma parte de la revisión formal de defectos."
+        "explicacion": "Incorrecto. Su estado requiere análisis."
       },
       {
-        "texto": "Definición de criterios de salida",
+        "texto": "Obligar a corregir código durante toda reunión.",
         "correcta": false,
-        "explicacion": "No. Los criterios de entrada y salida son parte del proceso formal."
-      },
-      {
-        "texto": "Preparación individual de los participantes",
-        "correcta": false,
-        "explicacion": "No. La preparación individual es una fase estándar de la revisión formal."
+        "explicacion": "Incorrecto. La actividad siguiente se ocupa del seguimiento de correcciones."
       }
-    ]
+    ],
+    "nota": "Las anomalías no son necesariamente defectos y deben analizarse."
   },
   {
     "id": "ctfl-e05-q19",

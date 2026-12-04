@@ -431,163 +431,168 @@
   },
   {
     "id": "ctfl-e03-q14",
-    "enunciado": "¿Cuál de los siguientes NO es un producto de trabajo que pueda examinarse mediante prueba estática?",
-    "facetas": {
-      "capitulo": "cap3",
-      "nivel": "K2"
-    },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
-    "origen": "autorada",
-    "opciones": [
-      {
-        "texto": "Especificación de requisitos",
-        "correcta": false,
-        "explicacion": "Correcta, pero no es la respuesta: los requisitos sí se examinan con prueba estática (revisiones)."
-      },
-      {
-        "texto": "Código fuente",
-        "correcta": false,
-        "explicacion": "Correcta, pero no es la respuesta: el código se examina con análisis estático y revisiones."
-      },
-      {
-        "texto": "Software en ejecución",
-        "correcta": true,
-        "explicacion": "Correcto. El software en ejecución NO se puede examinar con prueba estática (que no ejecuta código); requiere prueba dinámica."
-      },
-      {
-        "texto": "Documentación de diseño",
-        "correcta": false,
-        "explicacion": "Correcta, pero no es la respuesta: el diseño se revisa por prueba estática."
-      }
-    ]
-  },
-  {
-    "id": "ctfl-e03-q15",
-    "enunciado": "¿Qué tipo de revisión es la más formal y sigue el proceso genérico completo según ISO/IEC 20246?",
-    "facetas": {
-      "capitulo": "cap3",
-      "nivel": "K2"
-    },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
-    "origen": "autorada",
-    "opciones": [
-      {
-        "texto": "Revisión informal",
-        "correcta": false,
-        "explicacion": "No. La informal es la menos formal y no sigue un proceso definido."
-      },
-      {
-        "texto": "Revisión guiada",
-        "correcta": false,
-        "explicacion": "No. El walkthrough es de formalidad media, dirigido por el autor."
-      },
-      {
-        "texto": "Revisión técnica",
-        "correcta": false,
-        "explicacion": "No. Es formal, pero la inspección lo es más y exige más rigor."
-      },
-      {
-        "texto": "Inspección",
-        "correcta": true,
-        "explicacion": "Correcto. La inspección es el tipo de revisión más formal: proceso completo, roles definidos (el autor no revisa), métricas y registro de datos."
-      }
-    ]
-  },
-  {
-    "id": "ctfl-e03-q16",
-    "enunciado": "¿Qué ventaja tiene que los implicados aporten su opinión pronto y de forma reiterada?",
+    "enunciado": "¿Cuál de estos productos puede ser examinado mediante una revisión sin ejecutar software?",
     "facetas": {
       "capitulo": "cap3",
       "nivel": "K1"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §3.1.1, p. 38; FL-3.1.1 (K1).",
     "origen": "autorada",
     "opciones": [
       {
-        "texto": "Aumento del coste del proyecto",
+        "texto": "Un tiempo de respuesta real que todavía no se ha medido.",
         "correcta": false,
-        "explicacion": "No. Justamente la retroalimentación temprana reduce costes al evitar retrabajo."
+        "explicacion": "Incorrecto. Esa medición todavía no existe."
       },
       {
-        "texto": "Prevención de malentendidos sobre los requisitos",
+        "texto": "El comportamiento observado de un sistema que aún no se ha ejecutado.",
+        "correcta": false,
+        "explicacion": "Incorrecto. No existe ese comportamiento observado."
+      },
+      {
+        "texto": "Un binario de terceros que no puede interpretarse ni analizarse legalmente.",
+        "correcta": false,
+        "explicacion": "Incorrecto. Es un ejemplo de producto no adecuado para prueba estática."
+      },
+      {
+        "texto": "Un contrato de prueba que describe los objetivos de una sesión.",
         "correcta": true,
-        "explicacion": "Correcto. Recibir pronto y con asiduidad el parecer de los implicados evita malentendidos sobre los requisitos y cambios tardíos y caros."
-      },
-      {
-        "texto": "Mayor necesidad de cambios tardíos",
-        "correcta": false,
-        "explicacion": "No. Es lo contrario: alinear pronto reduce los cambios tardíos."
-      },
-      {
-        "texto": "Reducción de la comunicación entre el equipo",
-        "correcta": false,
-        "explicacion": "No. Al contrario, fomenta más y mejor comunicación."
+        "explicacion": "Correcto. Es un producto revisable enumerado en el syllabus."
       }
-    ]
+    ],
+    "nota": "Es un producto revisable enumerado en el syllabus."
+  },
+  {
+    "id": "ctfl-e03-q15",
+    "enunciado": "Especialistas cualificados necesitan tomar una decisión sobre un diseño técnico en una revisión dirigida por un moderador. ¿Qué tipo encaja mejor?",
+    "facetas": {
+      "capitulo": "cap3",
+      "nivel": "K2"
+    },
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §3.2.4, pp. 42–43; FL-3.2.4 (K2).",
+    "origen": "autorada",
+    "opciones": [
+      {
+        "texto": "Inspección necesariamente.",
+        "correcta": false,
+        "explicacion": "Incorrecto. Sigue proceso completo y su objetivo principal es detectar el máximo de anomalías; aquí no se exige."
+      },
+      {
+        "texto": "Prueba de aceptación.",
+        "correcta": false,
+        "explicacion": "Incorrecto. Es un nivel de prueba, no una revisión."
+      },
+      {
+        "texto": "Revisión técnica.",
+        "correcta": true,
+        "explicacion": "Correcto. Busca consenso y decisiones técnicas, entre otros objetivos."
+      },
+      {
+        "texto": "Revisión guiada.",
+        "correcta": false,
+        "explicacion": "Incorrecto. La dirige el autor."
+      }
+    ],
+    "nota": "Busca consenso y decisiones técnicas, entre otros objetivos."
+  },
+  {
+    "id": "ctfl-e03-q16",
+    "enunciado": "¿Cuál es un beneficio de la retroalimentación temprana y frecuente de los implicados?",
+    "facetas": {
+      "capitulo": "cap3",
+      "nivel": "K1"
+    },
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §3.2.1, p. 41; FL-3.2.1 (K1).",
+    "origen": "autorada",
+    "opciones": [
+      {
+        "texto": "Aplazar comunicación de problemas hasta despliegue.",
+        "correcta": false,
+        "explicacion": "Incorrecto. La ventaja es comunicar pronto."
+      },
+      {
+        "texto": "Evitar malentendidos sobre requisitos y comprender antes sus cambios.",
+        "correcta": true,
+        "explicacion": "Correcto. Permite centrarse en prestaciones de mayor valor y riesgos identificados."
+      },
+      {
+        "texto": "Eliminar la posibilidad de cambios de requisitos.",
+        "correcta": false,
+        "explicacion": "Incorrecto. Ayuda a comprenderlos, no impide que existan."
+      },
+      {
+        "texto": "Sustituir toda validación de necesidades.",
+        "correcta": false,
+        "explicacion": "Incorrecto. Facilita esa comprensión, no elimina actividades de prueba."
+      }
+    ],
+    "nota": "Permite centrarse en prestaciones de mayor valor y riesgos identificados."
   },
   {
     "id": "ctfl-e03-q17",
-    "enunciado": "En una revisión, ¿qué rol registra la información, las decisiones y las anomalías encontradas?",
+    "enunciado": "¿Quién recopila anomalías de los revisores y registra las decisiones durante la reunión?",
     "facetas": {
       "capitulo": "cap3",
-      "nivel": "K2"
+      "nivel": "K1"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §3.2.3, p. 42; FL-3.2.3 (K1).",
     "origen": "autorada",
     "opciones": [
       {
-        "texto": "El moderador",
-        "correcta": false,
-        "explicacion": "No. El moderador facilita y garantiza la eficacia de la reunión, pero no lleva el registro."
-      },
-      {
-        "texto": "El autor",
-        "correcta": false,
-        "explicacion": "No. El autor explica el producto y, en la inspección, no debe ser registrador para mantener objetividad."
-      },
-      {
-        "texto": "El escriba",
+        "texto": "Escriba o grabador.",
         "correcta": true,
-        "explicacion": "Correcto. El escriba registra la información, las decisiones y las anomalías durante la revisión."
+        "explicacion": "Correcto. Registra información, decisiones y nuevas anomalías."
       },
       {
-        "texto": "El gestor",
+        "texto": "Autor.",
         "correcta": false,
-        "explicacion": "No. El gestor decide el alcance y aporta recursos; no registra las anomalías."
+        "explicacion": "Incorrecto. Crea y corrige el producto."
+      },
+      {
+        "texto": "Gestor.",
+        "correcta": false,
+        "explicacion": "Incorrecto. Decide qué revisar y proporciona recursos."
+      },
+      {
+        "texto": "Líder de la revisión.",
+        "correcta": false,
+        "explicacion": "Incorrecto. Asume responsabilidad general y organiza la revisión."
       }
-    ]
+    ],
+    "nota": "Registra información, decisiones y nuevas anomalías."
   },
   {
     "id": "ctfl-e03-q18",
-    "enunciado": "¿Cuál de los siguientes es un factor que determina el nivel de formalidad de una revisión?",
+    "enunciado": "Un producto crítico requiere evidencias para auditorías regulatorias. ¿Qué consideración es pertinente al elegir la formalidad de su revisión?",
     "facetas": {
       "capitulo": "cap3",
       "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §3.2.4, pp. 42–43; FL-3.2.4 (K2).",
     "origen": "autorada",
     "opciones": [
       {
-        "texto": "El color del logo de la empresa",
+        "texto": "Usar el mismo tipo en todos los proyectos.",
         "correcta": false,
-        "explicacion": "No. Los factores de formalidad son técnicos y de madurez, no estéticos."
+        "explicacion": "Incorrecto. La revisión se adapta al contexto."
       },
       {
-        "texto": "La madurez del proceso de desarrollo y la criticidad del producto de trabajo",
+        "texto": "Elegir una herramienta de ejecución concreta.",
+        "correcta": false,
+        "explicacion": "Incorrecto. No determina por sí sola el tipo de revisión."
+      },
+      {
+        "texto": "Exigir siempre el mínimo esfuerzo.",
+        "correcta": false,
+        "explicacion": "Incorrecto. Los objetivos y criticidad pueden requerir mayor formalidad."
+      },
+      {
+        "texto": "Criticidad, requisitos legales y necesidad de rastro de auditoría.",
         "correcta": true,
-        "explicacion": "Correcto. El nivel de formalidad depende de factores como la madurez del proceso de desarrollo, los requisitos legales/regulatorios, la criticidad del producto de trabajo y la complejidad."
-      },
-      {
-        "texto": "La fase lunar",
-        "correcta": false,
-        "explicacion": "No. Es una opción absurda; la fase lunar no influye en la formalidad."
-      },
-      {
-        "texto": "La altura de los participantes",
-        "correcta": false,
-        "explicacion": "No. Es una opción absurda; la altura nunca determina la formalidad de una revisión."
+        "explicacion": "Correcto. Estos factores pueden justificar mayor formalidad."
       }
-    ]
+    ],
+    "nota": "Estos factores pueden justificar mayor formalidad."
   },
   {
     "id": "ctfl-e03-q19",

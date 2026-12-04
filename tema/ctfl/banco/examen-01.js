@@ -429,164 +429,168 @@
   },
   {
     "id": "ctfl-e01-q14",
-    "enunciado": "¿Cuál de las siguientes es una diferencia entre la prueba estática y la dinámica?",
+    "enunciado": "Una revisión encuentra reglas contradictorias y una prueba dinámica revela un cálculo incorrecto. ¿Qué diferencia explica los hallazgos?",
     "facetas": {
       "capitulo": "cap3",
       "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §3.1.3, pp. 39–40; FL-3.1.3 (K2).",
     "origen": "autorada",
     "opciones": [
       {
-        "texto": "La prueba estática solo se aplica al código fuente",
+        "texto": "Todos los defectos están en código.",
         "correcta": false,
-        "explicacion": "No. La prueba estática puede aplicarse a CUALQUIER producto de trabajo, incluidos requisitos, diseño y documentación, no solo al código."
+        "explicacion": "Incorrecto. También existen en otros productos de trabajo."
       },
       {
-        "texto": "La prueba estática también examina artefactos de trabajo que no se ejecutan",
+        "texto": "La revisión encuentra directamente un defecto y la dinámica provoca un fallo que se analiza después.",
         "correcta": true,
-        "explicacion": "Correcto. La prueba estática no ejecuta el software y, por tanto, sirve para especificaciones, diseños y documentación (revisiones y análisis estático)."
+        "explicacion": "Correcto. La estática no necesita ejecutar el software; a partir de los fallos dinámicos se determinan defectos."
       },
       {
-        "texto": "La prueba dinámica no requiere ejecución del software",
+        "texto": "Ambas necesitan ejecutar el sistema.",
         "correcta": false,
-        "explicacion": "No. Al contrario: la prueba dinámica ejecuta el software y requiere casos de prueba con resultados esperados."
+        "explicacion": "Incorrecto. Una revisión no ejecuta el software."
       },
       {
-        "texto": "La prueba estática siempre encuentra más defectos que la dinámica",
+        "texto": "Sólo la dinámica detecta defectos.",
         "correcta": false,
-        "explicacion": "No. La cantidad depende del contexto; la estática es muy eficaz en paredes de defectos tempranos y en medición de mantenibilidad, pero no \"siempre\" más que la dinámica."
+        "explicacion": "Incorrecto. La estática los identifica directamente."
       }
-    ]
+    ],
+    "nota": "La estática no necesita ejecutar el software; a partir de los fallos dinámicos se determinan defectos."
   },
   {
     "id": "ctfl-e01-q15",
-    "enunciado": "¿Cuál es el orden correcto de las actividades del proceso de revisión según ISO/IEC 20246?",
+    "enunciado": "Según el proceso genérico del syllabus, ¿qué orden tienen las cinco actividades de revisión?",
     "facetas": {
       "capitulo": "cap3",
       "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §3.2.2, pp. 41–42; FL-3.2.2 (K2).",
     "origen": "autorada",
     "opciones": [
       {
-        "texto": "Inicio, Planificación, Revisión individual, Comunicación y análisis, Corrección",
-        "correcta": false,
-        "explicacion": "No. El inicio va después de la planificación: primero se definen alcance, criterios y roles."
-      },
-      {
-        "texto": "Planificación, Inicio, Revisión individual, Comunicación y análisis, Corrección",
+        "texto": "Planificación; inicio; revisión individual; comunicación y análisis; corrección y suministro de información.",
         "correcta": true,
-        "explicacion": "Correcto. El proceso genérico de revisión ISO/IEC 20246 es: Planificación, Inicio (kick-off), Revisión individual, Comunicación y análisis, Corrección y cierre."
+        "explicacion": "Correcto. Se define alcance, se prepara a participantes, se registran y analizan anomalías y se sigue su corrección."
       },
       {
-        "texto": "Revisión individual, Planificación, Inicio, Comunicación, Corrección",
+        "texto": "Inicio; planificación; revisión individual; comunicación y análisis; corrección y suministro de información.",
         "correcta": false,
-        "explicacion": "No. No se puede revisar individualmente antes de planificar la revisión y hacer el inicio."
+        "explicacion": "Incorrecto. La planificación precede al inicio."
       },
       {
-        "texto": "Planificación, Revisión individual, Inicio, Corrección, Comunicación",
+        "texto": "Planificación; revisión individual; inicio; comunicación y análisis; corrección y suministro de información.",
         "correcta": false,
-        "explicacion": "No. El inicio debe preceder a la revisión individual, y la comunicación/análisis debe ocurrir antes de corregir."
+        "explicacion": "Incorrecto. El inicio prepara a los revisores antes de la revisión individual."
+      },
+      {
+        "texto": "Planificación; inicio; corrección y suministro de información; revisión individual; comunicación y análisis.",
+        "correcta": false,
+        "explicacion": "Incorrecto. La corrección se sigue tras analizar anomalías."
       }
-    ]
+    ],
+    "nota": "Se define alcance, se prepara a participantes, se registran y analizan anomalías y se sigue su corrección."
   },
   {
     "id": "ctfl-e01-q16",
-    "enunciado": "¿Cuál de los siguientes es el tipo de revisión MÁS formal?",
-    "facetas": {
-      "capitulo": "cap3",
-      "nivel": "K1"
-    },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
-    "origen": "autorada",
-    "opciones": [
-      {
-        "texto": "Revisión informal",
-        "correcta": false,
-        "explicacion": "No. La revisión informal es la menos formal: sin proceso definido, no necesita reunión ni documentación."
-      },
-      {
-        "texto": "Revisión guiada (walkthrough)",
-        "correcta": false,
-        "explicacion": "No. La guiada suele dirigirla el autor para educar y generar consenso; más formal que la informal pero menos que la inspección."
-      },
-      {
-        "texto": "Revisión técnica",
-        "correcta": false,
-        "explicacion": "No. Es formal y la realiza un equipo técnico, pero la inspección es aún más formal."
-      },
-      {
-        "texto": "Inspección",
-        "correcta": true,
-        "explicacion": "Correcto. La inspección es el tipo de revisión más formal: sigue el proceso completo, con roles definidos (el autor no es revisor), métricas y datos del proceso."
-      }
-    ]
-  },
-  {
-    "id": "ctfl-e01-q17",
-    "enunciado": "En una revisión, ¿quién se asegura de que las reuniones se desarrollen de forma ordenada y eficaz?",
+    "enunciado": "Se exige seguir el proceso genérico completo y recopilar métricas para mejorar el proceso. ¿Qué tipo de revisión encaja mejor?",
     "facetas": {
       "capitulo": "cap3",
       "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §3.2.4, pp. 42–43; FL-3.2.4 (K2).",
     "origen": "autorada",
     "opciones": [
       {
-        "texto": "El autor",
+        "texto": "Revisión informal.",
         "correcta": false,
-        "explicacion": "No. El autor crea el producto de trabajo y corrige las anomalías; no dirige la reunión."
+        "explicacion": "Incorrecto. No exige proceso definido ni salida formal documentada."
       },
       {
-        "texto": "El moderador",
+        "texto": "Revisión guiada.",
+        "correcta": false,
+        "explicacion": "Incorrecto. La dirige el autor; no se exige revisión individual previa."
+      },
+      {
+        "texto": "Revisión técnica.",
+        "correcta": false,
+        "explicacion": "Incorrecto. Busca consenso y decisiones técnicas; la inspección es el tipo más formal."
+      },
+      {
+        "texto": "Inspección.",
         "correcta": true,
-        "explicacion": "Correcto. El moderador (o líder de revisión) gestiona la reunión y asegura que la revisión discurra de forma eficaz y ordenada, sin evaluar a las personas."
-      },
-      {
-        "texto": "El gestor",
-        "correcta": false,
-        "explicacion": "No. El gestor decide qué se revisa y aporta recursos; no dirige la reunión de revisión."
-      },
-      {
-        "texto": "El escriba",
-        "correcta": false,
-        "explicacion": "No. El escriba registra las anomalías y decisiones; no modera."
+        "explicacion": "Correcto. Es la más formal y sigue el proceso completo, recopilando métricas."
       }
-    ]
+    ],
+    "nota": "Es la más formal y sigue el proceso completo, recopilando métricas."
   },
   {
-    "id": "ctfl-e01-q18",
-    "enunciado": "¿Cuál de los siguientes es un factor de éxito para las revisiones?",
+    "id": "ctfl-e01-q17",
+    "enunciado": "¿Qué rol facilita las reuniones de revisión, gestiona el tiempo y fomenta un entorno seguro de participación?",
     "facetas": {
       "capitulo": "cap3",
       "nivel": "K1"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §3.2.3, p. 42; FL-3.2.3 (K1).",
     "origen": "autorada",
-    "varianteDe": "cual-de-los-siguientes-es-un-factor-de-exito-para-las-revisi",
     "opciones": [
       {
-        "texto": "Realizar revisiones de todo el documento de una sola vez",
+        "texto": "Gestor.",
         "correcta": false,
-        "explicacion": "No. Es un factor de fracaso: conviene revisar fragmentos pequeños y manejables en lugar de revisar todo de una vez."
+        "explicacion": "Incorrecto. Decide qué se revisa y aporta recursos."
       },
       {
-        "texto": "Dar a los revisores margen para repasar el material con antelación",
+        "texto": "Escriba.",
+        "correcta": false,
+        "explicacion": "Incorrecto. Recopila anomalías y registra información."
+      },
+      {
+        "texto": "Moderador o facilitador.",
         "correcta": true,
-        "explicacion": "Correcto. Dar tiempo de preparación, objetivos claros, formación, fragmentos pequeños y apoyo de la dirección son factores que favorecen el éxito de una revisión."
+        "explicacion": "Correcto. Asegura funcionamiento eficaz de las reuniones, incluida la mediación."
       },
       {
-        "texto": "Evaluar el desempeño de los participantes durante la revisión",
+        "texto": "Líder de la revisión.",
         "correcta": false,
-        "explicacion": "No. Evaluar a las personas en la revisión genera un clima de \"culpa\" y reduce la eficacia; la revisión debe centrarse en el producto de trabajo."
-      },
-      {
-        "texto": "No proporcionar formación a los participantes",
-        "correcta": false,
-        "explicacion": "No. La formación de los participantes en técnicas de revisión es un factor de éxito, no de fracaso."
+        "explicacion": "Incorrecto. Asume responsabilidad general, selecciona participantes y organiza cuándo y dónde."
       }
-    ]
+    ],
+    "nota": "Asegura funcionamiento eficaz de las reuniones, incluida la mediación."
+  },
+  {
+    "id": "ctfl-e01-q18",
+    "enunciado": "¿Cuál es un factor de éxito de las revisiones?",
+    "facetas": {
+      "capitulo": "cap3",
+      "nivel": "K1"
+    },
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §3.2.5, p. 43; FL-3.2.5 (K1).",
+    "origen": "autorada",
+    "opciones": [
+      {
+        "texto": "No definir criterios de salida medibles.",
+        "correcta": false,
+        "explicacion": "Incorrecto. Se recomiendan objetivos claros y criterios medibles."
+      },
+      {
+        "texto": "Proporcionar tiempo suficiente para prepararse.",
+        "correcta": true,
+        "explicacion": "Correcto. La preparación es un factor explícito de éxito."
+      },
+      {
+        "texto": "Evaluar el rendimiento individual como objetivo.",
+        "correcta": false,
+        "explicacion": "Incorrecto. Evaluar participantes nunca debe ser un objetivo."
+      },
+      {
+        "texto": "Evitar formar a los participantes.",
+        "correcta": false,
+        "explicacion": "Incorrecto. La formación adecuada contribuye al éxito."
+      }
+    ],
+    "nota": "La preparación es un factor explícito de éxito."
   },
   {
     "id": "ctfl-e01-q19",

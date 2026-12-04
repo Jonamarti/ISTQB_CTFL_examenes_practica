@@ -432,163 +432,168 @@
   },
   {
     "id": "ctfl-e10-q14",
-    "enunciado": "¿Cuál es un beneficio de la prueba estática sobre la dinámica?",
+    "enunciado": "Una revisión reúne a negocio y técnicos para comprobar que requisitos documentados describen necesidades reales. ¿Qué beneficio proporciona?",
     "facetas": {
       "capitulo": "cap3",
       "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §3.1.2, pp. 38–39; FL-3.1.2 (K2).",
     "origen": "autorada",
     "opciones": [
       {
-        "texto": "Puede detectar defectos en los requisitos antes de que se codifiquen",
+        "texto": "Apoya validación, comprensión compartida y confianza en el producto.",
         "correcta": true,
-        "explicacion": "Correcto. La prueba estática (revisiones, análisis) examina requisitos y diseño antes de la codificación, evitando defectos tempranos y caros."
+        "explicacion": "Correcto. La estática sirve tanto para verificación como para validación."
       },
       {
-        "texto": "Ejecuta el sistema y mide su rendimiento",
+        "texto": "Demuestra que el código aún inexistente no tiene defectos.",
         "correcta": false,
-        "explicacion": "No. La estática no ejecuta; el rendimiento es dinámico."
+        "explicacion": "Incorrecto. No permite concluirlo."
       },
       {
-        "texto": "Sustituye por completo a la prueba dinámica",
+        "texto": "Sólo verifica convenciones de nombres.",
         "correcta": false,
-        "explicacion": "No. Son complementarias; cada una encuentra defectos que la otra no."
+        "explicacion": "Incorrecto. Puede evaluar necesidades, completitud y consistencia."
       },
       {
-        "texto": "Solo puede aplicarse al código compilado",
+        "texto": "Elimina comunicación con implicados.",
         "correcta": false,
-        "explicacion": "No. Se aplica a cualquier producto de trabajo."
+        "explicacion": "Incorrecto. Mejorarla es una ventaja."
       }
-    ]
+    ],
+    "nota": "La estática sirve tanto para verificación como para validación."
   },
   {
     "id": "ctfl-e10-q15",
-    "enunciado": "¿Cuál de las siguientes actividades pertenece al proceso de revisión según ISO/IEC 20246?",
+    "enunciado": "Un documento extenso se divide para revisar una parte en cada aplicación del proceso genérico. ¿Es compatible con el syllabus?",
     "facetas": {
       "capitulo": "cap3",
       "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §3.2.2, pp. 41–42; FL-3.2.2 (K2).",
     "origen": "autorada",
     "opciones": [
       {
-        "texto": "Planificación",
+        "texto": "No, debe cubrirse todo en una reunión.",
+        "correcta": false,
+        "explicacion": "Incorrecto. Se admite revisar por partes."
+      },
+      {
+        "texto": "No, sólo puede aplicarse una vez por proyecto.",
+        "correcta": false,
+        "explicacion": "Incorrecto. Puede repetirse para completar un producto."
+      },
+      {
+        "texto": "Sí, pero sólo si se eliminan criterios de salida.",
+        "correcta": false,
+        "explicacion": "Incorrecto. No se establece esa condición."
+      },
+      {
+        "texto": "Sí, el proceso es flexible y puede invocarse varias veces para completar el producto.",
         "correcta": true,
-        "explicacion": "Correcto. Las actividades son: planificación, inicio, revisión individual, comunicación y análisis, y corrección y cierre."
-      },
-      {
-        "texto": "Codificación",
-        "correcta": false,
-        "explicacion": "No. Codificar es desarrollo."
-      },
-      {
-        "texto": "Ejecución de pruebas",
-        "correcta": false,
-        "explicacion": "No. La ejecución es dinámica, no parte de la revisión estática."
-      },
-      {
-        "texto": "Despliegue en producción",
-        "correcta": false,
-        "explicacion": "No. El despliegue es de liberación."
+        "explicacion": "Correcto. El nivel de formalidad determina las tareas necesarias."
       }
-    ]
+    ],
+    "nota": "El nivel de formalidad determina las tareas necesarias."
   },
   {
     "id": "ctfl-e10-q16",
-    "enunciado": "¿Cuál de los siguientes es un tipo de revisión formado por varios tipos y que se caracteriza por su formalidad?",
+    "enunciado": "Una revisión debe producir métricas que permitan mejorar el propio proceso y encontrar el máximo número de anomalías. ¿Qué modalidad es más adecuada?",
     "facetas": {
       "capitulo": "cap3",
       "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §3.2.4, pp. 42–43; FL-3.2.4 (K2).",
     "origen": "autorada",
     "opciones": [
       {
-        "texto": "Revisión informal",
+        "texto": "Revisión guiada.",
         "correcta": false,
-        "explicacion": "No. La informal es la de menor formalidad."
+        "explicacion": "Incorrecto. La dirige el autor y tiene diversos objetivos posibles."
       },
       {
-        "texto": "Revisión guiada (walkthrough)",
+        "texto": "Revisión técnica.",
         "correcta": false,
-        "explicacion": "No. El walkthrough es de formalidad media."
+        "explicacion": "Incorrecto. Busca consenso y decisiones técnicas; inspección es más formal."
       },
       {
-        "texto": "Inspección",
+        "texto": "Inspección.",
         "correcta": true,
-        "explicacion": "Correcto. La inspección es el tipo de revisión más formal según ISO/IEC 20246, con roles, métricas y reunión de decisión."
+        "explicacion": "Correcto. Su objetivo principal es encontrar el máximo de anomalías y recopila métricas."
       },
       {
-        "texto": "Revisión de código por pares",
+        "texto": "Revisión informal.",
         "correcta": false,
-        "explicacion": "No. La revisión por pares es un caso de revisión informal o ligera."
+        "explicacion": "Incorrecto. No exige proceso completo ni salida formal."
       }
-    ]
+    ],
+    "nota": "Su objetivo principal es encontrar el máximo de anomalías y recopila métricas."
   },
   {
     "id": "ctfl-e10-q17",
-    "enunciado": "En una revisión, ¿qué rol decide sobre la ejecución de la revisión y asigna los recursos?",
+    "enunciado": "¿Cuál de estas asignaciones de responsabilidades es correcta?",
     "facetas": {
       "capitulo": "cap3",
-      "nivel": "K2"
+      "nivel": "K1"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §3.2.3, p. 42; FL-3.2.3 (K1).",
     "origen": "autorada",
     "opciones": [
       {
-        "texto": "El gestor",
+        "texto": "Revisor: decide necesariamente las acciones correctoras de todos; líder: sólo escribe actas.",
+        "correcta": false,
+        "explicacion": "Incorrecto. Revisor examina producto y líder asume responsabilidad general."
+      },
+      {
+        "texto": "Gestor: decide qué revisar y proporciona recursos; líder: organiza la revisión y selecciona participantes.",
         "correcta": true,
-        "explicacion": "Correcto. El gestor decide qué se revisa, aporta los recursos, define quién participa y decide si se aplican las acciones correctoras."
+        "explicacion": "Correcto. Son responsabilidades distintas según el apartado 3.2.3."
       },
       {
-        "texto": "El moderador",
+        "texto": "Gestor: registra anomalías; escriba: asigna recursos.",
         "correcta": false,
-        "explicacion": "No. El moderador dirige la reunión, no asigna recursos."
+        "explicacion": "Incorrecto. Las funciones están invertidas."
       },
       {
-        "texto": "El autor",
+        "texto": "Moderador: crea y corrige el producto; autor: facilita reuniones.",
         "correcta": false,
-        "explicacion": "No. El autor corrige defectos y aclara dudas."
-      },
-      {
-        "texto": "El escribano",
-        "correcta": false,
-        "explicacion": "No. El escribano registra hallazgos, no asigna recursos."
+        "explicacion": "Incorrecto. Son responsabilidades invertidas."
       }
-    ]
+    ],
+    "nota": "Son responsabilidades distintas según el apartado 3.2.3."
   },
   {
     "id": "ctfl-e10-q18",
-    "enunciado": "¿Cuál es el propósito del análisis estático en el contexto de la prueba?",
+    "enunciado": "Una herramienta detecta una discrepancia entre número de parámetros de una interfaz y su especificación sin ejecutar software. ¿Por qué complementa a la dinámica?",
     "facetas": {
       "capitulo": "cap3",
       "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §3.1.3, pp. 39–40; FL-3.1.3 (K2).",
     "origen": "autorada",
     "opciones": [
       {
-        "texto": "Ejecutar el código para medir su cobertura",
-        "correcta": false,
-        "explicacion": "No. La cobertura se mide con herramientas de ejecución dinámica."
-      },
-      {
-        "texto": "Examinar el código y otros artefactos sin ejecutarlos para detectar defectos",
+        "texto": "Puede identificar directamente defectos de interfaz antes de que se manifiesten mediante fallos durante ejecución.",
         "correcta": true,
-        "explicacion": "Correcto. El análisis estático examina el código y otros productos sin ejecutarlos, detectando defectos de mantenibilidad, estándares y lógica."
+        "explicacion": "Correcto. La estática identifica defectos; la dinámica puede provocar fallos que se investigan."
       },
       {
-        "texto": "Simular usuarios concurrentes",
+        "texto": "Debe ejecutar obligatoriamente todos los caminos.",
         "correcta": false,
-        "explicacion": "No. Eso es prueba de carga dinámica."
+        "explicacion": "Incorrecto. No requiere ejecución del objeto."
       },
       {
-        "texto": "Probar la interfaz de usuario",
+        "texto": "Demuestra que no hay otros defectos de interfaz.",
         "correcta": false,
-        "explicacion": "No. La UI requiere interacción dinámica."
+        "explicacion": "Incorrecto. No demuestra ausencia de defectos."
+      },
+      {
+        "texto": "Sólo tiene valor si ya se observó un fallo en producción.",
+        "correcta": false,
+        "explicacion": "Incorrecto. Puede aplicarse tempranamente."
       }
-    ]
+    ],
+    "nota": "La estática identifica defectos; la dinámica puede provocar fallos que se investigan."
   },
   {
     "id": "ctfl-e10-q19",

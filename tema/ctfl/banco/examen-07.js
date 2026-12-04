@@ -428,163 +428,168 @@
   },
   {
     "id": "ctfl-e07-q14",
-    "enunciado": "¿Cuál de las siguientes es una diferencia clave entre la revisión informal y la inspección?",
+    "enunciado": "¿Qué diferencia caracteriza a una inspección frente a una revisión informal?",
     "facetas": {
       "capitulo": "cap3",
       "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §3.2.4, pp. 42–43; FL-3.2.4 (K2).",
     "origen": "autorada",
     "opciones": [
       {
-        "texto": "La inspección es menos formal que la revisión informal",
+        "texto": "La informal exige métricas y proceso completo.",
         "correcta": false,
-        "explicacion": "No. Es al revés: la inspección es la más formal; la informal es la menos formal."
+        "explicacion": "Incorrecto. Esas características corresponden a inspección."
       },
       {
-        "texto": "La revisión informal sigue un proceso definido con roles y métricas; la inspección no",
+        "texto": "La inspección debe ser dirigida por el autor.",
         "correcta": false,
-        "explicacion": "No. La inspección sí tiene proceso, roles y métricas; la informal no tiene proceso estructurado."
+        "explicacion": "Incorrecto. No se prescribe y el autor no puede revisar ni ser escriba."
       },
       {
-        "texto": "La inspección sigue un proceso riguroso con roles definidos y métricas; la informal no tiene proceso establecido",
+        "texto": "Tienen idénticos requisitos documentales.",
+        "correcta": false,
+        "explicacion": "Incorrecto. La informal no exige salida formal documentada."
+      },
+      {
+        "texto": "La inspección sigue el proceso genérico completo y recopila métricas; la informal no exige proceso definido ni salida formal documentada.",
         "correcta": true,
-        "explicacion": "Correcto. La inspección es la más formal (proceso completo, roles, métricas); la informal es ad-hoc, sin proceso establecido ni roles definidos."
-      },
-      {
-        "texto": "Ambas son exactamente iguales en formalidad",
-        "correcta": false,
-        "explicacion": "No. Hay un espectro de formalidad: informal < guiada < técnica < inspección."
+        "explicacion": "Correcto. La inspección es la más formal."
       }
-    ]
+    ],
+    "nota": "La inspección es la más formal."
   },
   {
     "id": "ctfl-e07-q15",
-    "enunciado": "En una inspección, ¿qué rol es responsable de decidir si el producto de trabajo necesita correcciones y de asignar las acciones correctoras?",
+    "enunciado": "Los revisores anotaron anomalías. El grupo discute su estado y decide propiedad, acciones requeridas y seguimiento. ¿Qué actividad es?",
     "facetas": {
       "capitulo": "cap3",
       "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §3.2.2, pp. 41–42; FL-3.2.2 (K2).",
     "origen": "autorada",
     "opciones": [
       {
-        "texto": "El moderador",
+        "texto": "Revisión individual.",
         "correcta": false,
-        "explicacion": "No. El moderador dirige la reunión, pero no decide sobre las correcciones."
+        "explicacion": "Incorrecto. Identifica y registra anomalías individualmente."
       },
       {
-        "texto": "El autor",
+        "texto": "Inicio.",
         "correcta": false,
-        "explicacion": "No. El autor implementa las correcciones, pero no decide sobre ellas."
+        "explicacion": "Incorrecto. Prepara a participantes."
       },
       {
-        "texto": "El gestor",
+        "texto": "Comunicación y análisis.",
         "correcta": true,
-        "explicacion": "Correcto. El gestor decide sobre la ejecución de la revisión, asigna recursos y determina si las acciones correctoras se aplican."
+        "explicacion": "Correcto. Se analizan anomalías y se toman decisiones sobre seguimiento."
       },
       {
-        "texto": "El escriba",
+        "texto": "Planificación.",
         "correcta": false,
-        "explicacion": "No. El escriba registra los hallazgos, pero no decide sobre correcciones."
+        "explicacion": "Incorrecto. Define alcance y esfuerzo."
       }
-    ]
+    ],
+    "nota": "Se analizan anomalías y se toman decisiones sobre seguimiento."
   },
   {
     "id": "ctfl-e07-q16",
-    "enunciado": "¿Cuál de los siguientes es un factor de FRACASO para las revisiones?",
+    "enunciado": "¿Cuál de estas prácticas contradice los factores de éxito de las revisiones?",
     "facetas": {
       "capitulo": "cap3",
       "nivel": "K1"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §3.2.5, p. 43; FL-3.2.5 (K1).",
     "origen": "autorada",
     "opciones": [
       {
-        "texto": "Dar tiempo suficiente de preparación a los participantes",
+        "texto": "Definir criterios de salida medibles.",
         "correcta": false,
-        "explicacion": "No. Dar tiempo de preparación es un factor de éxito."
+        "explicacion": "Incorrecto. Es factor de éxito."
       },
       {
-        "texto": "Revisar fragmentos pequeños del producto de trabajo",
-        "correcta": false,
-        "explicacion": "No. Los fragmentos pequeños son un factor de éxito."
-      },
-      {
-        "texto": "Evaluar el desempeño de los participantes durante la revisión",
+        "texto": "Usar la revisión para evaluar el desempeño de los participantes.",
         "correcta": true,
-        "explicacion": "Correcto. Evaluar a las personas en la revisión genera un clima negativo y reduce la eficacia; la revisión debe centrarse en el producto, no en las personas."
+        "explicacion": "Correcto. Evaluar participantes nunca debe ser objetivo."
       },
       {
-        "texto": "Definir objetivos y criterios de salida claros",
+        "texto": "Proporcionar formación adecuada.",
         "correcta": false,
-        "explicacion": "No. Los objetivos claros son un factor de éxito."
+        "explicacion": "Incorrecto. Es factor de éxito."
+      },
+      {
+        "texto": "Dar tiempo de preparación.",
+        "correcta": false,
+        "explicacion": "Incorrecto. Es factor de éxito."
       }
-    ]
+    ],
+    "nota": "Evaluar participantes nunca debe ser objetivo."
   },
   {
     "id": "ctfl-e07-q17",
-    "enunciado": "¿Qué tipo de prueba estática se aplica al código fuente para detectar violaciones de estándares de codificación sin ejecutarlo?",
+    "enunciado": "¿Cuál es un ejemplo de producto estructurado que puede someterse a análisis estático con herramientas?",
     "facetas": {
       "capitulo": "cap3",
-      "nivel": "K2"
+      "nivel": "K1"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §3.1.1, p. 38; FL-3.1.1 (K1).",
     "origen": "autorada",
     "opciones": [
       {
-        "texto": "Prueba de humo",
-        "correcta": false,
-        "explicacion": "No. La de humo es una prueba dinámica rápida."
-      },
-      {
-        "texto": "Análisis estático",
+        "texto": "Código fuente con sintaxis formal.",
         "correcta": true,
-        "explicacion": "Correcto. El análisis estático examina el código sin ejecutarlo, detectando violaciones de estándares, código muerto, complejidad cicломática y otros problemas."
+        "explicacion": "Correcto. Una estructura comprobable permite el análisis estático."
       },
       {
-        "texto": "Prueba de regresión",
+        "texto": "Un comportamiento en ejecución no registrado.",
         "correcta": false,
-        "explicacion": "No. La regresión es una prueba dinámica que re-ejecuta pruebas existentes."
+        "explicacion": "Incorrecto. No constituye un producto estructurado disponible para analizar."
       },
       {
-        "texto": "Prueba de aceptación",
+        "texto": "Un ejecutable ilegible cuyo análisis está prohibido.",
         "correcta": false,
-        "explicacion": "No. La aceptación es una prueba dinámica que valida necesidades del usuario."
+        "explicacion": "Incorrecto. Es un ejemplo no adecuado."
+      },
+      {
+        "texto": "Un tiempo de respuesta futuro aún no medido.",
+        "correcta": false,
+        "explicacion": "Incorrecto. Todavía no existe como dato."
       }
-    ]
+    ],
+    "nota": "Una estructura comprobable permite el análisis estático."
   },
   {
     "id": "ctfl-e07-q18",
-    "enunciado": "¿Cuál de los siguientes es un beneficio de detectar defectos en etapas tempranas del ciclo de vida?",
+    "enunciado": "Una organización empieza a revisar especificaciones y código antes de ejecutar. ¿Qué efecto económico describe el syllabus como habitual, no garantizado?",
     "facetas": {
       "capitulo": "cap3",
       "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §3.1.2, pp. 38–39; FL-3.1.2 (K2).",
     "origen": "autorada",
     "opciones": [
       {
-        "texto": "Aumenta el coste total del proyecto",
+        "texto": "Las revisiones no cuestan recursos.",
         "correcta": false,
-        "explicacion": "No. Detectar temprano reduce el coste, no lo aumenta."
+        "explicacion": "Incorrecto. Requieren tiempo y esfuerzo."
       },
       {
-        "texto": "Reduce el coste de corrección porque los defectos se encuentran antes de que se propaguen",
+        "texto": "El coste disminuye en un porcentaje fijo.",
+        "correcta": false,
+        "explicacion": "Incorrecto. No se establece porcentaje universal."
+      },
+      {
+        "texto": "La prueba dinámica deja de ser necesaria.",
+        "correcta": false,
+        "explicacion": "Incorrecto. Ambas se complementan."
+      },
+      {
+        "texto": "Aunque revisar cuesta, el coste total puede ser menor por reducir correcciones tardías.",
         "correcta": true,
-        "explicacion": "Correcto. Corregir un defecto en requisitos o diseño es mucho más barato que corregirlo en código compilado o en producción."
-      },
-      {
-        "texto": "Elimina la necesidad de probar más adelante",
-        "correcta": false,
-        "explicacion": "No. La detección temprana reduce el coste, pero no elimina la necesidad de pruebas posteriores."
-      },
-      {
-        "texto": "Garantiza que no habrá defectos en producción",
-        "correcta": false,
-        "explicacion": "No. Reducir el coste no elimina el riesgo de defectos en producción."
+        "explicacion": "Correcto. La detección temprana puede reducir retrabajo."
       }
-    ]
+    ],
+    "nota": "La detección temprana puede reducir retrabajo."
   },
   {
     "id": "ctfl-e07-q19",

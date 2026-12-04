@@ -431,163 +431,168 @@
   },
   {
     "id": "ctfl-e02-q14",
-    "enunciado": "¿Cuál de los siguientes defectos es MÁS fácil de encontrar mediante prueba estática que mediante prueba dinámica?",
+    "enunciado": "¿Qué defecto suele ser más fácil o económico de encontrar mediante prueba estática?",
     "facetas": {
       "capitulo": "cap3",
       "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §3.1.3, pp. 39–40; FL-3.1.3 (K2).",
     "origen": "autorada",
     "opciones": [
       {
-        "texto": "Defectos de rendimiento",
-        "correcta": false,
-        "explicacion": "No. Los defectos de rendimiento requieren ejecución y medición (prueba dinámica no funcional)."
-      },
-      {
-        "texto": "Defectos de usabilidad",
-        "correcta": false,
-        "explicacion": "No. La usabilidad se evalúa interactuando con el sistema (dinámica); la estática no lo captura."
-      },
-      {
-        "texto": "Desviaciones de los estándares de codificación",
+        "texto": "Incumplimiento de convenciones de nombres del código.",
         "correcta": true,
-        "explicacion": "Correcto. Las desviaciones de estándares de codificación se detectan sin ejecutar el código, mediante análisis estático y revisiones."
+        "explicacion": "Correcto. Las desviaciones de estándares son un ejemplo del syllabus."
       },
       {
-        "texto": "Defectos de seguridad en tiempo de ejecución",
+        "texto": "Tiempo de respuesta que excede el límite bajo carga.",
         "correcta": false,
-        "explicacion": "No. Los defectos de seguridad que se manifiestan en ejecución requieren prueba dinámica."
+        "explicacion": "Incorrecto. Medir tiempo real requiere ejecutar."
+      },
+      {
+        "texto": "Consumo real de recursos excesivo durante un pico de tráfico.",
+        "correcta": false,
+        "explicacion": "Incorrecto. Depende de la ejecución."
+      },
+      {
+        "texto": "Latencia observada superior al límite en una petición real.",
+        "correcta": false,
+        "explicacion": "Incorrecto. Requiere observar la ejecución."
       }
-    ]
+    ],
+    "nota": "Las desviaciones de estándares son un ejemplo del syllabus."
   },
   {
     "id": "ctfl-e02-q15",
-    "enunciado": "¿Qué actividades incluye el proceso de revisión según ISO/IEC 20246?",
+    "enunciado": "El alcance y plazo ya están definidos. Se comprueba que todos tienen acceso al producto y entienden su rol. ¿Qué actividad se realiza?",
     "facetas": {
       "capitulo": "cap3",
       "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §3.2.2, pp. 41–42; FL-3.2.2 (K2).",
     "origen": "autorada",
     "opciones": [
       {
-        "texto": "Codificación, prueba, despliegue",
+        "texto": "Planificación.",
         "correcta": false,
-        "explicacion": "No. Codificación, prueba y despliegue son actividades de desarrollo/cierre, no del proceso de revisión."
+        "explicacion": "Incorrecto. Define alcance, esfuerzo y plazos."
       },
       {
-        "texto": "Planificación, inicio, revisión individual, comunicación y análisis, corrección",
+        "texto": "Comunicación y análisis.",
+        "correcta": false,
+        "explicacion": "Incorrecto. Analiza anomalías identificadas."
+      },
+      {
+        "texto": "Corrección y suministro de información.",
+        "correcta": false,
+        "explicacion": "Incorrecto. Sigue correcciones e informa resultados."
+      },
+      {
+        "texto": "Inicio de la revisión.",
         "correcta": true,
-        "explicacion": "Correcto. El proceso genérico de revisión ISO/IEC 20246 consta de: planificación, inicio, revisión individual, comunicación y análisis, y corrección y cierre."
-      },
-      {
-        "texto": "Requisitos, diseño, implementación, verificación",
-        "correcta": false,
-        "explicacion": "No. Esas son fases del desarrollo de software, no actividades del proceso de revisión."
-      },
-      {
-        "texto": "Análisis, diseño, ejecución, cierre",
-        "correcta": false,
-        "explicacion": "No. Mezcla actividades del proceso de prueba con otras; la secuencia correcta de revisión es la que indica la opción b."
+        "explicacion": "Correcto. Prepara a participantes y asegura que dispongan de lo necesario."
       }
-    ]
+    ],
+    "nota": "Prepara a participantes y asegura que dispongan de lo necesario."
   },
   {
     "id": "ctfl-e02-q16",
-    "enunciado": "¿Qué rol en una revisión es responsable de decidir qué se va a revisar y de proporcionar recursos?",
-    "facetas": {
-      "capitulo": "cap3",
-      "nivel": "K2"
-    },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
-    "origen": "autorada",
-    "opciones": [
-      {
-        "texto": "El moderador",
-        "correcta": false,
-        "explicacion": "No. El moderador lidera y facilita la reunión de revisión, pero no decide el alcance ni aporta recursos."
-      },
-      {
-        "texto": "El gestor",
-        "correcta": true,
-        "explicacion": "Correcto. El gestor decide qué se revisa, asigna recursos y decide si las acciones correctoras se aplican."
-      },
-      {
-        "texto": "El revisor",
-        "correcta": false,
-        "explicacion": "No. El revisor examina el producto de trabajo e identifica anomalías; no decide el alcance."
-      },
-      {
-        "texto": "El escriba",
-        "correcta": false,
-        "explicacion": "No. El escriba registra información y anomalías durante la revisión; no decide ni asigna recursos."
-      }
-    ]
-  },
-  {
-    "id": "ctfl-e02-q17",
-    "enunciado": "¿Qué tipo de revisión es dirigida por el autor y tiene como objetivo educar a los revisores y obtener consenso?",
-    "facetas": {
-      "capitulo": "cap3",
-      "nivel": "K2"
-    },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
-    "origen": "autorada",
-    "opciones": [
-      {
-        "texto": "Revisión informal",
-        "correcta": false,
-        "explicacion": "No. La informal no tiene proceso definido ni roles; no educa formalmente."
-      },
-      {
-        "texto": "Revisión guiada (walkthrough)",
-        "correcta": true,
-        "explicacion": "Correcto. En el walkthrough el autor guía a los participantes por el producto de trabajo para educarlos, generar ideas y alcanzar consenso."
-      },
-      {
-        "texto": "Revisión técnica",
-        "correcta": false,
-        "explicacion": "No. La revisión técnica la lidera un moderador y la realizan expertos para tomar decisiones técnicas; el objetivo no es educar."
-      },
-      {
-        "texto": "Inspección",
-        "correcta": false,
-        "explicacion": "No. La inspección es la más formal, con métricas y reglas estrictas; su objetivo es detectar defectos, no educar."
-      }
-    ]
-  },
-  {
-    "id": "ctfl-e02-q18",
-    "enunciado": "En una inspección, ¿quién NO puede actuar como revisor?",
+    "enunciado": "¿Qué rol decide qué se revisa y aporta personal y tiempo?",
     "facetas": {
       "capitulo": "cap3",
       "nivel": "K1"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §3.2.3, p. 42; FL-3.2.3 (K1).",
     "origen": "autorada",
     "opciones": [
       {
-        "texto": "El moderador",
+        "texto": "Moderador.",
         "correcta": false,
-        "explicacion": "Correcta, pero no es la respuesta: el moderador SÍ puede (y suele) actuar como revisor en una inspección."
+        "explicacion": "Incorrecto. Facilita reuniones."
       },
       {
-        "texto": "El autor",
+        "texto": "Revisor.",
+        "correcta": false,
+        "explicacion": "Incorrecto. Examina el producto e identifica anomalías."
+      },
+      {
+        "texto": "Gestor.",
         "correcta": true,
-        "explicacion": "Correcto. En una inspección el autor NO puede actuar como revisor ni (normalmente) como escriba, para mantener la objetividad. El autor solo aclara dudas y corrige."
+        "explicacion": "Correcto. Decide el objeto y proporciona recursos."
       },
       {
-        "texto": "El escriba",
+        "texto": "Líder de la revisión.",
         "correcta": false,
-        "explicacion": "Correcta, pero no es la respuesta: el escriba puede actuar también como revisor."
-      },
-      {
-        "texto": "El gestor",
-        "correcta": false,
-        "explicacion": "Correcta, pero no es la respuesta: el gestor podría participar como revisor si no decidió el alcance de esa revisión."
+        "explicacion": "Incorrecto. Organiza participantes, momento y lugar."
       }
-    ]
+    ],
+    "nota": "Decide el objeto y proporciona recursos."
+  },
+  {
+    "id": "ctfl-e02-q17",
+    "enunciado": "El autor dirige una revisión para explicar un diseño y detectar anomalías. La revisión individual previa es opcional. ¿Qué tipo encaja?",
+    "facetas": {
+      "capitulo": "cap3",
+      "nivel": "K2"
+    },
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §3.2.4, pp. 42–43; FL-3.2.4 (K2).",
+    "origen": "autorada",
+    "opciones": [
+      {
+        "texto": "Prueba dinámica de sistema.",
+        "correcta": false,
+        "explicacion": "Incorrecto. Requiere ejecutar software y no es una revisión."
+      },
+      {
+        "texto": "Revisión guiada (walkthrough).",
+        "correcta": true,
+        "explicacion": "Correcto. La dirige el autor y la revisión individual previa no es obligatoria."
+      },
+      {
+        "texto": "Revisión técnica.",
+        "correcta": false,
+        "explicacion": "Incorrecto. La dirige un moderador y participan revisores cualificados."
+      },
+      {
+        "texto": "Inspección.",
+        "correcta": false,
+        "explicacion": "Incorrecto. Sigue el proceso genérico completo."
+      }
+    ],
+    "nota": "La dirige el autor y la revisión individual previa no es obligatoria."
+  },
+  {
+    "id": "ctfl-e02-q18",
+    "enunciado": "¿Qué restricción sobre el autor establece expresamente el syllabus para las inspecciones?",
+    "facetas": {
+      "capitulo": "cap3",
+      "nivel": "K2"
+    },
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §3.2.4, pp. 42–43; FL-3.2.4 (K2).",
+    "origen": "autorada",
+    "opciones": [
+      {
+        "texto": "No puede actuar como revisor ni como escriba.",
+        "correcta": true,
+        "explicacion": "Correcto. La restricción incluye ambos roles."
+      },
+      {
+        "texto": "Debe ser el único revisor.",
+        "correcta": false,
+        "explicacion": "Incorrecto. El autor no puede revisar en una inspección."
+      },
+      {
+        "texto": "Puede actuar como escriba si no revisa.",
+        "correcta": false,
+        "explicacion": "Incorrecto. El papel de escriba también está excluido."
+      },
+      {
+        "texto": "No puede corregir el producto tras la inspección.",
+        "correcta": false,
+        "explicacion": "Incorrecto. Crear y corregir el producto corresponde al autor."
+      }
+    ],
+    "nota": "La restricción incluye ambos roles."
   },
   {
     "id": "ctfl-e02-q19",
