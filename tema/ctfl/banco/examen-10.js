@@ -615,100 +615,100 @@
   },
   {
     "id": "ctfl-e10-q20",
-    "enunciado": "Un sistema de sensores acepta lecturas de -50 a 50 inclusive. Aplicando partición de equivalencia, ¿cuál es el conjunto MÍNIMO de valores de prueba?",
+    "enunciado": "Un campo de lecturas de un sensor recibe cualquier número entero como entrada, sin límites adicionales. El sistema distingue tres resultados: menor que -50, válido de -50 a 50 inclusive y mayor que 50. ¿Cuál es el conjunto mínimo que consigue el 100 % de cobertura con particiones de equivalencia?",
     "facetas": {
       "capitulo": "cap4",
       "nivel": "K3"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §4.2.1, p. 47; FL-4.2.1 (K3).",
     "origen": "autorada",
-    "nota": "Particiones: <-50→-51, -50 a 50→-50 y 50, >50→51",
+    "nota": "PE: -51, 0, 51; un representante por cada una de las tres particiones.",
     "opciones": [
-      {
-        "texto": "-50, 0, 50",
-        "correcta": false,
-        "explicacion": "No. El 0 es redundante si la partición válida se representa con sus límites."
-      },
-      {
-        "texto": "-51, -50, 0, 50, 51",
-        "correcta": false,
-        "explicacion": "No. El 0 es de más en el conjunto mínimo."
-      },
       {
         "texto": "-50, 50",
         "correcta": false,
-        "explicacion": "No. Cubre la válida pero omite las inválidas."
+        "explicacion": "Incorrecto. Ambos valores pertenecen a la partición válida; faltan las dos particiones inválidas."
+      },
+      {
+        "texto": "-51, 0, 51",
+        "correcta": true,
+        "explicacion": "Correcto. Las tres particiones están representadas por -51, 0 y 51, respectivamente. Basta un representante por partición; tres valores son necesarios y suficientes."
       },
       {
         "texto": "-51, -50, 50, 51",
-        "correcta": true,
-        "explicacion": "Correcto. Partición de equivalencia: inválida inferior (-51), válida con sus límites (-50 y 50) e inválida superior (51)."
+        "correcta": false,
+        "explicacion": "Incorrecto. Cubre las tres particiones, pero usa 4 valores; no es mínimo. Este conjunto corresponde al AVF-2 para el dominio indicado."
+      },
+      {
+        "texto": "-51, 0",
+        "correcta": false,
+        "explicacion": "Incorrecto. Cubre la partición inferior y la válida, pero no la partición superior."
       }
     ]
   },
   {
     "id": "ctfl-e10-q21",
-    "enunciado": "Para el rango de sensores (-50 a 50), aplicando AVF de 2 valores, ¿cuáles son los valores a probar?",
+    "enunciado": "Un campo de lecturas de un sensor recibe cualquier número entero como entrada, sin límites adicionales. El sistema distingue tres resultados: menor que -50, válido de -50 a 50 inclusive y mayor que 50. ¿Cuál es el conjunto mínimo que consigue el 100 % de cobertura con análisis del valor frontera de 2 valores (AVF-2)?",
     "facetas": {
       "capitulo": "cap4",
       "nivel": "K3"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §4.2.2, p. 48; FL-4.2.2 (K3). Contraste: modelo B, Answers v1.6, pregunta 21, p. 25.",
     "origen": "autorada",
-    "nota": "AVF 2 valores: -51,-50 y 50,51",
+    "nota": "AVF-2: -51, -50, 50, 51; todos los valores frontera.",
     "opciones": [
+      {
+        "texto": "-51, 0, 51",
+        "correcta": false,
+        "explicacion": "Incorrecto. Un representante por partición basta para PE, pero no cubre los valores frontera -50, 50."
+      },
+      {
+        "texto": "-51, -50, 0, 50, 51",
+        "correcta": false,
+        "explicacion": "Incorrecto. Cubre todas las fronteras, pero 0 es un valor interior innecesario; no es un conjunto mínimo."
+      },
       {
         "texto": "-51, -50, 50, 51",
         "correcta": true,
-        "explicacion": "Correcto. AVF de 2 valores: justo fuera y límite de cada frontera: (-51,-50) y (50,51)."
+        "explicacion": "Correcto. Los valores frontera de las tres particiones son -51, -50, 50, 51. El AVF-2 cubre todos esos elementos sin repetirlos."
       },
       {
         "texto": "-50, -49, 49, 50",
         "correcta": false,
-        "explicacion": "No. Son valores interiores; faltan los exteriores (-51 y 51)."
-      },
-      {
-        "texto": "-51, -50, -49, 49, 50, 51",
-        "correcta": false,
-        "explicacion": "No. Ese es el AVF de 3 valores."
-      },
-      {
-        "texto": "-50, 50, 51",
-        "correcta": false,
-        "explicacion": "No. Falta el -51, el vecino exterior de la frontera inferior."
+        "explicacion": "Incorrecto. Faltan valores frontera del dominio: -51, 51."
       }
     ]
   },
   {
     "id": "ctfl-e10-q22",
-    "enunciado": "Para el rango -50 a 50, aplicando AVF de 3 valores, ¿cuál es el conjunto MÍNIMO?",
+    "enunciado": "Un campo de lecturas de un sensor recibe cualquier número entero como entrada, sin límites adicionales. El sistema distingue tres resultados: menor que -50, válido de -50 a 50 inclusive y mayor que 50. ¿Cuál es el conjunto mínimo que consigue el 100 % de cobertura con análisis del valor frontera de 3 valores (AVF-3)?",
     "facetas": {
       "capitulo": "cap4",
       "nivel": "K3"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §4.2.2, p. 48; FL-4.2.2 (K3). Contraste: modelo B, Answers v1.6, pregunta 21, p. 25.",
     "origen": "autorada",
-    "nota": "AVF 3 valores: -51,-50,-49 y 49,50,51",
+    "nota": "AVF-3: -52, -51, -50, -49, 49, 50, 51, 52; valores frontera y sus vecinos dentro del dominio.",
     "opciones": [
+      {
+        "texto": "-51, -50, -49, 49, 50, 51",
+        "correcta": false,
+        "explicacion": "Incorrecto. Se han tomado vecinos de los dos límites válidos, pero faltan estos elementos de cobertura: -52, 52."
+      },
       {
         "texto": "-51, -50, 50, 51",
         "correcta": false,
-        "explicacion": "No. Ese es el AVF de 2 valores; le faltan -49 y 49."
+        "explicacion": "Incorrecto. Sólo cubre el AVF-2; faltan los vecinos -52, -49, 49, 52."
       },
       {
         "texto": "-50, -49, 49, 50",
         "correcta": false,
-        "explicacion": "No. Le faltan los exteriores (-51 y 51)."
+        "explicacion": "Incorrecto. Sólo usa valores de la partición válida; faltan -52, -51, 51, 52."
       },
       {
-        "texto": "-52, -51, -50, 50, 51, 52",
-        "correcta": false,
-        "explicacion": "No. Los extremos -52 y 52 están fuera del rango inmediato de las fronteras."
-      },
-      {
-        "texto": "-51, -50, -49, 49, 50, 51",
+        "texto": "-52, -51, -50, -49, 49, 50, 51, 52",
         "correcta": true,
-        "explicacion": "Correcto. AVF de 3 valores: límite-1, límite y límite+1 por frontera: (-51,-50,-49) y (49,50,51)."
+        "explicacion": "Correcto. Los valores frontera son -51, -50, 50, 51. Para cada uno se incluyen también sus vecinos inmediatos que pertenezcan al dominio; la unión sin duplicados es -52, -51, -50, -49, 49, 50, 51, 52."
       }
     ]
   },

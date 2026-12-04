@@ -614,101 +614,102 @@
   },
   {
     "id": "ctfl-e05-q20",
-    "enunciado": "Un sistema acepta edades de 18 a 65 inclusive. Aplicando partición de equivalencia, ¿cuál es el conjunto MÍNIMO de valores que cubre las tres particiones?",
+    "enunciado": "Un campo de puntuación recibe entradas enteras de 0 a 100 inclusive. El sistema distingue tres resultados: menor que 18, válido de 18 a 65 inclusive y mayor que 65. No recibe entradas fuera de 0 a 100. ¿Cuál es el conjunto mínimo que consigue el 100 % de cobertura con particiones de equivalencia?",
     "facetas": {
       "capitulo": "cap4",
       "nivel": "K3"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §4.2.1, p. 47; FL-4.2.1 (K3).",
     "origen": "autorada",
-    "nota": "Particiones: <18→17, 18-65→18 y 65, >65→66 ⇒ 17, 18, 65, 66",
+    "nota": "PE: 17, 41, 66; un representante por cada una de las tres particiones.",
     "opciones": [
       {
-        "texto": "17, 18, 19, 64, 65, 66",
-        "correcta": false,
-        "explicacion": "No. Son los valores del AVF de 3 valores; para partición de equivalencia basta con un representante por partición."
+        "texto": "17, 41, 66",
+        "correcta": true,
+        "explicacion": "Correcto. Las tres particiones están representadas por 17, 41 y 66, respectivamente. Basta un representante por partición; tres valores son necesarios y suficientes."
       },
       {
         "texto": "18, 65",
         "correcta": false,
-        "explicacion": "No. Solo cubre la partición válida y omitiría las particiones inválidas <18 y >65."
+        "explicacion": "Incorrecto. Ambos valores pertenecen a la partición válida; faltan las dos particiones inválidas."
       },
       {
-        "texto": "17, 18, 65, 66",
-        "correcta": true,
-        "explicacion": "Correcto. Un valor por partición: inválida inferior (17), válida con sus límites (18 y 65) e inválida superior (66)."
-      },
-      {
-        "texto": "17, 18",
+        "texto": "0, 17, 18, 65, 66, 100",
         "correcta": false,
-        "explicacion": "No. Cubre la inválida inferior y el límite inferior, pero omite la partición inválida superior (>65)."
+        "explicacion": "Incorrecto. Cubre las tres particiones, pero usa 6 valores; no es mínimo. Este conjunto corresponde al AVF-2 para el dominio indicado."
+      },
+      {
+        "texto": "17, 41",
+        "correcta": false,
+        "explicacion": "Incorrecto. Cubre la partición inferior y la válida, pero no la partición superior."
       }
     ]
   },
   {
     "id": "ctfl-e05-q21",
-    "enunciado": "Para el mismo rango de edades (18-65) y aplicando análisis del valor frontera de 2 valores, ¿qué valores se deben probar?",
+    "enunciado": "Un campo de puntuación recibe entradas enteras de 0 a 100 inclusive. El sistema distingue tres resultados: menor que 18, válido de 18 a 65 inclusive y mayor que 65. No recibe entradas fuera de 0 a 100. ¿Cuál es el conjunto mínimo que consigue el 100 % de cobertura con análisis del valor frontera de 2 valores (AVF-2)?",
     "facetas": {
       "capitulo": "cap4",
       "nivel": "K3"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §4.2.2, p. 48; FL-4.2.2 (K3). Contraste: modelo B, Answers v1.6, pregunta 21, p. 25.",
     "origen": "autorada",
-    "nota": "AVF 2 valores: 17,18 y 65,66",
+    "nota": "AVF-2: 0, 17, 18, 65, 66, 100; todos los valores frontera.",
     "opciones": [
       {
-        "texto": "18, 19, 64, 65",
+        "texto": "17, 41, 66",
         "correcta": false,
-        "explicacion": "No. Son valores interiores y exteriores mal combinados; faltan los inmediatamente exteriores 17 y 66."
+        "explicacion": "Incorrecto. Un representante por partición basta para PE, pero no cubre los valores frontera 0, 18, 65, 100."
       },
       {
-        "texto": "17, 18, 19, 64, 65, 66",
-        "correcta": false,
-        "explicacion": "No. Eso corresponde al AVF de 3 valores."
+        "texto": "0, 17, 18, 65, 66, 100",
+        "correcta": true,
+        "explicacion": "Correcto. Los valores frontera de las tres particiones son 0, 17, 18, 65, 66, 100. El AVF-2 cubre todos esos elementos sin repetirlos."
       },
       {
-        "texto": "17, 18, 65",
+        "texto": "0, 17, 18, 41, 65, 66, 100",
         "correcta": false,
-        "explicacion": "No. Falta el 66, el vecino exterior de la frontera superior."
+        "explicacion": "Incorrecto. Cubre todas las fronteras, pero 41 es un valor interior innecesario; no es un conjunto mínimo."
       },
       {
         "texto": "17, 18, 65, 66",
-        "correcta": true,
-        "explicacion": "Correcto. AVF de 2 valores combina justo fuera y límite de cada frontera: (17,18) y (65,66)."
+        "correcta": false,
+        "explicacion": "Incorrecto. Faltan valores frontera del dominio: 0, 100."
       }
     ]
   },
   {
     "id": "ctfl-e05-q22",
-    "enunciado": "¿En qué se diferencia el AVF de 3 valores, respecto al de 2 valores, para una misma frontera?",
+    "enunciado": "Un campo de puntuación recibe entradas enteras de 0 a 100 inclusive. El sistema distingue tres resultados: menor que 18, válido de 18 a 65 inclusive y mayor que 65. No recibe entradas fuera de 0 a 100. ¿Cuál es el conjunto mínimo que consigue el 100 % de cobertura con análisis del valor frontera de 3 valores (AVF-3)?",
     "facetas": {
       "capitulo": "cap4",
       "nivel": "K3"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §4.2.2, p. 48; FL-4.2.2 (K3). Contraste: modelo B, Answers v1.6, pregunta 21, p. 25.",
     "origen": "autorada",
     "opciones": [
       {
-        "texto": "Añade el primer valor interior a cada lado del límite",
+        "texto": "17, 18, 19, 64, 65, 66",
+        "correcta": false,
+        "explicacion": "Incorrecto. Se han tomado vecinos de los dos límites válidos, pero faltan estos elementos de cobertura: 0, 1, 16, 67, 99, 100."
+      },
+      {
+        "texto": "0, 17, 18, 65, 66, 100",
+        "correcta": false,
+        "explicacion": "Incorrecto. Sólo cubre el AVF-2; faltan los vecinos 1, 16, 19, 64, 67, 99."
+      },
+      {
+        "texto": "0, 1, 16, 17, 18, 19, 64, 65, 66, 67, 99, 100",
         "correcta": true,
-        "explicacion": "Correcto. El AVF de 3 valores prueba límite-1, límite y límite+1; el de 2 valores solo límite y límite+1 (o límite-1)."
+        "explicacion": "Correcto. Los valores frontera son 0, 17, 18, 65, 66, 100. Para cada uno se incluyen también sus vecinos inmediatos que pertenezcan al dominio; la unión sin duplicados es 0, 1, 16, 17, 18, 19, 64, 65, 66, 67, 99, 100."
       },
       {
-        "texto": "Usa únicamente valores válidos",
+        "texto": "18, 19, 64, 65",
         "correcta": false,
-        "explicacion": "No. En ambos se incluyen valores de las particiones inválidas adyacentes."
-      },
-      {
-        "texto": "Elimina los valores exteriores a los límites",
-        "correcta": false,
-        "explicacion": "No. Los valores exteriores siguen presentes; se añade el vecino interior."
-      },
-      {
-        "texto": "Triplica el número de particiones",
-        "correcta": false,
-        "explicacion": "No. No cambia las particiones; solo añade un valor a cada frontera."
+        "explicacion": "Incorrecto. Sólo usa valores de la partición válida; faltan 0, 1, 16, 17, 66, 67, 99, 100."
       }
-    ]
+    ],
+    "nota": "AVF-3: 0, 1, 16, 17, 18, 19, 64, 65, 66, 67, 99, 100; valores frontera y sus vecinos dentro del dominio."
   },
   {
     "id": "ctfl-e05-q23",

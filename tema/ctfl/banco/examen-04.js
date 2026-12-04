@@ -615,100 +615,100 @@
   },
   {
     "id": "ctfl-e04-q20",
-    "enunciado": "Un sistema acepta un código de descuento con valores de 10 a 50 inclusive. Aplicando partición de equivalencia, ¿cuál es el conjunto MÍNIMO de valores de prueba?",
+    "enunciado": "Un campo de código de descuento recibe cualquier número entero como entrada, sin límites adicionales. El sistema distingue tres resultados: menor que 10, válido de 10 a 50 inclusive y mayor que 50. ¿Cuál es el conjunto mínimo que consigue el 100 % de cobertura con particiones de equivalencia?",
     "facetas": {
       "capitulo": "cap4",
       "nivel": "K3"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §4.2.1, p. 47; FL-4.2.1 (K3).",
     "origen": "autorada",
-    "nota": "Particiones: <10→9, 10-50→10 y 50, >50→51",
+    "nota": "PE: 9, 30, 51; un representante por cada una de las tres particiones.",
     "opciones": [
-      {
-        "texto": "9, 10, 50, 51",
-        "correcta": true,
-        "explicacion": "Correcto. Partición de equivalencia: inválida inferior (9), válida representada por sus límites (10 y 50) e inválida superior (51)."
-      },
-      {
-        "texto": "9, 10, 51",
-        "correcta": false,
-        "explicacion": "No. Omite el límite superior 50 de la partición válida; el conjunto mínimo con ambos límites es 9, 10, 50, 51."
-      },
       {
         "texto": "10, 50",
         "correcta": false,
-        "explicacion": "No. Cubre la partición válida pero omite las inválidas."
+        "explicacion": "Incorrecto. Ambos valores pertenecen a la partición válida; faltan las dos particiones inválidas."
       },
       {
-        "texto": "9, 10, 25, 50, 51",
+        "texto": "9, 10, 50, 51",
         "correcta": false,
-        "explicacion": "No. El 25 es redundante en el conjunto mínimo."
+        "explicacion": "Incorrecto. Cubre las tres particiones, pero usa 4 valores; no es mínimo. Este conjunto corresponde al AVF-2 para el dominio indicado."
+      },
+      {
+        "texto": "9, 30",
+        "correcta": false,
+        "explicacion": "Incorrecto. Cubre la partición inferior y la válida, pero no la partición superior."
+      },
+      {
+        "texto": "9, 30, 51",
+        "correcta": true,
+        "explicacion": "Correcto. Las tres particiones están representadas por 9, 30 y 51, respectivamente. Basta un representante por partición; tres valores son necesarios y suficientes."
       }
     ]
   },
   {
     "id": "ctfl-e04-q21",
-    "enunciado": "Para el mismo rango de descuento (10-50), aplicando análisis del valor frontera de 2 valores, ¿cuáles son los valores a probar?",
+    "enunciado": "Un campo de código de descuento recibe cualquier número entero como entrada, sin límites adicionales. El sistema distingue tres resultados: menor que 10, válido de 10 a 50 inclusive y mayor que 50. ¿Cuál es el conjunto mínimo que consigue el 100 % de cobertura con análisis del valor frontera de 2 valores (AVF-2)?",
     "facetas": {
       "capitulo": "cap4",
       "nivel": "K3"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §4.2.2, p. 48; FL-4.2.2 (K3). Contraste: modelo B, Answers v1.6, pregunta 21, p. 25.",
     "origen": "autorada",
-    "nota": "AVF 2 valores: 9,10 y 50,51",
+    "nota": "AVF-2: 9, 10, 50, 51; todos los valores frontera.",
     "opciones": [
-      {
-        "texto": "9, 10, 51",
-        "correcta": false,
-        "explicacion": "No. Para la frontera superior falta el límite 50."
-      },
       {
         "texto": "9, 10, 50, 51",
         "correcta": true,
-        "explicacion": "Correcto. AVF de 2 valores: justo fuera y límite de cada frontera. Frontera inferior: 9,10. Frontera superior: 50,51."
+        "explicacion": "Correcto. Los valores frontera de las tres particiones son 9, 10, 50, 51. El AVF-2 cubre todos esos elementos sin repetirlos."
+      },
+      {
+        "texto": "9, 30, 51",
+        "correcta": false,
+        "explicacion": "Incorrecto. Un representante por partición basta para PE, pero no cubre los valores frontera 10, 50."
+      },
+      {
+        "texto": "9, 10, 30, 50, 51",
+        "correcta": false,
+        "explicacion": "Incorrecto. Cubre todas las fronteras, pero 30 es un valor interior innecesario; no es un conjunto mínimo."
       },
       {
         "texto": "10, 11, 49, 50",
         "correcta": false,
-        "explicacion": "No. Son valores interiores; le faltan los inmediatamente exteriores (9 y 51)."
-      },
-      {
-        "texto": "9, 10, 11, 49, 50, 51",
-        "correcta": false,
-        "explicacion": "No. Ese es el AVF de 3 valores."
+        "explicacion": "Incorrecto. Faltan valores frontera del dominio: 9, 51."
       }
     ]
   },
   {
     "id": "ctfl-e04-q22",
-    "enunciado": "Para el rango 10-50, aplicando AVF de 3 valores, ¿cuál es el conjunto MÍNIMO?",
+    "enunciado": "Un campo de código de descuento recibe cualquier número entero como entrada, sin límites adicionales. El sistema distingue tres resultados: menor que 10, válido de 10 a 50 inclusive y mayor que 50. ¿Cuál es el conjunto mínimo que consigue el 100 % de cobertura con análisis del valor frontera de 3 valores (AVF-3)?",
     "facetas": {
       "capitulo": "cap4",
       "nivel": "K3"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §4.2.2, p. 48; FL-4.2.2 (K3). Contraste: modelo B, Answers v1.6, pregunta 21, p. 25.",
     "origen": "autorada",
-    "nota": "AVF 3 valores: 9,10,11 y 49,50,51",
+    "nota": "AVF-3: 8, 9, 10, 11, 49, 50, 51, 52; valores frontera y sus vecinos dentro del dominio.",
     "opciones": [
       {
-        "texto": "10, 11, 49, 50",
-        "correcta": false,
-        "explicacion": "No. Le faltan los exteriores a los límites (9 y 51)."
-      },
-      {
-        "texto": "9, 10, 51, 49, 50",
-        "correcta": false,
-        "explicacion": "No. Para la frontera inferior le falta el 11 (límite+1)."
-      },
-      {
         "texto": "9, 10, 11, 49, 50, 51",
+        "correcta": false,
+        "explicacion": "Incorrecto. Se han tomado vecinos de los dos límites válidos, pero faltan estos elementos de cobertura: 8, 52."
+      },
+      {
+        "texto": "8, 9, 10, 11, 49, 50, 51, 52",
         "correcta": true,
-        "explicacion": "Correcto. AVF de 3 valores: límite-1, límite y límite+1 por frontera: 9,10,11 y 49,50,51."
+        "explicacion": "Correcto. Los valores frontera son 9, 10, 50, 51. Para cada uno se incluyen también sus vecinos inmediatos que pertenezcan al dominio; la unión sin duplicados es 8, 9, 10, 11, 49, 50, 51, 52."
       },
       {
         "texto": "9, 10, 50, 51",
         "correcta": false,
-        "explicacion": "No. Ese es el AVF de 2 valores."
+        "explicacion": "Incorrecto. Sólo cubre el AVF-2; faltan los vecinos 8, 11, 49, 52."
+      },
+      {
+        "texto": "10, 11, 49, 50",
+        "correcta": false,
+        "explicacion": "Incorrecto. Sólo usa valores de la partición válida; faltan 8, 9, 51, 52."
       }
     ]
   },

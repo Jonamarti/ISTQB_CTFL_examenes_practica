@@ -614,100 +614,100 @@
   },
   {
     "id": "ctfl-e09-q20",
-    "enunciado": "Un sistema de envío acepta pesos de 30 a 90 kg inclusive. Aplicando partición de equivalencia, ¿cuál es el conjunto MÍNIMO de valores de prueba?",
+    "enunciado": "Un formulario que valida pesos enteros recibe cualquier número entero como entrada, sin límites adicionales. El sistema distingue tres resultados: menor que 30, válido de 30 a 90 inclusive y mayor que 90. ¿Cuál es el conjunto mínimo que consigue el 100 % de cobertura con particiones de equivalencia?",
     "facetas": {
       "capitulo": "cap4",
       "nivel": "K3"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §4.2.1, p. 47; FL-4.2.1 (K3).",
     "origen": "autorada",
-    "nota": "Particiones: <30→29, 30-90→30 y 90, >90→91",
+    "nota": "PE: 29, 60, 91; un representante por cada una de las tres particiones.",
     "opciones": [
       {
-        "texto": "29, 30, 60, 90, 91",
-        "correcta": false,
-        "explicacion": "No. El 60 es redundante: la partición válida se representa con sus límites."
+        "texto": "29, 60, 91",
+        "correcta": true,
+        "explicacion": "Correcto. Las tres particiones están representadas por 29, 60 y 91, respectivamente. Basta un representante por partición; tres valores son necesarios y suficientes."
       },
       {
         "texto": "30, 90",
         "correcta": false,
-        "explicacion": "No. Cubre la partición válida pero omite las particiones inválidas."
+        "explicacion": "Incorrecto. Ambos valores pertenecen a la partición válida; faltan las dos particiones inválidas."
       },
       {
         "texto": "29, 30, 90, 91",
-        "correcta": true,
-        "explicacion": "Correcto. Partición de equivalencia: inválida inferior (29), válida con sus límites (30 y 90) e inválida superior (91)."
+        "correcta": false,
+        "explicacion": "Incorrecto. Cubre las tres particiones, pero usa 4 valores; no es mínimo. Este conjunto corresponde al AVF-2 para el dominio indicado."
       },
       {
-        "texto": "0, 50, 100",
+        "texto": "29, 60",
         "correcta": false,
-        "explicacion": "No. Los valores no representan las fronteras de las particiones de forma directa."
+        "explicacion": "Incorrecto. Cubre la partición inferior y la válida, pero no la partición superior."
       }
     ]
   },
   {
     "id": "ctfl-e09-q21",
-    "enunciado": "Para el mismo rango de peso (30-90 kg), aplicando AVF de 2 valores, ¿cuáles son los valores a probar?",
+    "enunciado": "Un formulario que valida pesos enteros recibe cualquier número entero como entrada, sin límites adicionales. El sistema distingue tres resultados: menor que 30, válido de 30 a 90 inclusive y mayor que 90. ¿Cuál es el conjunto mínimo que consigue el 100 % de cobertura con análisis del valor frontera de 2 valores (AVF-2)?",
     "facetas": {
       "capitulo": "cap4",
       "nivel": "K3"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §4.2.2, p. 48; FL-4.2.2 (K3). Contraste: modelo B, Answers v1.6, pregunta 21, p. 25.",
     "origen": "autorada",
-    "nota": "AVF 2 valores: 29,30 y 90,91",
+    "nota": "AVF-2: 29, 30, 90, 91; todos los valores frontera.",
     "opciones": [
       {
-        "texto": "30, 31, 89, 90",
+        "texto": "29, 60, 91",
         "correcta": false,
-        "explicacion": "No. Son valores interiores; faltan los inmediatamente exteriores (29 y 91)."
+        "explicacion": "Incorrecto. Un representante por partición basta para PE, pero no cubre los valores frontera 30, 90."
       },
       {
         "texto": "29, 30, 90, 91",
         "correcta": true,
-        "explicacion": "Correcto. AVF de 2 valores: justo fuera y límite de cada frontera: (29,30) y (90,91)."
+        "explicacion": "Correcto. Los valores frontera de las tres particiones son 29, 30, 90, 91. El AVF-2 cubre todos esos elementos sin repetirlos."
       },
       {
-        "texto": "29, 30, 31, 89, 90, 91",
+        "texto": "29, 30, 60, 90, 91",
         "correcta": false,
-        "explicacion": "No. Ese es el AVF de 3 valores."
+        "explicacion": "Incorrecto. Cubre todas las fronteras, pero 60 es un valor interior innecesario; no es un conjunto mínimo."
       },
       {
-        "texto": "30, 90, 91",
+        "texto": "30, 31, 89, 90",
         "correcta": false,
-        "explicacion": "No. Falta el 29, el vecino exterior de la frontera inferior."
+        "explicacion": "Incorrecto. Faltan valores frontera del dominio: 29, 91."
       }
     ]
   },
   {
     "id": "ctfl-e09-q22",
-    "enunciado": "Para el rango 30-90, aplicando AVF de 3 valores, ¿cuál es el conjunto MÍNIMO?",
+    "enunciado": "Un formulario que valida pesos enteros recibe cualquier número entero como entrada, sin límites adicionales. El sistema distingue tres resultados: menor que 30, válido de 30 a 90 inclusive y mayor que 90. ¿Cuál es el conjunto mínimo que consigue el 100 % de cobertura con análisis del valor frontera de 3 valores (AVF-3)?",
     "facetas": {
       "capitulo": "cap4",
       "nivel": "K3"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §4.2.2, p. 48; FL-4.2.2 (K3). Contraste: modelo B, Answers v1.6, pregunta 21, p. 25.",
     "origen": "autorada",
-    "nota": "AVF 3 valores: 29,30,31 y 89,90,91",
+    "nota": "AVF-3: 28, 29, 30, 31, 89, 90, 91, 92; valores frontera y sus vecinos dentro del dominio.",
     "opciones": [
+      {
+        "texto": "29, 30, 31, 89, 90, 91",
+        "correcta": false,
+        "explicacion": "Incorrecto. Se han tomado vecinos de los dos límites válidos, pero faltan estos elementos de cobertura: 28, 92."
+      },
       {
         "texto": "29, 30, 90, 91",
         "correcta": false,
-        "explicacion": "No. Ese es el AVF de 2 valores; le faltan 31 y 89."
+        "explicacion": "Incorrecto. Sólo cubre el AVF-2; faltan los vecinos 28, 31, 89, 92."
+      },
+      {
+        "texto": "28, 29, 30, 31, 89, 90, 91, 92",
+        "correcta": true,
+        "explicacion": "Correcto. Los valores frontera son 29, 30, 90, 91. Para cada uno se incluyen también sus vecinos inmediatos que pertenezcan al dominio; la unión sin duplicados es 28, 29, 30, 31, 89, 90, 91, 92."
       },
       {
         "texto": "30, 31, 89, 90",
         "correcta": false,
-        "explicacion": "No. Le faltan los valores exteriores (29 y 91)."
-      },
-      {
-        "texto": "29, 30, 31, 89, 90, 91",
-        "correcta": true,
-        "explicacion": "Correcto. AVF de 3 valores: límite-1, límite y límite+1 por frontera: (29,30,31) y (89,90,91)."
-      },
-      {
-        "texto": "28, 29, 30, 90, 91, 92",
-        "correcta": false,
-        "explicacion": "No. Los extremos 28 y 92 están fuera del rango inmediato de las fronteras."
+        "explicacion": "Incorrecto. Sólo usa valores de la partición válida; faltan 28, 29, 91, 92."
       }
     ]
   },

@@ -613,100 +613,100 @@
   },
   {
     "id": "ctfl-e06-q20",
-    "enunciado": "Un programa de fidelidad otorga puntos de 100 a 500 inclusive. Aplicando partición de equivalencia, ¿cuál es el conjunto MÍNIMO de valores de prueba?",
+    "enunciado": "Un campo de puntos de fidelidad recibe cualquier número entero como entrada, sin límites adicionales. El sistema distingue tres resultados: menor que 100, válido de 100 a 500 inclusive y mayor que 500. ¿Cuál es el conjunto mínimo que consigue el 100 % de cobertura con particiones de equivalencia?",
     "facetas": {
       "capitulo": "cap4",
       "nivel": "K3"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §4.2.1, p. 47; FL-4.2.1 (K3).",
     "origen": "autorada",
-    "nota": "Particiones: <100→99, 100-500→100 y 500, >500→501",
+    "nota": "PE: 99, 300, 501; un representante por cada una de las tres particiones.",
     "opciones": [
-      {
-        "texto": "100, 101, 499, 500",
-        "correcta": false,
-        "explicacion": "No. Faltan la inválida inferior (99) y la inválida superior (501)."
-      },
-      {
-        "texto": "99, 100, 500, 501",
-        "correcta": true,
-        "explicacion": "Correcto. Un valor por partición: inválida inferior (99), válida con sus límites (100 y 500) e inválida superior (501)."
-      },
       {
         "texto": "100, 500",
         "correcta": false,
-        "explicacion": "No. Sólo cubre la partición válida y omite las particiones inválidas."
+        "explicacion": "Incorrecto. Ambos valores pertenecen a la partición válida; faltan las dos particiones inválidas."
       },
       {
-        "texto": "99, 100, 101, 499, 500, 501",
+        "texto": "99, 300, 501",
+        "correcta": true,
+        "explicacion": "Correcto. Las tres particiones están representadas por 99, 300 y 501, respectivamente. Basta un representante por partición; tres valores son necesarios y suficientes."
+      },
+      {
+        "texto": "99, 100, 500, 501",
         "correcta": false,
-        "explicacion": "No. Ese es el AVF de 3 valores; para partición de equivalencia basta un representante por clase."
+        "explicacion": "Incorrecto. Cubre las tres particiones, pero usa 4 valores; no es mínimo. Este conjunto corresponde al AVF-2 para el dominio indicado."
+      },
+      {
+        "texto": "99, 300",
+        "correcta": false,
+        "explicacion": "Incorrecto. Cubre la partición inferior y la válida, pero no la partición superior."
       }
     ]
   },
   {
     "id": "ctfl-e06-q21",
-    "enunciado": "Para el mismo rango (100-500) aplicando análisis del valor frontera de 2 valores, ¿qué valores se deben probar?",
+    "enunciado": "Un campo de puntos de fidelidad recibe cualquier número entero como entrada, sin límites adicionales. El sistema distingue tres resultados: menor que 100, válido de 100 a 500 inclusive y mayor que 500. ¿Cuál es el conjunto mínimo que consigue el 100 % de cobertura con análisis del valor frontera de 2 valores (AVF-2)?",
     "facetas": {
       "capitulo": "cap4",
       "nivel": "K3"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §4.2.2, p. 48; FL-4.2.2 (K3). Contraste: modelo B, Answers v1.6, pregunta 21, p. 25.",
     "origen": "autorada",
-    "nota": "AVF 2 valores: 99,100 y 500,501",
+    "nota": "AVF-2: 99, 100, 500, 501; todos los valores frontera.",
     "opciones": [
       {
-        "texto": "99, 100, 101, 499, 500, 501",
+        "texto": "99, 300, 501",
         "correcta": false,
-        "explicacion": "No. Eso corresponde al AVF de 3 valores."
+        "explicacion": "Incorrecto. Un representante por partición basta para PE, pero no cubre los valores frontera 100, 500."
       },
       {
-        "texto": "99, 100, 500",
+        "texto": "99, 100, 300, 500, 501",
         "correcta": false,
-        "explicacion": "No. Falta el 501, el vecino exterior de la frontera superior."
+        "explicacion": "Incorrecto. Cubre todas las fronteras, pero 300 es un valor interior innecesario; no es un conjunto mínimo."
       },
       {
         "texto": "99, 100, 500, 501",
         "correcta": true,
-        "explicacion": "Correcto. AVF de 2 valores: justo fuera y límite de cada frontera: (99, 100) y (500, 501)."
+        "explicacion": "Correcto. Los valores frontera de las tres particiones son 99, 100, 500, 501. El AVF-2 cubre todos esos elementos sin repetirlos."
       },
       {
         "texto": "100, 101, 499, 500",
         "correcta": false,
-        "explicacion": "No. Son los valores interiores; faltan los inmediatamente exteriores 99 y 501."
+        "explicacion": "Incorrecto. Faltan valores frontera del dominio: 99, 501."
       }
     ]
   },
   {
     "id": "ctfl-e06-q22",
-    "enunciado": "Para el rango 100-500 y aplicando análisis del valor frontera de 3 valores, ¿cuál es el conjunto de valores?",
+    "enunciado": "Un campo de puntos de fidelidad recibe cualquier número entero como entrada, sin límites adicionales. El sistema distingue tres resultados: menor que 100, válido de 100 a 500 inclusive y mayor que 500. ¿Cuál es el conjunto mínimo que consigue el 100 % de cobertura con análisis del valor frontera de 3 valores (AVF-3)?",
     "facetas": {
       "capitulo": "cap4",
       "nivel": "K3"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §4.2.2, p. 48; FL-4.2.2 (K3). Contraste: modelo B, Answers v1.6, pregunta 21, p. 25.",
     "origen": "autorada",
-    "nota": "AVF 3 valores: 99,100,101 y 499,500,501",
+    "nota": "AVF-3: 98, 99, 100, 101, 499, 500, 501, 502; valores frontera y sus vecinos dentro del dominio.",
     "opciones": [
       {
-        "texto": "99, 101, 499, 501",
+        "texto": "99, 100, 101, 499, 500, 501",
         "correcta": false,
-        "explicacion": "No. Omite los límites 100 y 500, que son esenciales en la frontera."
+        "explicacion": "Incorrecto. Se han tomado vecinos de los dos límites válidos, pero faltan estos elementos de cobertura: 98, 502."
       },
       {
         "texto": "99, 100, 500, 501",
         "correcta": false,
-        "explicacion": "No. Ese es el AVF de 2 valores."
+        "explicacion": "Incorrecto. Sólo cubre el AVF-2; faltan los vecinos 98, 101, 499, 502."
       },
       {
-        "texto": "100, 499",
+        "texto": "100, 101, 499, 500",
         "correcta": false,
-        "explicacion": "No. Solo dos valores sin los vecinos de los límites."
+        "explicacion": "Incorrecto. Sólo usa valores de la partición válida; faltan 98, 99, 501, 502."
       },
       {
-        "texto": "99, 100, 101, 499, 500, 501",
+        "texto": "98, 99, 100, 101, 499, 500, 501, 502",
         "correcta": true,
-        "explicacion": "Correcto. AVF de 3 valores: límite-1, límite y límite+1 por frontera: (99,100,101) y (499,500,501)."
+        "explicacion": "Correcto. Los valores frontera son 99, 100, 500, 501. Para cada uno se incluyen también sus vecinos inmediatos que pertenezcan al dominio; la unión sin duplicados es 98, 99, 100, 101, 499, 500, 501, 502."
       }
     ]
   },
