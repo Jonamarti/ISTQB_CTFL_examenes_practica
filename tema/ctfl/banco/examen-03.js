@@ -582,295 +582,300 @@
   },
   {
     "id": "ctfl-e03-q19",
-    "enunciado": "¿Qué tipo de técnica de prueba es la prueba de rama?",
+    "enunciado": "¿Por qué la prueba de rama se clasifica como una técnica de caja blanca?",
     "facetas": {
       "capitulo": "cap4",
       "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §4.1, p. 46; FL-4.1.1 (K2).",
     "origen": "autorada",
     "opciones": [
       {
-        "texto": "Caja negra",
+        "texto": "Porque se basa en los criterios de aceptación",
         "correcta": false,
-        "explicacion": "No. La caja negra se basa en la especificación, no en los resultados de las decisiones del código."
+        "explicacion": "Incorrecto. Los criterios de aceptación pueden ser base de prueba de caja negra."
       },
       {
-        "texto": "Caja blanca",
+        "texto": "Porque sólo la ejecutan desarrolladores",
+        "correcta": false,
+        "explicacion": "Incorrecto. La clasificación depende de la base de prueba, no del rol."
+      },
+      {
+        "texto": "Porque utiliza la estructura interna del objeto de prueba",
         "correcta": true,
-        "explicacion": "Correcto. La prueba de rama (cobertura de decisión) es una técnica de caja blanca: se basa en la estructura interna del código (los resultados de cada decisión)."
+        "explicacion": "Correcto. La prueba de rama utiliza el grafo del flujo de control del código."
       },
       {
-        "texto": "Basada en experiencia",
+        "texto": "Porque se basa exclusivamente en la experiencia",
         "correcta": false,
-        "explicacion": "No. Las técnicas basadas en experiencia usan conocimiento del tester, no la estructura del código."
-      },
-      {
-        "texto": "Basada en colaboración",
-        "correcta": false,
-        "explicacion": "No. Las técnicas basadas en colaboración (ATDD, historias) no tienen que ver con la estructura del código."
+        "explicacion": "Incorrecto. La predicción de errores es una técnica basada en la experiencia."
       }
-    ]
+    ],
+    "nota": "La prueba de rama utiliza el grafo del flujo de control del código."
   },
   {
     "id": "ctfl-e03-q20",
-    "enunciado": "Un campo de temperatura acepta valores de -10°C a 40°C inclusive. Aplicando partición de equivalencia, ¿cuál es el conjunto MÍNIMO de valores?",
+    "enunciado": "Un sensor que valida temperaturas recibe cualquier número entero como entrada, sin límites adicionales. El sistema distingue tres resultados: menor que -10, válido de -10 a 40 inclusive y mayor que 40. ¿Cuál es el conjunto mínimo que consigue el 100 % de cobertura con particiones de equivalencia?",
     "facetas": {
       "capitulo": "cap4",
       "nivel": "K3"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §4.2.1, p. 47; FL-4.2.1 (K3).",
     "origen": "autorada",
-    "nota": "Particiones: <-10→-11, -10 a 40→-10 y 40, >40→41",
+    "nota": "PE: -11, 15, 41; un representante por cada una de las tres particiones.",
     "opciones": [
-      {
-        "texto": "-11, -10, 0, 40, 41",
-        "correcta": false,
-        "explicacion": "No. Incluye el 0 de más: la partición válida se representa con sus límites (-10 y 40)."
-      },
       {
         "texto": "-10, 40",
         "correcta": false,
-        "explicacion": "No. Cubre la partición válida pero omite las particiones inválidas (menor de -10 y mayor de 40)."
+        "explicacion": "Incorrecto. Ambos valores pertenecen a la partición válida; faltan las dos particiones inválidas."
       },
       {
         "texto": "-11, -10, 40, 41",
-        "correcta": true,
-        "explicacion": "Correcto. Partición de equivalencia: inválida inferior (-11), válida representada por sus límites (-10 y 40) e inválida superior (41)."
+        "correcta": false,
+        "explicacion": "Incorrecto. Cubre las tres particiones, pero usa 4 valores; no es mínimo. Este conjunto corresponde al AVF-2 para el dominio indicado."
       },
       {
-        "texto": "-20, 0, 50",
+        "texto": "-11, 15, 41",
+        "correcta": true,
+        "explicacion": "Correcto. Las tres particiones están representadas por -11, 15 y 41, respectivamente. Basta un representante por partición; tres valores son necesarios y suficientes."
+      },
+      {
+        "texto": "-11, 15",
         "correcta": false,
-        "explicacion": "No. No respeta los límites de la partición válida ni sus adyacentes inmediatos."
+        "explicacion": "Incorrecto. Cubre la partición inferior y la válida, pero no la partición superior."
       }
     ]
   },
   {
     "id": "ctfl-e03-q21",
-    "enunciado": "Para el rango -10 a 40, aplicando AVF de 2 valores, ¿cuál es el conjunto MÍNIMO?",
+    "enunciado": "Un sensor que valida temperaturas recibe cualquier número entero como entrada, sin límites adicionales. El sistema distingue tres resultados: menor que -10, válido de -10 a 40 inclusive y mayor que 40. ¿Cuál es el conjunto mínimo que consigue el 100 % de cobertura con análisis del valor frontera de 2 valores (AVF-2)?",
     "facetas": {
       "capitulo": "cap4",
       "nivel": "K3"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §4.2.2, p. 48; FL-4.2.2 (K3). Contraste: modelo B, Answers v1.6, pregunta 21, p. 25.",
     "origen": "autorada",
-    "nota": "AVF 2 valores: -11,-10 y 40,41",
+    "nota": "AVF-2: -11, -10, 40, 41; todos los valores frontera.",
     "opciones": [
       {
-        "texto": "-10, 40",
+        "texto": "-11, 15, 41",
         "correcta": false,
-        "explicacion": "No. Son los límites válidos, pero con AVF de 2 valores se incluye también el valor inmediatamente exterior de cada frontera."
+        "explicacion": "Incorrecto. Un representante por partición basta para PE, pero no cubre los valores frontera -10, 40."
       },
       {
-        "texto": "-11, -10, 40, 41",
-        "correcta": true,
-        "explicacion": "Correcto. AVF de 2 valores: justo fuera y límite de cada frontera: -11,-10 (inferior) y 40,41 (superior)."
-      },
-      {
-        "texto": "-11, -10, -9, 39, 40, 41",
+        "texto": "-11, -10, 15, 40, 41",
         "correcta": false,
-        "explicacion": "No. Ese es el AVF de 3 valores (límite-1, límite, límite+1)."
+        "explicacion": "Incorrecto. Cubre todas las fronteras, pero 15 es un valor interior innecesario; no es un conjunto mínimo."
       },
       {
         "texto": "-10, -9, 39, 40",
         "correcta": false,
-        "explicacion": "No. Son valores interiores mixtos; le faltan los exteriores (-11 y 41) y le sobran internos."
+        "explicacion": "Incorrecto. Faltan valores frontera del dominio: -11, 41."
+      },
+      {
+        "texto": "-11, -10, 40, 41",
+        "correcta": true,
+        "explicacion": "Correcto. Los valores frontera de las tres particiones son -11, -10, 40, 41. El AVF-2 cubre todos esos elementos sin repetirlos."
       }
     ]
   },
   {
     "id": "ctfl-e03-q22",
-    "enunciado": "Para el rango -10 a 40, aplicando AVF de 3 valores, ¿cuál es el conjunto MÍNIMO?",
+    "enunciado": "Un sensor que valida temperaturas recibe cualquier número entero como entrada, sin límites adicionales. El sistema distingue tres resultados: menor que -10, válido de -10 a 40 inclusive y mayor que 40. ¿Cuál es el conjunto mínimo que consigue el 100 % de cobertura con análisis del valor frontera de 3 valores (AVF-3)?",
     "facetas": {
       "capitulo": "cap4",
       "nivel": "K3"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §4.2.2, p. 48; FL-4.2.2 (K3). Contraste: modelo B, Answers v1.6, pregunta 21, p. 25.",
     "origen": "autorada",
-    "nota": "AVF 3 valores: -11,-10,-9 y 39,40,41",
+    "nota": "AVF-3: -12, -11, -10, -9, 39, 40, 41, 42; valores frontera y sus vecinos dentro del dominio.",
     "opciones": [
       {
-        "texto": "-11, -10, -9, 39, 40, 41",
+        "texto": "-12, -11, -10, -9, 39, 40, 41, 42",
         "correcta": true,
-        "explicacion": "Correcto. AVF de 3 valores: -11,-10,-9 (frontera inferior) y 39,40,41 (frontera superior)."
+        "explicacion": "Correcto. Los valores frontera son -11, -10, 40, 41. Para cada uno se incluyen también sus vecinos inmediatos que pertenezcan al dominio; la unión sin duplicados es -12, -11, -10, -9, 39, 40, 41, 42."
       },
       {
-        "texto": "-10, -9, 39, 40",
+        "texto": "-11, -10, -9, 39, 40, 41",
         "correcta": false,
-        "explicacion": "No. Le faltan los valores exteriores a los límites (-11 y 41)."
+        "explicacion": "Incorrecto. Se han tomado vecinos de los dos límites válidos, pero faltan estos elementos de cobertura: -12, 42."
       },
       {
         "texto": "-11, -10, 40, 41",
         "correcta": false,
-        "explicacion": "No. Ese es el AVF de 2 valores."
+        "explicacion": "Incorrecto. Sólo cubre el AVF-2; faltan los vecinos -12, -9, 39, 42."
       },
       {
-        "texto": "-10, 0, 40",
+        "texto": "-10, -9, 39, 40",
         "correcta": false,
-        "explicacion": "No. Mezcla partición de equivalencia con un valor intermedio; no cubre las fronteras con sus adyacentes."
+        "explicacion": "Incorrecto. Sólo usa valores de la partición válida; faltan -12, -11, 41, 42."
       }
     ]
   },
   {
     "id": "ctfl-e03-q23",
-    "enunciado": "Una tabla de decisión tiene 3 condiciones: \"Es usuario registrado\" (Sí/No), \"Tiene conexión VIP\" (Sí/No), \"Compra > 50€\" (Sí/No). El resultado es \"Envío gratis\" si es VIP O (registrado Y compra > 50€). ¿Cuántas reglas produce el 100% de cobertura de la tabla de decisión?",
+    "enunciado": "Una tienda utiliza una tabla de decisión minimizada para el envío. Condiciones (en este orden): registrado, VIP, compra superior a 50 €. V = verdadero, F = falso, - = condición irrelevante. Reglas factibles de la tabla: R1: -V- → gratis; R2: VFV → gratis; R3: FF- → con cargo; R4: VFF → con cargo. Las combinaciones no representadas son inviables. Casos ya ejecutados (vectores en ese mismo orden): VVV, FVF, VFV, FFF. ¿Qué fracción de las reglas factibles está cubierta por los casos ejecutados?",
     "facetas": {
       "capitulo": "cap4",
       "nivel": "K3"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §4.2.3, pp. 48–49; FL-4.2.3 (K3).",
     "origen": "autorada",
-    "nota": "3 condiciones × 2 = 8 reglas",
+    "nota": "Cobertura: 3/4 = 75 %.",
     "opciones": [
       {
-        "texto": "4",
+        "texto": "4/4",
         "correcta": false,
-        "explicacion": "No. Con tres condiciones booleanas, la cobertura completa requiere más de 4 reglas."
+        "explicacion": "Incorrecto. Las reglas distintas practicadas son R1, R2, R3 (3); la tabla tiene 4 reglas factibles. La cobertura es 3/4."
       },
       {
-        "texto": "6",
+        "texto": "2/4",
         "correcta": false,
-        "explicacion": "No. El número de reglas es el producto de los valores (2^3 = 8), no un valor intermedio."
+        "explicacion": "Incorrecto. Las reglas distintas practicadas son R1, R2, R3 (3); la tabla tiene 4 reglas factibles. La cobertura es 3/4."
       },
       {
-        "texto": "8",
+        "texto": "3/4",
         "correcta": true,
-        "explicacion": "Correcto. Cada condición tiene 2 valores: reglas = 2 × 2 × 2 = 8. El 100% de cobertura prueba las 8 combinaciones."
+        "explicacion": "Correcto. Las reglas distintas practicadas son R1, R2, R3 (3); la tabla tiene 4 reglas factibles. La cobertura es 3/4."
       },
       {
-        "texto": "3",
+        "texto": "1/4",
         "correcta": false,
-        "explicacion": "No. 3 sería el número de condiciones, no el de reglas."
+        "explicacion": "Incorrecto. Las reglas distintas practicadas son R1, R2, R3 (3); la tabla tiene 4 reglas factibles. La cobertura es 3/4."
       }
     ]
   },
   {
     "id": "ctfl-e03-q24",
-    "enunciado": "¿Qué afirmación sobre cobertura de sentencia y cobertura de rama es CORRECTA?",
+    "enunciado": "Una suite practica todas las sentencias pero omite una rama de una decisión. ¿Qué afirmación es correcta?",
     "facetas": {
       "capitulo": "cap4",
       "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §4.3.2, p. 51; FL-4.3.2 (K2).",
     "origen": "autorada",
     "opciones": [
       {
-        "texto": "100% de sentencia implica 100% de rama",
+        "texto": "Esto es imposible",
         "correcta": false,
-        "explicacion": "No. Es al revés: ejecutar todas las sentencias no garantiza ejecutar ambos resultados de cada decisión."
+        "explicacion": "Incorrecto. Practicar todas las sentencias no exige practicar todas las ramas."
       },
       {
-        "texto": "100% de rama implica 100% de sentencia",
+        "texto": "Tiene 100 % de rama",
+        "correcta": false,
+        "explicacion": "Incorrecto. Una rama omitida impide el 100 % de rama."
+      },
+      {
+        "texto": "No alcanza 100 % de sentencia",
+        "correcta": false,
+        "explicacion": "Incorrecto. El supuesto indica que todas las sentencias fueron practicadas."
+      },
+      {
+        "texto": "Puede tener 100 % de sentencia y menos de 100 % de rama",
         "correcta": true,
-        "explicacion": "Correcto. La cobertura de rama es más fuerte y subsume a la de sentencia: al ejecutar todas las ramas se ejecutan todas las sentencias."
-      },
-      {
-        "texto": "Ambas son independientes",
-        "correcta": false,
-        "explicacion": "No. Hay una relación de subsumption: rama subsumee a sentencia."
-      },
-      {
-        "texto": "La cobertura de sentencia siempre es mayor que la de rama",
-        "correcta": false,
-        "explicacion": "No. A igual esfuerzo, la de rama es más exigente; la de sentencia suele ser mayor o igual numéricamente, pero la afirmación general es incorrecta."
+        "explicacion": "Correcto. La cobertura de sentencia no subsume a la de rama."
       }
-    ]
+    ],
+    "nota": "La cobertura de sentencia no subsume a la de rama."
   },
   {
     "id": "ctfl-e03-q25",
-    "enunciado": "¿Qué técnica de prueba se caracteriza por usar un \"contrato de prueba\" (charter) que define la misión de una sesión de prueba?",
+    "enunciado": "¿Cuál es la función del contrato de prueba en una prueba exploratoria basada en sesiones?",
     "facetas": {
       "capitulo": "cap4",
       "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §4.4.2, pp. 53–54; FL-4.4.2 (K2).",
     "origen": "autorada",
     "opciones": [
       {
-        "texto": "Prueba basada en lista de comprobación",
+        "texto": "Enumerar obligatoriamente todos los pasos detallados que se seguirán",
         "correcta": false,
-        "explicacion": "No. La de lista de comprobación sigue una checklist guiada, no un charter libre."
+        "explicacion": "Incorrecto. El contrato orienta la sesión; no obliga a predeterminar todos los pasos."
       },
       {
-        "texto": "Prueba exploratoria",
+        "texto": "Indicar los objetivos de la sesión que guiarán la exploración",
         "correcta": true,
-        "explicacion": "Correcto. La prueba exploratoria organiza sesiones con un contrato de prueba (charter): un objetivo, un área y un límite de tiempo; dentro de esa misión el tester decide cómo explorar."
+        "explicacion": "Correcto. El contrato contiene objetivos de prueba; la sesión tiene un marco temporal y puede documentarse y recapitulase."
       },
       {
-        "texto": "Predicción de errores",
+        "texto": "Sustituir la evaluación de resultados",
         "correcta": false,
-        "explicacion": "No. La predicción de errores se basa en el conocimiento de defectos típicos, no en charters."
+        "explicacion": "Incorrecto. La evaluación forma parte de la prueba exploratoria."
       },
       {
-        "texto": "Prueba de rama",
+        "texto": "Impedir que se apliquen otras técnicas",
         "correcta": false,
-        "explicacion": "No. La de rama es una técnica de caja blanca sobre el código."
+        "explicacion": "Incorrecto. Es posible incorporar otras técnicas, como PE."
       }
-    ]
+    ],
+    "nota": "El contrato contiene objetivos de prueba; la sesión tiene un marco temporal y puede documentarse y recapitulase."
   },
   {
     "id": "ctfl-e03-q26",
-    "enunciado": "Dado el criterio de aceptación: \"Dado que el usuario está registrado, cuando inicia sesión correctamente, entonces se muestra el panel principal\". ¿Qué caso de prueba se deriva usando ATDD?",
+    "enunciado": "En un taller de DGPA (ATDD) se acuerda esta historia: Como usuario quiero iniciar sesión y recibir información cuando no sea posible. Criterios de aceptación: C1: cuenta activa y contraseña válida → mostrar panel; C2: cuenta activa y contraseña errónea → mostrar aviso de credenciales incorrectas; C3: cuenta bloqueada y contraseña válida → mostrar aviso de cuenta bloqueada. La suite contiene casos correctos para C1, C3. Antes de implementar, ¿qué caso de prueba nuevo cubre el criterio pendiente sin salirse del alcance ni duplicar los ya cubiertos?",
     "facetas": {
       "capitulo": "cap4",
       "nivel": "K3"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §4.5.3, pp. 56–57; FL-4.5.3 (K3).",
     "origen": "autorada",
     "opciones": [
       {
-        "texto": "Usuario no registrado intenta iniciar sesión",
+        "texto": "cuenta activa y contraseña errónea → mostrar panel",
         "correcta": false,
-        "explicacion": "No. El criterio dado describe el flujo feliz del usuario registrado; el caso \"no registrado\" no se deriva de este criterio concreto."
+        "explicacion": "Incorrecto. El resultado esperado no coincide con C2: mostrar aviso de credenciales incorrectas."
       },
       {
-        "texto": "Usuario registrado inicia sesión con credenciales correctas y se muestra el panel principal",
+        "texto": "cuenta activa y contraseña válida → mostrar panel",
+        "correcta": false,
+        "explicacion": "Incorrecto. Duplica el criterio C1, ya cubierto."
+      },
+      {
+        "texto": "cuenta bloqueada y contraseña válida → mostrar aviso de cuenta bloqueada",
+        "correcta": false,
+        "explicacion": "Incorrecto. Duplica el criterio C3, ya cubierto."
+      },
+      {
+        "texto": "cuenta activa y contraseña errónea → mostrar aviso de credenciales incorrectas",
         "correcta": true,
-        "explicacion": "Correcto. En ATDD los casos de prueba se derivan directamente del criterio de aceptación (Given/When/Then): precondición (registrado), acción (inicia sesión correctamente) y resultado esperado (panel principal)."
-      },
-      {
-        "texto": "El sistema muestra un mensaje de error",
-        "correcta": false,
-        "explicacion": "No. El criterio no describe ningún mensaje de error; ese caso no se deriva de este criterio."
-      },
-      {
-        "texto": "La base de datos se actualiza",
-        "correcta": false,
-        "explicacion": "No. Ese es un efecto técnico interno; el criterio describe el comportamiento observable para el usuario."
+        "explicacion": "Correcto. Cubre C2, aún pendiente, con el resultado esperado acordado. La prueba puede ejecutarse manualmente o automatizarse posteriormente."
       }
-    ]
+    ],
+    "nota": "Cubre C2, aún pendiente, con el resultado esperado acordado. La prueba puede ejecutarse manualmente o automatizarse posteriormente."
   },
   {
     "id": "ctfl-e03-q27",
-    "enunciado": "En la redacción de historias de usuario, ¿cuál es la forma de trabajo colaborativo correcta?",
+    "enunciado": "En la redacción colaborativa, el equipo registra la historia en una ficha, debate cómo se usará la prestación y acuerda criterios de aceptación. ¿Qué relación con las 3 C es correcta?",
     "facetas": {
       "capitulo": "cap4",
       "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §4.5.1, p. 55; FL-4.5.1 (K2).",
     "origen": "autorada",
     "opciones": [
       {
-        "texto": "Las escriben los desarrolladores solos",
-        "correcta": false,
-        "explicacion": "No. Sin la perspectiva del negocio y de prueba, la historia pierde valor."
-      },
-      {
-        "texto": "Las escriben los representantes de negocio solos",
-        "correcta": false,
-        "explicacion": "No. El enfoque colaborativo exige más voces que solo el negocio."
-      },
-      {
-        "texto": "Las crean conjuntamente representantes de negocio, desarrolladores y probadores",
+        "texto": "Cuartilla = ficha; Conversación = debate; Confirmación = criterios",
         "correcta": true,
-        "explicacion": "Correcto. El enfoque colaborativo de \"equipo completo\" implica que negocio, desarrollo y prueba trabajan juntos para escribir y aclarar historias de usuario."
+        "explicacion": "Correcto. Las tres C son Card, Conversation y Confirmation; el debate integra perspectivas de negocio, desarrollo y prueba."
       },
       {
-        "texto": "Las escriben los probadores y las aprueban los desarrolladores",
+        "texto": "Cuartilla = código; Conversación = compilación; Confirmación = corrección",
         "correcta": false,
-        "explicacion": "No. Ese flujo excluye al negocio y no refleja la colaboración real."
+        "explicacion": "Incorrecto. No son fases de programación."
+      },
+      {
+        "texto": "Cuartilla = criterios; Conversación = ficha; Confirmación = debate",
+        "correcta": false,
+        "explicacion": "Incorrecto. El orden y significado están intercambiados."
+      },
+      {
+        "texto": "Confirmación = sólo ejecutar pruebas de regresión",
+        "correcta": false,
+        "explicacion": "Incorrecto. La confirmación de las 3 C representa los criterios de aceptación, no la prueba de confirmación de un defecto."
       }
-    ]
+    ],
+    "nota": "Las tres C son Card, Conversation y Confirmation; el debate integra perspectivas de negocio, desarrollo y prueba."
   },
   {
     "id": "ctfl-e03-q28",
@@ -879,7 +884,7 @@
       "capitulo": "cap5",
       "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §5.2.2, pp. 65–66; FL-5.2.2 (K2).",
     "origen": "autorada",
     "varianteDe": "cual-de-los-siguientes-es-un-riesgo-de-producto",
     "opciones": [
@@ -907,142 +912,144 @@
   },
   {
     "id": "ctfl-e03-q29",
-    "enunciado": "¿Qué significa \"riesgo residual\"?",
+    "enunciado": "Se estima que un riesgo de producto tiene una probabilidad del 40 % y un impacto económico de 2500 euros si se materializa. En un análisis cuantitativo, ¿cuál es su nivel de riesgo, expresado en euros?",
     "facetas": {
       "capitulo": "cap5",
-      "nivel": "K2"
+      "nivel": "K1"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §5.2.1, pp. 65–66; FL-5.2.1 (K1).",
     "origen": "autorada",
     "opciones": [
       {
-        "texto": "El riesgo identificado al inicio del proyecto",
-        "correcta": false,
-        "explicacion": "No. El riesgo inicial es simplemente el riesgo identificado; el residual es el que queda tras mitigar."
-      },
-      {
-        "texto": "El riesgo que queda después de aplicar las medidas de mitigación",
+        "texto": "1000",
         "correcta": true,
-        "explicacion": "Correcto. El riesgo residual es el nivel de riesgo que permanece después de implementar las acciones de mitigación (por ejemplo, tras las pruebas previstas)."
+        "explicacion": "Correcto. Nivel = probabilidad × impacto = 0,4 × 2500 = 1000 euros."
       },
       {
-        "texto": "El riesgo transferido a un tercero",
+        "texto": "100",
         "correcta": false,
-        "explicacion": "No. Transferir es una forma de responder al riesgo, distinta del concepto de riesgo residual."
+        "explicacion": "Incorrecto. El resultado 100 no corresponde al procedimiento indicado. Nivel = probabilidad × impacto = 0,4 × 2500 = 1000 euros."
       },
       {
-        "texto": "El riesgo aceptado sin acción",
+        "texto": "6250",
         "correcta": false,
-        "explicacion": "No. Eso es \"aceptar\" el riesgo como respuesta; el residual puede existir incluso habiendo mitigado."
+        "explicacion": "Incorrecto. El resultado 6250 no corresponde al procedimiento indicado. Nivel = probabilidad × impacto = 0,4 × 2500 = 1000 euros."
+      },
+      {
+        "texto": "2500",
+        "correcta": false,
+        "explicacion": "Incorrecto. El resultado 2500 no corresponde al procedimiento indicado. Nivel = probabilidad × impacto = 0,4 × 2500 = 1000 euros."
       }
-    ]
+    ],
+    "nota": "Nivel = probabilidad × impacto = 0,4 × 2500 = 1000 euros."
   },
   {
     "id": "ctfl-e03-q30",
-    "enunciado": "En el póker de planificación, tras dos rondas no se alcanza consenso. En la tercera ronda los votos son: 8, 8, 13, 8, 5. La variación es pequeña. Según la regla \"aceptar el número con más votos\", ¿cuál es la estimación final?",
+    "enunciado": "El equipo ha registrado 9, 15, 12 horas-persona de prueba en las últimas 3 iteraciones, de alcance comparable. Usa extrapolación mediante la media aritmética. ¿Cuál es la estimación en horas-persona para la siguiente iteración?",
     "facetas": {
       "capitulo": "cap5",
       "nivel": "K3"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §5.1.4, pp. 61–62; FL-5.1.4 (K3).",
     "origen": "autorada",
-    "nota": "8 aparece 3 veces, los demás tienen menos votos",
+    "nota": "Media = (9 + 15 + 12)/3 = 12 horas-persona.",
     "opciones": [
       {
-        "texto": "5",
+        "texto": "9",
         "correcta": false,
-        "explicacion": "No. El 5 solo tiene un voto; no es el valor más votado."
+        "explicacion": "Incorrecto. El resultado 9 no corresponde al procedimiento indicado. Media = (9 + 15 + 12)/3 = 12 horas-persona."
       },
       {
-        "texto": "8",
+        "texto": "12",
         "correcta": true,
-        "explicacion": "Correcto. Con variación pequeña y sin consenso unánime, la regla acepta el valor con más votos: 8 (tres votos frente a uno de 13 y uno de 5)."
+        "explicacion": "Correcto. Media = (9 + 15 + 12)/3 = 12 horas-persona."
       },
       {
-        "texto": "13",
+        "texto": "15",
         "correcta": false,
-        "explicacion": "No. El 13 solo tiene un voto."
+        "explicacion": "Incorrecto. El resultado 15 no corresponde al procedimiento indicado. Media = (9 + 15 + 12)/3 = 12 horas-persona."
       },
       {
-        "texto": "No hay consenso, se necesita otra ronda",
+        "texto": "36",
         "correcta": false,
-        "explicacion": "No. La regla descrita (variación pequeña) permite cerrar con el valor más votado sin necesidad de otra ronda."
+        "explicacion": "Incorrecto. El resultado 36 no corresponde al procedimiento indicado. Media = (9 + 15 + 12)/3 = 12 horas-persona."
       }
     ]
   },
   {
     "id": "ctfl-e03-q31",
-    "enunciado": "Estime con el método de tres puntos: O=3, M=7, P=17.",
+    "enunciado": "Se aplica priorización basada en requisitos (mayor prioridad numérica primero). Casos: A: prioridad 4, sin dependencias; B: prioridad 10, depende de D; C: prioridad 7, sin dependencias; D: prioridad 8, sin dependencias. Casos ya ejecutados: ninguno. Todos los recursos están disponibles; sólo pueden ejecutarse casos pendientes cuyas dependencias ya se hayan ejecutado. ¿Qué caso debe ejecutarse a continuación?",
     "facetas": {
       "capitulo": "cap5",
       "nivel": "K3"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §5.1.5, pp. 62–63; FL-5.1.5 (K3).",
     "origen": "autorada",
-    "nota": "E = (3 + 4×7 + 17)/6 = (3+28+17)/6 = 48/6 = 8",
+    "nota": "D tiene 8 puntos de prioridad; el máximo entre los casos disponibles es 8 (D).",
     "opciones": [
       {
-        "texto": "7",
+        "texto": "A",
         "correcta": false,
-        "explicacion": "No. El 7 es el valor \"más probable\"; la fórmula pondera O y P también."
+        "explicacion": "Incorrecto. A tiene 4 puntos de prioridad; el máximo entre los casos disponibles es 8 (D)."
       },
       {
-        "texto": "8",
+        "texto": "B",
+        "correcta": false,
+        "explicacion": "Incorrecto. B todavía depende de D."
+      },
+      {
+        "texto": "C",
+        "correcta": false,
+        "explicacion": "Incorrecto. C tiene 7 puntos de prioridad; el máximo entre los casos disponibles es 8 (D)."
+      },
+      {
+        "texto": "D",
         "correcta": true,
-        "explicacion": "Correcto. E = (O + 4M + P)/6 = (3 + 4×7 + 17)/6 = 48/6 = 8."
-      },
-      {
-        "texto": "9",
-        "correcta": false,
-        "explicacion": "No. 9 no es el resultado de la fórmula."
-      },
-      {
-        "texto": "10",
-        "correcta": false,
-        "explicacion": "No. 10 no surge de (3 + 28 + 17)/6 = 8."
+        "explicacion": "Correcto. D tiene 8 puntos de prioridad; el máximo entre los casos disponibles es 8 (D)."
       }
     ]
   },
   {
     "id": "ctfl-e03-q32",
-    "enunciado": "Según la pirámide de prueba, las pruebas automatizadas en los niveles superiores (cúspide) suelen crearse usando:",
+    "enunciado": "Un equipo ágil quiere incorporar pruebas de usabilidad y exploratorias para evaluar el producto desde la perspectiva del usuario. ¿En qué cuadrante del modelo del syllabus encajan principalmente?",
     "facetas": {
       "capitulo": "cap5",
       "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §5.1.7, pp. 63–64; FL-5.1.7 (K2).",
     "origen": "autorada",
     "opciones": [
       {
-        "texto": "Herramientas basadas en API",
+        "texto": "Q1: tecnología, apoya al equipo",
         "correcta": false,
-        "explicacion": "No. Las herramientas de API se asocian típicamente a la capa de integración/servicios, intermedia en la pirámide."
+        "explicacion": "Incorrecto. Q1 comprende pruebas de componente e integración de componente."
       },
       {
-        "texto": "Herramientas basadas en GUI (Interfaz Gráfica de Usuario)",
+        "texto": "Q2: negocio, apoya al equipo",
+        "correcta": false,
+        "explicacion": "Incorrecto. Q2 incluye ejemplos, pruebas funcionales y criterios de aceptación que guían al equipo."
+      },
+      {
+        "texto": "Q3: negocio, critica al producto",
         "correcta": true,
-        "explicacion": "Correcto. En la cúspide de la pirámide están las pruebas E2E, que suelen automatizarse desde la interfaz gráfica (GUI), realizando el recorrido completo del usuario."
+        "explicacion": "Correcto. Q3 contiene pruebas exploratorias, de usabilidad y de aceptación de usuario."
       },
       {
-        "texto": "Pruebas unitarias",
+        "texto": "Q4: tecnología, critica al producto",
         "correcta": false,
-        "explicacion": "No. Las unitarias forman la base de la pirámide, no la cúspide."
-      },
-      {
-        "texto": "Análisis estático",
-        "correcta": false,
-        "explicacion": "No. El análisis estático es una actividad de calidad de código, no una prueba de la cúspide."
+        "explicacion": "Incorrecto. Q4 incluye humo y pruebas no funcionales salvo usabilidad."
       }
-    ]
+    ],
+    "nota": "Q3 contiene pruebas exploratorias, de usabilidad y de aceptación de usuario."
   },
   {
     "id": "ctfl-e03-q33",
     "enunciado": "¿Cuál de las siguientes es una métrica de defectos?",
     "facetas": {
       "capitulo": "cap5",
-      "nivel": "K2"
+      "nivel": "K1"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §5.3.1, p. 68; FL-5.3.1 (K1).",
     "origen": "autorada",
     "varianteDe": "cual-de-las-siguientes-es-una-metrica-de-defectos",
     "opciones": [
@@ -1075,7 +1082,7 @@
       "capitulo": "cap5",
       "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §5.3.2, p. 69; FL-5.3.2 (K2).",
     "origen": "autorada",
     "opciones": [
       {
@@ -1096,7 +1103,7 @@
       {
         "texto": "El equipo de marketing",
         "correcta": false,
-        "explicacion": "No. Marketing no es la audiencia de un informe técnico de avance de pruebas."
+        "explicacion": "No. El informe se adapta a los implicados y no se restringe a un departamento; un área de negocio puede ser destinataria si es relevante."
       }
     ]
   },
@@ -1105,9 +1112,9 @@
     "enunciado": "¿Qué documento describe el alcance, el enfoque, los recursos y el cronograma de las actividades de prueba?",
     "facetas": {
       "capitulo": "cap5",
-      "nivel": "K1"
+      "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §5.1.1, p. 60; FL-5.1.1 (K2).",
     "origen": "autorada",
     "opciones": [
       {
@@ -1139,7 +1146,7 @@
       "capitulo": "cap5",
       "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §5.4.1, p. 71; FL-5.4.1 (K2).",
     "origen": "autorada",
     "opciones": [
       {
@@ -1166,35 +1173,36 @@
   },
   {
     "id": "ctfl-e03-q37",
-    "enunciado": "¿Cuál de los siguientes NO es un campo típico de un informe de defecto?",
+    "enunciado": "Un informe de defecto de una prueba dinámica contiene identificador, título, autor y rol, fecha, entorno, pasos y resultado real. La especificación dice que un pedido válido debe confirmarse; en la prueba queda pendiente. ¿Qué información faltante permite comparar la anomalía con lo exigido?",
     "facetas": {
       "capitulo": "cap5",
-      "nivel": "K2"
+      "nivel": "K3"
     },
-    "fuente": "Programa de estudio CTFL v4.0 (público)",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §5.5.1, p. 72; FL-5.5.1 (K3).",
     "origen": "autorada",
     "opciones": [
       {
-        "texto": "Identificador del defecto",
-        "correcta": false,
-        "explicacion": "Correcta, pero no es la respuesta: el identificador es un campo típico del informe de defecto."
-      },
-      {
-        "texto": "Pasos para reproducir",
-        "correcta": false,
-        "explicacion": "Correcta, pero no es la respuesta: los pasos de reproducción son imprescindibles en el informe de defecto."
-      },
-      {
-        "texto": "Nombre del usuario que reportó",
+        "texto": "Resultado esperado: el pedido válido debe confirmarse",
         "correcta": true,
-        "explicacion": "Correcto. Lo importante en un informe de defecto es el contenido técnico (título, entorno, pasos, resultado esperado vs real, evidencia, prioridad y severidad); el nombre de quien reportó se puede registrar en la herramienta pero no es el campo técnico clave (de hecho la respuesta esperada es este)."
+        "explicacion": "Correcto. El resultado esperado junto al real permite identificar la desviación."
       },
       {
-        "texto": "Línea de código exacta donde está el defecto (opcional, no siempre obligatorio)",
+        "texto": "Eliminar el nombre del autor",
         "correcta": false,
-        "explicacion": "Correcta, pero no es la respuesta: es creíble considerar que la línea de código es opcional; en este examen se considera que no es un campo obligatorio, por lo que no es la respuesta buscada."
+        "explicacion": "Incorrecto. El autor y su rol son campos típicos del informe según §5.5."
+      },
+      {
+        "texto": "La línea de código exacta que causa el problema, aunque aún no se conozca",
+        "correcta": false,
+        "explicacion": "Incorrecto. La causa exacta puede investigarse posteriormente; no es necesaria para describir la anomalía."
+      },
+      {
+        "texto": "El salario del probador",
+        "correcta": false,
+        "explicacion": "Incorrecto. No es información pertinente al informe."
       }
-    ]
+    ],
+    "nota": "El resultado esperado junto al real permite identificar la desviación."
   },
   {
     "id": "ctfl-e03-q38",
