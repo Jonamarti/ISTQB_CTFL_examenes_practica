@@ -1,0 +1,809 @@
+{
+  "modelos": [
+    {
+      "id": "ctfl-e01-q26",
+      "stem": "En un taller de DGPA (ATDD) se acuerda esta historia: Como cliente quiero recuperar un recibo para consultarlo. Criterios de aceptación: C1: recibo propio existente → mostrar recibo; C2: recibo propio inexistente → mostrar aviso de no encontrado; C3: recibo de otro cliente → denegar acceso. La suite contiene casos correctos para C1, C2. Antes de implementar, ¿qué caso de prueba nuevo cubre el criterio pendiente sin salirse del alcance ni duplicar los ya cubiertos?",
+      "criteria": [
+        [
+          "recibo propio existente",
+          "mostrar recibo"
+        ],
+        [
+          "recibo propio inexistente",
+          "mostrar aviso de no encontrado"
+        ],
+        [
+          "recibo de otro cliente",
+          "denegar acceso"
+        ]
+      ],
+      "done": [
+        0,
+        1
+      ],
+      "outside": null
+    },
+    {
+      "id": "ctfl-e03-q26",
+      "stem": "En un taller de DGPA (ATDD) se acuerda esta historia: Como usuario quiero iniciar sesión y recibir información cuando no sea posible. Criterios de aceptación: C1: cuenta activa y contraseña válida → mostrar panel; C2: cuenta activa y contraseña errónea → mostrar aviso de credenciales incorrectas; C3: cuenta bloqueada y contraseña válida → mostrar aviso de cuenta bloqueada. La suite contiene casos correctos para C1, C3. Antes de implementar, ¿qué caso de prueba nuevo cubre el criterio pendiente sin salirse del alcance ni duplicar los ya cubiertos?",
+      "criteria": [
+        [
+          "cuenta activa y contraseña válida",
+          "mostrar panel"
+        ],
+        [
+          "cuenta activa y contraseña errónea",
+          "mostrar aviso de credenciales incorrectas"
+        ],
+        [
+          "cuenta bloqueada y contraseña válida",
+          "mostrar aviso de cuenta bloqueada"
+        ]
+      ],
+      "done": [
+        0,
+        2
+      ],
+      "outside": null
+    },
+    {
+      "id": "ctfl-e04-q29",
+      "stem": "En un taller de DGPA (ATDD) se acuerda esta historia: Como comprador quiero reservar existencias sin adquirir más unidades de las disponibles. Criterios de aceptación: C1: stock 8 y petición 3 → reserva confirmada y stock 5; C2: stock 8 y petición 8 → reserva confirmada y stock 0; C3: stock 8 y petición 9 → reserva rechazada y stock 8. La suite contiene casos correctos para C1, C3. Antes de implementar, ¿qué caso de prueba nuevo cubre el criterio pendiente sin salirse del alcance ni duplicar los ya cubiertos?",
+      "criteria": [
+        [
+          "stock 8 y petición 3",
+          "reserva confirmada y stock 5"
+        ],
+        [
+          "stock 8 y petición 8",
+          "reserva confirmada y stock 0"
+        ],
+        [
+          "stock 8 y petición 9",
+          "reserva rechazada y stock 8"
+        ]
+      ],
+      "done": [
+        0,
+        2
+      ],
+      "outside": null
+    },
+    {
+      "id": "ctfl-e05-q30",
+      "stem": "En un taller de DGPA (ATDD) se acuerda esta historia: Como suscriptor quiero cambiar de plan con una respuesta comprensible y un rendimiento aceptable. Criterios de aceptación: C1: plan disponible → confirmar cambio; C2: plan retirado → informar indisponibilidad; C3: cambio válido bajo carga especificada de 100 usuarios simultáneos → confirmar cambio con respuesta no superior a 2 segundos. La suite contiene casos correctos para C1, C2. Antes de implementar, ¿qué caso de prueba nuevo cubre el criterio pendiente sin salirse del alcance ni duplicar los ya cubiertos?",
+      "criteria": [
+        [
+          "plan disponible",
+          "confirmar cambio"
+        ],
+        [
+          "plan retirado",
+          "informar indisponibilidad"
+        ],
+        [
+          "cambio válido bajo carga especificada de 100 usuarios simultáneos",
+          "confirmar cambio con respuesta no superior a 2 segundos"
+        ]
+      ],
+      "done": [
+        0,
+        1
+      ],
+      "outside": null
+    },
+    {
+      "id": "ctfl-e06-q30",
+      "stem": "En un taller de DGPA (ATDD) se acuerda esta historia: Como usuario quiero obtener una factura en el idioma seleccionado. Criterios de aceptación: C1: factura emitida e idioma ES → factura en español; C2: factura emitida e idioma EN → factura en inglés; C3: pedido sin factura emitida → informar que la factura no está disponible. La suite contiene casos correctos para C1, C2. Antes de implementar, ¿qué caso de prueba nuevo cubre el criterio pendiente sin salirse del alcance ni duplicar los ya cubiertos?",
+      "criteria": [
+        [
+          "factura emitida e idioma ES",
+          "factura en español"
+        ],
+        [
+          "factura emitida e idioma EN",
+          "factura en inglés"
+        ],
+        [
+          "pedido sin factura emitida",
+          "informar que la factura no está disponible"
+        ]
+      ],
+      "done": [
+        0,
+        1
+      ],
+      "outside": null
+    },
+    {
+      "id": "ctfl-e06-q34",
+      "stem": "En un taller de DGPA (ATDD) se acuerda esta historia: Como persona usuaria quiero acceder al formulario de contacto con controles comprensibles. Criterios de aceptación: C1: uso mediante teclado desde el inicio del formulario → foco alcanza todos los campos y el botón de envío; C2: mensaje con campos obligatorios completos → confirmar envío; C3: envío con campo obligatorio vacío → identificar el campo sin enviar mensaje. La suite contiene casos correctos para C2, C3. Antes de implementar, ¿qué caso de prueba nuevo cubre el criterio pendiente sin salirse del alcance ni duplicar los ya cubiertos?",
+      "criteria": [
+        [
+          "uso mediante teclado desde el inicio del formulario",
+          "foco alcanza todos los campos y el botón de envío"
+        ],
+        [
+          "mensaje con campos obligatorios completos",
+          "confirmar envío"
+        ],
+        [
+          "envío con campo obligatorio vacío",
+          "identificar el campo sin enviar mensaje"
+        ]
+      ],
+      "done": [
+        1,
+        2
+      ],
+      "outside": null
+    },
+    {
+      "id": "ctfl-e08-q28",
+      "stem": "En un taller de DGPA (ATDD) se acuerda esta historia: Como usuario quiero elegir la modalidad de recogida de un pedido. Criterios de aceptación: C1: modalidad tienda y tienda abierta → confirmar recogida; C2: modalidad tienda y tienda cerrada → informar indisponibilidad; C3: modalidad taquilla y taquilla disponible → confirmar recogida en taquilla. La suite contiene casos correctos para C1, C2. Antes de implementar, ¿qué caso de prueba nuevo cubre el criterio pendiente sin salirse del alcance ni duplicar los ya cubiertos?",
+      "criteria": [
+        [
+          "modalidad tienda y tienda abierta",
+          "confirmar recogida"
+        ],
+        [
+          "modalidad tienda y tienda cerrada",
+          "informar indisponibilidad"
+        ],
+        [
+          "modalidad taquilla y taquilla disponible",
+          "confirmar recogida en taquilla"
+        ]
+      ],
+      "done": [
+        0,
+        1
+      ],
+      "outside": null
+    },
+    {
+      "id": "ctfl-e09-q28",
+      "stem": "En un taller de DGPA (ATDD) se acuerda esta historia: Como empleado quiero exportar un listado dentro del alcance acordado. Criterios de aceptación: C1: listado de 10 filas y formato CSV → generar CSV con 10 filas; C2: listado de 0 filas y formato CSV → generar CSV sólo con cabecera; C3: listado de 10 filas y formato PDF → generar PDF con 10 filas. La suite contiene casos correctos para C1, C3. Antes de implementar, ¿qué caso de prueba nuevo cubre el criterio pendiente sin salirse del alcance ni duplicar los ya cubiertos?",
+      "criteria": [
+        [
+          "listado de 10 filas y formato CSV",
+          "generar CSV con 10 filas"
+        ],
+        [
+          "listado de 0 filas y formato CSV",
+          "generar CSV sólo con cabecera"
+        ],
+        [
+          "listado de 10 filas y formato PDF",
+          "generar PDF con 10 filas"
+        ]
+      ],
+      "done": [
+        0,
+        2
+      ],
+      "outside": "listado de 10 filas y envío por correo (no solicitado)"
+    },
+    {
+      "id": "ctfl-e10-q27",
+      "stem": "En un taller de DGPA (ATDD) se acuerda esta historia: Como usuario quiero programar avisos según mis preferencias. Criterios de aceptación: C1: aviso activo y hora válida → guardar aviso; C2: aviso activo y hora no válida → rechazar y explicar el error; C3: aviso desactivado → guardar preferencia sin programar aviso. La suite contiene casos correctos para C1, C2. Antes de implementar, ¿qué caso de prueba nuevo cubre el criterio pendiente sin salirse del alcance ni duplicar los ya cubiertos?",
+      "criteria": [
+        [
+          "aviso activo y hora válida",
+          "guardar aviso"
+        ],
+        [
+          "aviso activo y hora no válida",
+          "rechazar y explicar el error"
+        ],
+        [
+          "aviso desactivado",
+          "guardar preferencia sin programar aviso"
+        ]
+      ],
+      "done": [
+        0,
+        1
+      ],
+      "outside": null
+    }
+  ],
+  "trazabilidad": [
+    {
+      "id": "ctfl-e01-q19",
+      "lo": "4.1.1",
+      "k": "K2"
+    },
+    {
+      "id": "ctfl-e01-q20",
+      "lo": "4.2.1",
+      "k": "K3"
+    },
+    {
+      "id": "ctfl-e01-q21",
+      "lo": "4.2.2",
+      "k": "K3"
+    },
+    {
+      "id": "ctfl-e01-q22",
+      "lo": "4.2.2",
+      "k": "K3"
+    },
+    {
+      "id": "ctfl-e01-q23",
+      "lo": "4.2.3",
+      "k": "K3"
+    },
+    {
+      "id": "ctfl-e01-q24",
+      "lo": "4.3.2",
+      "k": "K2"
+    },
+    {
+      "id": "ctfl-e01-q25",
+      "lo": "4.4.2",
+      "k": "K2"
+    },
+    {
+      "id": "ctfl-e01-q26",
+      "lo": "4.5.3",
+      "k": "K3"
+    },
+    {
+      "id": "ctfl-e01-q27",
+      "lo": "4.5.2",
+      "k": "K2"
+    },
+    {
+      "id": "ctfl-e01-q28",
+      "lo": "4.2.4",
+      "k": "K3"
+    },
+    {
+      "id": "ctfl-e02-q19",
+      "lo": "4.1.1",
+      "k": "K2"
+    },
+    {
+      "id": "ctfl-e02-q20",
+      "lo": "4.2.1",
+      "k": "K3"
+    },
+    {
+      "id": "ctfl-e02-q21",
+      "lo": "4.2.2",
+      "k": "K3"
+    },
+    {
+      "id": "ctfl-e02-q22",
+      "lo": "4.2.2",
+      "k": "K3"
+    },
+    {
+      "id": "ctfl-e02-q23",
+      "lo": "4.2.3",
+      "k": "K3"
+    },
+    {
+      "id": "ctfl-e02-q24",
+      "lo": "4.3.2",
+      "k": "K2"
+    },
+    {
+      "id": "ctfl-e02-q25",
+      "lo": "4.4.1",
+      "k": "K2"
+    },
+    {
+      "id": "ctfl-e02-q26",
+      "lo": "4.5.1",
+      "k": "K2"
+    },
+    {
+      "id": "ctfl-e02-q27",
+      "lo": "4.5.1",
+      "k": "K2"
+    },
+    {
+      "id": "ctfl-e03-q19",
+      "lo": "4.1.1",
+      "k": "K2"
+    },
+    {
+      "id": "ctfl-e03-q20",
+      "lo": "4.2.1",
+      "k": "K3"
+    },
+    {
+      "id": "ctfl-e03-q21",
+      "lo": "4.2.2",
+      "k": "K3"
+    },
+    {
+      "id": "ctfl-e03-q22",
+      "lo": "4.2.2",
+      "k": "K3"
+    },
+    {
+      "id": "ctfl-e03-q23",
+      "lo": "4.2.3",
+      "k": "K3"
+    },
+    {
+      "id": "ctfl-e03-q24",
+      "lo": "4.3.2",
+      "k": "K2"
+    },
+    {
+      "id": "ctfl-e03-q25",
+      "lo": "4.4.2",
+      "k": "K2"
+    },
+    {
+      "id": "ctfl-e03-q26",
+      "lo": "4.5.3",
+      "k": "K3"
+    },
+    {
+      "id": "ctfl-e03-q27",
+      "lo": "4.5.1",
+      "k": "K2"
+    },
+    {
+      "id": "ctfl-e04-q19",
+      "lo": "4.1.1",
+      "k": "K2"
+    },
+    {
+      "id": "ctfl-e04-q20",
+      "lo": "4.2.1",
+      "k": "K3"
+    },
+    {
+      "id": "ctfl-e04-q21",
+      "lo": "4.2.2",
+      "k": "K3"
+    },
+    {
+      "id": "ctfl-e04-q22",
+      "lo": "4.2.2",
+      "k": "K3"
+    },
+    {
+      "id": "ctfl-e04-q23",
+      "lo": "4.2.3",
+      "k": "K3"
+    },
+    {
+      "id": "ctfl-e04-q24",
+      "lo": "4.2.4",
+      "k": "K3"
+    },
+    {
+      "id": "ctfl-e04-q25",
+      "lo": "4.3.2",
+      "k": "K2"
+    },
+    {
+      "id": "ctfl-e04-q26",
+      "lo": "4.3.1",
+      "k": "K2"
+    },
+    {
+      "id": "ctfl-e04-q27",
+      "lo": "4.4.2",
+      "k": "K2"
+    },
+    {
+      "id": "ctfl-e04-q28",
+      "lo": "4.4.1",
+      "k": "K2"
+    },
+    {
+      "id": "ctfl-e04-q29",
+      "lo": "4.5.3",
+      "k": "K3"
+    },
+    {
+      "id": "ctfl-e04-q30",
+      "lo": "4.5.1",
+      "k": "K2"
+    },
+    {
+      "id": "ctfl-e04-q31",
+      "lo": "4.5.1",
+      "k": "K2"
+    },
+    {
+      "id": "ctfl-e04-q32",
+      "lo": "4.5.2",
+      "k": "K2"
+    },
+    {
+      "id": "ctfl-e04-q33",
+      "lo": "4.2.3",
+      "k": "K3"
+    },
+    {
+      "id": "ctfl-e04-q34",
+      "lo": "4.4.3",
+      "k": "K2"
+    },
+    {
+      "id": "ctfl-e05-q19",
+      "lo": "4.3.3",
+      "k": "K2"
+    },
+    {
+      "id": "ctfl-e05-q20",
+      "lo": "4.2.1",
+      "k": "K3"
+    },
+    {
+      "id": "ctfl-e05-q21",
+      "lo": "4.2.2",
+      "k": "K3"
+    },
+    {
+      "id": "ctfl-e05-q22",
+      "lo": "4.2.2",
+      "k": "K3"
+    },
+    {
+      "id": "ctfl-e05-q23",
+      "lo": "4.2.3",
+      "k": "K3"
+    },
+    {
+      "id": "ctfl-e05-q24",
+      "lo": "4.2.4",
+      "k": "K3"
+    },
+    {
+      "id": "ctfl-e05-q25",
+      "lo": "4.3.1",
+      "k": "K2"
+    },
+    {
+      "id": "ctfl-e05-q26",
+      "lo": "4.3.2",
+      "k": "K2"
+    },
+    {
+      "id": "ctfl-e05-q27",
+      "lo": "4.4.2",
+      "k": "K2"
+    },
+    {
+      "id": "ctfl-e05-q28",
+      "lo": "4.4.1",
+      "k": "K2"
+    },
+    {
+      "id": "ctfl-e05-q29",
+      "lo": "4.4.3",
+      "k": "K2"
+    },
+    {
+      "id": "ctfl-e05-q30",
+      "lo": "4.5.3",
+      "k": "K3"
+    },
+    {
+      "id": "ctfl-e05-q31",
+      "lo": "4.5.1",
+      "k": "K2"
+    },
+    {
+      "id": "ctfl-e05-q32",
+      "lo": "4.5.1",
+      "k": "K2"
+    },
+    {
+      "id": "ctfl-e05-q33",
+      "lo": "4.5.2",
+      "k": "K2"
+    },
+    {
+      "id": "ctfl-e05-q34",
+      "lo": "4.3.3",
+      "k": "K2"
+    },
+    {
+      "id": "ctfl-e06-q19",
+      "lo": "4.1.1",
+      "k": "K2"
+    },
+    {
+      "id": "ctfl-e06-q20",
+      "lo": "4.2.1",
+      "k": "K3"
+    },
+    {
+      "id": "ctfl-e06-q21",
+      "lo": "4.2.2",
+      "k": "K3"
+    },
+    {
+      "id": "ctfl-e06-q22",
+      "lo": "4.2.2",
+      "k": "K3"
+    },
+    {
+      "id": "ctfl-e06-q23",
+      "lo": "4.2.3",
+      "k": "K3"
+    },
+    {
+      "id": "ctfl-e06-q24",
+      "lo": "4.2.4",
+      "k": "K3"
+    },
+    {
+      "id": "ctfl-e06-q25",
+      "lo": "4.3.1",
+      "k": "K2"
+    },
+    {
+      "id": "ctfl-e06-q26",
+      "lo": "4.3.2",
+      "k": "K2"
+    },
+    {
+      "id": "ctfl-e06-q27",
+      "lo": "4.4.2",
+      "k": "K2"
+    },
+    {
+      "id": "ctfl-e06-q28",
+      "lo": "4.4.1",
+      "k": "K2"
+    },
+    {
+      "id": "ctfl-e06-q29",
+      "lo": "4.4.3",
+      "k": "K2"
+    },
+    {
+      "id": "ctfl-e06-q30",
+      "lo": "4.5.3",
+      "k": "K3"
+    },
+    {
+      "id": "ctfl-e06-q31",
+      "lo": "4.5.1",
+      "k": "K2"
+    },
+    {
+      "id": "ctfl-e06-q32",
+      "lo": "4.5.1",
+      "k": "K2"
+    },
+    {
+      "id": "ctfl-e06-q33",
+      "lo": "4.5.2",
+      "k": "K2"
+    },
+    {
+      "id": "ctfl-e06-q34",
+      "lo": "4.5.3",
+      "k": "K3"
+    },
+    {
+      "id": "ctfl-e07-q19",
+      "lo": "4.1.1",
+      "k": "K2"
+    },
+    {
+      "id": "ctfl-e07-q20",
+      "lo": "4.2.1",
+      "k": "K3"
+    },
+    {
+      "id": "ctfl-e07-q21",
+      "lo": "4.2.2",
+      "k": "K3"
+    },
+    {
+      "id": "ctfl-e07-q22",
+      "lo": "4.2.2",
+      "k": "K3"
+    },
+    {
+      "id": "ctfl-e07-q23",
+      "lo": "4.2.3",
+      "k": "K3"
+    },
+    {
+      "id": "ctfl-e07-q24",
+      "lo": "4.2.4",
+      "k": "K3"
+    },
+    {
+      "id": "ctfl-e07-q25",
+      "lo": "4.3.2",
+      "k": "K2"
+    },
+    {
+      "id": "ctfl-e07-q26",
+      "lo": "4.4.3",
+      "k": "K2"
+    },
+    {
+      "id": "ctfl-e07-q27",
+      "lo": "4.5.1",
+      "k": "K2"
+    },
+    {
+      "id": "ctfl-e07-q28",
+      "lo": "4.5.1",
+      "k": "K2"
+    },
+    {
+      "id": "ctfl-e08-q19",
+      "lo": "4.1.1",
+      "k": "K2"
+    },
+    {
+      "id": "ctfl-e08-q20",
+      "lo": "4.2.1",
+      "k": "K3"
+    },
+    {
+      "id": "ctfl-e08-q21",
+      "lo": "4.2.2",
+      "k": "K3"
+    },
+    {
+      "id": "ctfl-e08-q22",
+      "lo": "4.2.2",
+      "k": "K3"
+    },
+    {
+      "id": "ctfl-e08-q23",
+      "lo": "4.2.3",
+      "k": "K3"
+    },
+    {
+      "id": "ctfl-e08-q24",
+      "lo": "4.2.4",
+      "k": "K3"
+    },
+    {
+      "id": "ctfl-e08-q25",
+      "lo": "4.3.1",
+      "k": "K2"
+    },
+    {
+      "id": "ctfl-e08-q26",
+      "lo": "4.4.2",
+      "k": "K2"
+    },
+    {
+      "id": "ctfl-e08-q27",
+      "lo": "4.3.3",
+      "k": "K2"
+    },
+    {
+      "id": "ctfl-e08-q28",
+      "lo": "4.5.3",
+      "k": "K3"
+    },
+    {
+      "id": "ctfl-e09-q19",
+      "lo": "4.1.1",
+      "k": "K2"
+    },
+    {
+      "id": "ctfl-e09-q20",
+      "lo": "4.2.1",
+      "k": "K3"
+    },
+    {
+      "id": "ctfl-e09-q21",
+      "lo": "4.2.2",
+      "k": "K3"
+    },
+    {
+      "id": "ctfl-e09-q22",
+      "lo": "4.2.2",
+      "k": "K3"
+    },
+    {
+      "id": "ctfl-e09-q23",
+      "lo": "4.2.3",
+      "k": "K3"
+    },
+    {
+      "id": "ctfl-e09-q24",
+      "lo": "4.2.3",
+      "k": "K3"
+    },
+    {
+      "id": "ctfl-e09-q25",
+      "lo": "4.3.2",
+      "k": "K2"
+    },
+    {
+      "id": "ctfl-e09-q26",
+      "lo": "4.4.2",
+      "k": "K2"
+    },
+    {
+      "id": "ctfl-e09-q27",
+      "lo": "4.5.2",
+      "k": "K2"
+    },
+    {
+      "id": "ctfl-e09-q28",
+      "lo": "4.5.3",
+      "k": "K3"
+    },
+    {
+      "id": "ctfl-e10-q19",
+      "lo": "4.1.1",
+      "k": "K2"
+    },
+    {
+      "id": "ctfl-e10-q20",
+      "lo": "4.2.1",
+      "k": "K3"
+    },
+    {
+      "id": "ctfl-e10-q21",
+      "lo": "4.2.2",
+      "k": "K3"
+    },
+    {
+      "id": "ctfl-e10-q22",
+      "lo": "4.2.2",
+      "k": "K3"
+    },
+    {
+      "id": "ctfl-e10-q23",
+      "lo": "4.2.3",
+      "k": "K3"
+    },
+    {
+      "id": "ctfl-e10-q24",
+      "lo": "4.2.4",
+      "k": "K3"
+    },
+    {
+      "id": "ctfl-e10-q25",
+      "lo": "4.3.2",
+      "k": "K2"
+    },
+    {
+      "id": "ctfl-e10-q26",
+      "lo": "4.4.2",
+      "k": "K2"
+    },
+    {
+      "id": "ctfl-e10-q27",
+      "lo": "4.5.3",
+      "k": "K3"
+    },
+    {
+      "id": "ctfl-e10-q28",
+      "lo": "4.3.1",
+      "k": "K2"
+    }
+  ],
+  "objetivos": [
+    "4.1.1",
+    "4.2.1",
+    "4.2.2",
+    "4.2.3",
+    "4.2.4",
+    "4.3.1",
+    "4.3.2",
+    "4.3.3",
+    "4.4.1",
+    "4.4.2",
+    "4.4.3",
+    "4.5.1",
+    "4.5.2",
+    "4.5.3"
+  ]
+}
