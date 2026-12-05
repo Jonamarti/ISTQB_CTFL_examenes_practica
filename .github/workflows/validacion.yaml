@@ -25,10 +25,10 @@ jobs:
         run: npx playwright install chromium        
 
       - name: Comprobar textos generados
-        run: npm run generar-txt && git diff --exit-code -- 'EXAMEN_PRACTICA_*.txt'
+        run: npm run generar-txt && npm run validar-txt
 
       - name: Validar blueprint y contrato del motor
-        run: npm run blueprint && npm run validar
+        run: npm run blueprint && npm run validar-tecnicas && npm run validar
 
       - name: Construir y probar el tema
         run: npm run construir && npm run humo
