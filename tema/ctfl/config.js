@@ -4,7 +4,7 @@
   g.TEMA = {
   "id": "ctfl",
   "titulo": "Práctica CTFL v4.0",
-  "subtitulo": "Exámenes de práctica con explicación por respuesta",
+  "subtitulo": "Práctica libre y simulacros equilibrados con explicación por respuesta",
   "aviso": "Material independiente y de práctica, no oficial. Este sitio no está afiliado, respaldado ni acreditado por ISTQB® (International Software Testing Qualifications Board), titular de los derechos de la marca registrada ISTQB® y del programa de estudio del examen Certified Tester Foundation Level (CTFL). El contenido se basa en el programa de estudio público CTFL v4.0 y no se redistribuyen aquí materiales oficiales de ISTQB.",
   "prefijoAlmacen": "ctfl_v4_",
   "aprobado": 0.65,
@@ -21,7 +21,7 @@
     },
     {
       "valor": "75",
-      "etiqueta": "75 minutos",
+      "etiqueta": "75 minutos (extensión del 25 %, si procede)",
       "minutos": 75
     }
   ],
@@ -32,14 +32,14 @@
   ],
   "grupos": [
     {
-      "id": "oficial",
-      "etiqueta": "Distribución oficial",
-      "descripcion": "Exámenes 4, 5 y 6 con el blueprint oficial CTFL."
+      "id": "simulacro",
+      "etiqueta": "Simulacros según estructura CTFL",
+      "descripcion": "Dos simulacros equilibrados de 40 preguntas, sin repetir IDs ni familias declaradas entre ellos. Material independiente, no oficial."
     },
     {
       "id": "practica",
-      "etiqueta": "Práctica adicional",
-      "descripcion": "Siete exámenes adicionales de preparación."
+      "etiqueta": "Práctica libre",
+      "descripcion": "Los diez conjuntos originales revisados; no siguen las cuotas oficiales de examen."
     }
   ],
   "facetas": [
@@ -97,7 +97,7 @@
       "id": "examen-1",
       "grupo": "practica",
       "titulo": "EXAMEN DE PRÁCTICA 1",
-      "descripcion": "40 preguntas en el orden del examen de práctica.",
+      "descripcion": "40 preguntas de práctica libre; no reproduce el esquema oficial.",
       "ids": [
         "ctfl-e01-q01",
         "ctfl-e01-q02",
@@ -147,7 +147,7 @@
       "id": "examen-2",
       "grupo": "practica",
       "titulo": "EXAMEN DE PRÁCTICA 2",
-      "descripcion": "40 preguntas en el orden del examen de práctica.",
+      "descripcion": "40 preguntas de práctica libre; no reproduce el esquema oficial.",
       "ids": [
         "ctfl-e02-q01",
         "ctfl-e02-q02",
@@ -197,7 +197,7 @@
       "id": "examen-3",
       "grupo": "practica",
       "titulo": "EXAMEN DE PRÁCTICA 3",
-      "descripcion": "40 preguntas en el orden del examen de práctica.",
+      "descripcion": "40 preguntas de práctica libre; no reproduce el esquema oficial.",
       "ids": [
         "ctfl-e03-q01",
         "ctfl-e03-q02",
@@ -245,9 +245,9 @@
     },
     {
       "id": "examen-4",
-      "grupo": "oficial",
+      "grupo": "practica",
       "titulo": "EXAMEN DE PRÁCTICA 4",
-      "descripcion": "40 preguntas en el orden del examen de práctica.",
+      "descripcion": "40 preguntas de práctica libre; no reproduce el esquema oficial.",
       "ids": [
         "ctfl-e04-q01",
         "ctfl-e04-q02",
@@ -295,9 +295,9 @@
     },
     {
       "id": "examen-5",
-      "grupo": "oficial",
+      "grupo": "practica",
       "titulo": "EXAMEN DE PRÁCTICA 5",
-      "descripcion": "40 preguntas en el orden del examen de práctica.",
+      "descripcion": "40 preguntas de práctica libre; no reproduce el esquema oficial.",
       "ids": [
         "ctfl-e05-q01",
         "ctfl-e05-q02",
@@ -345,9 +345,9 @@
     },
     {
       "id": "examen-6",
-      "grupo": "oficial",
+      "grupo": "practica",
       "titulo": "EXAMEN DE PRÁCTICA 6",
-      "descripcion": "40 preguntas en el orden del examen de práctica.",
+      "descripcion": "40 preguntas de práctica libre; no reproduce el esquema oficial.",
       "ids": [
         "ctfl-e06-q01",
         "ctfl-e06-q02",
@@ -397,7 +397,7 @@
       "id": "examen-7",
       "grupo": "practica",
       "titulo": "EXAMEN DE PRÁCTICA 7",
-      "descripcion": "40 preguntas en el orden del examen de práctica.",
+      "descripcion": "40 preguntas de práctica libre; no reproduce el esquema oficial.",
       "ids": [
         "ctfl-e07-q01",
         "ctfl-e07-q02",
@@ -447,7 +447,7 @@
       "id": "examen-8",
       "grupo": "practica",
       "titulo": "EXAMEN DE PRÁCTICA 8",
-      "descripcion": "40 preguntas en el orden del examen de práctica.",
+      "descripcion": "40 preguntas de práctica libre; no reproduce el esquema oficial.",
       "ids": [
         "ctfl-e08-q01",
         "ctfl-e08-q02",
@@ -497,7 +497,7 @@
       "id": "examen-9",
       "grupo": "practica",
       "titulo": "EXAMEN DE PRÁCTICA 9",
-      "descripcion": "40 preguntas en el orden del examen de práctica.",
+      "descripcion": "40 preguntas de práctica libre; no reproduce el esquema oficial.",
       "ids": [
         "ctfl-e09-q01",
         "ctfl-e09-q02",
@@ -547,7 +547,7 @@
       "id": "examen-10",
       "grupo": "practica",
       "titulo": "EXAMEN DE PRÁCTICA 10",
-      "descripcion": "40 preguntas en el orden del examen de práctica.",
+      "descripcion": "40 preguntas de práctica libre; no reproduce el esquema oficial.",
       "ids": [
         "ctfl-e10-q01",
         "ctfl-e10-q02",
@@ -589,6 +589,106 @@
         "ctfl-e10-q38",
         "ctfl-e10-q39",
         "ctfl-e10-q40"
+      ],
+      "barajarPreguntas": false,
+      "duracion": "60"
+    },
+    {
+      "id": "examen-11",
+      "grupo": "simulacro",
+      "titulo": "SIMULACRO EQUILIBRADO 1",
+      "descripcion": "40 preguntas y 60 min; cuotas por capítulo, K y grupos LO verificadas. No es un examen oficial.",
+      "ids": [
+        "ctfl-e08-q26",
+        "ctfl-e02-q38",
+        "ctfl-e06-q19",
+        "ctfl-e10-q28",
+        "ctfl-e04-q22",
+        "ctfl-e04-q05",
+        "ctfl-e03-q16",
+        "ctfl-e03-q34",
+        "ctfl-e06-q12",
+        "ctfl-e08-q24",
+        "ctfl-e05-q34",
+        "ctfl-e05-q14",
+        "ctfl-e06-q06",
+        "ctfl-e01-q18",
+        "ctfl-e10-q31",
+        "ctfl-e06-q03",
+        "ctfl-e04-q31",
+        "ctfl-e10-q12",
+        "ctfl-e04-q35",
+        "ctfl-e07-q32",
+        "ctfl-e08-q12",
+        "ctfl-e09-q28",
+        "ctfl-e04-q03",
+        "ctfl-e03-q06",
+        "ctfl-e07-q39",
+        "ctfl-e04-q28",
+        "ctfl-e03-q36",
+        "ctfl-e06-q38",
+        "ctfl-e06-q08",
+        "ctfl-e07-q09",
+        "ctfl-e09-q34",
+        "ctfl-e07-q04",
+        "ctfl-e05-q06",
+        "ctfl-e03-q10",
+        "ctfl-e03-q37",
+        "ctfl-e10-q15",
+        "ctfl-e09-q33",
+        "ctfl-e04-q23",
+        "ctfl-e04-q02",
+        "ctfl-e07-q20"
+      ],
+      "barajarPreguntas": false,
+      "duracion": "60"
+    },
+    {
+      "id": "examen-12",
+      "grupo": "simulacro",
+      "titulo": "SIMULACRO EQUILIBRADO 2",
+      "descripcion": "40 preguntas y 60 min; cuotas por capítulo, K y grupos LO verificadas. No es un examen oficial.",
+      "ids": [
+        "ctfl-e05-q05",
+        "ctfl-e09-q15",
+        "ctfl-e02-q16",
+        "ctfl-e07-q12",
+        "ctfl-e09-q35",
+        "ctfl-e05-q08",
+        "ctfl-e05-q30",
+        "ctfl-e10-q36",
+        "ctfl-e05-q28",
+        "ctfl-e07-q03",
+        "ctfl-e08-q25",
+        "ctfl-e02-q28",
+        "ctfl-e08-q23",
+        "ctfl-e08-q02",
+        "ctfl-e03-q07",
+        "ctfl-e08-q19",
+        "ctfl-e08-q06",
+        "ctfl-e02-q09",
+        "ctfl-e02-q06",
+        "ctfl-e08-q32",
+        "ctfl-e05-q39",
+        "ctfl-e02-q02",
+        "ctfl-e01-q36",
+        "ctfl-e04-q24",
+        "ctfl-e07-q16",
+        "ctfl-e10-q40",
+        "ctfl-e09-q10",
+        "ctfl-e10-q06",
+        "ctfl-e09-q26",
+        "ctfl-e10-q18",
+        "ctfl-e06-q20",
+        "ctfl-e08-q31",
+        "ctfl-e02-q33",
+        "ctfl-e08-q09",
+        "ctfl-e06-q13",
+        "ctfl-e09-q27",
+        "ctfl-e02-q39",
+        "ctfl-e07-q22",
+        "ctfl-e04-q38",
+        "ctfl-e02-q24"
       ],
       "barajarPreguntas": false,
       "duracion": "60"

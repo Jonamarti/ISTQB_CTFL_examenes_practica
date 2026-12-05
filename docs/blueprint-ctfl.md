@@ -34,3 +34,7 @@ Total mínimo: 72 nuevas preguntas (cap1:22; cap2:15; cap4:12; cap5:23). Capacid
 ## Validación
 
 Selección reproducible a partir de semilla e independiente del orden de entrada. Búsqueda conjunta acotada, sin relajación de cuotas; diferencia insuficiencia por capacidad, conflicto de diversidad y límite de búsqueda. Comprobados dos simulacros fijos, 50 semillas individuales, exclusión de IDs y capacidad por LO antes del commit. CI y revisión independiente pendientes. No se modifica quizEngine ni persistencia (#5). Pendientes ampliación, revisión global de familias, reserva inédita y modo equilibrado dinámico en navegador.
+
+## Integración fase 1
+
+Se incorporan dos presets fijos (examen-11 y examen-12) con grupo simulacro, y los diez originales pasan a práctica libre. El CI comprueba la reproducción por semilla. CLI `npm run simulacros -- --cantidad=2 --semilla=mi-estudio` devuelve IDs; `npm run simulacros -- --cantidad=10 --diagnostico` devuelve déficits. 17 pruebas nuevas de matriz/LO, incoherencia de metadata, IDs repetidos, cuotas, diversidad, insuficiencia, límite y 50 semillas; 535 acumuladas incluyendo las 518 previas. Pruebas que fijan línea base de 400 preguntas deben actualizarse con ampliaciones. El motor y el historial no cambian. CI pendiente.
