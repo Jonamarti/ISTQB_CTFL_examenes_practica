@@ -35,7 +35,8 @@
         "explicacion": "Incorrecto. La prueba busca descubrir defectos y evaluar calidad, no ocultarlos."
       }
     ],
-    "nota": "La información de calidad apoya decisiones como la entrega."
+    "nota": "La información de calidad apoya decisiones como la entrega.",
+    "objetivo": "FL-1.1.1"
   },
   {
     "id": "ctfl-e10-q02",
@@ -68,7 +69,8 @@
         "explicacion": "Correcto. El sistema no realiza lo que debería durante la ejecución; es un fallo."
       }
     ],
-    "nota": "El sistema no realiza lo que debería durante la ejecución; es un fallo."
+    "nota": "El sistema no realiza lo que debería durante la ejecución; es un fallo.",
+    "objetivo": "FL-1.2.3"
   },
   {
     "id": "ctfl-e10-q03",
@@ -101,7 +103,8 @@
         "explicacion": "Incorrecto. El enfoque se adapta al conjunto de factores, no a una regla universal."
       }
     ],
-    "nota": "Disponibilidad, competencias y restricciones influyen, por ejemplo, en técnicas, recursos y automatización."
+    "nota": "Disponibilidad, competencias y restricciones influyen, por ejemplo, en técnicas, recursos y automatización.",
+    "objetivo": "FL-1.4.2"
   },
   {
     "id": "ctfl-e10-q04",
@@ -134,7 +137,8 @@
         "explicacion": "Incorrecto. El diseño convierte condiciones en casos y otros productos."
       }
     ],
-    "nota": "La compleción se produce en hitos, incluye archivo, lecciones e informe."
+    "nota": "La compleción se produce en hitos, incluye archivo, lecciones e informe.",
+    "objetivo": "FL-1.4.1"
   },
   {
     "id": "ctfl-e10-q05",
@@ -166,7 +170,8 @@
         "correcta": false,
         "explicacion": "No. La independencia no elimina las pruebas manuales."
       }
-    ]
+    ],
+    "objetivo": "FL-1.5.3"
   },
   {
     "id": "ctfl-e10-q06",
@@ -199,7 +204,8 @@
         "explicacion": "Incorrecto. No calcula por sí sola el coste."
       }
     ],
-    "nota": "La trazabilidad ayuda a analizar impacto, medir cobertura y cumplir criterios de gobernanza."
+    "nota": "La trazabilidad ayuda a analizar impacto, medir cobertura y cumplir criterios de gobernanza.",
+    "objetivo": "FL-1.4.4"
   },
   {
     "id": "ctfl-e10-q07",
@@ -232,7 +238,8 @@
         "explicacion": "Correcto. El conocimiento del dominio ayuda a comprender y comunicarse con usuarios y negocio."
       }
     ],
-    "nota": "El conocimiento del dominio ayuda a comprender y comunicarse con usuarios y negocio."
+    "nota": "El conocimiento del dominio ayuda a comprender y comunicarse con usuarios y negocio.",
+    "objetivo": "FL-1.5.1"
   },
   {
     "id": "ctfl-e10-q08",
@@ -264,7 +271,8 @@
         "correcta": false,
         "explicacion": "No. La aceptación valida las necesidades del usuario."
       }
-    ]
+    ],
+    "objetivo": "FL-2.2.1"
   },
   {
     "id": "ctfl-e10-q09",
@@ -297,7 +305,8 @@
         "explicacion": "Incorrecto. Se comienza análisis y diseño durante la actividad de desarrollo correspondiente."
       }
     ],
-    "nota": "Los objetivos diferenciados favorecen una prueba suficientemente amplia sin redundancia."
+    "nota": "Los objetivos diferenciados favorecen una prueba suficientemente amplia sin redundancia.",
+    "objetivo": "FL-2.1.2"
   },
   {
     "id": "ctfl-e10-q10",
@@ -330,7 +339,8 @@
         "explicacion": "Incorrecto. La retroalimentación rápida es una ventaja."
       }
     ],
-    "nota": "Establecer el canal y mantener herramientas y automatización exige esfuerzo y recursos."
+    "nota": "Establecer el canal y mantener herramientas y automatización exige esfuerzo y recursos.",
+    "objetivo": "FL-2.1.4"
   },
   {
     "id": "ctfl-e10-q11",
@@ -363,7 +373,8 @@
         "explicacion": "Correcto. El syllabus identifica ambos beneficios y destaca el aprendizaje de equipo."
       }
     ],
-    "nota": "El syllabus identifica ambos beneficios y destaca el aprendizaje de equipo."
+    "nota": "El syllabus identifica ambos beneficios y destaca el aprendizaje de equipo.",
+    "objetivo": "FL-2.1.6"
   },
   {
     "id": "ctfl-e10-q12",
@@ -396,7 +407,8 @@
         "explicacion": "Incorrecto. La aceptación se centra en necesidades de negocio y preparación para el despliegue."
       }
     ],
-    "nota": "La integración de sistemas se centra en las interfaces del sistema sujeto a prueba con otros sistemas y servicios externos."
+    "nota": "La integración de sistemas se centra en las interfaces del sistema sujeto a prueba con otros sistemas y servicios externos.",
+    "objetivo": "FL-2.2.1"
   },
   {
     "id": "ctfl-e10-q13",
@@ -428,7 +440,8 @@
         "correcta": false,
         "explicacion": "No. Se está verificando la corrección funcional de los totales; un criterio de aceptación también podría describir restricciones no funcionales."
       }
-    ]
+    ],
+    "objetivo": "FL-2.2.2"
   },
   {
     "id": "ctfl-e10-q14",
@@ -461,7 +474,8 @@
         "explicacion": "Incorrecto. Mejorarla es una ventaja."
       }
     ],
-    "nota": "La estática sirve tanto para verificación como para validación."
+    "nota": "La estática sirve tanto para verificación como para validación.",
+    "objetivo": "FL-3.1.2"
   },
   {
     "id": "ctfl-e10-q15",
@@ -494,7 +508,8 @@
         "explicacion": "Correcto. El nivel de formalidad determina las tareas necesarias."
       }
     ],
-    "nota": "El nivel de formalidad determina las tareas necesarias."
+    "nota": "El nivel de formalidad determina las tareas necesarias.",
+    "objetivo": "FL-3.2.2"
   },
   {
     "id": "ctfl-e10-q16",
@@ -527,7 +542,8 @@
         "explicacion": "Incorrecto. No exige proceso completo ni salida formal."
       }
     ],
-    "nota": "Su objetivo principal es encontrar el máximo de anomalías y recopila métricas."
+    "nota": "Su objetivo principal es encontrar el máximo de anomalías y recopila métricas.",
+    "objetivo": "FL-3.2.4"
   },
   {
     "id": "ctfl-e10-q17",
@@ -560,7 +576,8 @@
         "explicacion": "Incorrecto. Son responsabilidades invertidas."
       }
     ],
-    "nota": "Son responsabilidades distintas según el apartado 3.2.3."
+    "nota": "Son responsabilidades distintas según el apartado 3.2.3.",
+    "objetivo": "FL-3.2.3"
   },
   {
     "id": "ctfl-e10-q18",
@@ -593,7 +610,8 @@
         "explicacion": "Incorrecto. Puede aplicarse tempranamente."
       }
     ],
-    "nota": "La estática identifica defectos; la dinámica puede provocar fallos que se investigan."
+    "nota": "La estática identifica defectos; la dinámica puede provocar fallos que se investigan.",
+    "objetivo": "FL-3.1.3"
   },
   {
     "id": "ctfl-e10-q19",
@@ -626,7 +644,8 @@
         "explicacion": "Incorrecto. La colaboración es otro enfoque de diseño de pruebas."
       }
     ],
-    "nota": "La prueba de rama usa la estructura interna del código y su flujo de control."
+    "nota": "La prueba de rama usa la estructura interna del código y su flujo de control.",
+    "objetivo": "FL-4.1.1"
   },
   {
     "id": "ctfl-e10-q20",
@@ -659,7 +678,8 @@
         "correcta": false,
         "explicacion": "Incorrecto. Cubre la partición inferior y la válida, pero no la partición superior."
       }
-    ]
+    ],
+    "objetivo": "FL-4.2.1"
   },
   {
     "id": "ctfl-e10-q21",
@@ -692,7 +712,8 @@
         "correcta": false,
         "explicacion": "Incorrecto. Faltan valores frontera del dominio: -51, 51."
       }
-    ]
+    ],
+    "objetivo": "FL-4.2.2"
   },
   {
     "id": "ctfl-e10-q22",
@@ -725,7 +746,8 @@
         "correcta": true,
         "explicacion": "Correcto. Los valores frontera son -51, -50, 50, 51. Para cada uno se incluyen también sus vecinos inmediatos que pertenezcan al dominio; la unión sin duplicados es -52, -51, -50, -49, 49, 50, 51, 52."
       }
-    ]
+    ],
+    "objetivo": "FL-4.2.2"
   },
   {
     "id": "ctfl-e10-q23",
@@ -758,7 +780,8 @@
         "correcta": false,
         "explicacion": "Incorrecto. VFV practica R4, ya cubierta por los casos ejecutados."
       }
-    ]
+    ],
+    "objetivo": "FL-4.2.3"
   },
   {
     "id": "ctfl-e10-q24",
@@ -791,7 +814,8 @@
         "correcta": false,
         "explicacion": "Incorrecto. Se practican 4 de 4 transiciones válidas distintas; las repeticiones no incrementan la cobertura."
       }
-    ]
+    ],
+    "objetivo": "FL-4.2.4"
   },
   {
     "id": "ctfl-e10-q25",
@@ -825,7 +849,8 @@
         "explicacion": "Incorrecto. El 100 % de rama incluye las transferencias incondicionales."
       }
     ],
-    "nota": "Las combinaciones y secuencias de ramas que forman caminos pueden no haberse recorrido todas."
+    "nota": "Las combinaciones y secuencias de ramas que forman caminos pueden no haberse recorrido todas.",
+    "objetivo": "FL-4.3.2"
   },
   {
     "id": "ctfl-e10-q26",
@@ -858,7 +883,8 @@
         "explicacion": "Correcto. El syllabus destaca esas competencias para explorar y aprender eficazmente."
       }
     ],
-    "nota": "El syllabus destaca esas competencias para explorar y aprender eficazmente."
+    "nota": "El syllabus destaca esas competencias para explorar y aprender eficazmente.",
+    "objetivo": "FL-4.4.2"
   },
   {
     "id": "ctfl-e10-q27",
@@ -891,7 +917,8 @@
         "explicacion": "Incorrecto. Duplica el criterio C2, ya cubierto."
       }
     ],
-    "nota": "Cubre C3, aún pendiente, con el resultado esperado acordado. La prueba puede ejecutarse manualmente o automatizarse posteriormente."
+    "nota": "Cubre C3, aún pendiente, con el resultado esperado acordado. La prueba puede ejecutarse manualmente o automatizarse posteriormente.",
+    "objetivo": "FL-4.5.3"
   },
   {
     "id": "ctfl-e10-q28",
@@ -924,7 +951,8 @@
         "explicacion": "Correcto. La sentencia ya fue practicada; repetir su ejecución no añade otra sentencia cubierta."
       }
     ],
-    "nota": "La sentencia ya fue practicada; repetir su ejecución no añade otra sentencia cubierta."
+    "nota": "La sentencia ya fue practicada; repetir su ejecución no añade otra sentencia cubierta.",
+    "objetivo": "FL-4.3.1"
   },
   {
     "id": "ctfl-e10-q29",
@@ -957,7 +985,8 @@
         "correcta": false,
         "explicacion": "No. Es un riesgo de producto."
       }
-    ]
+    ],
+    "objetivo": "FL-5.2.2"
   },
   {
     "id": "ctfl-e10-q30",
@@ -991,7 +1020,8 @@
         "explicacion": "Incorrecto. Es una medida de esfuerzo de prueba."
       }
     ],
-    "nota": "Es una medida de cobertura de código."
+    "nota": "Es una medida de cobertura de código.",
+    "objetivo": "FL-5.3.1"
   },
   {
     "id": "ctfl-e10-q31",
@@ -1024,7 +1054,8 @@
         "correcta": false,
         "explicacion": "Incorrecto. El resultado 48 no corresponde al procedimiento indicado. E por tarea = (2 + 4 × 7 + 12)/6 = 7; esfuerzo total = 7 × 6 = 42 horas-persona."
       }
-    ]
+    ],
+    "objetivo": "FL-5.1.4"
   },
   {
     "id": "ctfl-e10-q32",
@@ -1057,7 +1088,8 @@
         "correcta": false,
         "explicacion": "Incorrecto. D tiene 3 requisitos cubiertos; el máximo entre los casos disponibles es 5 (A)."
       }
-    ]
+    ],
+    "objetivo": "FL-5.1.5"
   },
   {
     "id": "ctfl-e10-q33",
@@ -1089,7 +1121,8 @@
         "correcta": false,
         "explicacion": "No. En esta variante se pregunta por pruebas E2E, que pueden utilizar interfaces diferentes, incluida una API; API no identifica por sí sola el nivel."
       }
-    ]
+    ],
+    "objetivo": "FL-5.1.6"
   },
   {
     "id": "ctfl-e10-q34",
@@ -1122,7 +1155,8 @@
         "explicacion": "Incorrecto. Resume una etapa finalizada."
       }
     ],
-    "nota": "El plan de prueba documenta objetivos, medios, enfoque y calendario y facilita la comunicación."
+    "nota": "El plan de prueba documenta objetivos, medios, enfoque y calendario y facilita la comunicación.",
+    "objetivo": "FL-5.1.1"
   },
   {
     "id": "ctfl-e10-q35",
@@ -1155,7 +1189,8 @@
         "explicacion": "Incorrecto. El resultado 45000 no corresponde al procedimiento indicado. Impacto = nivel/probabilidad = 450/0,1 = 4500 euros."
       }
     ],
-    "nota": "Impacto = nivel/probabilidad = 450/0,1 = 4500 euros."
+    "nota": "Impacto = nivel/probabilidad = 450/0,1 = 4500 euros.",
+    "objetivo": "FL-5.2.1"
   },
   {
     "id": "ctfl-e10-q36",
@@ -1187,7 +1222,8 @@
         "correcta": false,
         "explicacion": "No. Es un criterio de entrada."
       }
-    ]
+    ],
+    "objetivo": "FL-5.1.3"
   },
   {
     "id": "ctfl-e10-q37",
@@ -1220,7 +1256,8 @@
         "explicacion": "Correcto. La planificación de entrega anticipa el lanzamiento y establece la base del enfoque de prueba."
       }
     ],
-    "nota": "La planificación de entrega anticipa el lanzamiento y establece la base del enfoque de prueba."
+    "nota": "La planificación de entrega anticipa el lanzamiento y establece la base del enfoque de prueba.",
+    "objetivo": "FL-5.1.2"
   },
   {
     "id": "ctfl-e10-q38",
@@ -1253,7 +1290,8 @@
         "explicacion": "Incorrecto. Facilitan generación de casos y datos."
       }
     ],
-    "nota": "Facilitan comunicación."
+    "nota": "Facilitan comunicación.",
+    "objetivo": "FL-6.1.1"
   },
   {
     "id": "ctfl-e10-q39",
@@ -1286,7 +1324,8 @@
         "explicacion": "Correcto. El syllabus señala la dependencia del proveedor y su continuidad."
       }
     ],
-    "nota": "El syllabus señala la dependencia del proveedor y su continuidad."
+    "nota": "El syllabus señala la dependencia del proveedor y su continuidad.",
+    "objetivo": "FL-6.2.1"
   },
   {
     "id": "ctfl-e10-q40",
@@ -1325,7 +1364,8 @@
         "explicacion": "Incorrecto. La función descrita no apoya prueba."
       }
     ],
-    "nota": "El catálogo la menciona expresamente en contexto. Apoya escalabilidad y normalización."
+    "nota": "El catálogo la menciona expresamente en contexto. Apoya escalabilidad y normalización.",
+    "objetivo": "FL-6.1.1"
   }
 ]);
 })(typeof window !== 'undefined' ? window : globalThis);

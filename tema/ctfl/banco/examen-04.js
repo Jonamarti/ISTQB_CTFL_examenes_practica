@@ -34,7 +34,8 @@
         "correcta": false,
         "explicacion": "No. Es imposible probar todas las situaciones (pruebas exhaustivas imposibles); la prueba muestra la presencia, no la ausencia de defectos."
       }
-    ]
+    ],
+    "objetivo": "FL-1.1.1"
   },
   {
     "id": "ctfl-e04-q02",
@@ -67,7 +68,8 @@
         "explicacion": "Incorrecto. La condición es el defecto y el fallo se observa al ejecutar."
       }
     ],
-    "nota": "Se distingue la acción humana del defecto del producto y de su manifestación."
+    "nota": "Se distingue la acción humana del defecto del producto y de su manifestación.",
+    "objetivo": "FL-1.2.3"
   },
   {
     "id": "ctfl-e04-q03",
@@ -100,7 +102,8 @@
         "explicacion": "Incorrecto. Una persona puede asumir ambos roles y su reparto depende del contexto."
       }
     ],
-    "nota": "Gestión asume responsabilidad general del proceso; prueba asume el aspecto de ingeniería técnica."
+    "nota": "Gestión asume responsabilidad general del proceso; prueba asume el aspecto de ingeniería técnica.",
+    "objetivo": "FL-1.4.5"
   },
   {
     "id": "ctfl-e04-q04",
@@ -133,7 +136,8 @@
         "explicacion": "Incorrecto. No se describe ejecutar casos ni diseñarlos."
       }
     ],
-    "nota": "Monitorizar comprueba el avance; controlar adopta las medidas necesarias para los objetivos."
+    "nota": "Monitorizar comprueba el avance; controlar adopta las medidas necesarias para los objetivos.",
+    "objetivo": "FL-1.4.1"
   },
   {
     "id": "ctfl-e04-q05",
@@ -165,7 +169,8 @@
         "correcta": false,
         "explicacion": "No. Al contrario, la trazabilidad ayuda a decidir QUÉ re-probar, pero no elimina la regresión."
       }
-    ]
+    ],
+    "objetivo": "FL-1.4.4"
   },
   {
     "id": "ctfl-e04-q06",
@@ -198,7 +203,8 @@
         "explicacion": "Correcto. El aseguramiento mejora procesos y recibe información de las pruebas."
       }
     ],
-    "nota": "El aseguramiento mejora procesos y recibe información de las pruebas."
+    "nota": "El aseguramiento mejora procesos y recibe información de las pruebas.",
+    "objetivo": "FL-1.2.2"
   },
   {
     "id": "ctfl-e04-q07",
@@ -230,7 +236,8 @@
         "correcta": true,
         "explicacion": "Correcto. La independencia aporta perspectivas distintas, pero el aislamiento puede dificultar la comunicación y colaboración con desarrollo."
       }
-    ]
+    ],
+    "objetivo": "FL-1.5.3"
   },
   {
     "id": "ctfl-e04-q08",
@@ -262,7 +269,8 @@
         "correcta": false,
         "explicacion": "No. La prueba de sistema se centra en el comportamiento general del sistema; el objetivo principal descrito es la interfaz con otros sistemas."
       }
-    ]
+    ],
+    "objetivo": "FL-2.2.1"
   },
   {
     "id": "ctfl-e04-q09",
@@ -295,7 +303,8 @@
         "explicacion": "Incorrecto. Entregar incrementos frecuentemente favorece regresión extensiva."
       }
     ],
-    "nota": "El modelo afecta a cronología, alcance y necesidad de retroalimentación y regresión."
+    "nota": "El modelo afecta a cronología, alcance y necesidad de retroalimentación y regresión.",
+    "objetivo": "FL-2.1.1"
   },
   {
     "id": "ctfl-e04-q10",
@@ -327,7 +336,8 @@
         "correcta": false,
         "explicacion": "No. Automatizar pruebas repetitivas reduce su ejecución manual; establecer y mantener esa automatización puede ser un reto."
       }
-    ]
+    ],
+    "objetivo": "FL-2.1.4"
   },
   {
     "id": "ctfl-e04-q11",
@@ -360,7 +370,8 @@
         "explicacion": "Incorrecto. La integración continua favorece retroalimentación rápida."
       }
     ],
-    "nota": "El syllabus contempla costes iniciales y ahorro posterior esperado, no garantizado."
+    "nota": "El syllabus contempla costes iniciales y ahorro posterior esperado, no garantizado.",
+    "objetivo": "FL-2.1.5"
   },
   {
     "id": "ctfl-e04-q12",
@@ -393,7 +404,8 @@
         "explicacion": "Incorrecto. Se ejecuta el software."
       }
     ],
-    "nota": "El temario permite limitar la confirmación a esos pasos cuando hay poco tiempo o dinero; no sustituye evaluar regresión según riesgo."
+    "nota": "El temario permite limitar la confirmación a esos pasos cuando hay poco tiempo o dinero; no sustituye evaluar regresión según riesgo.",
+    "objetivo": "FL-2.2.3"
   },
   {
     "id": "ctfl-e04-q13",
@@ -426,7 +438,8 @@
         "explicacion": "Correcto. Los procedimientos de archivo, recuperación y restauración pueden necesitar pruebas en la retirada."
       }
     ],
-    "nota": "Los procedimientos de archivo, recuperación y restauración pueden necesitar pruebas en la retirada."
+    "nota": "Los procedimientos de archivo, recuperación y restauración pueden necesitar pruebas en la retirada.",
+    "objetivo": "FL-2.3.1"
   },
   {
     "id": "ctfl-e04-q14",
@@ -459,7 +472,8 @@
         "explicacion": "Incorrecto. Ese supuesto puede excluir prueba estática."
       }
     ],
-    "nota": "Todos pueden leerse y comprenderse."
+    "nota": "Todos pueden leerse y comprenderse.",
+    "objetivo": "FL-3.1.1"
   },
   {
     "id": "ctfl-e04-q15",
@@ -492,7 +506,8 @@
         "explicacion": "Incorrecto. Identifica anomalías en el producto."
       }
     ],
-    "nota": "Define alcance, propósito, criterios de salida, esfuerzo y plazos."
+    "nota": "Define alcance, propósito, criterios de salida, esfuerzo y plazos.",
+    "objetivo": "FL-3.2.2"
   },
   {
     "id": "ctfl-e04-q16",
@@ -525,7 +540,8 @@
         "explicacion": "Incorrecto. Crea y corrige el producto."
       }
     ],
-    "nota": "Organiza la revisión y tiene responsabilidad general."
+    "nota": "Organiza la revisión y tiene responsabilidad general.",
+    "objetivo": "FL-3.2.3"
   },
   {
     "id": "ctfl-e04-q17",
@@ -558,7 +574,8 @@
         "explicacion": "Correcto. Su objetivo principal es detectar anomalías sin exigir proceso definido ni salida formal."
       }
     ],
-    "nota": "Su objetivo principal es detectar anomalías sin exigir proceso definido ni salida formal."
+    "nota": "Su objetivo principal es detectar anomalías sin exigir proceso definido ni salida formal.",
+    "objetivo": "FL-3.2.4"
   },
   {
     "id": "ctfl-e04-q18",
@@ -591,7 +608,8 @@
         "explicacion": "Incorrecto. Evaluar personas no debe ser objetivo."
       }
     ],
-    "nota": "Ayuda a mantener concentración de revisores."
+    "nota": "Ayuda a mantener concentración de revisores.",
+    "objetivo": "FL-3.2.5"
   },
   {
     "id": "ctfl-e04-q19",
@@ -623,7 +641,8 @@
         "correcta": true,
         "explicacion": "Correcto. Ambas derivan sus valores de prueba de la especificación del sistema, independientemente de la implementación: son técnicas de caja negra."
       }
-    ]
+    ],
+    "objetivo": "FL-4.1.1"
   },
   {
     "id": "ctfl-e04-q20",
@@ -656,7 +675,8 @@
         "correcta": true,
         "explicacion": "Correcto. Las tres particiones están representadas por 9, 30 y 51, respectivamente. Basta un representante por partición; tres valores son necesarios y suficientes."
       }
-    ]
+    ],
+    "objetivo": "FL-4.2.1"
   },
   {
     "id": "ctfl-e04-q21",
@@ -689,7 +709,8 @@
         "correcta": false,
         "explicacion": "Incorrecto. Faltan valores frontera del dominio: 9, 51."
       }
-    ]
+    ],
+    "objetivo": "FL-4.2.2"
   },
   {
     "id": "ctfl-e04-q22",
@@ -722,7 +743,8 @@
         "correcta": false,
         "explicacion": "Incorrecto. Sólo usa valores de la partición válida; faltan 8, 9, 51, 52."
       }
-    ]
+    ],
+    "objetivo": "FL-4.2.2"
   },
   {
     "id": "ctfl-e04-q23",
@@ -755,7 +777,8 @@
         "correcta": false,
         "explicacion": "Incorrecto. VV practica R1, ya cubierta por los casos ejecutados."
       }
-    ]
+    ],
+    "objetivo": "FL-4.2.3"
   },
   {
     "id": "ctfl-e04-q24",
@@ -788,7 +811,8 @@
         "correcta": false,
         "explicacion": "Incorrecto. La secuencia practica 3 de 5 transiciones válidas distintas. La mayor cobertura disponible es 4/5."
       }
-    ]
+    ],
+    "objetivo": "FL-4.2.4"
   },
   {
     "id": "ctfl-e04-q25",
@@ -821,7 +845,8 @@
         "explicacion": "Incorrecto. Un caso de prueba puede practicar varias ramas."
       }
     ],
-    "nota": "Las ramas son transferencias de control y pueden ser condicionales o incondicionales."
+    "nota": "Las ramas son transferencias de control y pueden ser condicionales o incondicionales.",
+    "objetivo": "FL-4.3.2"
   },
   {
     "id": "ctfl-e04-q26",
@@ -854,7 +879,8 @@
         "explicacion": "Incorrecto. Con x no positivo no se ejecuta A."
       }
     ],
-    "nota": "La rama que evita A no se practica con x = 1, aunque las sentencias estén cubiertas."
+    "nota": "La rama que evita A no se practica con x = 1, aunque las sentencias estén cubiertas.",
+    "objetivo": "FL-4.3.1"
   },
   {
     "id": "ctfl-e04-q27",
@@ -887,7 +913,8 @@
         "explicacion": "Incorrecto. El debate no demuestra exhaustividad."
       }
     ],
-    "nota": "La recapitulación es una actividad habitual del enfoque basado en sesiones."
+    "nota": "La recapitulación es una actividad habitual del enfoque basado en sesiones.",
+    "objetivo": "FL-4.4.2"
   },
   {
     "id": "ctfl-e04-q28",
@@ -920,7 +947,8 @@
         "explicacion": "Incorrecto. La lista de posibles problemas orienta el diseño."
       }
     ],
-    "nota": "Se utilizan conocimientos y datos de defectos para orientar pruebas que los expongan o provoquen fallos."
+    "nota": "Se utilizan conocimientos y datos de defectos para orientar pruebas que los expongan o provoquen fallos.",
+    "objetivo": "FL-4.4.1"
   },
   {
     "id": "ctfl-e04-q29",
@@ -953,7 +981,8 @@
         "explicacion": "Incorrecto. Duplica el criterio C1, ya cubierto."
       }
     ],
-    "nota": "Cubre C2, aún pendiente, con el resultado esperado acordado. La prueba puede ejecutarse manualmente o automatizarse posteriormente."
+    "nota": "Cubre C2, aún pendiente, con el resultado esperado acordado. La prueba puede ejecutarse manualmente o automatizarse posteriormente.",
+    "objetivo": "FL-4.5.3"
   },
   {
     "id": "ctfl-e04-q30",
@@ -986,7 +1015,8 @@
         "explicacion": "Incorrecto. Son datos de planificación, no una formulación completa de la historia."
       }
     ],
-    "nota": "Identifica rol, objetivo y valor de negocio; puede ir seguida de criterios de aceptación."
+    "nota": "Identifica rol, objetivo y valor de negocio; puede ir seguida de criterios de aceptación.",
+    "objetivo": "FL-4.5.1"
   },
   {
     "id": "ctfl-e04-q31",
@@ -1019,7 +1049,8 @@
         "explicacion": "Correcto. Una historia negociable permite aclarar y acordar detalles mediante la conversación entre perspectivas."
       }
     ],
-    "nota": "Una historia negociable permite aclarar y acordar detalles mediante la conversación entre perspectivas."
+    "nota": "Una historia negociable permite aclarar y acordar detalles mediante la conversación entre perspectivas.",
+    "objetivo": "FL-4.5.1"
   },
   {
     "id": "ctfl-e04-q32",
@@ -1053,7 +1084,8 @@
         "explicacion": "Incorrecto. El criterio complementa la historia; no sustituye necesariamente su objetivo y valor."
       }
     ],
-    "nota": "Las correspondencias tabuladas entrada-salida son un ejemplo de criterio orientado a reglas."
+    "nota": "Las correspondencias tabuladas entrada-salida son un ejemplo de criterio orientado a reglas.",
+    "objetivo": "FL-4.5.2"
   },
   {
     "id": "ctfl-e04-q33",
@@ -1086,7 +1118,8 @@
         "correcta": false,
         "explicacion": "Incorrecto. FFV satisface R3, cuya acción es «recargo»."
       }
-    ]
+    ],
+    "objetivo": "FL-4.2.3"
   },
   {
     "id": "ctfl-e04-q34",
@@ -1119,7 +1152,8 @@
         "explicacion": "Incorrecto. Es una comprobación automatizable, que el syllabus recomienda no introducir en estas listas."
       }
     ],
-    "nota": "Es una condición concreta, independiente y comprobable directamente en la actividad manual descrita."
+    "nota": "Es una condición concreta, independiente y comprobable directamente en la actividad manual descrita.",
+    "objetivo": "FL-4.4.3"
   },
   {
     "id": "ctfl-e04-q35",
@@ -1152,7 +1186,8 @@
         "correcta": true,
         "explicacion": "Correcto. Incumplir un requisito de rendimiento amenaza la calidad del propio sistema: es un riesgo de producto."
       }
-    ]
+    ],
+    "objetivo": "FL-5.2.2"
   },
   {
     "id": "ctfl-e04-q36",
@@ -1185,7 +1220,8 @@
         "correcta": false,
         "explicacion": "Incorrecto. El resultado 12 no corresponde al procedimiento indicado. E = (a + 4m + b)/6 = (4 + 4 × 9 + 20)/6 = 10 horas-persona."
       }
-    ]
+    ],
+    "objetivo": "FL-5.1.4"
   },
   {
     "id": "ctfl-e04-q37",
@@ -1218,7 +1254,8 @@
         "correcta": false,
         "explicacion": "Incorrecto. D tiene 2 puntos de riesgo; el máximo entre los casos disponibles es 7 (C)."
       }
-    ]
+    ],
+    "objetivo": "FL-5.1.5"
   },
   {
     "id": "ctfl-e04-q38",
@@ -1251,7 +1288,8 @@
         "explicacion": "Incorrecto. Q4 está orientado a tecnología y critica el producto."
       }
     ],
-    "nota": "Q1 está orientado a tecnología y apoya al equipo."
+    "nota": "Q1 está orientado a tecnología y apoya al equipo.",
+    "objetivo": "FL-5.1.7"
   },
   {
     "id": "ctfl-e04-q39",
@@ -1283,7 +1321,8 @@
         "correcta": true,
         "explicacion": "Correcto. El informe de compleción resume las pruebas realizadas, métricas, defectos no resueltos, riesgos no mitigados y lecciones aprendidas."
       }
-    ]
+    ],
+    "objetivo": "FL-5.3.2"
   },
   {
     "id": "ctfl-e04-q40",
@@ -1322,7 +1361,8 @@
         "correcta": false,
         "explicacion": "Incorrecto. Es diseño e implementación."
       }
-    ]
+    ],
+    "objetivo": "FL-6.1.1"
   }
 ]);
 })(typeof window !== 'undefined' ? window : globalThis);

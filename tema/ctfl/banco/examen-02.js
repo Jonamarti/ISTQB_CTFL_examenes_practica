@@ -34,7 +34,8 @@
         "explicacion": "Incorrecto. La validación de expectativas de los implicados es un objetivo."
       }
     ],
-    "nota": "La prueba no puede garantizar la ausencia total de defectos."
+    "nota": "La prueba no puede garantizar la ausencia total de defectos.",
+    "objetivo": "FL-1.1.1"
   },
   {
     "id": "ctfl-e02-q02",
@@ -67,7 +68,8 @@
         "explicacion": "Incorrecto. AC es responsabilidad de todas las personas que participan en el proyecto."
       }
     ],
-    "nota": "Los resultados de prueba pueden alimentar tanto la corrección de defectos como la mejora de procesos."
+    "nota": "Los resultados de prueba pueden alimentar tanto la corrección de defectos como la mejora de procesos.",
+    "objetivo": "FL-1.2.2"
   },
   {
     "id": "ctfl-e02-q03",
@@ -100,7 +102,8 @@
         "explicacion": "Correcto. Algunos defectos sólo provocan fallos bajo determinadas condiciones."
       }
     ],
-    "nota": "Algunos defectos sólo provocan fallos bajo determinadas condiciones."
+    "nota": "Algunos defectos sólo provocan fallos bajo determinadas condiciones.",
+    "objetivo": "FL-1.2.3"
   },
   {
     "id": "ctfl-e02-q04",
@@ -133,7 +136,8 @@
         "explicacion": "Incorrecto. La repetición no permite demostrar ausencia de defectos."
       }
     ],
-    "nota": "Actualizar y ampliar las pruebas combate el desgaste sin perder la protección de regresión."
+    "nota": "Actualizar y ampliar las pruebas combate el desgaste sin perder la protección de regresión.",
+    "objetivo": "FL-1.3.1"
   },
   {
     "id": "ctfl-e02-q05",
@@ -166,7 +170,8 @@
         "explicacion": "Incorrecto. Verificación y validación son complementarias."
       }
     ],
-    "nota": "La falacia de la ausencia de defectos consiste en esperar que la verificación asegure el éxito; también se necesita validación."
+    "nota": "La falacia de la ausencia de defectos consiste en esperar que la verificación asegure el éxito; también se necesita validación.",
+    "objetivo": "FL-1.3.1"
   },
   {
     "id": "ctfl-e02-q06",
@@ -198,7 +203,8 @@
         "correcta": false,
         "explicacion": "No. En la ejecución se ejecutan los casos de prueba y se comparan resultados con los esperados."
       }
-    ]
+    ],
+    "objetivo": "FL-1.4.1"
   },
   {
     "id": "ctfl-e02-q07",
@@ -231,7 +237,8 @@
         "explicacion": "Incorrecto. El formato de comunicación depende del contexto."
       }
     ],
-    "nota": "Las diferentes perspectivas y sesgos ayudan a identificar otros tipos de problemas."
+    "nota": "Las diferentes perspectivas y sesgos ayudan a identificar otros tipos de problemas.",
+    "objetivo": "FL-1.5.3"
   },
   {
     "id": "ctfl-e02-q08",
@@ -263,7 +270,8 @@
         "correcta": false,
         "explicacion": "No. La prueba de componente verifica un componente aislado en el nivel más bajo, no las necesidades de negocio."
       }
-    ]
+    ],
+    "objetivo": "FL-2.2.1"
   },
   {
     "id": "ctfl-e02-q09",
@@ -296,7 +304,8 @@
         "explicacion": "Incorrecto. Cada actividad de desarrollo debe tener una actividad de prueba correspondiente."
       }
     ],
-    "nota": "La prueba temprana incluye análisis y diseño durante la fase correspondiente."
+    "nota": "La prueba temprana incluye análisis y diseño durante la fase correspondiente.",
+    "objetivo": "FL-2.1.2"
   },
   {
     "id": "ctfl-e02-q10",
@@ -329,7 +338,8 @@
         "correcta": false,
         "explicacion": "No es un riesgo, es una ventaja: DevOps da mayor visibilidad de la calidad no funcional."
       }
-    ]
+    ],
+    "objetivo": "FL-2.1.4"
   },
   {
     "id": "ctfl-e02-q11",
@@ -362,7 +372,8 @@
         "explicacion": "Incorrecto. Ambas pueden realizarse en el mismo nivel."
       }
     ],
-    "nota": "Los efectos adversos pueden aparecer incluso en el componente modificado."
+    "nota": "Los efectos adversos pueden aparecer incluso en el componente modificado.",
+    "objetivo": "FL-2.2.3"
   },
   {
     "id": "ctfl-e02-q12",
@@ -394,7 +405,8 @@
         "correcta": false,
         "explicacion": "No. La aceptación es un nivel de prueba que también puede incluir objetivos no funcionales."
       }
-    ]
+    ],
+    "objetivo": "FL-2.2.2"
   },
   {
     "id": "ctfl-e02-q13",
@@ -427,7 +439,8 @@
         "explicacion": "Incorrecto. Una migración puede provocar fallos sin añadir prestaciones."
       }
     ],
-    "nota": "La migración del entorno y los datos desencadena pruebas de mantenimiento; el alcance depende del riesgo, tamaño y magnitud del cambio."
+    "nota": "La migración del entorno y los datos desencadena pruebas de mantenimiento; el alcance depende del riesgo, tamaño y magnitud del cambio.",
+    "objetivo": "FL-2.3.1"
   },
   {
     "id": "ctfl-e02-q14",
@@ -460,7 +473,8 @@
         "explicacion": "Incorrecto. Requiere observar la ejecución."
       }
     ],
-    "nota": "Las desviaciones de estándares son un ejemplo del syllabus."
+    "nota": "Las desviaciones de estándares son un ejemplo del syllabus.",
+    "objetivo": "FL-3.1.3"
   },
   {
     "id": "ctfl-e02-q15",
@@ -493,7 +507,8 @@
         "explicacion": "Correcto. Prepara a participantes y asegura que dispongan de lo necesario."
       }
     ],
-    "nota": "Prepara a participantes y asegura que dispongan de lo necesario."
+    "nota": "Prepara a participantes y asegura que dispongan de lo necesario.",
+    "objetivo": "FL-3.2.2"
   },
   {
     "id": "ctfl-e02-q16",
@@ -526,7 +541,8 @@
         "explicacion": "Incorrecto. Organiza participantes, momento y lugar."
       }
     ],
-    "nota": "Decide el objeto y proporciona recursos."
+    "nota": "Decide el objeto y proporciona recursos.",
+    "objetivo": "FL-3.2.3"
   },
   {
     "id": "ctfl-e02-q17",
@@ -559,7 +575,8 @@
         "explicacion": "Incorrecto. Sigue el proceso genérico completo."
       }
     ],
-    "nota": "La dirige el autor y la revisión individual previa no es obligatoria."
+    "nota": "La dirige el autor y la revisión individual previa no es obligatoria.",
+    "objetivo": "FL-3.2.4"
   },
   {
     "id": "ctfl-e02-q18",
@@ -592,7 +609,8 @@
         "explicacion": "Incorrecto. Crear y corregir el producto corresponde al autor."
       }
     ],
-    "nota": "La restricción incluye ambos roles."
+    "nota": "La restricción incluye ambos roles.",
+    "objetivo": "FL-3.2.4"
   },
   {
     "id": "ctfl-e02-q19",
@@ -624,7 +642,8 @@
         "correcta": false,
         "explicacion": "No. \"Estructurales\" es sinónimo de caja blanca; estas técnicas son de especificación."
       }
-    ]
+    ],
+    "objetivo": "FL-4.1.1"
   },
   {
     "id": "ctfl-e02-q20",
@@ -657,7 +676,8 @@
         "correcta": false,
         "explicacion": "Incorrecto. Cubre la partición inferior y la válida, pero no la partición superior."
       }
-    ]
+    ],
+    "objetivo": "FL-4.2.1"
   },
   {
     "id": "ctfl-e02-q21",
@@ -690,7 +710,8 @@
         "correcta": false,
         "explicacion": "Incorrecto. Faltan valores frontera del dominio: 17, 66."
       }
-    ]
+    ],
+    "objetivo": "FL-4.2.2"
   },
   {
     "id": "ctfl-e02-q22",
@@ -723,7 +744,8 @@
         "correcta": true,
         "explicacion": "Correcto. Los valores frontera son 17, 18, 65, 66. Para cada uno se incluyen también sus vecinos inmediatos que pertenezcan al dominio; la unión sin duplicados es 16, 17, 18, 19, 64, 65, 66, 67."
       }
-    ]
+    ],
+    "objetivo": "FL-4.2.2"
   },
   {
     "id": "ctfl-e02-q23",
@@ -756,7 +778,8 @@
         "correcta": true,
         "explicacion": "Correcto. La tabla contiene 6 reglas factibles distintas; cada caso cubre una regla y no se requieren las combinaciones inviables ni volver a expandir las condiciones irrelevantes."
       }
-    ]
+    ],
+    "objetivo": "FL-4.2.3"
   },
   {
     "id": "ctfl-e02-q24",
@@ -789,7 +812,8 @@
         "explicacion": "Incorrecto. Cubrir todas las ramas no implica probar todos los datos."
       }
     ],
-    "nota": "La cobertura de rama subsume a la de sentencia."
+    "nota": "La cobertura de rama subsume a la de sentencia.",
+    "objetivo": "FL-4.3.2"
   },
   {
     "id": "ctfl-e02-q25",
@@ -822,7 +846,8 @@
         "explicacion": "Incorrecto. No se han identificado fronteras de particiones ordenadas."
       }
     ],
-    "nota": "La predicción de errores usa conocimiento de errores, defectos y fallos probables para orientar pruebas."
+    "nota": "La predicción de errores usa conocimiento de errores, defectos y fallos probables para orientar pruebas.",
+    "objetivo": "FL-4.4.1"
   },
   {
     "id": "ctfl-e02-q26",
@@ -854,7 +879,8 @@
         "correcta": false,
         "explicacion": "No. La creación de historias es colaborativa; no corresponde solo a prueba."
       }
-    ]
+    ],
+    "objetivo": "FL-4.5.1"
   },
   {
     "id": "ctfl-e02-q27",
@@ -887,7 +913,8 @@
         "explicacion": "Correcto. El equipo debe poder comprobar la historia; la dificultad puede revelar ambigüedad, falta de valor claro o necesidad de ayuda."
       }
     ],
-    "nota": "El equipo debe poder comprobar la historia; la dificultad puede revelar ambigüedad, falta de valor claro o necesidad de ayuda."
+    "nota": "El equipo debe poder comprobar la historia; la dificultad puede revelar ambigüedad, falta de valor claro o necesidad de ayuda.",
+    "objetivo": "FL-4.5.1"
   },
   {
     "id": "ctfl-e02-q28",
@@ -919,7 +946,8 @@
         "correcta": false,
         "explicacion": "No. Ignorar el riesgo no es una respuesta válida en la gestión de riesgos."
       }
-    ]
+    ],
+    "objetivo": "FL-5.2.4"
   },
   {
     "id": "ctfl-e02-q29",
@@ -953,7 +981,8 @@
         "explicacion": "Correcto. Impacto = nivel/probabilidad = 600/0,2 = 3000 euros."
       }
     ],
-    "nota": "Impacto = nivel/probabilidad = 600/0,2 = 3000 euros."
+    "nota": "Impacto = nivel/probabilidad = 600/0,2 = 3000 euros.",
+    "objetivo": "FL-5.2.1"
   },
   {
     "id": "ctfl-e02-q30",
@@ -986,7 +1015,8 @@
         "correcta": false,
         "explicacion": "Incorrecto. El resultado 375 no corresponde al procedimiento indicado. Esfuerzo de prueba = 150 × 2/5 = 60 horas-persona."
       }
-    ]
+    ],
+    "objetivo": "FL-5.1.4"
   },
   {
     "id": "ctfl-e02-q31",
@@ -1019,7 +1049,8 @@
         "correcta": false,
         "explicacion": "Incorrecto. D tiene 1 requisitos adicionales; el máximo entre los casos disponibles es 3 (C)."
       }
-    ]
+    ],
+    "objetivo": "FL-5.1.5"
   },
   {
     "id": "ctfl-e02-q32",
@@ -1052,7 +1083,8 @@
         "explicacion": "No. La pirámide contempla varios niveles, no solo sistema."
       }
     ],
-    "nota": "Modelo ilustrativo de tres capas, no una proporción obligatoria."
+    "nota": "Modelo ilustrativo de tres capas, no una proporción obligatoria.",
+    "objetivo": "FL-5.1.6"
   },
   {
     "id": "ctfl-e02-q33",
@@ -1085,7 +1117,8 @@
         "correcta": false,
         "explicacion": "No. Es una métrica económica del proyecto, no de avance de la prueba."
       }
-    ]
+    ],
+    "objetivo": "FL-5.3.1"
   },
   {
     "id": "ctfl-e02-q34",
@@ -1117,7 +1150,8 @@
         "correcta": false,
         "explicacion": "No. El presupuesto por sí solo no resume la compleción; sí pueden incluirse desviaciones de esfuerzo y otras métricas pertinentes."
       }
-    ]
+    ],
+    "objetivo": "FL-5.3.2"
   },
   {
     "id": "ctfl-e02-q35",
@@ -1149,7 +1183,8 @@
         "correcta": false,
         "explicacion": "No. El informe de compleción se entrega al FINALIZAR el nivel, no para empezarlo."
       }
-    ]
+    ],
+    "objetivo": "FL-5.1.3"
   },
   {
     "id": "ctfl-e02-q36",
@@ -1181,7 +1216,8 @@
         "correcta": false,
         "explicacion": "No. La comunicación gestiona la información entre implicados, no el versionado."
       }
-    ]
+    ],
+    "objetivo": "FL-5.4.1"
   },
   {
     "id": "ctfl-e02-q37",
@@ -1214,7 +1250,8 @@
         "explicacion": "Incorrecto. Son atributos distintos."
       }
     ],
-    "nota": "La severidad refleja el impacto sobre los requisitos e implicados; la prioridad refleja la urgencia de corrección. Se ha indicado impacto funcional pequeño y urgencia alta."
+    "nota": "La severidad refleja el impacto sobre los requisitos e implicados; la prioridad refleja la urgencia de corrección. Se ha indicado impacto funcional pequeño y urgencia alta.",
+    "objetivo": "FL-5.5.1"
   },
   {
     "id": "ctfl-e02-q38",
@@ -1247,7 +1284,8 @@
         "explicacion": "Incorrecto. Facilitan comunicación."
       }
     ],
-    "nota": "Permiten realizar pruebas no funcionales difíciles o imposibles manualmente."
+    "nota": "Permiten realizar pruebas no funcionales difíciles o imposibles manualmente.",
+    "objetivo": "FL-6.1.1"
   },
   {
     "id": "ctfl-e02-q39",
@@ -1280,7 +1318,8 @@
         "explicacion": "Correcto. La confianza excesiva y expectativas irreales son riesgos."
       }
     ],
-    "nota": "La confianza excesiva y expectativas irreales son riesgos."
+    "nota": "La confianza excesiva y expectativas irreales son riesgos.",
+    "objetivo": "FL-6.2.1"
   },
   {
     "id": "ctfl-e02-q40",
@@ -1319,7 +1358,8 @@
         "correcta": true,
         "explicacion": "Correcto. También es una función explícita."
       }
-    ]
+    ],
+    "objetivo": "FL-6.1.1"
   }
 ]);
 })(typeof window !== 'undefined' ? window : globalThis);

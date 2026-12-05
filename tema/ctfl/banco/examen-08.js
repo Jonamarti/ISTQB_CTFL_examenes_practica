@@ -33,7 +33,8 @@
         "correcta": false,
         "explicacion": "No. La prueba complementa a QA; no lo reemplaza."
       }
-    ]
+    ],
+    "objetivo": "FL-1.1.1"
   },
   {
     "id": "ctfl-e08-q02",
@@ -66,7 +67,8 @@
         "explicacion": "Incorrecto. La existencia de un fallo no exige localizar previamente un defecto del código."
       }
     ],
-    "nota": "El syllabus cita condiciones ambientales que pueden provocar defectos o fallos."
+    "nota": "El syllabus cita condiciones ambientales que pueden provocar defectos o fallos.",
+    "objetivo": "FL-1.2.3"
   },
   {
     "id": "ctfl-e08-q03",
@@ -99,7 +101,8 @@
         "explicacion": "Correcto. Los roles definen responsabilidades, no cargos obligatoriamente separados."
       }
     ],
-    "nota": "Los roles definen responsabilidades, no cargos obligatoriamente separados."
+    "nota": "Los roles definen responsabilidades, no cargos obligatoriamente separados.",
+    "objetivo": "FL-1.4.5"
   },
   {
     "id": "ctfl-e08-q04",
@@ -132,7 +135,8 @@
         "explicacion": "Incorrecto. Esos productos son de compleción."
       }
     ],
-    "nota": "La implementación crea o adquiere productos para ejecutar, organiza casos y construye el entorno."
+    "nota": "La implementación crea o adquiere productos para ejecutar, organiza casos y construye el entorno.",
+    "objetivo": "FL-1.4.3"
   },
   {
     "id": "ctfl-e08-q05",
@@ -165,7 +169,8 @@
         "explicacion": "Incorrecto. La comunicación con implicados es importante."
       }
     ],
-    "nota": "El syllabus destaca comunicación y escucha activa, especialmente al transmitir noticias negativas."
+    "nota": "El syllabus destaca comunicación y escucha activa, especialmente al transmitir noticias negativas.",
+    "objetivo": "FL-1.5.1"
   },
   {
     "id": "ctfl-e08-q06",
@@ -197,7 +202,8 @@
         "correcta": false,
         "explicacion": "No. La independencia no determina automáticamente el coste del proyecto."
       }
-    ]
+    ],
+    "objetivo": "FL-1.5.3"
   },
   {
     "id": "ctfl-e08-q07",
@@ -230,7 +236,8 @@
         "explicacion": "Incorrecto. No se sustituyen mutuamente."
       }
     ],
-    "nota": "El AC se aplica a procesos de desarrollo y prueba y los resultados de prueba aportan información a ambos."
+    "nota": "El AC se aplica a procesos de desarrollo y prueba y los resultados de prueba aportan información a ambos.",
+    "objetivo": "FL-1.2.2"
   },
   {
     "id": "ctfl-e08-q08",
@@ -262,7 +269,8 @@
         "correcta": false,
         "explicacion": "No. Sistema se centra en comportamiento y capacidades del sistema completo; el objetivo descrito es la interacción entre sistemas."
       }
-    ]
+    ],
+    "objetivo": "FL-2.2.1"
   },
   {
     "id": "ctfl-e08-q09",
@@ -295,7 +303,8 @@
         "explicacion": "Incorrecto. Esa relación suele darse en modelos secuenciales, pero puede no aplicarse en iterativos."
       }
     ],
-    "nota": "El modelo iterativo puede permitir varios niveles en una iteración y exige retroalimentación rápida."
+    "nota": "El modelo iterativo puede permitir varios niveles en una iteración y exige retroalimentación rápida.",
+    "objetivo": "FL-2.1.1"
   },
   {
     "id": "ctfl-e08-q10",
@@ -328,7 +337,8 @@
         "explicacion": "No. Este nivel se centra en interfaces con sistemas externos."
       }
     ],
-    "nota": "La aceptación contractual es una de las formas de aceptación enumeradas por §2.2.1."
+    "nota": "La aceptación contractual es una de las formas de aceptación enumeradas por §2.2.1.",
+    "objetivo": "FL-2.2.1"
   },
   {
     "id": "ctfl-e08-q11",
@@ -361,7 +371,8 @@
         "explicacion": "Correcto. Caja negra se basa en especificaciones externas al objeto; caja blanca en su implementación o estructura interna."
       }
     ],
-    "nota": "Caja negra se basa en especificaciones externas al objeto; caja blanca en su implementación o estructura interna."
+    "nota": "Caja negra se basa en especificaciones externas al objeto; caja blanca en su implementación o estructura interna.",
+    "objetivo": "FL-2.2.2"
   },
   {
     "id": "ctfl-e08-q12",
@@ -394,7 +405,8 @@
         "explicacion": "Incorrecto. La prueba no garantiza ausencia de defectos."
       }
     ],
-    "nota": "Una corrección confirmada puede producir regresiones en el mismo componente u otros."
+    "nota": "Una corrección confirmada puede producir regresiones en el mismo componente u otros.",
+    "objetivo": "FL-2.2.3"
   },
   {
     "id": "ctfl-e08-q13",
@@ -427,7 +439,8 @@
         "explicacion": "Incorrecto. La magnitud de cambio no se reduce al número de archivos."
       }
     ],
-    "nota": "El syllabus enumera estos tres factores para definir el alcance."
+    "nota": "El syllabus enumera estos tres factores para definir el alcance.",
+    "objetivo": "FL-2.3.1"
   },
   {
     "id": "ctfl-e08-q14",
@@ -460,7 +473,8 @@
         "explicacion": "Incorrecto. Seguirán siendo necesarias pruebas de implementación."
       }
     ],
-    "nota": "La detección temprana reduce correcciones posteriores y facilita comprensión."
+    "nota": "La detección temprana reduce correcciones posteriores y facilita comprensión.",
+    "objetivo": "FL-3.1.2"
   },
   {
     "id": "ctfl-e08-q15",
@@ -493,7 +507,8 @@
         "explicacion": "Incorrecto. Establece alcance, objetivos y recursos."
       }
     ],
-    "nota": "Cada revisor evalúa y registra hallazgos utilizando una o más técnicas."
+    "nota": "Cada revisor evalúa y registra hallazgos utilizando una o más técnicas.",
+    "objetivo": "FL-3.2.2"
   },
   {
     "id": "ctfl-e08-q16",
@@ -526,7 +541,8 @@
         "explicacion": "Incorrecto. Aporta recursos y decide qué se revisa."
       }
     ],
-    "nota": "Recopila y registra la información de revisión."
+    "nota": "Recopila y registra la información de revisión.",
+    "objetivo": "FL-3.2.3"
   },
   {
     "id": "ctfl-e08-q17",
@@ -559,7 +575,8 @@
         "explicacion": "Correcto. Son factores explícitos de éxito."
       }
     ],
-    "nota": "Son factores explícitos de éxito."
+    "nota": "Son factores explícitos de éxito.",
+    "objetivo": "FL-3.2.5"
   },
   {
     "id": "ctfl-e08-q18",
@@ -592,7 +609,8 @@
         "explicacion": "Incorrecto. No existe esa exclusión."
       }
     ],
-    "nota": "Se admite explícitamente esa combinación."
+    "nota": "Se admite explícitamente esa combinación.",
+    "objetivo": "FL-3.2.4"
   },
   {
     "id": "ctfl-e08-q19",
@@ -625,7 +643,8 @@
         "explicacion": "Incorrecto. El supuesto no analiza código ni otro modelo estructural."
       }
     ],
-    "nota": "Se aplica una tabla de decisión, técnica de caja negra basada en el comportamiento especificado."
+    "nota": "Se aplica una tabla de decisión, técnica de caja negra basada en el comportamiento especificado.",
+    "objetivo": "FL-4.1.1"
   },
   {
     "id": "ctfl-e08-q20",
@@ -658,7 +677,8 @@
         "correcta": true,
         "explicacion": "Correcto. Las tres particiones están representadas por 19, 50 y 81, respectivamente. Basta un representante por partición; tres valores son necesarios y suficientes."
       }
-    ]
+    ],
+    "objetivo": "FL-4.2.1"
   },
   {
     "id": "ctfl-e08-q21",
@@ -691,7 +711,8 @@
         "correcta": false,
         "explicacion": "Incorrecto. Faltan valores frontera del dominio: 19, 81."
       }
-    ]
+    ],
+    "objetivo": "FL-4.2.2"
   },
   {
     "id": "ctfl-e08-q22",
@@ -724,7 +745,8 @@
         "correcta": false,
         "explicacion": "Incorrecto. Sólo usa valores de la partición válida; faltan 18, 19, 81, 82."
       }
-    ]
+    ],
+    "objetivo": "FL-4.2.2"
   },
   {
     "id": "ctfl-e08-q23",
@@ -757,7 +779,8 @@
         "correcta": false,
         "explicacion": "Incorrecto. FFV practica R5, ya cubierta por los casos ejecutados."
       }
-    ]
+    ],
+    "objetivo": "FL-4.2.3"
   },
   {
     "id": "ctfl-e08-q24",
@@ -790,7 +813,8 @@
         "correcta": false,
         "explicacion": "Incorrecto. El evento asignar no está permitido desde Cerrada. La secuencia no es válida."
       }
-    ]
+    ],
+    "objetivo": "FL-4.2.4"
   },
   {
     "id": "ctfl-e08-q25",
@@ -823,7 +847,8 @@
         "explicacion": "Correcto. La cobertura se calcula sobre las sentencias distintas practicadas por los casos restantes."
       }
     ],
-    "nota": "La cobertura se calcula sobre las sentencias distintas practicadas por los casos restantes."
+    "nota": "La cobertura se calcula sobre las sentencias distintas practicadas por los casos restantes.",
+    "objetivo": "FL-4.3.1"
   },
   {
     "id": "ctfl-e08-q26",
@@ -856,7 +881,8 @@
         "explicacion": "Incorrecto. Explorar no significa trabajar sin documentación."
       }
     ],
-    "nota": "Las hojas de sesión permiten registrar pasos seguidos y descubrimientos."
+    "nota": "Las hojas de sesión permiten registrar pasos seguidos y descubrimientos.",
+    "objetivo": "FL-4.4.2"
   },
   {
     "id": "ctfl-e08-q27",
@@ -889,7 +915,8 @@
         "explicacion": "Correcto. El conocimiento de la implementación ayuda a detectar defectos y orientar pruebas adicionales."
       }
     ],
-    "nota": "El conocimiento de la implementación ayuda a detectar defectos y orientar pruebas adicionales."
+    "nota": "El conocimiento de la implementación ayuda a detectar defectos y orientar pruebas adicionales.",
+    "objetivo": "FL-4.3.3"
   },
   {
     "id": "ctfl-e08-q28",
@@ -922,7 +949,8 @@
         "explicacion": "Incorrecto. Duplica el criterio C1, ya cubierto."
       }
     ],
-    "nota": "Cubre C3, aún pendiente, con el resultado esperado acordado. La prueba puede ejecutarse manualmente o automatizarse posteriormente."
+    "nota": "Cubre C3, aún pendiente, con el resultado esperado acordado. La prueba puede ejecutarse manualmente o automatizarse posteriormente.",
+    "objetivo": "FL-4.5.3"
   },
   {
     "id": "ctfl-e08-q29",
@@ -954,7 +982,8 @@
         "correcta": false,
         "explicacion": "No. Evitar implica eliminar la causa del riesgo, no solo reducirlo."
       }
-    ]
+    ],
+    "objetivo": "FL-5.2.4"
   },
   {
     "id": "ctfl-e08-q30",
@@ -987,7 +1016,8 @@
         "correcta": false,
         "explicacion": "No. Las horas son una métrica de esfuerzo, no de calidad del producto."
       }
-    ]
+    ],
+    "objetivo": "FL-5.3.1"
   },
   {
     "id": "ctfl-e08-q31",
@@ -1020,7 +1050,8 @@
         "correcta": true,
         "explicacion": "Correcto. E = (a + 4m + b)/6 = (6 + 4 × 12 + 18)/6 = 12 horas-persona."
       }
-    ]
+    ],
+    "objetivo": "FL-5.1.4"
   },
   {
     "id": "ctfl-e08-q32",
@@ -1053,7 +1084,8 @@
         "correcta": false,
         "explicacion": "Incorrecto. D tiene 2 requisitos adicionales; el máximo entre los casos disponibles es 3 (B)."
       }
-    ]
+    ],
+    "objetivo": "FL-5.1.5"
   },
   {
     "id": "ctfl-e08-q33",
@@ -1085,7 +1117,8 @@
         "correcta": false,
         "explicacion": "No. El informe de defectos describe un defecto individual, no el progreso del plan."
       }
-    ]
+    ],
+    "objetivo": "FL-5.3.2"
   },
   {
     "id": "ctfl-e08-q34",
@@ -1118,7 +1151,8 @@
         "explicacion": "Incorrecto. No se debe generalizar más allá de lo observado."
       }
     ],
-    "nota": "El resultado real y la evidencia permiten contrastar lo observado con lo esperado."
+    "nota": "El resultado real y la evidencia permiten contrastar lo observado con lo esperado.",
+    "objetivo": "FL-5.5.1"
   },
   {
     "id": "ctfl-e08-q35",
@@ -1152,7 +1186,8 @@
         "explicacion": "Correcto. Impacto = nivel/probabilidad = 900/0,3 = 3000 euros."
       }
     ],
-    "nota": "Impacto = nivel/probabilidad = 900/0,3 = 3000 euros."
+    "nota": "Impacto = nivel/probabilidad = 900/0,3 = 3000 euros.",
+    "objetivo": "FL-5.2.1"
   },
   {
     "id": "ctfl-e08-q36",
@@ -1185,7 +1220,8 @@
         "correcta": false,
         "explicacion": "No. Las horas son una métrica de esfuerzo, no de defectos."
       }
-    ]
+    ],
+    "objetivo": "FL-5.3.1"
   },
   {
     "id": "ctfl-e08-q37",
@@ -1218,7 +1254,8 @@
         "explicacion": "Incorrecto. La gestión de configuración controla elementos y versiones."
       }
     ],
-    "nota": "El syllabus atribuye el desglose de historias en tareas y estimación detallada a la planificación de la iteración."
+    "nota": "El syllabus atribuye el desglose de historias en tareas y estimación detallada a la planificación de la iteración.",
+    "objetivo": "FL-5.1.2"
   },
   {
     "id": "ctfl-e08-q38",
@@ -1251,7 +1288,8 @@
         "explicacion": "Incorrecto. Facilitan comunicación."
       }
     ],
-    "nota": "Facilitan generación de casos, datos y procedimientos."
+    "nota": "Facilitan generación de casos, datos y procedimientos.",
+    "objetivo": "FL-6.1.1"
   },
   {
     "id": "ctfl-e08-q39",
@@ -1284,7 +1322,8 @@
         "explicacion": "Incorrecto. Es beneficio potencial."
       }
     ],
-    "nota": "El syllabus incluye abandono del software y actualización de dependencias."
+    "nota": "El syllabus incluye abandono del software y actualización de dependencias.",
+    "objetivo": "FL-6.2.1"
   },
   {
     "id": "ctfl-e08-q40",
@@ -1323,7 +1362,8 @@
         "explicacion": "Incorrecto. No es función de ejecución ni cobertura."
       }
     ],
-    "nota": "Es función de ejecución. Es función de medición de cobertura."
+    "nota": "Es función de ejecución. Es función de medición de cobertura.",
+    "objetivo": "FL-6.1.1"
   }
 ]);
 })(typeof window !== 'undefined' ? window : globalThis);

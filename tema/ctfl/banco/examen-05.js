@@ -33,7 +33,8 @@
         "correcta": true,
         "explicacion": "Correcto. La prueba busca evaluar productos y detectar defectos, no introducirlos."
       }
-    ]
+    ],
+    "objetivo": "FL-1.1.1"
   },
   {
     "id": "ctfl-e05-q02",
@@ -66,7 +67,8 @@
         "explicacion": "Incorrecto. La equivocación humana es el error."
       }
     ],
-    "nota": "La desviación confirmada del comportamiento requerido es el fallo observado."
+    "nota": "La desviación confirmada del comportamiento requerido es el fallo observado.",
+    "objetivo": "FL-1.2.3"
   },
   {
     "id": "ctfl-e05-q03",
@@ -98,7 +100,8 @@
         "correcta": false,
         "explicacion": "No. La agrupación describe la concentración de defectos en pocos módulos."
       }
-    ]
+    ],
+    "objetivo": "FL-1.3.1"
   },
   {
     "id": "ctfl-e05-q04",
@@ -130,7 +133,8 @@
         "correcta": false,
         "explicacion": "No. Habla de la pérdida de eficacia de las pruebas repetidas, no de la concentración de defectos."
       }
-    ]
+    ],
+    "objetivo": "FL-1.3.1"
   },
   {
     "id": "ctfl-e05-q05",
@@ -163,7 +167,8 @@
         "explicacion": "Incorrecto. Cualquier miembro con conocimientos y competencias necesarios puede asumir tareas."
       }
     ],
-    "nota": "El trabajo conjunto aprovecha competencias y mejora la dinámica del equipo."
+    "nota": "El trabajo conjunto aprovecha competencias y mejora la dinámica del equipo.",
+    "objetivo": "FL-1.5.2"
   },
   {
     "id": "ctfl-e05-q06",
@@ -196,7 +201,8 @@
         "explicacion": "Correcto. La independencia aporta perspectivas distintas, pero no sustituye la familiaridad."
       }
     ],
-    "nota": "La independencia aporta perspectivas distintas, pero no sustituye la familiaridad."
+    "nota": "La independencia aporta perspectivas distintas, pero no sustituye la familiaridad.",
+    "objetivo": "FL-1.5.3"
   },
   {
     "id": "ctfl-e05-q07",
@@ -228,7 +234,8 @@
         "correcta": false,
         "explicacion": "No. Los resultados de la prueba alimentan las decisiones sobre el riesgo residual."
       }
-    ]
+    ],
+    "objetivo": "FL-1.2.1"
   },
   {
     "id": "ctfl-e05-q08",
@@ -261,7 +268,8 @@
         "explicacion": "Incorrecto. La regresión puede conservar pruebas anteriores, pero no define DGPA."
       }
     ],
-    "nota": "En DGPA los criterios acordados originan pruebas de aceptación que guían la implementación."
+    "nota": "En DGPA los criterios acordados originan pruebas de aceptación que guían la implementación.",
+    "objetivo": "FL-2.1.3"
   },
   {
     "id": "ctfl-e05-q09",
@@ -293,7 +301,8 @@
         "correcta": true,
         "explicacion": "Correcto. La prueba de aceptación de usuario se centra en validar necesidades de negocio y demostrar preparación para el despliegue; idealmente participan usuarios a los que se dirige el producto."
       }
-    ]
+    ],
+    "objetivo": "FL-2.2.1"
   },
   {
     "id": "ctfl-e05-q10",
@@ -326,7 +335,8 @@
         "explicacion": "Incorrecto. No se describe una aceptación contractual."
       }
     ],
-    "nota": "La regresión puede abarcar el componente cambiado, otros componentes y sistemas externos."
+    "nota": "La regresión puede abarcar el componente cambiado, otros componentes y sistemas externos.",
+    "objetivo": "FL-2.2.3"
   },
   {
     "id": "ctfl-e05-q11",
@@ -358,7 +368,8 @@
         "correcta": false,
         "explicacion": "No. La comprobación de accesibilidad aborda necesidades de uso, no los tiempos de respuesta y consumo descritos."
       }
-    ]
+    ],
+    "objetivo": "FL-2.2.2"
   },
   {
     "id": "ctfl-e05-q12",
@@ -390,7 +401,8 @@
         "correcta": false,
         "explicacion": "No. Eso es propio de la prueba de aceptación."
       }
-    ]
+    ],
+    "objetivo": "FL-2.2.1"
   },
   {
     "id": "ctfl-e05-q13",
@@ -423,7 +435,8 @@
         "explicacion": "Incorrecto. También pueden adelantarse pruebas dinámicas cuando sea posible."
       }
     ],
-    "nota": "El análisis previo y las pruebas antes de implementar ilustran shift-left."
+    "nota": "El análisis previo y las pruebas antes de implementar ilustran shift-left.",
+    "objetivo": "FL-2.1.5"
   },
   {
     "id": "ctfl-e05-q14",
@@ -456,7 +469,8 @@
         "explicacion": "Incorrecto. Ambas prácticas son complementarias."
       }
     ],
-    "nota": "Aunque revisar tiene coste, detectar y corregir temprano suele ahorrar esfuerzo posterior."
+    "nota": "Aunque revisar tiene coste, detectar y corregir temprano suele ahorrar esfuerzo posterior.",
+    "objetivo": "FL-3.1.2"
   },
   {
     "id": "ctfl-e05-q15",
@@ -489,7 +503,8 @@
         "explicacion": "Incorrecto. En inspección el autor tiene prohibidos ambos roles."
       }
     ],
-    "nota": "La guiada es dirigida por el autor; la inspección es la más formal."
+    "nota": "La guiada es dirigida por el autor; la inspección es la más formal.",
+    "objetivo": "FL-3.2.4"
   },
   {
     "id": "ctfl-e05-q16",
@@ -522,7 +537,8 @@
         "explicacion": "Correcto. La creación y corrección corresponden al autor."
       }
     ],
-    "nota": "La creación y corrección corresponden al autor."
+    "nota": "La creación y corrección corresponden al autor.",
+    "objetivo": "FL-3.2.3"
   },
   {
     "id": "ctfl-e05-q17",
@@ -555,7 +571,8 @@
         "explicacion": "Incorrecto. Su objetivo principal es encontrar el máximo de anomalías."
       }
     ],
-    "nota": "Puede buscar educación, consenso, ideas y confianza, además de detectar anomalías."
+    "nota": "Puede buscar educación, consenso, ideas y confianza, además de detectar anomalías.",
+    "objetivo": "FL-3.2.4"
   },
   {
     "id": "ctfl-e05-q18",
@@ -588,7 +605,8 @@
         "explicacion": "Incorrecto. La actividad siguiente se ocupa del seguimiento de correcciones."
       }
     ],
-    "nota": "Las anomalías no son necesariamente defectos y deben analizarse."
+    "nota": "Las anomalías no son necesariamente defectos y deben analizarse.",
+    "objetivo": "FL-3.2.2"
   },
   {
     "id": "ctfl-e05-q19",
@@ -621,7 +639,8 @@
         "explicacion": "Incorrecto. Proporciona medidas objetivas de cobertura estructural."
       }
     ],
-    "nota": "Una funcionalidad omitida puede no estar representada en la estructura analizada."
+    "nota": "Una funcionalidad omitida puede no estar representada en la estructura analizada.",
+    "objetivo": "FL-4.3.3"
   },
   {
     "id": "ctfl-e05-q20",
@@ -654,7 +673,8 @@
         "correcta": false,
         "explicacion": "Incorrecto. Cubre la partición inferior y la válida, pero no la partición superior."
       }
-    ]
+    ],
+    "objetivo": "FL-4.2.1"
   },
   {
     "id": "ctfl-e05-q21",
@@ -687,7 +707,8 @@
         "correcta": false,
         "explicacion": "Incorrecto. Faltan valores frontera del dominio: 0, 100."
       }
-    ]
+    ],
+    "objetivo": "FL-4.2.2"
   },
   {
     "id": "ctfl-e05-q22",
@@ -720,7 +741,8 @@
         "explicacion": "Incorrecto. Sólo usa valores de la partición válida; faltan 0, 1, 16, 17, 66, 67, 99, 100."
       }
     ],
-    "nota": "AVF-3: 0, 1, 16, 17, 18, 19, 64, 65, 66, 67, 99, 100; valores frontera y sus vecinos dentro del dominio."
+    "nota": "AVF-3: 0, 1, 16, 17, 18, 19, 64, 65, 66, 67, 99, 100; valores frontera y sus vecinos dentro del dominio.",
+    "objetivo": "FL-4.2.2"
   },
   {
     "id": "ctfl-e05-q23",
@@ -753,7 +775,8 @@
         "correcta": false,
         "explicacion": "Incorrecto. Las reglas distintas practicadas son R1, R2, R8 (3); la tabla tiene 8 reglas factibles. La cobertura es 3/8."
       }
-    ]
+    ],
+    "objetivo": "FL-4.2.3"
   },
   {
     "id": "ctfl-e05-q24",
@@ -786,7 +809,8 @@
         "correcta": false,
         "explicacion": "Incorrecto. Se visitan 3 de 3 estados (incluido el inicial) y se practican 2 de 3 transiciones válidas distintas."
       }
-    ]
+    ],
+    "objetivo": "FL-4.2.4"
   },
   {
     "id": "ctfl-e05-q25",
@@ -819,7 +843,8 @@
         "explicacion": "Incorrecto. El número de defectos no es el denominador de esta métrica."
       }
     ],
-    "nota": "La cobertura de sentencia utiliza las sentencias ejecutables como elementos de cobertura."
+    "nota": "La cobertura de sentencia utiliza las sentencias ejecutables como elementos de cobertura.",
+    "objetivo": "FL-4.3.1"
   },
   {
     "id": "ctfl-e05-q26",
@@ -852,7 +877,8 @@
         "explicacion": "Correcto. Un defecto dependiente de ciertos datos o caminos podría pasar desapercibido."
       }
     ],
-    "nota": "Un defecto dependiente de ciertos datos o caminos podría pasar desapercibido."
+    "nota": "Un defecto dependiente de ciertos datos o caminos podría pasar desapercibido.",
+    "objetivo": "FL-4.3.2"
   },
   {
     "id": "ctfl-e05-q27",
@@ -885,7 +911,8 @@
         "explicacion": "Correcto. La exploración puede aprovechar la PE para crear nuevas pruebas a medida que se aprende."
       }
     ],
-    "nota": "La exploración puede aprovechar la PE para crear nuevas pruebas a medida que se aprende."
+    "nota": "La exploración puede aprovechar la PE para crear nuevas pruebas a medida que se aprende.",
+    "objetivo": "FL-4.4.2"
   },
   {
     "id": "ctfl-e05-q28",
@@ -917,7 +944,8 @@
         "correcta": false,
         "explicacion": "No. La tabla de decisión se construye desde la lógica de negocio, no desde la experiencia."
       }
-    ]
+    ],
+    "objetivo": "FL-4.4.1"
   },
   {
     "id": "ctfl-e05-q29",
@@ -950,7 +978,8 @@
         "explicacion": "Incorrecto. Las comprobaciones automatizables no son buenas candidatas para estas listas."
       }
     ],
-    "nota": "El syllabus recomienda actualizar periódicamente las listas en función de los defectos y controlar su longitud."
+    "nota": "El syllabus recomienda actualizar periódicamente las listas en función de los defectos y controlar su longitud.",
+    "objetivo": "FL-4.4.3"
   },
   {
     "id": "ctfl-e05-q30",
@@ -983,7 +1012,8 @@
         "explicacion": "Incorrecto. Duplica el criterio C2, ya cubierto."
       }
     ],
-    "nota": "Cubre C3, aún pendiente, con el resultado esperado acordado. La prueba puede ejecutarse manualmente o automatizarse posteriormente."
+    "nota": "Cubre C3, aún pendiente, con el resultado esperado acordado. La prueba puede ejecutarse manualmente o automatizarse posteriormente.",
+    "objetivo": "FL-4.5.3"
   },
   {
     "id": "ctfl-e05-q31",
@@ -1016,7 +1046,8 @@
         "explicacion": "Incorrecto. Los criterios de aceptación son la confirmación de la historia."
       }
     ],
-    "nota": "La colaboración integra perspectivas y ayuda a aclarar la prestación que se entregará."
+    "nota": "La colaboración integra perspectivas y ayuda a aclarar la prestación que se entregará.",
+    "objetivo": "FL-4.5.1"
   },
   {
     "id": "ctfl-e05-q32",
@@ -1048,7 +1079,8 @@
         "correcta": false,
         "explicacion": "No. \"Iterativa\" no forma parte del acrónimo INVEST."
       }
-    ]
+    ],
+    "objetivo": "FL-4.5.1"
   },
   {
     "id": "ctfl-e05-q33",
@@ -1082,7 +1114,8 @@
         "explicacion": "Incorrecto. No sustituyen todos los criterios de salida de otros niveles o actividades."
       }
     ],
-    "nota": "También permiten acordar escenarios positivos y negativos y apoyar la planificación."
+    "nota": "También permiten acordar escenarios positivos y negativos y apoyar la planificación.",
+    "objetivo": "FL-4.5.2"
   },
   {
     "id": "ctfl-e05-q34",
@@ -1115,7 +1148,8 @@
         "explicacion": "Correcto. La estructura interna y el flujo de control pueden examinarse incluso sobre pseudocódigo."
       }
     ],
-    "nota": "La estructura interna y el flujo de control pueden examinarse incluso sobre pseudocódigo."
+    "nota": "La estructura interna y el flujo de control pueden examinarse incluso sobre pseudocódigo.",
+    "objetivo": "FL-4.3.3"
   },
   {
     "id": "ctfl-e05-q35",
@@ -1147,7 +1181,8 @@
         "correcta": false,
         "explicacion": "No. Es un riesgo de producto intrínseco al sistema."
       }
-    ]
+    ],
+    "objetivo": "FL-5.2.2"
   },
   {
     "id": "ctfl-e05-q36",
@@ -1180,7 +1215,8 @@
         "correcta": false,
         "explicacion": "Incorrecto. El resultado 36 no corresponde al procedimiento indicado. E por tarea = (3 + 4 × 6 + 15)/6 = 7; esfuerzo total = 7 × 4 = 28 horas-persona."
       }
-    ]
+    ],
+    "objetivo": "FL-5.1.4"
   },
   {
     "id": "ctfl-e05-q37",
@@ -1213,7 +1249,8 @@
         "correcta": false,
         "explicacion": "Incorrecto. D tiene 1 requisitos cubiertos; el máximo entre los casos disponibles es 4 (B)."
       }
-    ]
+    ],
+    "objetivo": "FL-5.1.5"
   },
   {
     "id": "ctfl-e05-q38",
@@ -1245,7 +1282,8 @@
         "correcta": false,
         "explicacion": "No. La pirámide describe niveles de prueba, no un tipo de no funcional en la base."
       }
-    ]
+    ],
+    "objetivo": "FL-5.1.6"
   },
   {
     "id": "ctfl-e05-q39",
@@ -1278,7 +1316,8 @@
         "explicacion": "Incorrecto. No es el propósito de un informe de avance."
       }
     ],
-    "nota": "El informe de avance proporciona información para decidir ajustes de calendario, recursos o plan."
+    "nota": "El informe de avance proporciona información para decidir ajustes de calendario, recursos o plan.",
+    "objetivo": "FL-5.3.2"
   },
   {
     "id": "ctfl-e05-q40",
@@ -1317,7 +1356,8 @@
         "correcta": false,
         "explicacion": "Incorrecto. Es beneficio potencial."
       }
-    ]
+    ],
+    "objetivo": "FL-6.2.1"
   }
 ]);
 })(typeof window !== 'undefined' ? window : globalThis);

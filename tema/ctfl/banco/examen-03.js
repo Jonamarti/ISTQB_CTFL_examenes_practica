@@ -34,7 +34,8 @@
         "explicacion": "Incorrecto. La regresión automatizada repetida sigue siendo útil."
       }
     ],
-    "nota": "Modificar datos y diseñar nuevos casos puede ayudar a encontrar defectos no descubiertos."
+    "nota": "Modificar datos y diseñar nuevos casos puede ayudar a encontrar defectos no descubiertos.",
+    "objetivo": "FL-1.3.1"
   },
   {
     "id": "ctfl-e03-q02",
@@ -67,7 +68,8 @@
         "explicacion": "Correcto. No se necesita reproducir ni diagnosticar un fallo cuando el defecto ya fue identificado estáticamente."
       }
     ],
-    "nota": "No se necesita reproducir ni diagnosticar un fallo cuando el defecto ya fue identificado estáticamente."
+    "nota": "No se necesita reproducir ni diagnosticar un fallo cuando el defecto ya fue identificado estáticamente.",
+    "objetivo": "FL-1.1.2"
   },
   {
     "id": "ctfl-e03-q03",
@@ -99,7 +101,8 @@
         "correcta": false,
         "explicacion": "No. La prueba no sustituye al desarrollo; ambos son necesarios y se complementan."
       }
-    ]
+    ],
+    "objetivo": "FL-1.2.1"
   },
   {
     "id": "ctfl-e03-q04",
@@ -132,7 +135,8 @@
         "explicacion": "Incorrecto. Los defectos también existen en documentación y artefactos de soporte."
       }
     ],
-    "nota": "La especificación es un producto de trabajo y puede contener defectos."
+    "nota": "La especificación es un producto de trabajo y puede contener defectos.",
+    "objetivo": "FL-1.2.3"
   },
   {
     "id": "ctfl-e03-q05",
@@ -165,7 +169,8 @@
         "explicacion": "Incorrecto. No se describe concentración de defectos."
       }
     ],
-    "nota": "Además de verificar lo especificado, hay que validar necesidades y objetivos de negocio."
+    "nota": "Además de verificar lo especificado, hay que validar necesidades y objetivos de negocio.",
+    "objetivo": "FL-1.3.1"
   },
   {
     "id": "ctfl-e03-q06",
@@ -197,7 +202,8 @@
         "correcta": false,
         "explicacion": "No. La planificación define objetivos, estrategia y recursos; no compara resultados."
       }
-    ]
+    ],
+    "objetivo": "FL-1.4.1"
   },
   {
     "id": "ctfl-e03-q07",
@@ -230,7 +236,8 @@
         "explicacion": "Correcto. El diseño elabora condiciones en casos y define requisitos de datos y entorno."
       }
     ],
-    "nota": "El diseño elabora condiciones en casos y define requisitos de datos y entorno."
+    "nota": "El diseño elabora condiciones en casos y define requisitos de datos y entorno.",
+    "objetivo": "FL-1.4.3"
   },
   {
     "id": "ctfl-e03-q08",
@@ -262,7 +269,8 @@
         "correcta": false,
         "explicacion": "No. La aceptación tiene como objetivo principal la validación de necesidades de negocio y preparación para despliegue."
       }
-    ]
+    ],
+    "objetivo": "FL-2.2.1"
   },
   {
     "id": "ctfl-e03-q09",
@@ -295,7 +303,8 @@
         "explicacion": "Correcto. El seguimiento de las mejoras recomendadas es importante para la mejora continua."
       }
     ],
-    "nota": "El seguimiento de las mejoras recomendadas es importante para la mejora continua."
+    "nota": "El seguimiento de las mejoras recomendadas es importante para la mejora continua.",
+    "objetivo": "FL-2.1.6"
   },
   {
     "id": "ctfl-e03-q10",
@@ -328,7 +337,8 @@
         "explicacion": "Incorrecto. La estrategia admite también análisis estático."
       }
     ],
-    "nota": "El temario recomienda iniciar pruebas no funcionales en componente cuando sea posible."
+    "nota": "El temario recomienda iniciar pruebas no funcionales en componente cuando sea posible.",
+    "objetivo": "FL-2.1.5"
   },
   {
     "id": "ctfl-e03-q11",
@@ -361,7 +371,8 @@
         "explicacion": "Incorrecto. TDD usa pruebas para dirigir la codificación, no se limita a carga."
       }
     ],
-    "nota": "Los casos guían la codificación; se refactorizan código y pruebas posteriormente."
+    "nota": "Los casos guían la codificación; se refactorizan código y pruebas posteriormente.",
+    "objetivo": "FL-2.1.3"
   },
   {
     "id": "ctfl-e03-q12",
@@ -394,7 +405,8 @@
         "explicacion": "Correcto. El syllabus distingue tipos de niveles y permite aplicar los cuatro a todos los niveles."
       }
     ],
-    "nota": "El syllabus distingue tipos de niveles y permite aplicar los cuatro a todos los niveles."
+    "nota": "El syllabus distingue tipos de niveles y permite aplicar los cuatro a todos los niveles.",
+    "objetivo": "FL-2.2.2"
   },
   {
     "id": "ctfl-e03-q13",
@@ -427,7 +439,8 @@
         "explicacion": "Incorrecto. Un cambio ambiental puede afectar al comportamiento."
       }
     ],
-    "nota": "La regresión también puede estar relacionada con el entorno."
+    "nota": "La regresión también puede estar relacionada con el entorno.",
+    "objetivo": "FL-2.2.3"
   },
   {
     "id": "ctfl-e03-q14",
@@ -460,7 +473,8 @@
         "explicacion": "Correcto. Es un producto revisable enumerado en el syllabus."
       }
     ],
-    "nota": "Es un producto revisable enumerado en el syllabus."
+    "nota": "Es un producto revisable enumerado en el syllabus.",
+    "objetivo": "FL-3.1.1"
   },
   {
     "id": "ctfl-e03-q15",
@@ -493,7 +507,8 @@
         "explicacion": "Incorrecto. La dirige el autor."
       }
     ],
-    "nota": "Busca consenso y decisiones técnicas, entre otros objetivos."
+    "nota": "Busca consenso y decisiones técnicas, entre otros objetivos.",
+    "objetivo": "FL-3.2.4"
   },
   {
     "id": "ctfl-e03-q16",
@@ -526,7 +541,8 @@
         "explicacion": "Incorrecto. Facilita esa comprensión, no elimina actividades de prueba."
       }
     ],
-    "nota": "Permite centrarse en prestaciones de mayor valor y riesgos identificados."
+    "nota": "Permite centrarse en prestaciones de mayor valor y riesgos identificados.",
+    "objetivo": "FL-3.2.1"
   },
   {
     "id": "ctfl-e03-q17",
@@ -559,7 +575,8 @@
         "explicacion": "Incorrecto. Asume responsabilidad general y organiza la revisión."
       }
     ],
-    "nota": "Registra información, decisiones y nuevas anomalías."
+    "nota": "Registra información, decisiones y nuevas anomalías.",
+    "objetivo": "FL-3.2.3"
   },
   {
     "id": "ctfl-e03-q18",
@@ -592,7 +609,8 @@
         "explicacion": "Correcto. Estos factores pueden justificar mayor formalidad."
       }
     ],
-    "nota": "Estos factores pueden justificar mayor formalidad."
+    "nota": "Estos factores pueden justificar mayor formalidad.",
+    "objetivo": "FL-3.2.4"
   },
   {
     "id": "ctfl-e03-q19",
@@ -625,7 +643,8 @@
         "explicacion": "Incorrecto. La predicción de errores es una técnica basada en la experiencia."
       }
     ],
-    "nota": "La prueba de rama utiliza el grafo del flujo de control del código."
+    "nota": "La prueba de rama utiliza el grafo del flujo de control del código.",
+    "objetivo": "FL-4.1.1"
   },
   {
     "id": "ctfl-e03-q20",
@@ -658,7 +677,8 @@
         "correcta": false,
         "explicacion": "Incorrecto. Cubre la partición inferior y la válida, pero no la partición superior."
       }
-    ]
+    ],
+    "objetivo": "FL-4.2.1"
   },
   {
     "id": "ctfl-e03-q21",
@@ -691,7 +711,8 @@
         "correcta": true,
         "explicacion": "Correcto. Los valores frontera de las tres particiones son -11, -10, 40, 41. El AVF-2 cubre todos esos elementos sin repetirlos."
       }
-    ]
+    ],
+    "objetivo": "FL-4.2.2"
   },
   {
     "id": "ctfl-e03-q22",
@@ -724,7 +745,8 @@
         "correcta": false,
         "explicacion": "Incorrecto. Sólo usa valores de la partición válida; faltan -12, -11, 41, 42."
       }
-    ]
+    ],
+    "objetivo": "FL-4.2.2"
   },
   {
     "id": "ctfl-e03-q23",
@@ -757,7 +779,8 @@
         "correcta": false,
         "explicacion": "Incorrecto. Las reglas distintas practicadas son R1, R2, R3 (3); la tabla tiene 4 reglas factibles. La cobertura es 3/4."
       }
-    ]
+    ],
+    "objetivo": "FL-4.2.3"
   },
   {
     "id": "ctfl-e03-q24",
@@ -790,7 +813,8 @@
         "explicacion": "Correcto. La cobertura de sentencia no subsume a la de rama."
       }
     ],
-    "nota": "La cobertura de sentencia no subsume a la de rama."
+    "nota": "La cobertura de sentencia no subsume a la de rama.",
+    "objetivo": "FL-4.3.2"
   },
   {
     "id": "ctfl-e03-q25",
@@ -823,7 +847,8 @@
         "explicacion": "Incorrecto. Es posible incorporar otras técnicas, como PE."
       }
     ],
-    "nota": "El contrato contiene objetivos de prueba; la sesión tiene un marco temporal y puede documentarse y recapitulase."
+    "nota": "El contrato contiene objetivos de prueba; la sesión tiene un marco temporal y puede documentarse y recapitulase.",
+    "objetivo": "FL-4.4.2"
   },
   {
     "id": "ctfl-e03-q26",
@@ -856,7 +881,8 @@
         "explicacion": "Correcto. Cubre C2, aún pendiente, con el resultado esperado acordado. La prueba puede ejecutarse manualmente o automatizarse posteriormente."
       }
     ],
-    "nota": "Cubre C2, aún pendiente, con el resultado esperado acordado. La prueba puede ejecutarse manualmente o automatizarse posteriormente."
+    "nota": "Cubre C2, aún pendiente, con el resultado esperado acordado. La prueba puede ejecutarse manualmente o automatizarse posteriormente.",
+    "objetivo": "FL-4.5.3"
   },
   {
     "id": "ctfl-e03-q27",
@@ -889,7 +915,8 @@
         "explicacion": "Incorrecto. La confirmación de las 3 C representa los criterios de aceptación, no la prueba de confirmación de un defecto."
       }
     ],
-    "nota": "Las tres C son Card, Conversation y Confirmation; el debate integra perspectivas de negocio, desarrollo y prueba."
+    "nota": "Las tres C son Card, Conversation y Confirmation; el debate integra perspectivas de negocio, desarrollo y prueba.",
+    "objetivo": "FL-4.5.1"
   },
   {
     "id": "ctfl-e03-q28",
@@ -922,7 +949,8 @@
         "correcta": false,
         "explicacion": "No. Es un riesgo de proyecto (gestión y alcance)."
       }
-    ]
+    ],
+    "objetivo": "FL-5.2.2"
   },
   {
     "id": "ctfl-e03-q29",
@@ -955,7 +983,8 @@
         "explicacion": "Incorrecto. El resultado 2500 no corresponde al procedimiento indicado. Nivel = probabilidad × impacto = 0,4 × 2500 = 1000 euros."
       }
     ],
-    "nota": "Nivel = probabilidad × impacto = 0,4 × 2500 = 1000 euros."
+    "nota": "Nivel = probabilidad × impacto = 0,4 × 2500 = 1000 euros.",
+    "objetivo": "FL-5.2.1"
   },
   {
     "id": "ctfl-e03-q30",
@@ -988,7 +1017,8 @@
         "correcta": false,
         "explicacion": "Incorrecto. El resultado 36 no corresponde al procedimiento indicado. Media = (9 + 15 + 12)/3 = 12 horas-persona."
       }
-    ]
+    ],
+    "objetivo": "FL-5.1.4"
   },
   {
     "id": "ctfl-e03-q31",
@@ -1021,7 +1051,8 @@
         "correcta": true,
         "explicacion": "Correcto. D tiene 8 puntos de prioridad; el máximo entre los casos disponibles es 8 (D)."
       }
-    ]
+    ],
+    "objetivo": "FL-5.1.5"
   },
   {
     "id": "ctfl-e03-q32",
@@ -1054,7 +1085,8 @@
         "explicacion": "Incorrecto. Q4 incluye humo y pruebas no funcionales salvo usabilidad."
       }
     ],
-    "nota": "Q3 contiene pruebas exploratorias, de usabilidad y de aceptación de usuario."
+    "nota": "Q3 contiene pruebas exploratorias, de usabilidad y de aceptación de usuario.",
+    "objetivo": "FL-5.1.7"
   },
   {
     "id": "ctfl-e03-q33",
@@ -1087,7 +1119,8 @@
         "correcta": false,
         "explicacion": "No. Las horas son una métrica de esfuerzo, no de defectos."
       }
-    ]
+    ],
+    "objetivo": "FL-5.3.1"
   },
   {
     "id": "ctfl-e03-q34",
@@ -1119,7 +1152,8 @@
         "correcta": false,
         "explicacion": "No. El informe se adapta a los implicados y no se restringe a un departamento; un área de negocio puede ser destinataria si es relevante."
       }
-    ]
+    ],
+    "objetivo": "FL-5.3.2"
   },
   {
     "id": "ctfl-e03-q35",
@@ -1151,7 +1185,8 @@
         "correcta": false,
         "explicacion": "No. El informe de compleción se elabora al final para resumir resultados."
       }
-    ]
+    ],
+    "objetivo": "FL-5.1.1"
   },
   {
     "id": "ctfl-e03-q36",
@@ -1183,7 +1218,8 @@
         "correcta": false,
         "explicacion": "No. En lugar de borrar, se mantiene el historial de versiones para poder volver atrás y saber qué versión se probó."
       }
-    ]
+    ],
+    "objetivo": "FL-5.4.1"
   },
   {
     "id": "ctfl-e03-q37",
@@ -1216,7 +1252,8 @@
         "explicacion": "Incorrecto. No es información pertinente al informe."
       }
     ],
-    "nota": "El resultado esperado junto al real permite identificar la desviación."
+    "nota": "El resultado esperado junto al real permite identificar la desviación.",
+    "objetivo": "FL-5.5.1"
   },
   {
     "id": "ctfl-e03-q38",
@@ -1249,7 +1286,8 @@
         "explicacion": "Correcto. Facilitan ejecución automatizada y medición de cobertura."
       }
     ],
-    "nota": "Facilitan ejecución automatizada y medición de cobertura."
+    "nota": "Facilitan ejecución automatizada y medición de cobertura.",
+    "objetivo": "FL-6.1.1"
   },
   {
     "id": "ctfl-e03-q39",
@@ -1282,7 +1320,8 @@
         "explicacion": "Incorrecto. No proporciona esa garantía."
       }
     ],
-    "nota": "Reducir trabajo repetitivo puede liberar tiempo."
+    "nota": "Reducir trabajo repetitivo puede liberar tiempo.",
+    "objetivo": "FL-6.2.1"
   },
   {
     "id": "ctfl-e03-q40",
@@ -1321,7 +1360,8 @@
         "correcta": false,
         "explicacion": "Incorrecto. Es apoyo a pruebas no funcionales."
       }
-    ]
+    ],
+    "objetivo": "FL-6.1.1"
   }
 ]);
 })(typeof window !== 'undefined' ? window : globalThis);

@@ -33,7 +33,8 @@
         "correcta": false,
         "explicacion": "No. La prueba no sustituye al desarrollo del código."
       }
-    ]
+    ],
+    "objetivo": "FL-1.1.1"
   },
   {
     "id": "ctfl-e06-q02",
@@ -66,7 +67,8 @@
         "explicacion": "Incorrecto. La confirmación no exige necesariamente esa técnica."
       }
     ],
-    "nota": "La confirmación comprueba si la corrección solucionó el problema; una regresión puede comprobar efectos en otras partes."
+    "nota": "La confirmación comprueba si la corrección solucionó el problema; una regresión puede comprobar efectos en otras partes.",
+    "objetivo": "FL-1.1.2"
   },
   {
     "id": "ctfl-e06-q03",
@@ -99,7 +101,8 @@
         "explicacion": "Incorrecto. Tanto pruebas estáticas como dinámicas deben iniciarse lo antes posible cuando sea viable."
       }
     ],
-    "nota": "Detectar y eliminar defectos pronto reduce el retrabajo y los fallos posteriores."
+    "nota": "Detectar y eliminar defectos pronto reduce el retrabajo y los fallos posteriores.",
+    "objetivo": "FL-1.3.1"
   },
   {
     "id": "ctfl-e06-q04",
@@ -131,7 +134,8 @@
         "correcta": false,
         "explicacion": "No. Aquí el problema no es la cantidad de pruebas, sino la adecuación al usuario."
       }
-    ]
+    ],
+    "objetivo": "FL-1.3.1"
   },
   {
     "id": "ctfl-e06-q05",
@@ -163,7 +167,8 @@
         "correcta": false,
         "explicacion": "No. Los resultados aportan información para valorar y reducir riesgo residual, no garantizan la ausencia de riesgos."
       }
-    ]
+    ],
+    "objetivo": "FL-1.2.1"
   },
   {
     "id": "ctfl-e06-q06",
@@ -196,7 +201,8 @@
         "explicacion": "Incorrecto. Corregir defectos es el uso de CC; AC se orienta a procesos."
       }
     ],
-    "nota": "En AC los resultados sirven como información para mejorar procesos; en CC ayudan a corregir defectos."
+    "nota": "En AC los resultados sirven como información para mejorar procesos; en CC ayudan a corregir defectos.",
+    "objetivo": "FL-1.2.2"
   },
   {
     "id": "ctfl-e06-q07",
@@ -229,7 +235,8 @@
         "explicacion": "Correcto. El syllabus lo denomina independencia muy alta. La independencia no sustituye la familiaridad."
       }
     ],
-    "nota": "El syllabus lo denomina independencia muy alta. La independencia no sustituye la familiaridad."
+    "nota": "El syllabus lo denomina independencia muy alta. La independencia no sustituye la familiaridad.",
+    "objetivo": "FL-1.5.3"
   },
   {
     "id": "ctfl-e06-q08",
@@ -262,7 +269,8 @@
         "explicacion": "Correcto. Los ejemplos de comportamiento se traducen automáticamente en pruebas ejecutables."
       }
     ],
-    "nota": "Los ejemplos de comportamiento se traducen automáticamente en pruebas ejecutables."
+    "nota": "Los ejemplos de comportamiento se traducen automáticamente en pruebas ejecutables.",
+    "objetivo": "FL-2.1.3"
   },
   {
     "id": "ctfl-e06-q09",
@@ -294,7 +302,8 @@
         "correcta": false,
         "explicacion": "No. La de sistema prueba el sistema completo como un todo."
       }
-    ]
+    ],
+    "objetivo": "FL-2.2.1"
   },
   {
     "id": "ctfl-e06-q10",
@@ -326,7 +335,8 @@
         "correcta": true,
         "explicacion": "Correcto. La prueba de sistema contrasta el sistema completo con los requisitos funcionales y no funcionales acordados."
       }
-    ]
+    ],
+    "objetivo": "FL-2.2.1"
   },
   {
     "id": "ctfl-e06-q11",
@@ -359,7 +369,8 @@
         "explicacion": "Incorrecto. Una retrospectiva no es un nivel de prueba."
       }
     ],
-    "nota": "Se analizan éxitos que conservar, problemas y cómo incorporar mejoras, con seguimiento."
+    "nota": "Se analizan éxitos que conservar, problemas y cómo incorporar mejoras, con seguimiento.",
+    "objetivo": "FL-2.1.6"
   },
   {
     "id": "ctfl-e06-q12",
@@ -392,7 +403,8 @@
         "explicacion": "Incorrecto. La prueba debe adaptarse al ciclo de vida y cambios."
       }
     ],
-    "nota": "El contexto ágil favorece regresión, automatización y técnicas basadas en experiencia para muchas pruebas manuales."
+    "nota": "El contexto ágil favorece regresión, automatización y técnicas basadas en experiencia para muchas pruebas manuales.",
+    "objetivo": "FL-2.1.1"
   },
   {
     "id": "ctfl-e06-q13",
@@ -425,7 +437,8 @@
         "explicacion": "Incorrecto. El catálogo incluye eficiencia de desempeño, usabilidad, seguridad y otras características."
       }
     ],
-    "nota": "Una misma función puede comprobarse funcionalmente y bajo una restricción no funcional."
+    "nota": "Una misma función puede comprobarse funcionalmente y bajo una restricción no funcional.",
+    "objetivo": "FL-2.2.2"
   },
   {
     "id": "ctfl-e06-q14",
@@ -458,7 +471,8 @@
         "explicacion": "Incorrecto. Es una excepción indicada en el syllabus."
       }
     ],
-    "nota": "Ejemplos son modelos, código o texto con sintaxis formal."
+    "nota": "Ejemplos son modelos, código o texto con sintaxis formal.",
+    "objetivo": "FL-3.1.1"
   },
   {
     "id": "ctfl-e06-q15",
@@ -491,7 +505,8 @@
         "explicacion": "Correcto. Asegura funcionamiento eficaz y entorno seguro."
       }
     ],
-    "nota": "Asegura funcionamiento eficaz y entorno seguro."
+    "nota": "Asegura funcionamiento eficaz y entorno seguro.",
+    "objetivo": "FL-3.2.3"
   },
   {
     "id": "ctfl-e06-q16",
@@ -524,7 +539,8 @@
         "explicacion": "Incorrecto. Los revisores técnicamente cualificados la caracterizan."
       }
     ],
-    "nota": "La inspección es la modalidad más formal."
+    "nota": "La inspección es la modalidad más formal.",
+    "objetivo": "FL-3.2.4"
   },
   {
     "id": "ctfl-e06-q17",
@@ -557,7 +573,8 @@
         "explicacion": "Incorrecto. Puede aclarar necesidades, no impedir cambios."
       }
     ],
-    "nota": "La estática apoya también validación de necesidades."
+    "nota": "La estática apoya también validación de necesidades.",
+    "objetivo": "FL-3.1.2"
   },
   {
     "id": "ctfl-e06-q18",
@@ -590,7 +607,8 @@
         "explicacion": "Incorrecto. Es una medición de ejecución."
       }
     ],
-    "nota": "La estática permite encontrar defectos en caminos difícilmente alcanzables."
+    "nota": "La estática permite encontrar defectos en caminos difícilmente alcanzables.",
+    "objetivo": "FL-3.1.3"
   },
   {
     "id": "ctfl-e06-q19",
@@ -623,7 +641,8 @@
         "explicacion": "Incorrecto. El grafo de flujo de control es una base estructural."
       }
     ],
-    "nota": "Los casos de caja negra son independientes de cómo se implemente el comportamiento especificado."
+    "nota": "Los casos de caja negra son independientes de cómo se implemente el comportamiento especificado.",
+    "objetivo": "FL-4.1.1"
   },
   {
     "id": "ctfl-e06-q20",
@@ -656,7 +675,8 @@
         "correcta": false,
         "explicacion": "Incorrecto. Cubre la partición inferior y la válida, pero no la partición superior."
       }
-    ]
+    ],
+    "objetivo": "FL-4.2.1"
   },
   {
     "id": "ctfl-e06-q21",
@@ -689,7 +709,8 @@
         "correcta": false,
         "explicacion": "Incorrecto. Faltan valores frontera del dominio: 99, 501."
       }
-    ]
+    ],
+    "objetivo": "FL-4.2.2"
   },
   {
     "id": "ctfl-e06-q22",
@@ -722,7 +743,8 @@
         "correcta": true,
         "explicacion": "Correcto. Los valores frontera son 99, 100, 500, 501. Para cada uno se incluyen también sus vecinos inmediatos que pertenezcan al dominio; la unión sin duplicados es 98, 99, 100, 101, 499, 500, 501, 502."
       }
-    ]
+    ],
+    "objetivo": "FL-4.2.2"
   },
   {
     "id": "ctfl-e06-q23",
@@ -755,7 +777,8 @@
         "correcta": true,
         "explicacion": "Correcto. FV satisface R3, cuya acción es «verificar reserva»."
       }
-    ]
+    ],
+    "objetivo": "FL-4.2.3"
   },
   {
     "id": "ctfl-e06-q24",
@@ -788,7 +811,8 @@
         "correcta": true,
         "explicacion": "Correcto. La secuencia practica 3 de 4 transiciones válidas distintas. La mayor cobertura disponible es 3/4."
       }
-    ]
+    ],
+    "objetivo": "FL-4.2.4"
   },
   {
     "id": "ctfl-e06-q25",
@@ -821,7 +845,8 @@
         "explicacion": "Incorrecto. El denominador es 2, no 0."
       }
     ],
-    "nota": "La sentencia cuenta como practicada; la cobertura no demuestra ausencia de defectos dependientes de datos."
+    "nota": "La sentencia cuenta como practicada; la cobertura no demuestra ausencia de defectos dependientes de datos.",
+    "objetivo": "FL-4.3.1"
   },
   {
     "id": "ctfl-e06-q26",
@@ -854,7 +879,8 @@
         "explicacion": "Incorrecto. Las asignaciones son sentencias, no la definición de rama."
       }
     ],
-    "nota": "CTFL define rama como transferencia entre nodos del grafo de flujo de control."
+    "nota": "CTFL define rama como transferencia entre nodos del grafo de flujo de control.",
+    "objetivo": "FL-4.3.2"
   },
   {
     "id": "ctfl-e06-q27",
@@ -887,7 +913,8 @@
         "explicacion": "Incorrecto. No garantiza exhaustividad."
       }
     ],
-    "nota": "Permite aprender sobre el objeto de prueba mientras se diseñan, ejecutan y evalúan pruebas."
+    "nota": "Permite aprender sobre el objeto de prueba mientras se diseñan, ejecutan y evalúan pruebas.",
+    "objetivo": "FL-4.4.2"
   },
   {
     "id": "ctfl-e06-q28",
@@ -919,7 +946,8 @@
         "correcta": false,
         "explicacion": "No. Se basa en la lógica de negocio especificada."
       }
-    ]
+    ],
+    "objetivo": "FL-4.4.1"
   },
   {
     "id": "ctfl-e06-q29",
@@ -952,7 +980,8 @@
         "explicacion": "Incorrecto. La experiencia y el análisis de defectos son fuentes apropiadas."
       }
     ],
-    "nota": "Con condiciones de alto nivel los probadores pueden desarrollar pruebas distintas."
+    "nota": "Con condiciones de alto nivel los probadores pueden desarrollar pruebas distintas.",
+    "objetivo": "FL-4.4.3"
   },
   {
     "id": "ctfl-e06-q30",
@@ -985,7 +1014,8 @@
         "explicacion": "Incorrecto. Duplica el criterio C1, ya cubierto."
       }
     ],
-    "nota": "Cubre C3, aún pendiente, con el resultado esperado acordado. La prueba puede ejecutarse manualmente o automatizarse posteriormente."
+    "nota": "Cubre C3, aún pendiente, con el resultado esperado acordado. La prueba puede ejecutarse manualmente o automatizarse posteriormente.",
+    "objetivo": "FL-4.5.3"
   },
   {
     "id": "ctfl-e06-q31",
@@ -1017,7 +1047,8 @@
         "correcta": false,
         "explicacion": "No. La historia describe funcionalidad, no infraestructura de despliegue."
       }
-    ]
+    ],
+    "objetivo": "FL-4.5.1"
   },
   {
     "id": "ctfl-e06-q32",
@@ -1050,7 +1081,8 @@
         "explicacion": "Incorrecto. El criterio se refiere a capacidad de prueba, no a detalles técnicos."
       }
     ],
-    "nota": "La historia debe poder comprobarse; no significa «probable»."
+    "nota": "La historia debe poder comprobarse; no significa «probable».",
+    "objetivo": "FL-4.5.1"
   },
   {
     "id": "ctfl-e06-q33",
@@ -1083,7 +1115,8 @@
         "explicacion": "Incorrecto. La asignación de una persona no define el comportamiento aceptado."
       }
     ],
-    "nota": "Pueden servir como condiciones de prueba y base de pruebas de aceptación."
+    "nota": "Pueden servir como condiciones de prueba y base de pruebas de aceptación.",
+    "objetivo": "FL-4.5.2"
   },
   {
     "id": "ctfl-e06-q34",
@@ -1116,7 +1149,8 @@
         "explicacion": "Correcto. Cubre C1, aún pendiente, con el resultado esperado acordado. La prueba puede ejecutarse manualmente o automatizarse posteriormente."
       }
     ],
-    "nota": "Cubre C1, aún pendiente, con el resultado esperado acordado. La prueba puede ejecutarse manualmente o automatizarse posteriormente."
+    "nota": "Cubre C1, aún pendiente, con el resultado esperado acordado. La prueba puede ejecutarse manualmente o automatizarse posteriormente.",
+    "objetivo": "FL-4.5.3"
   },
   {
     "id": "ctfl-e06-q35",
@@ -1149,7 +1183,8 @@
         "correcta": false,
         "explicacion": "No. Es un riesgo de proyecto."
       }
-    ]
+    ],
+    "objetivo": "FL-5.2.2"
   },
   {
     "id": "ctfl-e06-q36",
@@ -1182,7 +1217,8 @@
         "correcta": false,
         "explicacion": "Incorrecto. El resultado 320 no corresponde al procedimiento indicado. Esfuerzo de prueba = 240 × 3/4 = 180 horas-persona."
       }
-    ]
+    ],
+    "objetivo": "FL-5.1.4"
   },
   {
     "id": "ctfl-e06-q37",
@@ -1215,7 +1251,8 @@
         "correcta": false,
         "explicacion": "Incorrecto. D tiene 1 requisitos adicionales; el máximo entre los casos disponibles es 2 (C)."
       }
-    ]
+    ],
+    "objetivo": "FL-5.1.5"
   },
   {
     "id": "ctfl-e06-q38",
@@ -1248,7 +1285,8 @@
         "explicacion": "Incorrecto. Q3 incluye usabilidad, exploración y aceptación de usuario."
       }
     ],
-    "nota": "Q4 incluye pruebas no funcionales excepto usabilidad, orientadas a tecnología y evaluación del producto."
+    "nota": "Q4 incluye pruebas no funcionales excepto usabilidad, orientadas a tecnología y evaluación del producto.",
+    "objetivo": "FL-5.1.7"
   },
   {
     "id": "ctfl-e06-q39",
@@ -1280,7 +1318,8 @@
         "correcta": false,
         "explicacion": "No. El charter planifica la misión de una sesión, no reporta el progreso del plan."
       }
-    ]
+    ],
+    "objetivo": "FL-5.3.2"
   },
   {
     "id": "ctfl-e06-q40",
@@ -1319,7 +1358,8 @@
         "correcta": true,
         "explicacion": "Correcto. Es un beneficio explícito."
       }
-    ]
+    ],
+    "objetivo": "FL-6.2.1"
   }
 ]);
 })(typeof window !== 'undefined' ? window : globalThis);

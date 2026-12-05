@@ -33,7 +33,8 @@
         "correcta": false,
         "explicacion": "No. La prueba no garantiza plazos; su función es evaluar la calidad y reducir el riesgo."
       }
-    ]
+    ],
+    "objetivo": "FL-1.1.1"
   },
   {
     "id": "ctfl-e07-q02",
@@ -65,7 +66,8 @@
         "correcta": false,
         "explicacion": "No. El error humano es la acción que creó el defecto; el defecto está en el código y el fallo es observable."
       }
-    ]
+    ],
+    "objetivo": "FL-1.2.3"
   },
   {
     "id": "ctfl-e07-q03",
@@ -97,7 +99,8 @@
         "correcta": false,
         "explicacion": "No. Ese principio indica que la estrategia de prueba varía según el contexto (aplicación web vs sistema crítico)."
       }
-    ]
+    ],
+    "objetivo": "FL-1.3.1"
   },
   {
     "id": "ctfl-e07-q04",
@@ -130,7 +133,8 @@
         "explicacion": "Incorrecto. Algunos contextos requieren independencia elevada, pero no es una obligación universal."
       }
     ],
-    "nota": "El equipo comparte la responsabilidad de la calidad; los probadores pueden transferir sus conocimientos."
+    "nota": "El equipo comparte la responsabilidad de la calidad; los probadores pueden transferir sus conocimientos.",
+    "objetivo": "FL-1.5.2"
   },
   {
     "id": "ctfl-e07-q05",
@@ -163,7 +167,8 @@
         "explicacion": "Incorrecto. El contexto determina qué grado resulta apropiado; no existe un único nivel óptimo."
       }
     ],
-    "nota": "Para la mayoría de proyectos se recomienda combinar grados de independencia."
+    "nota": "Para la mayoría de proyectos se recomienda combinar grados de independencia.",
+    "objetivo": "FL-1.5.3"
   },
   {
     "id": "ctfl-e07-q06",
@@ -196,7 +201,8 @@
         "explicacion": "Incorrecto. El contexto influye en el enfoque, pero el principio sobre presencia y ausencia refuta directamente la conclusión."
       }
     ],
-    "nota": "Un conjunto sin fallos observados no demuestra que el objeto carezca de defectos."
+    "nota": "Un conjunto sin fallos observados no demuestra que el objeto carezca de defectos.",
+    "objetivo": "FL-1.3.1"
   },
   {
     "id": "ctfl-e07-q07",
@@ -229,7 +235,8 @@
         "explicacion": "Correcto. El principio explica el ahorro mediante prevención de propagación y reducción de costes de calidad."
       }
     ],
-    "nota": "El principio explica el ahorro mediante prevención de propagación y reducción de costes de calidad."
+    "nota": "El principio explica el ahorro mediante prevención de propagación y reducción de costes de calidad.",
+    "objetivo": "FL-1.3.1"
   },
   {
     "id": "ctfl-e07-q08",
@@ -261,7 +268,8 @@
         "correcta": false,
         "explicacion": "No. La aceptación valida las necesidades del usuario, no componentes individuales."
       }
-    ]
+    ],
+    "objetivo": "FL-2.2.1"
   },
   {
     "id": "ctfl-e07-q09",
@@ -294,7 +302,8 @@
         "explicacion": "Correcto. Son buenas prácticas aplicables independientemente del modelo CVDS."
       }
     ],
-    "nota": "Son buenas prácticas aplicables independientemente del modelo CVDS."
+    "nota": "Son buenas prácticas aplicables independientemente del modelo CVDS.",
+    "objetivo": "FL-2.1.2"
   },
   {
     "id": "ctfl-e07-q10",
@@ -327,7 +336,8 @@
         "explicacion": "Incorrecto. Mantener pruebas útiles ayuda a asegurar calidad en cambios futuros."
       }
     ],
-    "nota": "Los tres son enfoques de prueba primero que apoyan desarrollo iterativo y shift-left."
+    "nota": "Los tres son enfoques de prueba primero que apoyan desarrollo iterativo y shift-left.",
+    "objetivo": "FL-2.1.3"
   },
   {
     "id": "ctfl-e07-q11",
@@ -359,7 +369,8 @@
         "correcta": false,
         "explicacion": "No. Ambas pueden ser ejecutadas por cualquier rol con la preparación adecuada."
       }
-    ]
+    ],
+    "objetivo": "FL-2.2.2"
   },
   {
     "id": "ctfl-e07-q12",
@@ -392,7 +403,8 @@
         "explicacion": "Incorrecto. Una confirmación exitosa no descarta consecuencias adversas."
       }
     ],
-    "nota": "El análisis de impacto orienta el alcance en función de las partes potencialmente afectadas."
+    "nota": "El análisis de impacto orienta el alcance en función de las partes potencialmente afectadas.",
+    "objetivo": "FL-2.2.3"
   },
   {
     "id": "ctfl-e07-q13",
@@ -424,7 +436,8 @@
         "correcta": false,
         "explicacion": "No. Compatibilidad es otra característica no funcional; el objetivo explícito de protección ante accesos no autorizados corresponde a seguridad."
       }
-    ]
+    ],
+    "objetivo": "FL-2.2.2"
   },
   {
     "id": "ctfl-e07-q14",
@@ -457,7 +470,8 @@
         "explicacion": "Correcto. La inspección es la más formal."
       }
     ],
-    "nota": "La inspección es la más formal."
+    "nota": "La inspección es la más formal.",
+    "objetivo": "FL-3.2.4"
   },
   {
     "id": "ctfl-e07-q15",
@@ -490,7 +504,8 @@
         "explicacion": "Incorrecto. Define alcance y esfuerzo."
       }
     ],
-    "nota": "Se analizan anomalías y se toman decisiones sobre seguimiento."
+    "nota": "Se analizan anomalías y se toman decisiones sobre seguimiento.",
+    "objetivo": "FL-3.2.2"
   },
   {
     "id": "ctfl-e07-q16",
@@ -523,7 +538,8 @@
         "explicacion": "Incorrecto. Es factor de éxito."
       }
     ],
-    "nota": "Evaluar participantes nunca debe ser objetivo."
+    "nota": "Evaluar participantes nunca debe ser objetivo.",
+    "objetivo": "FL-3.2.5"
   },
   {
     "id": "ctfl-e07-q17",
@@ -556,7 +572,8 @@
         "explicacion": "Incorrecto. Todavía no existe como dato."
       }
     ],
-    "nota": "Una estructura comprobable permite el análisis estático."
+    "nota": "Una estructura comprobable permite el análisis estático.",
+    "objetivo": "FL-3.1.1"
   },
   {
     "id": "ctfl-e07-q18",
@@ -589,7 +606,8 @@
         "explicacion": "Correcto. La detección temprana puede reducir retrabajo."
       }
     ],
-    "nota": "La detección temprana puede reducir retrabajo."
+    "nota": "La detección temprana puede reducir retrabajo.",
+    "objetivo": "FL-3.1.2"
   },
   {
     "id": "ctfl-e07-q19",
@@ -622,7 +640,8 @@
         "explicacion": "Incorrecto. No se analiza código en el supuesto."
       }
     ],
-    "nota": "La base es el comportamiento especificado; la transición de estado es una técnica de caja negra."
+    "nota": "La base es el comportamiento especificado; la transición de estado es una técnica de caja negra.",
+    "objetivo": "FL-4.1.1"
   },
   {
     "id": "ctfl-e07-q20",
@@ -655,7 +674,8 @@
         "correcta": false,
         "explicacion": "Incorrecto. Cubre la partición inferior y la válida, pero no la partición superior."
       }
-    ]
+    ],
+    "objetivo": "FL-4.2.1"
   },
   {
     "id": "ctfl-e07-q21",
@@ -688,7 +708,8 @@
         "correcta": true,
         "explicacion": "Correcto. Los valores frontera de las tres particiones son -6, -5, 25, 26. El AVF-2 cubre todos esos elementos sin repetirlos."
       }
-    ]
+    ],
+    "objetivo": "FL-4.2.2"
   },
   {
     "id": "ctfl-e07-q22",
@@ -721,7 +742,8 @@
         "correcta": false,
         "explicacion": "Incorrecto. Sólo usa valores de la partición válida; faltan -7, -6, 26, 27."
       }
-    ]
+    ],
+    "objetivo": "FL-4.2.2"
   },
   {
     "id": "ctfl-e07-q23",
@@ -754,7 +776,8 @@
         "correcta": false,
         "explicacion": "Incorrecto. La tabla contiene 3 reglas factibles distintas; cada caso cubre una regla y no se requieren las combinaciones inviables ni volver a expandir las condiciones irrelevantes."
       }
-    ]
+    ],
+    "objetivo": "FL-4.2.3"
   },
   {
     "id": "ctfl-e07-q24",
@@ -787,7 +810,8 @@
         "correcta": false,
         "explicacion": "Incorrecto. El evento pausar no está permitido desde Detenido. La secuencia no es válida."
       }
-    ]
+    ],
+    "objetivo": "FL-4.2.4"
   },
   {
     "id": "ctfl-e07-q25",
@@ -820,7 +844,8 @@
         "explicacion": "Incorrecto. Ninguna de estas coberturas garantiza ausencia de defectos."
       }
     ],
-    "nota": "La cobertura de rama puede ser inferior aunque estén cubiertas todas las sentencias."
+    "nota": "La cobertura de rama puede ser inferior aunque estén cubiertas todas las sentencias.",
+    "objetivo": "FL-4.3.2"
   },
   {
     "id": "ctfl-e07-q26",
@@ -853,7 +878,8 @@
         "explicacion": "Correcto. Estas fuentes ayudan a seleccionar condiciones de prueba concretas y relevantes."
       }
     ],
-    "nota": "Estas fuentes ayudan a seleccionar condiciones de prueba concretas y relevantes."
+    "nota": "Estas fuentes ayudan a seleccionar condiciones de prueba concretas y relevantes.",
+    "objetivo": "FL-4.4.3"
   },
   {
     "id": "ctfl-e07-q27",
@@ -886,7 +912,8 @@
         "explicacion": "Incorrecto. El valor para el usuario sigue siendo esencial."
       }
     ],
-    "nota": "La negociación y las perspectivas diversas ayudan a compartir comprensión."
+    "nota": "La negociación y las perspectivas diversas ayudan a compartir comprensión.",
+    "objetivo": "FL-4.5.1"
   },
   {
     "id": "ctfl-e07-q28",
@@ -918,7 +945,8 @@
         "correcta": false,
         "explicacion": "No. Un plazo fijo no es uno de los criterios INVEST."
       }
-    ]
+    ],
+    "objetivo": "FL-4.5.1"
   },
   {
     "id": "ctfl-e07-q29",
@@ -951,7 +979,8 @@
         "correcta": false,
         "explicacion": "No. Es un riesgo de proyecto (recursos)."
       }
-    ]
+    ],
+    "objetivo": "FL-5.2.2"
   },
   {
     "id": "ctfl-e07-q30",
@@ -984,7 +1013,8 @@
         "correcta": false,
         "explicacion": "No. Es una métrica económica del proyecto, no de avance de la prueba."
       }
-    ]
+    ],
+    "objetivo": "FL-5.3.1"
   },
   {
     "id": "ctfl-e07-q31",
@@ -1017,7 +1047,8 @@
         "correcta": false,
         "explicacion": "Incorrecto. El resultado 40 no corresponde al procedimiento indicado. Media = (6 + 9 + 15 + 10)/4 = 10 horas-persona."
       }
-    ]
+    ],
+    "objetivo": "FL-5.1.4"
   },
   {
     "id": "ctfl-e07-q32",
@@ -1050,7 +1081,8 @@
         "correcta": false,
         "explicacion": "Incorrecto. D tiene 7 puntos de riesgo; el máximo entre los casos disponibles es 10 (A)."
       }
-    ]
+    ],
+    "objetivo": "FL-5.1.5"
   },
   {
     "id": "ctfl-e07-q33",
@@ -1082,7 +1114,8 @@
         "correcta": false,
         "explicacion": "No. El informe de defectos describe un defecto individual, no el plan global."
       }
-    ]
+    ],
+    "objetivo": "FL-5.1.1"
   },
   {
     "id": "ctfl-e07-q34",
@@ -1115,7 +1148,8 @@
         "explicacion": "Correcto. Los datos, pasos, resultados y evidencia permiten reproducir y diagnosticar la anomalía."
       }
     ],
-    "nota": "Los datos, pasos, resultados y evidencia permiten reproducir y diagnosticar la anomalía."
+    "nota": "Los datos, pasos, resultados y evidencia permiten reproducir y diagnosticar la anomalía.",
+    "objetivo": "FL-5.5.1"
   },
   {
     "id": "ctfl-e07-q35",
@@ -1148,7 +1182,8 @@
         "explicacion": "Incorrecto. La prueba ayuda a reducir el riesgo, no garantiza eliminarlo."
       }
     ],
-    "nota": "El análisis permite determinar alcance, técnicas, cobertura, esfuerzo y prioridades."
+    "nota": "El análisis permite determinar alcance, técnicas, cobertura, esfuerzo y prioridades.",
+    "objetivo": "FL-5.2.3"
   },
   {
     "id": "ctfl-e07-q36",
@@ -1181,7 +1216,8 @@
         "explicacion": "Correcto. Nivel = probabilidad × impacto = 0,15 × 12000 = 1800 euros."
       }
     ],
-    "nota": "Nivel = probabilidad × impacto = 0,15 × 12000 = 1800 euros."
+    "nota": "Nivel = probabilidad × impacto = 0,15 × 12000 = 1800 euros.",
+    "objetivo": "FL-5.2.1"
   },
   {
     "id": "ctfl-e07-q37",
@@ -1213,7 +1249,8 @@
         "correcta": false,
         "explicacion": "No. La gestión de defectos administra el ciclo de vida de los defectos, no las versiones de productos."
       }
-    ]
+    ],
+    "objetivo": "FL-5.4.1"
   },
   {
     "id": "ctfl-e07-q38",
@@ -1246,7 +1283,8 @@
         "explicacion": "Correcto. Facilitan gestión del ciclo de vida, requisitos, pruebas, defectos y configuración."
       }
     ],
-    "nota": "Facilitan gestión del ciclo de vida, requisitos, pruebas, defectos y configuración."
+    "nota": "Facilitan gestión del ciclo de vida, requisitos, pruebas, defectos y configuración.",
+    "objetivo": "FL-6.1.1"
   },
   {
     "id": "ctfl-e07-q39",
@@ -1279,7 +1317,8 @@
         "explicacion": "Incorrecto. Sigue siendo necesario pensamiento crítico."
       }
     ],
-    "nota": "La consistencia ayuda a evitar errores manuales simples."
+    "nota": "La consistencia ayuda a evitar errores manuales simples.",
+    "objetivo": "FL-6.2.1"
   },
   {
     "id": "ctfl-e07-q40",
@@ -1318,7 +1357,8 @@
         "explicacion": "Correcto. Incluye análisis estático."
       }
     ],
-    "nota": "El catálogo incluye apoyo a revisiones. Incluye análisis estático."
+    "nota": "El catálogo incluye apoyo a revisiones. Incluye análisis estático.",
+    "objetivo": "FL-6.1.1"
   }
 ]);
 })(typeof window !== 'undefined' ? window : globalThis);
